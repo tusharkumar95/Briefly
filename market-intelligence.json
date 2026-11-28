@@ -1,39 +1,27 @@
 {
-  "updated": "2026-11-28T14:31:37.325297+00:00",
+  "updated": "2026-11-28T21:53:10.610096+00:00",
   "engine": "Briefly Markets Intelligence v1",
   "policy": "Index direction comes from market data; causal drivers are stated only when collected sources explicitly connect them to the same-direction final move. Otherwise items are labeled context.",
   "markets": {
     "Canada": {
       "label": "Canada",
-      "headline": "TSX jumps 1.2% as gold and copper miners lead rally",
+      "headline": "TSX rises 1.2% as gold and copper miners lead gains",
       "direction": "up",
       "move": "S&P/TSX Composite +1.20%",
-      "why": "Gold and copper mining stocks were identified as the primary contributors to the index’s rise; BBN Times explicitly linked the miners’ rally to the 412.99‑point gain, and Reuters highlighted gold miners as a key factor in the broader weekly gain.",
+      "why": "Gold and copper mining stocks were the primary contributors to the rally, pushing the index higher.",
       "drivers": [
-        {
-          "label": "gold miners rally",
-          "detail": "Reuters explicitly links the same-direction market move to this factor in its market headline.",
-          "kind": "driver"
-        },
         {
           "label": "Gold and Copper Miners Lead",
           "detail": "BBN Times explicitly links the same-direction market move to this factor in its market headline.",
           "kind": "driver"
         },
         {
-          "label": "Gold miners",
-          "detail": "Gold miners rallied, driving the TSX higher; BBN Times says gold miners led the climb, and Reuters notes gold miners were central to the weekly gain.",
-          "kind": "driver"
-        },
-        {
-          "label": "Copper miners",
-          "detail": "Copper miners also led the advance; BBN Times specifies gold and copper miners led the 412.99‑point rise.",
+          "label": "Gold and copper miners",
+          "detail": "Mining sector led the market, accounting for the bulk of the 412.99‑point increase.",
           "kind": "driver"
         }
       ],
-      "sectors": [
-        "Materials"
-      ],
+      "sectors": [],
       "confidence": "high",
       "primaryIndex": {
         "symbol": "^GSPTSE",
@@ -51,12 +39,6 @@
       "secondaryIndex": null,
       "sources": [
         {
-          "name": "Reuters",
-          "title": "TSX posts weekly gain of nearly 5% as gold miners rally - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaE0taklTTUQwOHhHZmlyRWRya2xyVm1DVUUyNkZYN0hXMEpQMGpSMmhWdG9uOTNzU2JFMDFXbDRrZDJKWkVncmtHRU93eC1sZW1Rd0hJQkg3RU01a2RwMHJ4YVFYVTcyQVhXcElLSnRsemJXR0pIQWp6Rll4V1dpbmZEVU1PLUFHcmZQbGxuTlJTdw?oc=5",
-          "publishedAt": "2026-11-27T21:20:08+00:00"
-        },
-        {
           "name": "Investing.com",
           "title": "Canada stocks higher at close of trade; S&P/TSX Composite up 1.20% - Investing.com",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbl9lWWxCRUFaZTN5SjVSV042WmpVVG9EdzNjMHhwUEFkX0pxM0R2aGlpbmpLTVRnSFBwSmY1VldkekZ3MVVDd215V0JtQkc4ZHRfajJPQmxqU1JzVGQ5VFdHa080ZVJsYlFZdUNxQVZxVVRveUpoYXhFSWRMLUtZSXFHTlZZLVJ2eG1FcXJid2FPUVp0QUNXU3Z1OVlQZWJDU19saFJDem1BRnRQQ3ZKYUZ4VXVmOGJma3c?oc=5",
@@ -69,10 +51,10 @@
           "publishedAt": "2026-11-27T23:16:07+00:00"
         },
         {
-          "name": "Investing.com UK",
-          "title": "Canada shares higher at close of trade; S&P/TSX Composite up 1.20% - Investing.com UK",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRnRpN1Q1cTc2LTlTNXNZVm5veVA2MXFVYnkxZW5McndCaHJEbnVvRkNjVkFqTE1Bc1JuSUNZTlZsUkdoQWZhYXZkVG1TU0x4MTNJZlBjU05qajFFd2ZhdjZ6WVZ4Y3RLNVc2Tl9qSDJ4NVYwRW5paGVxXzlkbUd3N3BZTS1MWmF5dHJ5bnlxRW4tbVhHcjJTM09pdXVkM1ZiRWRNNzNEVG1aR1dPVFctQXBTVkROdG9q?oc=5",
-          "publishedAt": "2026-11-27T21:30:00+00:00"
+          "name": "Investing.com India",
+          "title": "Canada shares higher at close of trade; S&P/TSX Composite up 1.20% - Investing.com India",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObzNXYU9fa1ZxUnpOV21wNk9BM2FNa2hwN3BzbmswV0NKdXotVXFtQnhzSlBFRnQtRHBCWHdTZnc1NVIzVnpwTjJoVGFlajIzVzBnamkzdkFxTmVaM3BtUGQ2Zk5naVpISnlTMFVFYnhINFNiNlQ0ZVZubnhfUzZiREFzVHpNYlUwbGpXR2ZyOG9Pd0l2MWlnSFhxcnJEbGZmaUlzX0d3NjQ3clBiZF9HY2x2c3h1aGU5?oc=5",
+          "publishedAt": "2026-11-27T21:54:53+00:00"
         },
         {
           "name": "Kalkine Media",
@@ -87,19 +69,29 @@
           "publishedAt": "2026-11-27T22:13:00+00:00"
         }
       ],
-      "evidenceCount": 7
+      "evidenceCount": 5
     },
     "India": {
       "label": "India",
       "headline": "Nifty 50 fell 1.07%",
       "direction": "down",
       "move": "Nifty 50 -1.07%",
-      "why": "Same-day market coverage explicitly linked the final move to: IT stocks drag market.",
+      "why": "No single verified causal driver for the final move was established in the collected sources; the items below are context rather than proven causes.",
       "drivers": [
         {
-          "label": "IT stocks drag market",
-          "detail": "DD News explicitly links the same-direction market move to this factor in its market headline.",
-          "kind": "driver"
+          "label": "Indian Stocks Rally as Sensex Jumps 773 Points, Nifty Closes Above 25,250",
+          "detail": "Relevant same-day market context from the collected source.",
+          "kind": "context"
+        },
+        {
+          "label": "Sensex Gains 384 Points, Nifty Nears 24,000 as Indian Stocks Rise for Fifth Straight Sessi",
+          "detail": "Relevant same-day market context from the collected source.",
+          "kind": "context"
+        },
+        {
+          "label": "Sensex Slips 0.69%, Nifty Slips 0.75% Over the Week as Crude Oil Surge and Rupee Weakness ",
+          "detail": "Relevant same-day market context from the collected source.",
+          "kind": "context"
         }
       ],
       "sectors": [],
@@ -132,16 +124,16 @@
       },
       "sources": [
         {
-          "name": "The Economic Times",
-          "title": "F&O Talk: 25,350 remains crucial support for Nifty, says Sudeep Shah; gives RIL, HDFC Bank, IT stocks stra - The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQSXJueVdDczB1MHdGZ0hZbFU1UlBtV1lIVGpobGxjemJETlRhZ1dWVGVSdGhPTkE0NFB6OVRfMUFKcWZUU1BBN3RTTkpwaVNLVEtxSDRCMjVmYnFhd0dtWDlGTnlQdkctMkZ2UnNrS24wbVZyaGZJc1JMOHZndXBmUVczOUdqUzFnRlV2cjh5M0NRVHhWcXhjYnF3d24yNEVHd2tDN2w3ZGlnWXlPbFk2dUpwaW5KYm5iZnBVeHlSUjVqMklqbFNObHRYNDBiMVQzUFBzeDdwc2oxUWRoamw5NUFBamhUNlJnMnhCNmJSMjhvbzNqdmM4OHBVYUNXVlB0YTRwTXBaWEzSAY4CQVVfeXFMTlVwYndBaDlERU8teXFDRHVoOFJ5VnFNSjA2clNjUUVZSFhySFQ3aVBVQ1VPd0ZVZkQ0V2RrZU1aM0I5dV9OczBta2swNVFhZjQ5SDhPdkF2ZmtuWldRTTRzNDJCSFZpdjFyX0Jxa0pJUGFtNjRiR1V4S0xnTjlBdEx2ZW14R3I1b044bko1N0g2LXRibG1aT2F2NUQ0NzdDeUdCMzJXOElEUU9OWExZVVV3T003cWQycXNLeVh0T3pRa0hLU3hYTy16aHBqZDRDcy1adDNCUzZvVFl2VEp6SzVpZkNKYUg4dkJUMTlRQ1VUcFVzVXROVXYwR2JWNGNRWjg4T0p6NHNSbG8wRVVR?oc=5",
-          "publishedAt": "2026-11-28T06:50:28+00:00"
+          "name": "INDIA New England News",
+          "title": "Indian Stocks Rally as Sensex Jumps 773 Points, Nifty Closes Above 25,250 - INDIA New England News",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR216Q0l0LWVPSmd5eHZNZGtkWkNSSWg3NHhxT1FHM2NNVHlKZW11VFBRM2FXZTdnZWVjN2hDUjJCZ2VrWlQ3c3RENUFzOElhcUowMjJyeFI1MExaM3FDU1U1X2dqMk8tV0ZDTmY2R1dNVmNXdHFkVXJ5SXZlbWVIU0gzVGE5VnFLYks2aVZTUXVuU05wY2kwSXUwZDJqQXZpTlE?oc=5",
+          "publishedAt": "2026-11-28T15:28:29+00:00"
         },
         {
-          "name": "The Hawk",
-          "title": "Nifty, Sensex snap 4-week rally amid profit booking, higher crude prices - The Hawk",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTmxIXzlVQnlKQzFqY3MtdnN3eUg1V2JpTFl6S2dMbkRfTlFqNmN6LXUyMWx3ZEIxaXNTNHpybGZYVXk4bnVxV1ZpMWdKWGlhemZuTnV1WU1Ga3B2Y1ZYUVlaRE9FMVU1YzNrYzZnVXVJb1dOYXc5SWlVRHJJYmlQVW1DWk1BMGJDSVV3R1hPZE81bTNNM1V2dFRtZFZnamQtc1V3bkJTVTJhZGdMZnd3VHNFWWdnMjZwYlNDMzZkNXk1VWsw?oc=5",
-          "publishedAt": "2026-11-28T06:18:29+00:00"
+          "name": "INDIA New England News",
+          "title": "Sensex Gains 384 Points, Nifty Nears 24,000 as Indian Stocks Rise for Fifth Straight Session - INDIA New England News",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYkJCUGNkMHlRVFVJQmxmYlU1MlpyU2ROakkzTWtiQkpUUTZ6SlpRV25hZmprV2ZoUEEwYjdoNXhKb2pqTlVKWmZsSHdBYlBpVkUyVWFWb3dBSmtqeGs4TUxHdkpRdHM4emtRc1cxM21vOVA0ZFJIYTJmMHVzSEd2VkRYZVprbjBIVm5hWDQwWHY1cTlBRVZvcE9Uamx5OUY1ZW5YZ0JkbkpWa2lSNkxmOV9Na3doSkhUUlNR?oc=5",
+          "publishedAt": "2026-11-28T10:48:35+00:00"
         },
         {
           "name": "HDFC Sky",
@@ -165,7 +157,7 @@
           "name": "theopenpress.in",
           "title": "Sensex Crashes 989 Points, Nifty Falls Below 25,650: Why In… - theopenpress.in",
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYTEwMlkySk5PaVh6NjFKczZTZUtpWXJCc19vN1ZRRl9ERy1BdFJWdHR1R0dXUGx4UGM3Y3ZfY0FiQkloTXVWQlFvZG1FUlFqN0dkWk03T3UwSnlXMU4wRHd6NDUwUkFHdXBnek5HdWRPYktwT3B6R0N1UjJReU9WNG8zWHV5cDBXODVmNWV1ZUZVWGRSZl9Ucg?oc=5",
-          "publishedAt": "2026-11-28T13:32:59+00:00"
+          "publishedAt": "2026-11-28T16:19:36+00:00"
         }
       ],
       "evidenceCount": 7
