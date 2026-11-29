@@ -1,21 +1,15 @@
 {
-  "updated": "2026-11-29T03:16:52.319112+00:00",
+  "updated": "2026-11-29T12:36:08.669281+00:00",
   "engine": "Briefly Markets Intelligence v1",
   "policy": "Index direction comes from market data; causal drivers are stated only when collected sources explicitly connect them to the same-direction final move. Otherwise items are labeled context.",
   "markets": {
     "Canada": {
       "label": "Canada",
-      "headline": "S&P/TSX Composite rises 1.2% to 34,839.9",
+      "headline": "S&P/TSX Composite rose 1.20%",
       "direction": "up",
       "move": "S&P/TSX Composite +1.20%",
       "why": "No single verified causal driver for the final move was established in the collected sources; the items below are context rather than proven causes.",
-      "drivers": [
-        {
-          "label": "Canada stocks higher at close of trade; S&P/TSX Composite up 1.20%",
-          "detail": "Relevant same-day market context from the collected source.",
-          "kind": "context"
-        }
-      ],
+      "drivers": [],
       "sectors": [],
       "confidence": "low",
       "primaryIndex": {
@@ -32,37 +26,20 @@
         "source": "Yahoo Finance daily chart feed"
       },
       "secondaryIndex": null,
-      "sources": [
-        {
-          "name": "Investing.com",
-          "title": "Canada stocks higher at close of trade; S&P/TSX Composite up 1.20% - Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbl9lWWxCRUFaZTN5SjVSV042WmpVVG9EdzNjMHhwUEFkX0pxM0R2aGlpbmpLTVRnSFBwSmY1VldkekZ3MVVDd215V0JtQkc4ZHRfajJPQmxqU1JzVGQ5VFdHa080ZVJsYlFZdUNxQVZxVVRveUpoYXhFSWRMLUtZSXFHTlZZLVJ2eG1FcXJid2FPUVp0QUNXU3Z1OVlQZWJDU19saFJDem1BRnRQQ3ZKYUZ4VXVmOGJma3c?oc=5",
-          "publishedAt": "2026-11-28T09:22:30+00:00"
-        }
-      ],
-      "evidenceCount": 1
+      "sources": [],
+      "evidenceCount": 0
     },
     "India": {
       "label": "India",
-      "headline": "Nifty 50 fell 1.07%",
+      "headline": "Nifty 50 falls 1.07% as Sensex drops 1.17%",
       "direction": "down",
       "move": "Nifty 50 -1.07%",
-      "why": "No single verified causal driver for the final move was established in the collected sources; the items below are context rather than proven causes.",
+      "why": "No supplied source explicitly links a factor to the 27 Nov decline; the mentioned items are only contextual.",
       "drivers": [
         {
-          "label": "Sensex Gains 510 Points as Banking and Consumer Stocks Lift Indian Markets",
-          "detail": "Relevant same-day market context from the collected source.",
-          "kind": "context"
-        },
-        {
-          "label": "Sensex, Nifty Close Higher as Banking and Pharmaceutical Stocks Lead Gains",
-          "detail": "Relevant same-day market context from the collected source.",
-          "kind": "context"
-        },
-        {
-          "label": "Indian Stocks Rally as Sensex Jumps 773 Points, Nifty Closes Above 25,250",
-          "detail": "Relevant same-day market context from the collected source.",
-          "kind": "context"
+          "label": "Sensex Falls 500 Points, Nifty Drops Below 25,250",
+          "detail": "INDIA New England News explicitly links the same-direction market move to this factor in its market headline.",
+          "kind": "driver"
         }
       ],
       "sectors": [],
@@ -95,40 +72,40 @@
       },
       "sources": [
         {
-          "name": "INDIA New England News",
-          "title": "Sensex Gains 510 Points as Banking and Consumer Stocks Lift Indian Markets - INDIA New England News",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWGRLWUtGWVVyMW1pVkwyVU9YaXR1a28yZ1JTcXAwTDNxcVAwb1c1X3NFMExTSVk5enhwdkZIb05hYlZ0eFktLU5hMmRBYk8wS0dDQjVxZlkxM3VqY01VcDZORDIxaThPcWdpaDNaYmdqdXV1dkt4YUNtYzh2SkhkWTE5LUVKejIwaTUtRWxXX1ptZml4X0dKTHJxVGNLQ0VDdDFkRmZR?oc=5",
-          "publishedAt": "2026-11-29T01:09:06+00:00"
+          "name": "Livemint",
+          "title": "Stock market next week: RBI MPC to US job data - top 5 factors that may dictate Sensex, Nifty movement | Check list - Livemint",
+          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQcE03WlM5dml0MF94bHo4cV9iUnhXWmdPOTdoekc1Q2tMdHp2YWluc2dfVmw4RTVpTXVqaXRCRnhXeGVzTmFQQVlYa0xTV0tJckV2eFlWZ3M3TkxES21qcHpqMDBxcFNseUpUd3oxUEdGWklVSEVxcGMyRGVfRHJJN2ZCQmhIbjM5VjlMWUF0WTA2S0N5c0VUVUVwMWlXQjNacGtvby1ETzVBbGk4UWxnY1hlX2psMTVTZ3V5RzRteC1UMVpOQzhGRnd4SW9jdTNYb081ZXh3YlZVR09XVTFRWVBtNmlnWVVIbi1saWFod0NGTkpHMkZFX0xFV2hjMDZ2N055V2pkY2lvanM?oc=5",
+          "publishedAt": "2026-11-29T10:04:15+00:00"
         },
         {
           "name": "INDIA New England News",
-          "title": "Sensex, Nifty Close Higher as Banking and Pharmaceutical Stocks Lead Gains - INDIA New England News",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMmNUQ1l0RW1zWEx3QTgwMUZlYS03SUpSMFIyTUdsaUJWb1RxaktDQnVFZF9pN29EVFY2bFh0OWV4MHJCbW5pU25TV20xdXNjVWJsYnloc2NQS1RWNXBwTDBHWktjakNJZDQxR1loa3oydk5aN1RHYTNvUjFjYlZCY2tJV1dNellTVEVlZTA1UlhiLUxVUVFwblBNaXRyaHJDYVl4Sg?oc=5",
-          "publishedAt": "2026-11-28T20:35:49+00:00"
+          "title": "Indian Stock Markets Surge as Sensex Jumps 2,009 Points, Nifty Closes Above 24,500 - INDIA New England News",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWUR6S1h6dUlLemFfbXByQ3JtUUtrelNkdmlqWjRaQUdWN3d1cVUwY3ltdjNvRnVubFVpMkowUlhadFQ1cVdBYnVtQWM3RmVBeU4tS01mZ0hOZGg1RTMwTHBPSjNaODVnYTJsdDJBSVoyYm9SWVp5QklELXBrZzJSR0RZblRVT2dYZHZZajhqTGJOYm1haHpWVE5lUEp5YlYtdXQ5MmU2Vm1vVE1K?oc=5",
+          "publishedAt": "2026-11-29T10:00:55+00:00"
         },
         {
           "name": "INDIA New England News",
-          "title": "Indian Stocks Rally as Sensex Jumps 773 Points, Nifty Closes Above 25,250 - INDIA New England News",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR216Q0l0LWVPSmd5eHZNZGtkWkNSSWg3NHhxT1FHM2NNVHlKZW11VFBRM2FXZTdnZWVjN2hDUjJCZ2VrWlQ3c3RENUFzOElhcUowMjJyeFI1MExaM3FDU1U1X2dqMk8tV0ZDTmY2R1dNVmNXdHFkVXJ5SXZlbWVIU0gzVGE5VnFLYks2aVZTUXVuU05wY2kwSXUwZDJqQXZpTlE?oc=5",
-          "publishedAt": "2026-11-28T15:28:29+00:00"
+          "title": "Indian Stock Markets Extend Winning Streak to Seven Sessions as Sensex Surges 1,718 Points - INDIA New England News",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVHJDT0hWamk1V0lZRGpKUzBNZmtlZlpKYnc3MlNyU0FGUk5FWXpYTVBoRjluUGN2dTJQdVhDMnR2enFDZUFCU2lHNnVOREdWV3JaOEdfY19CMG81Qm81SkIyeHVsbktMUDNrSGEzR1g3cXpYV0tEdGNWZmxoMklkYUN0REhQNEQyUFJ0NmV5MF84cUNDa1lGR0ZwSmpVSlo4VUUybjJYMzZSclBSZlltX0hvQ0pEd2NRWWc?oc=5",
+          "publishedAt": "2026-11-29T09:13:03+00:00"
         },
         {
-          "name": "The Economic Times",
-          "title": "F&O Talk: 25,350 remains crucial support for Nifty, says Sudeep Shah; gives RIL, HDFC Bank, IT stocks stra - The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQSXJueVdDczB1MHdGZ0hZbFU1UlBtV1lIVGpobGxjemJETlRhZ1dWVGVSdGhPTkE0NFB6OVRfMUFKcWZUU1BBN3RTTkpwaVNLVEtxSDRCMjVmYnFhd0dtWDlGTnlQdkctMkZ2UnNrS24wbVZyaGZJc1JMOHZndXBmUVczOUdqUzFnRlV2cjh5M0NRVHhWcXhjYnF3d24yNEVHd2tDN2w3ZGlnWXlPbFk2dUpwaW5KYm5iZnBVeHlSUjVqMklqbFNObHRYNDBiMVQzUFBzeDdwc2oxUWRoamw5NUFBamhUNlJnMnhCNmJSMjhvbzNqdmM4OHBVYUNXVlB0YTRwTXBaWEzSAY4CQVVfeXFMTlVwYndBaDlERU8teXFDRHVoOFJ5VnFNSjA2clNjUUVZSFhySFQ3aVBVQ1VPd0ZVZkQ0V2RrZU1aM0I5dV9OczBta2swNVFhZjQ5SDhPdkF2ZmtuWldRTTRzNDJCSFZpdjFyX0Jxa0pJUGFtNjRiR1V4S0xnTjlBdEx2ZW14R3I1b044bko1N0g2LXRibG1aT2F2NUQ0NzdDeUdCMzJXOElEUU9OWExZVVV3T003cWQycXNLeVh0T3pRa0hLU3hYTy16aHBqZDRDcy1adDNCUzZvVFl2VEp6SzVpZkNKYUg4dkJUMTlRQ1VUcFVzVXROVXYwR2JWNGNRWjg4T0p6NHNSbG8wRVVR?oc=5",
-          "publishedAt": "2026-11-28T06:50:28+00:00"
+          "name": "Livemint",
+          "title": "Stock market prediction: Can Nifty 50 hit a record high in December? 5 triggers | What investors’ strategy should be - Livemint",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOeEs1djFDRC1BWjhvYk0yYUdWZzNwQW9LS2s0VklTeGRyX1VRYjU3TXM5eXhrNzFtRWdadTNxVndIV1dtUjdUZXRKTElpMUtGeUphTmZGNEZZZ3JzSXlIUWY4NDh1NmMya21HRC1wOXRzdG1mQjZqWFFORGNJMG9zRUNNbTJlQUE4eHFUNUtJYmRjZ0VFdEttdXY4VkdDeTdrRkpxYVBZOUZ0SDFqWnJucVR2YU83Mm0zLTIyalBSY1pLZVl3eXBrWEFVZnYwQmhHZjlSaVhMbFRnRktOZ1NGR3l1T0tBcUc5eURNVHJicHdpTmhCbkwtR1lBSTlVcXBSRE84MkQ5QVZMX2EyN1HSAZMCQVVfeXFMUE1PRmdzbVl0aHUwcGdBcmJ1Mmx2NmdmR210eFFFb1NLNm5qeFRsWDhaakZRd3UwRlprcVhCM2o1S0NybkxTbDYyU281eUhjSTlqZVRjTkdNZkV4WU54WmMyQjA0TnNTVWhjUTNXTWhISzZBWXF2TzM4REcxQ29qWWV0V2NDZjNBdVB5ZDZvRHdGQ09NNmxpYnpkRkpZZk5KMFpSeDZtdDFIU3hhOEQwSmYtczdXYlo2TTdtTTlaVE9ENkNHY0RWSUZUZ2pGcjI3NmdIZHNLWk5ZMWlTRm45ZXE3TkN6bWFCZjlNUzRYY2hkRmpYOE5HdXdHaUdpNHlXMno3cFhCQjFBQTl3VUhJbk1xdXM?oc=5",
+          "publishedAt": "2026-11-29T08:21:40+00:00"
         },
         {
-          "name": "The Hawk",
-          "title": "Nifty, Sensex snap 4-week rally amid profit booking, higher crude prices - The Hawk",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTmxIXzlVQnlKQzFqY3MtdnN3eUg1V2JpTFl6S2dMbkRfTlFqNmN6LXUyMWx3ZEIxaXNTNHpybGZYVXk4bnVxV1ZpMWdKWGlhemZuTnV1WU1Ga3B2Y1ZYUVlaRE9FMVU1YzNrYzZnVXVJb1dOYXc5SWlVRHJJYmlQVW1DWk1BMGJDSVV3R1hPZE81bTNNM1V2dFRtZFZnamQtc1V3bkJTVTJhZGdMZnd3VHNFWWdnMjZwYlNDMzZkNXk1VWsw?oc=5",
-          "publishedAt": "2026-11-28T06:18:29+00:00"
+          "name": "INDIA New England News",
+          "title": "Sensex Gains 384 Points, Nifty Nears 24,000 as Indian Stocks Rise for Fifth Straight Session - INDIA New England News",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYkJCUGNkMHlRVFVJQmxmYlU1MlpyU2ROakkzTWtiQkpUUTZ6SlpRV25hZmprV2ZoUEEwYjdoNXhKb2pqTlVKWmZsSHdBYlBpVkUyVWFWb3dBSmtqeGs4TUxHdkpRdHM4emtRc1cxM21vOVA0ZFJIYTJmMHVzSEd2VkRYZVprbjBIVm5hWDQwWHY1cTlBRVZvcE9Uamx5OUY1ZW5YZ0JkbkpWa2lSNkxmOV9Na3doSkhUUlNR?oc=5",
+          "publishedAt": "2026-11-29T08:17:34+00:00"
         },
         {
-          "name": "HDFC Sky",
-          "title": "Sensex Slips 0.69%, Nifty Slips 0.75% Over the Week as Crude Oil Surge and Rupee Weakness End Four-Week Rally - HDFC Sky",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSjJfVERZQ0Q4eVBUWjFveWF1ZE80eWdmcjR0bnotSWdqZUlYVjh0SWdmS2lBQTdLQ1JwTGxIZDVEbTRxNm9kRFVmYi1Ba3htTFhjWlhDRUE4YlVxUnhXbXY0eHd0SThyd3hucGdTZHoxeUVndl9WOWVVTVRzOTlqUlZqNEhseE0xTm9aV1RtX1liOUJtNHNKbWF2TnN1NnVUek1mNll0OG5IejViVzVMZU1Kc3pYUC1NNnF2TVExTGVKMlA4REx2OXpuaUw3QW95WHFKVVBKLVV2YWlXYnc?oc=5",
-          "publishedAt": "2026-11-28T05:08:48+00:00"
+          "name": "INDIA New England News",
+          "title": "Indian Stocks Slide as Sensex Falls 500 Points, Nifty Drops Below 25,250 - INDIA New England News",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZmNJd01YVlJRV3loM3ExU2lIa1YxZ3c2Z3FnQmlCOW5XQVY3NEpVd2U5SUI1MWJMakRGcVNfcXhsRC1IS0k5WjlheFZ3a21iRjJwYXpYZUt4cURYZzYzdVRkelpfLThZWVBGVkZqaWlTZWowNmRkX2lkbjFSeHhLVU5ieHFYSWxLSldISlo0WmNfeUFNQy1GbHNLVF9fQmNN?oc=5",
+          "publishedAt": "2026-11-29T05:06:56+00:00"
         }
       ],
       "evidenceCount": 7
