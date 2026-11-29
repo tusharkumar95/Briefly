@@ -1,28 +1,23 @@
 {
-  "updated": "2026-11-28T21:53:10.610096+00:00",
+  "updated": "2026-11-29T03:16:52.319112+00:00",
   "engine": "Briefly Markets Intelligence v1",
   "policy": "Index direction comes from market data; causal drivers are stated only when collected sources explicitly connect them to the same-direction final move. Otherwise items are labeled context.",
   "markets": {
     "Canada": {
       "label": "Canada",
-      "headline": "TSX rises 1.2% as gold and copper miners lead gains",
+      "headline": "S&P/TSX Composite rises 1.2% to 34,839.9",
       "direction": "up",
       "move": "S&P/TSX Composite +1.20%",
-      "why": "Gold and copper mining stocks were the primary contributors to the rally, pushing the index higher.",
+      "why": "No single verified causal driver for the final move was established in the collected sources; the items below are context rather than proven causes.",
       "drivers": [
         {
-          "label": "Gold and Copper Miners Lead",
-          "detail": "BBN Times explicitly links the same-direction market move to this factor in its market headline.",
-          "kind": "driver"
-        },
-        {
-          "label": "Gold and copper miners",
-          "detail": "Mining sector led the market, accounting for the bulk of the 412.99‑point increase.",
-          "kind": "driver"
+          "label": "Canada stocks higher at close of trade; S&P/TSX Composite up 1.20%",
+          "detail": "Relevant same-day market context from the collected source.",
+          "kind": "context"
         }
       ],
       "sectors": [],
-      "confidence": "high",
+      "confidence": "low",
       "primaryIndex": {
         "symbol": "^GSPTSE",
         "name": "S&P/TSX Composite",
@@ -43,33 +38,9 @@
           "title": "Canada stocks higher at close of trade; S&P/TSX Composite up 1.20% - Investing.com",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbl9lWWxCRUFaZTN5SjVSV042WmpVVG9EdzNjMHhwUEFkX0pxM0R2aGlpbmpLTVRnSFBwSmY1VldkekZ3MVVDd215V0JtQkc4ZHRfajJPQmxqU1JzVGQ5VFdHa080ZVJsYlFZdUNxQVZxVVRveUpoYXhFSWRMLUtZSXFHTlZZLVJ2eG1FcXJid2FPUVp0QUNXU3Z1OVlQZWJDU19saFJDem1BRnRQQ3ZKYUZ4VXVmOGJma3c?oc=5",
           "publishedAt": "2026-11-28T09:22:30+00:00"
-        },
-        {
-          "name": "BBN Times",
-          "title": "Toronto Stock Exchange: TSX Climbs 412.99 Points to 34,839.87 as Gold and Copper Miners Lead - BBN Times",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOc2RPeEhtYVo1UFJpUnl6Y3FUb1Job0hjSkhHci1zS1dybEszQ3FoU2dLQUhpdnRTUF82VFNtaG92ODktZ01HZF9aSWZYeTFISXNheUVNUWgxcjAtZE02eGJsdExyMnRrQmpVWnV2dGd5SGRQd1g0b0NPMXdUR3k3cWhHNzhnU1ZrVGJPOFFPbTA3MkJHTlRXTk1WNDJESzJVaHZ4WTY5SjNZYmF6bFg5eTBMNmNjeDV0YU5rYkV0a2I3Yzh3enZVY0VEdw?oc=5",
-          "publishedAt": "2026-11-27T23:16:07+00:00"
-        },
-        {
-          "name": "Investing.com India",
-          "title": "Canada shares higher at close of trade; S&P/TSX Composite up 1.20% - Investing.com India",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObzNXYU9fa1ZxUnpOV21wNk9BM2FNa2hwN3BzbmswV0NKdXotVXFtQnhzSlBFRnQtRHBCWHdTZnc1NVIzVnpwTjJoVGFlajIzVzBnamkzdkFxTmVaM3BtUGQ2Zk5naVpISnlTMFVFYnhINFNiNlQ0ZVZubnhfUzZiREFzVHpNYlUwbGpXR2ZyOG9Pd0l2MWlnSFhxcnJEbGZmaUlzX0d3NjQ3clBiZF9HY2x2c3h1aGU5?oc=5",
-          "publishedAt": "2026-11-27T21:54:53+00:00"
-        },
-        {
-          "name": "Kalkine Media",
-          "title": "S&P/TSX 60 Spotlight: What Supports Canadian Natural Resources' (TSX:CNQ) Long-Life Oil Sands Strategy? - Kalkine Media",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWHFiMXgxWWREb19QT1dpajN2Zk1YWnpsa0hCalN0VmYtclBRLVhRNG5FX2ZmNXlaWEF4YVYyemxJYktBN3poeVpCTGJuZDZVdTMwSnJlWE5XM0xTZHVBeGxKWktzY1ZtZWJPVTBta0NYWmFRbzIwcjdqUTBPaFEwcXZOSEJQWEg4VGc3N0pBejE2X3NHczlSZ1RMYmR2WHU0NnJJa1NuOWIzUEI3ZXNSQ3ZaQUNrUXRwb0VGVlhqZXdKQ3hJdFJOdUZBVzhZQVM5Qnh0NW5n?oc=5",
-          "publishedAt": "2026-11-27T22:13:00+00:00"
-        },
-        {
-          "name": "Kalkine Media",
-          "title": "S&P/TSX 60 Spotlight: Can Bank of Montreal (TSX:BMO) Balance Expansion and Credit Quality? - Kalkine Media",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPM1daY2hyNmtBeWM4TDljdkI1QWV4VWpxQUpUVGU0VlNrOERWYmFwYWZyVGNxN2F5Mmk0UjlFbWRyMzZ4SGprWWl2Q0Q4SGQta2x1bGpyOXhCc3czNGppN1k1S2hrNTZTNFFMMHUtTk5kbV94dk9iUTZEaE5LRmpuSXYwNmFIZ0VCbmJ3MG1tWjNSWUk2T29ZU1BOd1FqMXY1NnI1QmRHTWVlbi1YbTFwbkx2bUZQR045ZGVLeWswcjB0NndpaEE?oc=5",
-          "publishedAt": "2026-11-27T22:13:00+00:00"
         }
       ],
-      "evidenceCount": 5
+      "evidenceCount": 1
     },
     "India": {
       "label": "India",
@@ -79,17 +50,17 @@
       "why": "No single verified causal driver for the final move was established in the collected sources; the items below are context rather than proven causes.",
       "drivers": [
         {
+          "label": "Sensex Gains 510 Points as Banking and Consumer Stocks Lift Indian Markets",
+          "detail": "Relevant same-day market context from the collected source.",
+          "kind": "context"
+        },
+        {
+          "label": "Sensex, Nifty Close Higher as Banking and Pharmaceutical Stocks Lead Gains",
+          "detail": "Relevant same-day market context from the collected source.",
+          "kind": "context"
+        },
+        {
           "label": "Indian Stocks Rally as Sensex Jumps 773 Points, Nifty Closes Above 25,250",
-          "detail": "Relevant same-day market context from the collected source.",
-          "kind": "context"
-        },
-        {
-          "label": "Sensex Gains 384 Points, Nifty Nears 24,000 as Indian Stocks Rise for Fifth Straight Sessi",
-          "detail": "Relevant same-day market context from the collected source.",
-          "kind": "context"
-        },
-        {
-          "label": "Sensex Slips 0.69%, Nifty Slips 0.75% Over the Week as Crude Oil Surge and Rupee Weakness ",
           "detail": "Relevant same-day market context from the collected source.",
           "kind": "context"
         }
@@ -125,39 +96,39 @@
       "sources": [
         {
           "name": "INDIA New England News",
+          "title": "Sensex Gains 510 Points as Banking and Consumer Stocks Lift Indian Markets - INDIA New England News",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWGRLWUtGWVVyMW1pVkwyVU9YaXR1a28yZ1JTcXAwTDNxcVAwb1c1X3NFMExTSVk5enhwdkZIb05hYlZ0eFktLU5hMmRBYk8wS0dDQjVxZlkxM3VqY01VcDZORDIxaThPcWdpaDNaYmdqdXV1dkt4YUNtYzh2SkhkWTE5LUVKejIwaTUtRWxXX1ptZml4X0dKTHJxVGNLQ0VDdDFkRmZR?oc=5",
+          "publishedAt": "2026-11-29T01:09:06+00:00"
+        },
+        {
+          "name": "INDIA New England News",
+          "title": "Sensex, Nifty Close Higher as Banking and Pharmaceutical Stocks Lead Gains - INDIA New England News",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMmNUQ1l0RW1zWEx3QTgwMUZlYS03SUpSMFIyTUdsaUJWb1RxaktDQnVFZF9pN29EVFY2bFh0OWV4MHJCbW5pU25TV20xdXNjVWJsYnloc2NQS1RWNXBwTDBHWktjakNJZDQxR1loa3oydk5aN1RHYTNvUjFjYlZCY2tJV1dNellTVEVlZTA1UlhiLUxVUVFwblBNaXRyaHJDYVl4Sg?oc=5",
+          "publishedAt": "2026-11-28T20:35:49+00:00"
+        },
+        {
+          "name": "INDIA New England News",
           "title": "Indian Stocks Rally as Sensex Jumps 773 Points, Nifty Closes Above 25,250 - INDIA New England News",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR216Q0l0LWVPSmd5eHZNZGtkWkNSSWg3NHhxT1FHM2NNVHlKZW11VFBRM2FXZTdnZWVjN2hDUjJCZ2VrWlQ3c3RENUFzOElhcUowMjJyeFI1MExaM3FDU1U1X2dqMk8tV0ZDTmY2R1dNVmNXdHFkVXJ5SXZlbWVIU0gzVGE5VnFLYks2aVZTUXVuU05wY2kwSXUwZDJqQXZpTlE?oc=5",
           "publishedAt": "2026-11-28T15:28:29+00:00"
         },
         {
-          "name": "INDIA New England News",
-          "title": "Sensex Gains 384 Points, Nifty Nears 24,000 as Indian Stocks Rise for Fifth Straight Session - INDIA New England News",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYkJCUGNkMHlRVFVJQmxmYlU1MlpyU2ROakkzTWtiQkpUUTZ6SlpRV25hZmprV2ZoUEEwYjdoNXhKb2pqTlVKWmZsSHdBYlBpVkUyVWFWb3dBSmtqeGs4TUxHdkpRdHM4emtRc1cxM21vOVA0ZFJIYTJmMHVzSEd2VkRYZVprbjBIVm5hWDQwWHY1cTlBRVZvcE9Uamx5OUY1ZW5YZ0JkbkpWa2lSNkxmOV9Na3doSkhUUlNR?oc=5",
-          "publishedAt": "2026-11-28T10:48:35+00:00"
+          "name": "The Economic Times",
+          "title": "F&O Talk: 25,350 remains crucial support for Nifty, says Sudeep Shah; gives RIL, HDFC Bank, IT stocks stra - The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQSXJueVdDczB1MHdGZ0hZbFU1UlBtV1lIVGpobGxjemJETlRhZ1dWVGVSdGhPTkE0NFB6OVRfMUFKcWZUU1BBN3RTTkpwaVNLVEtxSDRCMjVmYnFhd0dtWDlGTnlQdkctMkZ2UnNrS24wbVZyaGZJc1JMOHZndXBmUVczOUdqUzFnRlV2cjh5M0NRVHhWcXhjYnF3d24yNEVHd2tDN2w3ZGlnWXlPbFk2dUpwaW5KYm5iZnBVeHlSUjVqMklqbFNObHRYNDBiMVQzUFBzeDdwc2oxUWRoamw5NUFBamhUNlJnMnhCNmJSMjhvbzNqdmM4OHBVYUNXVlB0YTRwTXBaWEzSAY4CQVVfeXFMTlVwYndBaDlERU8teXFDRHVoOFJ5VnFNSjA2clNjUUVZSFhySFQ3aVBVQ1VPd0ZVZkQ0V2RrZU1aM0I5dV9OczBta2swNVFhZjQ5SDhPdkF2ZmtuWldRTTRzNDJCSFZpdjFyX0Jxa0pJUGFtNjRiR1V4S0xnTjlBdEx2ZW14R3I1b044bko1N0g2LXRibG1aT2F2NUQ0NzdDeUdCMzJXOElEUU9OWExZVVV3T003cWQycXNLeVh0T3pRa0hLU3hYTy16aHBqZDRDcy1adDNCUzZvVFl2VEp6SzVpZkNKYUg4dkJUMTlRQ1VUcFVzVXROVXYwR2JWNGNRWjg4T0p6NHNSbG8wRVVR?oc=5",
+          "publishedAt": "2026-11-28T06:50:28+00:00"
+        },
+        {
+          "name": "The Hawk",
+          "title": "Nifty, Sensex snap 4-week rally amid profit booking, higher crude prices - The Hawk",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTmxIXzlVQnlKQzFqY3MtdnN3eUg1V2JpTFl6S2dMbkRfTlFqNmN6LXUyMWx3ZEIxaXNTNHpybGZYVXk4bnVxV1ZpMWdKWGlhemZuTnV1WU1Ga3B2Y1ZYUVlaRE9FMVU1YzNrYzZnVXVJb1dOYXc5SWlVRHJJYmlQVW1DWk1BMGJDSVV3R1hPZE81bTNNM1V2dFRtZFZnamQtc1V3bkJTVTJhZGdMZnd3VHNFWWdnMjZwYlNDMzZkNXk1VWsw?oc=5",
+          "publishedAt": "2026-11-28T06:18:29+00:00"
         },
         {
           "name": "HDFC Sky",
           "title": "Sensex Slips 0.69%, Nifty Slips 0.75% Over the Week as Crude Oil Surge and Rupee Weakness End Four-Week Rally - HDFC Sky",
           "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSjJfVERZQ0Q4eVBUWjFveWF1ZE80eWdmcjR0bnotSWdqZUlYVjh0SWdmS2lBQTdLQ1JwTGxIZDVEbTRxNm9kRFVmYi1Ba3htTFhjWlhDRUE4YlVxUnhXbXY0eHd0SThyd3hucGdTZHoxeUVndl9WOWVVTVRzOTlqUlZqNEhseE0xTm9aV1RtX1liOUJtNHNKbWF2TnN1NnVUek1mNll0OG5IejViVzVMZU1Kc3pYUC1NNnF2TVExTGVKMlA4REx2OXpuaUw3QW95WHFKVVBKLVV2YWlXYnc?oc=5",
           "publishedAt": "2026-11-28T05:08:48+00:00"
-        },
-        {
-          "name": "NiftyTrader",
-          "title": "FII DII Data: FIIs Buy ₹1.30 Lakh Crore in November, Yet Nifty Falls This Week — Here's Why - NiftyTrader",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUzVJVE9GWUZwQnFwb0FzcjdiX0ZuVklTb05vem00NFJlZzA3eUVyazVlTUdVWkZIX2NBcUthNmt3MFRfVWllQ3p2VnZlSEx6RWQ5aWs2ZjhuN2lzUXU3aFFaTWVNQlJtZ3F1R1hmTEwyM0FhdC1qaU05VGt1NG9nM01n?oc=5",
-          "publishedAt": "2026-11-28T05:07:39+00:00"
-        },
-        {
-          "name": "INDIA New England News",
-          "title": "Indian Stocks Close Higher as Realty and Banking Gains Lift Sensex, Nifty - INDIA New England News",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSGFCTzJ0UzBpdmVNcE9GMmhjaWQzZ1I0Y0NfWmRnRFdxNFhRaFFOR2RCZF9haWxrQ05aTXBLdkNRMjhCMTVYNE1mV1p6LWdqd1gtNVpuVWxhUFVkTEpnVGtjYmZGTXo1VTVSSWd3TEJmcFNRZGNWdXphUUY4cVBTWGVTMUJnaFI1WmQ1NDdLQWc2bW05OFQyNC13b3JxZGlVWW00?oc=5",
-          "publishedAt": "2026-11-28T02:44:30+00:00"
-        },
-        {
-          "name": "theopenpress.in",
-          "title": "Sensex Crashes 989 Points, Nifty Falls Below 25,650: Why In… - theopenpress.in",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYTEwMlkySk5PaVh6NjFKczZTZUtpWXJCc19vN1ZRRl9ERy1BdFJWdHR1R0dXUGx4UGM3Y3ZfY0FiQkloTXVWQlFvZG1FUlFqN0dkWk03T3UwSnlXMU4wRHd6NDUwUkFHdXBnek5HdWRPYktwT3B6R0N1UjJReU9WNG8zWHV5cDBXODVmNWV1ZUZVWGRSZl9Ucg?oc=5",
-          "publishedAt": "2026-11-28T16:19:36+00:00"
         }
       ],
       "evidenceCount": 7
