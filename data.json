@@ -1,22 +1,58 @@
 {
-  "updated": "2026-11-29T19:17:00.515600+00:00",
+  "updated": "2026-11-30T01:28:08.894726+00:00",
   "engine": "Briefly Intelligence v2",
   "editor": "Jarvis verified when evidence supports it; source-backed fallback otherwise",
   "windowHours": 24,
   "coverage": {
-    "rawCandidates": 50,
-    "nonNoiseCandidates": 49,
+    "rawCandidates": 54,
+    "nonNoiseCandidates": 54,
     "officialOrPrimaryCandidates": 4,
-    "enrichedCandidates": 48,
-    "readableCandidates": 35,
-    "eventClusters": 35,
+    "enrichedCandidates": 54,
+    "readableCandidates": 39,
+    "eventClusters": 38,
     "materialEvents": 13,
     "selectedEvents": 7,
-    "seededStories": 7,
+    "seededStories": 6,
     "corroboratedStories": 0,
     "addedCorroboratingSources": 0
   },
   "stories": [
+    {
+      "id": "e9e0edf2dfa1ec",
+      "cat": "World",
+      "icon": "🌍",
+      "categories": [
+        "World"
+      ],
+      "title": "North Korea opens new barbecue restaurant in Sariwon as part of recent upscale openings",
+      "publishedAt": "2026-11-29T23:19:35+00:00",
+      "importanceScore": 13.5,
+      "sourceCount": 1,
+      "source": "feeds.bbci.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
+      "summary": "State media reported that a new barbecue (bulgogi) restaurant opened in the southwestern city of Sariwon in October. The official newspaper Rodong Sinmun says more than a dozen similar upscale restaurants have opened across the country since September, including in Pyongyang and other cities. Photographs show large dining halls with spotless grills, some wall‑mounted TVs, and diners in formal suits or traditional hanboks.",
+      "why": "The openings expand the range of publicly advertised high‑end dining options in North Korea.",
+      "confidence": "high",
+      "verified": true,
+      "editor": "Jarvis",
+      "sources": [
+        {
+          "name": "feeds.bbci.co.uk",
+          "url": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-11-29T23:19:35+00:00"
+        }
+      ],
+      "firstSeen": "2026-11-29T23:19:35+00:00",
+      "status": "New",
+      "lastChecked": "2026-11-30T01:28:08.894726+00:00",
+      "sourceQuality": "tier-1",
+      "trustedSourceCount": 1,
+      "primarySourceCount": 0,
+      "verificationScope": "strong-source-or-corroborated",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
+    },
     {
       "id": "5c25798ad2c7ef",
       "cat": "World",
@@ -24,14 +60,14 @@
       "categories": [
         "World"
       ],
-      "title": "Magnitude 5.0 offshore quake shakes Los Angeles, sparks dozens of aftershocks",
+      "title": "Magnitude 5.0 quake off Los Angeles coast triggers aftershocks and minor damage",
       "publishedAt": "2026-11-29T02:00:28+00:00",
       "importanceScore": 13.1,
       "sourceCount": 1,
       "source": "feeds.bbci.co.uk",
       "url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
-      "summary": "A magnitude 5.0 earthquake struck about six miles (10 km) off Manhattan Beach, California, at approximately 09:30 local time on Saturday, generating more than 40 aftershocks, USGS reported. The tremor shattered windows at Los Angeles International Airport, caused unplanned flaring at oil refineries, set off car alarms and knocked picture frames from walls. Los Angeles Fire Department said no significant injuries or structural damage were reported, though a Hermosa Beach wine shop reported about $45,000 in lost inventory.",
-      "why": "The event underscores the vulnerability of densely populated coastal infrastructure and commercial assets to offshore seismic activity.",
+      "summary": "A magnitude 5.0 earthquake struck about six miles (10 km) offshore near Manhattan Beach at roughly 09:30 local time on Saturday. The USGS recorded more than 40 aftershocks. The shaking shattered windows at Los Angeles International Airport, caused unplanned flaring at nearby oil refineries, set off car alarms, knocked picture frames from walls, and led a Hermosa Beach wine shop to lose around $45,000 of inventory. No significant injuries or structural damage were reported.",
+      "why": "The event shows how moderate coastal quakes can quickly affect transportation hubs, industrial facilities and local businesses.",
       "confidence": "high",
       "verified": true,
       "editor": "Jarvis",
@@ -43,15 +79,20 @@
         }
       ],
       "firstSeen": "2026-11-29T02:00:28+00:00",
-      "status": "New",
-      "lastChecked": "2026-11-29T19:17:00.515600+00:00",
+      "status": "Updated",
+      "lastChecked": "2026-11-30T01:28:08.894726+00:00",
       "sourceQuality": "tier-1",
       "trustedSourceCount": 1,
       "primarySourceCount": 0,
       "verificationScope": "strong-source-or-corroborated",
-      "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
+      "previousTitle": "Magnitude 5.0 offshore quake shakes Los Angeles, sparks dozens of aftershocks",
+      "previousSummary": "A magnitude 5.0 earthquake struck about six miles (10 km) off Manhattan Beach, California, at approximately 09:30 local time on Saturday, generating more than 40 aftershocks, USGS reported. The tremor shattered windows at Los Angeles International Airport, caused unplanned flaring at oil refineries, set off car alarms and knocked picture frames from walls. Los Angeles Fire Department said no significant injuries or structural damage were reported, though a Hermosa Beach wine shop reported about $45,000 in lost inventory.",
+      "previousPublishedAt": "2026-11-29T02:00:28+00:00",
+      "previousSourceCount": 1,
+      "previousImportanceScore": 13.1,
+      "changed": false,
+      "change": "No material change since the previous brief.",
+      "lifecycle": "Continuing"
     },
     {
       "id": "6df5329dd8bf29",
@@ -60,17 +101,17 @@
       "categories": [
         "Indian Markets"
       ],
-      "title": "Five Indian stocks post revenue growth of up to 170% in past year",
+      "title": "BSE, Hindustan Zinc among 5 stocks with revenue growth of up to 170% in 1 year. Check details",
       "publishedAt": "2026-11-29T08:00:39+00:00",
-      "importanceScore": 12.0,
+      "importanceScore": 11.0,
       "sourceCount": 1,
       "source": "economictimes.indiatimes.com",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/bse-hindustan-zinc-among-5-stocks-with-revenue-growth-of-up-to-170-in-1-year-check-details/slideshow/136262632.cms",
-      "summary": "As of 19 Nov 2026, Lloyds Metals and Energy recorded a 170.7% increase in revenue and a 173% rise in net profit, earning a five‑star rating from Value Research and ownership by 21 funds. Hindustan Copper posted 72.4% revenue growth and 159% profit growth, also rated five stars. BSE and Muthoot Finance reported revenue gains of 59.5% and 47.3% respectively, with net profit growth of 70% and 67%, each receiving five‑star ratings.",
-      "why": "Strong revenue and profit expansion signals potential upside for investors tracking high‑growth Indian equities.",
-      "confidence": "medium",
+      "summary": "Five stocks experienced the highest revenue growth over the last year, with growth of up to 170%. Here is a detailed breakdown, as reported by ETWealth (As of November 19, 2026) Lloyds Metals and Energy witnessed a revenue growth of 170.7% in the last one year.",
+      "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
+      "confidence": "low",
       "verified": false,
-      "editor": "Jarvis",
+      "editor": "Source-backed fallback",
       "sources": [
         {
           "name": "economictimes.indiatimes.com",
@@ -79,96 +120,19 @@
         }
       ],
       "firstSeen": "2026-11-29T08:00:39+00:00",
-      "status": "New",
-      "lastChecked": "2026-11-29T19:17:00.515600+00:00",
+      "status": "Updated",
+      "lastChecked": "2026-11-30T01:28:08.894726+00:00",
       "sourceQuality": "tier-2",
       "trustedSourceCount": 0,
       "primarySourceCount": 0,
-      "verificationScope": "single-source-reviewed",
-      "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
-    },
-    {
-      "id": "77068a4a7ccaf6",
-      "cat": "World",
-      "icon": "🌍",
-      "categories": [
-        "World"
-      ],
-      "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
-      "publishedAt": "2026-11-28T23:14:55+00:00",
-      "importanceScore": 12.0,
-      "sourceCount": 1,
-      "source": "feeds.bbci.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
-      "summary": "But for the families of the thousands of victims of Duterte's anti-drug campaign, the trial brings the comfort of accountability and public acknowledgement of their suffering, which they have been denied in the Philippines in the 10 years since the killings began. Duterte, 81, is charged with three counts of murder and attempted murder during his anti-drugs campaign, in which thousands of alleged dealers were shot and killed.",
-      "why": "This matters because it could expand treatment options or demonstrate a clinically meaningful new medical technology.",
-      "confidence": "low",
-      "verified": false,
-      "editor": "Source-backed fallback",
-      "sources": [
-        {
-          "name": "feeds.bbci.co.uk",
-          "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-11-28T23:14:55+00:00"
-        }
-      ],
-      "firstSeen": "2026-11-28T23:14:55+00:00",
-      "status": "Updated",
-      "lastChecked": "2026-11-29T19:17:00.515600+00:00",
-      "sourceQuality": "tier-1",
-      "trustedSourceCount": 1,
-      "primarySourceCount": 0,
       "verificationScope": "source-backed",
-      "previousTitle": "ICC trial begins for former Philippine president Duterte over drug war killings",
-      "previousSummary": "The International Criminal Court opened a trial on Monday against former Philippine president Rodrigo Duterte, charging him with crimes against humanity for the anti‑drug campaign that killed thousands. Supporters argue the case infringes national sovereignty, while families of victims say the proceedings offer a chance for accountability and public acknowledgement of their suffering.",
-      "previousPublishedAt": "2026-11-28T23:14:55+00:00",
+      "previousTitle": "Five Indian stocks post revenue growth of up to 170% in past year",
+      "previousSummary": "As of 19 Nov 2026, Lloyds Metals and Energy recorded a 170.7% increase in revenue and a 173% rise in net profit, earning a five‑star rating from Value Research and ownership by 21 funds. Hindustan Copper posted 72.4% revenue growth and 159% profit growth, also rated five stars. BSE and Muthoot Finance reported revenue gains of 59.5% and 47.3% respectively, with net profit growth of 70% and 67%, each receiving five‑star ratings.",
+      "previousPublishedAt": "2026-11-29T08:00:39+00:00",
       "previousSourceCount": 1,
-      "previousImportanceScore": 12.7,
+      "previousImportanceScore": 12.0,
       "changed": true,
       "change": "Material details changed since the previous brief.",
-      "lifecycle": "Updated"
-    },
-    {
-      "id": "85ba17aedd7118",
-      "cat": "World",
-      "icon": "🌍",
-      "categories": [
-        "World"
-      ],
-      "title": "Watch: Flight aborts landing at LAX due to earthquake",
-      "publishedAt": "2026-11-29T00:15:37+00:00",
-      "importanceScore": 11.9,
-      "sourceCount": 1,
-      "source": "feeds.bbci.co.uk",
-      "url": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_medium=RSS&at_campaign=rss",
-      "summary": "Footage from Los Angeles International Airport captures the moment a magnitude 5.0 earthquake forced a Delta Air Lines flight to abort its landing.",
-      "why": "This matters because it could affect economic conditions, trade, technology, public systems or international decisions.",
-      "confidence": "low",
-      "verified": false,
-      "editor": "Source-backed fallback",
-      "sources": [
-        {
-          "name": "feeds.bbci.co.uk",
-          "url": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-11-29T00:15:37+00:00"
-        }
-      ],
-      "firstSeen": "2026-11-29T00:15:37+00:00",
-      "status": "Updated",
-      "lastChecked": "2026-11-29T19:17:00.515600+00:00",
-      "sourceQuality": "tier-1",
-      "trustedSourceCount": 1,
-      "primarySourceCount": 0,
-      "verificationScope": "source-backed",
-      "previousTitle": "Delta flight aborts landing at LAX during magnitude‑5.0 earthquake",
-      "previousSummary": "A Delta Air Lines aircraft attempting to land at Los Angeles International Airport aborted its approach when a magnitude‑5.0 earthquake struck the area. Video from the airport shows the plane pulling up and climbing away as the shaking began. The incident was recorded by BBC news.",
-      "previousPublishedAt": "2026-11-29T00:15:37+00:00",
-      "previousSourceCount": 1,
-      "previousImportanceScore": 12.9,
-      "changed": true,
-      "change": "Material facts or figures changed since the previous brief.",
       "lifecycle": "Updated"
     },
     {
@@ -198,19 +162,19 @@
       ],
       "firstSeen": "2026-11-29T06:40:08+00:00",
       "status": "Updated",
-      "lastChecked": "2026-11-29T19:17:00.515600+00:00",
+      "lastChecked": "2026-11-30T01:28:08.894726+00:00",
       "sourceQuality": "tier-2",
       "trustedSourceCount": 0,
       "primarySourceCount": 0,
       "verificationScope": "source-backed",
-      "previousTitle": "Archer Hospitality sets Rs 300 cr revenue target, 750 keys by 2031, Rs 200 cr investment plan",
-      "previousSummary": "Archer Hospitality announced it aims to generate Rs 300 crore in revenue and operate 750 hotel keys by 2031, backed by a planned Rs 200 crore investment in growth initiatives. The announcement outlines the company’s expansion targets for the next decade.",
+      "previousTitle": "Archer Hospitality targets Rs 300 cr revenue, 750 keys by 2031; plans Rs 200 cr investment",
+      "previousSummary": "Archer Hospitality plans to invest around Rs 200 crore to increase its portfolio to 750 keys. They expect revenues to grow to Rs 150 crore in 18 months and Rs 300 crore by 2031.",
       "previousPublishedAt": "2026-11-29T06:40:08+00:00",
       "previousSourceCount": 1,
-      "previousImportanceScore": 13.7,
-      "changed": true,
-      "change": "Material facts or figures changed since the previous brief.",
-      "lifecycle": "Updated"
+      "previousImportanceScore": 10.6,
+      "changed": false,
+      "change": "No material change since the previous brief.",
+      "lifecycle": "Continuing"
     },
     {
       "id": "9d32c7c433924d",
@@ -221,7 +185,7 @@
       ],
       "title": "Experts poll: Majority feels RBI to tighten repo by 25 bps, some expect 50 bps hike",
       "publishedAt": "2026-11-29T11:09:40+00:00",
-      "importanceScore": 10.5,
+      "importanceScore": 9.5,
       "sourceCount": 1,
       "source": "economictimes.indiatimes.com",
       "url": "https://economictimes.indiatimes.com/news/economy/policy/experts-poll-majority-feels-rbi-to-tighten-repo-by-25-bps-some-expect-50-bps-hike/articleshow/136265066.cms",
@@ -238,32 +202,37 @@
         }
       ],
       "firstSeen": "2026-11-29T11:09:40+00:00",
-      "status": "New",
-      "lastChecked": "2026-11-29T19:17:00.515600+00:00",
+      "status": "Updated",
+      "lastChecked": "2026-11-30T01:28:08.894726+00:00",
       "sourceQuality": "tier-2",
       "trustedSourceCount": 0,
       "primarySourceCount": 0,
       "verificationScope": "source-backed",
-      "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
+      "previousTitle": "Experts poll: Majority feels RBI to tighten repo by 25 bps, some expect 50 bps hike",
+      "previousSummary": "The Reserve Bank of India is anticipated to announce a 25 basis points increase in the repo rate. This decision is expected to be made during the monetary policy review from December 2 to December 4.",
+      "previousPublishedAt": "2026-11-29T11:09:40+00:00",
+      "previousSourceCount": 1,
+      "previousImportanceScore": 10.5,
+      "changed": false,
+      "change": "No material change since the previous brief.",
+      "lifecycle": "Continuing"
     }
   ],
   "jarvisEditedCount": 2,
   "finalRejectedCount": 1,
-  "previousUpdated": "2026-11-29T10:28:13.709871+00:00",
+  "previousUpdated": "2026-11-29T19:17:00.515600+00:00",
   "changeSummary": {
-    "new": 3,
-    "updated": 3,
-    "continuing": 0
+    "new": 1,
+    "updated": 1,
+    "continuing": 3
   },
   "sourceQualityModel": "primary / tier-1 / tier-2 / general",
   "verificationPolicy": "Verified requires tier-1/primary evidence or at least two distinct sources.",
   "history": {
-    "availableFrom": "2026-11-26T19:38:44.507660+00:00",
-    "updated": "2026-11-29T19:17:00.515600+00:00",
+    "availableFrom": "2026-11-27T02:52:26.241459+00:00",
+    "updated": "2026-11-30T01:28:08.894726+00:00",
     "snapshotCount": 10,
-    "eventCount": 67,
+    "eventCount": 66,
     "retentionHours": 72
   }
 }
