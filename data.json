@@ -1,50 +1,50 @@
 {
-  "updated": "2026-11-30T11:40:51.397878+00:00",
+  "updated": "2026-12-01T02:13:26.277774+00:00",
   "engine": "Briefly Intelligence v2",
   "editor": "Jarvis verified when evidence supports it; source-backed fallback otherwise",
   "windowHours": 24,
   "coverage": {
     "rawCandidates": 80,
     "nonNoiseCandidates": 80,
-    "officialOrPrimaryCandidates": 6,
-    "enrichedCandidates": 77,
-    "readableCandidates": 55,
-    "eventClusters": 49,
-    "materialEvents": 19,
-    "selectedEvents": 6,
-    "seededStories": 4,
+    "officialOrPrimaryCandidates": 16,
+    "enrichedCandidates": 78,
+    "readableCandidates": 54,
+    "eventClusters": 52,
+    "materialEvents": 23,
+    "selectedEvents": 10,
+    "seededStories": 8,
     "corroboratedStories": 0,
     "addedCorroboratingSources": 0
   },
   "stories": [
     {
-      "id": "81356ffeefe6b6",
-      "cat": "World",
-      "icon": "🌍",
+      "id": "c346238f9fada7",
+      "cat": "Canada",
+      "icon": "🇨🇦",
       "categories": [
-        "World"
+        "Canada"
       ],
-      "title": "Magnitude 7.4 earthquake near Alaska’s Aleutian Islands triggers brief tsunami warning",
-      "publishedAt": "2026-11-30T09:52:09+00:00",
-      "importanceScore": 16.0,
+      "title": "Canada Q3 GDP grows 2.2% annualized, beating expectations",
+      "publishedAt": "2026-11-30T14:35:35+00:00",
+      "importanceScore": 17.8,
       "sourceCount": 1,
-      "source": "feeds.bbci.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/cq39g7dxl293o?at_medium=RSS&at_campaign=rss",
-      "summary": "A magnitude 7.4 earthquake struck in the Bering Sea near Alaska’s Aleutian Islands at about 18:00 local time (03:00 GMT) on Sunday, with its epicentre 183 miles east‑south‑east of Attu Island and a shallow depth of six miles, according to the USGS. The quake prompted a tsunami warning that was later lifted, and the US Tsunami Warning System said there was no threat to the Pacific coasts of the United States or Canada. The nearest islands are uninhabited, though several thousand people live on the wider Aleutian chain.",
-      "why": "It highlights the seismic risk in remote Pacific regions and the role of rapid tsunami warning systems.",
+      "source": "cbc.ca",
+      "url": "https://www.cbc.ca/news/business/canada-gdp-q3-2026-9.7441555?cmp=rss",
+      "summary": "Real gross domestic product rose at an annualized 2.2 % in the third quarter, according to Statistics Canada. The stronger performance was driven by construction, real‑estate investment and robust consumer spending. The pace exceeded forecasts from economists and the Bank of Canada, reinforcing expectations that the central bank will raise its policy rate next month.",
+      "why": "Faster growth could lead the Bank of Canada to increase rates, affecting borrowing costs across the economy.",
       "confidence": "high",
       "verified": true,
       "editor": "Jarvis",
       "sources": [
         {
-          "name": "feeds.bbci.co.uk",
-          "url": "https://www.bbc.co.uk/news/articles/cq39g7dxl293o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-11-30T09:52:09+00:00"
+          "name": "cbc.ca",
+          "url": "https://www.cbc.ca/news/business/canada-gdp-q3-2026-9.7441555?cmp=rss",
+          "publishedAt": "2026-11-30T14:35:35+00:00"
         }
       ],
-      "firstSeen": "2026-11-30T09:52:09+00:00",
+      "firstSeen": "2026-11-30T14:35:35+00:00",
       "status": "New",
-      "lastChecked": "2026-11-30T11:40:51.397878+00:00",
+      "lastChecked": "2026-12-01T02:13:26.277774+00:00",
       "sourceQuality": "tier-1",
       "trustedSourceCount": 1,
       "primarySourceCount": 0,
@@ -54,43 +54,105 @@
       "lifecycle": "New"
     },
     {
-      "id": "6051493319a3fc",
+      "id": "105652ddcacc4f",
+      "cat": "World",
+      "icon": "🌍",
+      "categories": [
+        "World"
+      ],
+      "title": "Ghana central bank caps withdrawals after cyber‑attack",
+      "publishedAt": "2026-11-30T12:45:13+00:00",
+      "importanceScore": 12.9,
+      "sourceCount": 1,
+      "source": "feeds.bbci.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go?at_medium=RSS&at_campaign=rss",
+      "summary": "Ghana’s central bank has temporarily limited the amount customers can withdraw from banks and mobile‑money wallets following cyber‑attacks on financial service providers over the weekend. The bank and the cyber‑security authority are assessing the situation, have asked banks to extend opening hours, and have ordered the immediate use of smart fraud‑monitoring tools. The bank says no customer funds have been tampered with and all transactions are being closely monitored.",
+      "why": "The limits affect cash access for individuals and could strain the country’s financial stability.",
+      "confidence": "high",
+      "verified": true,
+      "editor": "Jarvis",
+      "sources": [
+        {
+          "name": "feeds.bbci.co.uk",
+          "url": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-11-30T12:45:13+00:00"
+        }
+      ],
+      "firstSeen": "2026-11-30T12:45:13+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-01T02:13:26.277774+00:00",
+      "sourceQuality": "tier-1",
+      "trustedSourceCount": 1,
+      "primarySourceCount": 0,
+      "verificationScope": "strong-source-or-corroborated",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
+    },
+    {
+      "id": "c3036e3060ee18",
       "cat": "Indian Markets",
       "icon": "IN",
       "categories": [
         "Indian Markets"
       ],
-      "title": "HDFC Bank Share Price Live Updates: HDFC Bank Bonus Updates",
-      "publishedAt": "2026-11-30T04:36:56+00:00",
-      "importanceScore": 15.0,
+      "title": "Lock‑in expiry to free ~199 million shares from 26 Indian firms in Dec 2026",
+      "publishedAt": "2026-11-30T09:41:26+00:00",
+      "importanceScore": 12.4,
       "sourceCount": 1,
       "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/hdfc-bank-stock-price-today-live-30-nov-2026/liveblog/136282014.cms",
-      "summary": "Stay in the know with the latest information about HDFC Bank, including: Last traded price 874.3, Market capitalization: 1341495.06, Volume: 42364201, Price-to-earnings ratio 16.83, Earnings per share 51.95. Explore the latest information on Grasim Inds, including: Last traded price 3239.0, Market capitalization: 215744.04, Volume: 1608779, Price-to-earnings ratio 44.93, Earnings per share 72.09.",
-      "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
+      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-lock-in-expiry-26-companies-to-see-nearly-199-million-shares-unlock-in-dec-2026/slideshow/136290310.cms",
+      "summary": "The lock‑in periods for shares issued in initial public offerings of 26 Indian listed companies are set to expire in December 2026. When the restrictions lift, approximately 199 million shares will become tradable, increasing the free‑float of the affected stocks. The release of this supply could influence liquidity and price dynamics in the market.",
+      "why": "Investors should anticipate a potential shift in trading volumes and price behavior for the stocks once the locked shares become available.",
+      "confidence": "medium",
+      "verified": false,
+      "editor": "Jarvis",
+      "sources": [
+        {
+          "name": "economictimes.indiatimes.com",
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-lock-in-expiry-26-companies-to-see-nearly-199-million-shares-unlock-in-dec-2026/slideshow/136290310.cms",
+          "publishedAt": "2026-11-30T09:41:26+00:00"
+        }
+      ],
+      "firstSeen": "2026-11-30T09:41:26+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-01T02:13:26.277774+00:00",
+      "sourceQuality": "tier-2",
+      "trustedSourceCount": 0,
+      "primarySourceCount": 0,
+      "verificationScope": "single-source-reviewed",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
+    },
+    {
+      "id": "b1dcefdc02e01b",
+      "cat": "AI",
+      "icon": "✦",
+      "categories": [
+        "AI"
+      ],
+      "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+      "publishedAt": "2026-11-30T20:09:28+00:00",
+      "importanceScore": 12.2,
+      "sourceCount": 1,
+      "source": "techcrunch.com",
+      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "summary": "OpenAI’s newest model was able to plumb historical archives to identify the unknown artist behind a sketchbook depicting colonial Canada in just 20 minutes. But for one sketchbook that depicted the sights seen by an artist along the Great Lakes in 1808, the model struck pay dirt in just 20 minutes.",
+      "why": "This matters because it could change AI capabilities, costs, adoption, regulation or competitive positioning.",
       "confidence": "low",
       "verified": false,
       "editor": "Source-backed fallback",
       "sources": [
         {
-          "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/hdfc-bank-stock-price-today-live-30-nov-2026/liveblog/136282014.cms",
-          "publishedAt": "2026-11-30T04:36:56+00:00"
-        },
-        {
-          "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/grasim-inds-stock-price-today-live-30-nov-2026/liveblog/136281997.cms",
-          "publishedAt": "2026-11-30T04:36:26+00:00"
-        },
-        {
-          "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/sbi-stock-price-today-live-30-nov-2026/liveblog/136281925.cms",
-          "publishedAt": "2026-11-30T04:35:18+00:00"
+          "name": "techcrunch.com",
+          "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+          "publishedAt": "2026-11-30T20:09:28+00:00"
         }
       ],
-      "firstSeen": "2026-11-30T04:36:56+00:00",
+      "firstSeen": "2026-11-30T20:09:28+00:00",
       "status": "New",
-      "lastChecked": "2026-11-30T11:40:51.397878+00:00",
+      "lastChecked": "2026-12-01T02:13:26.277774+00:00",
       "sourceQuality": "tier-2",
       "trustedSourceCount": 0,
       "primarySourceCount": 0,
@@ -106,17 +168,17 @@
       "categories": [
         "World"
       ],
-      "title": "100+ aftershocks follow 5.0‑magnitude quake off Los Angeles coast",
+      "title": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
       "publishedAt": "2026-11-30T10:37:42+00:00",
-      "importanceScore": 13.9,
+      "importanceScore": 12.0,
       "sourceCount": 1,
       "source": "feeds.bbci.co.uk",
       "url": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
-      "summary": "A 5.0‑magnitude earthquake struck off the California coast on Saturday morning, shattering windows at Los Angeles International Airport and damaging households and businesses throughout the city. More than 100 aftershocks have been recorded in the days since the main shock, a relatively uncommon pattern for an event of this size. The aftershocks continue to pose additional risk to already weakened structures.",
-      "why": "Ongoing aftershocks raise the likelihood of further damage and hinder emergency‑response efforts.",
-      "confidence": "high",
-      "verified": true,
-      "editor": "Jarvis",
+      "summary": "More than 100 aftershocks have so far been recorded after a powerful earthquake struck near Los Angeles over the weekend. Households and businesses across LA, the second largest city in the US, were damaged when the 5.0-magnitude earthquake on Saturday morning.",
+      "why": "This matters because it could affect economic conditions, trade, technology, public systems or international decisions.",
+      "confidence": "low",
+      "verified": false,
+      "editor": "Source-backed fallback",
       "sources": [
         {
           "name": "feeds.bbci.co.uk",
@@ -126,35 +188,143 @@
       ],
       "firstSeen": "2026-11-29T02:00:28+00:00",
       "status": "Updated",
-      "lastChecked": "2026-11-30T11:40:51.397878+00:00",
+      "lastChecked": "2026-12-01T02:13:26.277774+00:00",
       "sourceQuality": "tier-1",
       "trustedSourceCount": 1,
       "primarySourceCount": 0,
-      "verificationScope": "strong-source-or-corroborated",
-      "previousTitle": "Magnitude 5.0 quake off Los Angeles coast triggers aftershocks and minor damage",
-      "previousSummary": "A magnitude 5.0 earthquake struck about six miles (10 km) offshore near Manhattan Beach at roughly 09:30 local time on Saturday. The USGS recorded more than 40 aftershocks. The shaking shattered windows at Los Angeles International Airport, caused unplanned flaring at nearby oil refineries, set off car alarms, knocked picture frames from walls, and led a Hermosa Beach wine shop to lose around $45,000 of inventory. No significant injuries or structural damage were reported.",
-      "previousPublishedAt": "2026-11-29T02:00:28+00:00",
+      "verificationScope": "source-backed",
+      "previousTitle": "100+ aftershocks follow 5.0‑magnitude quake off Los Angeles coast",
+      "previousSummary": "A 5.0‑magnitude earthquake struck off the California coast on Saturday morning, shattering windows at Los Angeles International Airport and damaging households and businesses throughout the city. More than 100 aftershocks have been recorded in the days since the main shock, a relatively uncommon pattern for an event of this size. The aftershocks continue to pose additional risk to already weakened structures.",
+      "previousPublishedAt": "2026-11-30T10:37:42+00:00",
       "previousSourceCount": 1,
-      "previousImportanceScore": 13.1,
+      "previousImportanceScore": 13.9,
       "changed": true,
       "change": "Material details changed since the previous brief.",
       "lifecycle": "Updated"
+    },
+    {
+      "id": "fc45f35895b4f4",
+      "cat": "World",
+      "icon": "🌍",
+      "categories": [
+        "World"
+      ],
+      "title": "Russian tourist killed in South Africa hippo attack",
+      "publishedAt": "2026-11-30T12:09:09+00:00",
+      "importanceScore": 11.7,
+      "sourceCount": 1,
+      "source": "feeds.bbci.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c6qj5wedydrzo?at_medium=RSS&at_campaign=rss",
+      "summary": "St Lucia estuary is home to one of South Africa's largest hippo populations (file photo) A Russian tourist has died after she was attacked by a hippopotamus in South Africa's KwaZulu-Natal (KZN) province, officials said. The St Lucia estuary where the attack happened, and surrounding wetlands, are home to one of the largest hippo populations in South Africa but there have been very few attacks on humans in the area, Musa Mntambo added.",
+      "why": "This matters because it could affect economic conditions, trade, technology, public systems or international decisions.",
+      "confidence": "low",
+      "verified": false,
+      "editor": "Source-backed fallback",
+      "sources": [
+        {
+          "name": "feeds.bbci.co.uk",
+          "url": "https://www.bbc.co.uk/news/articles/c6qj5wedydrzo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-11-30T12:09:09+00:00"
+        }
+      ],
+      "firstSeen": "2026-11-30T12:09:09+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-01T02:13:26.277774+00:00",
+      "sourceQuality": "tier-1",
+      "trustedSourceCount": 1,
+      "primarySourceCount": 0,
+      "verificationScope": "source-backed",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
+    },
+    {
+      "id": "1f15b6de133fd8",
+      "cat": "AI",
+      "icon": "✦",
+      "categories": [
+        "AI"
+      ],
+      "title": "Nvidia adds C‑suite security roles and requires Fleet Intelligence for non‑U.S. cloud customers",
+      "publishedAt": "2026-11-30T16:15:45+00:00",
+      "importanceScore": 10.9,
+      "sourceCount": 1,
+      "source": "techcrunch.com",
+      "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+      "summary": "Nvidia announced new C‑suite positions focused on security and governance, including a chief compliance officer and a chief security officer. Effective immediately, all non‑U.S. “neocloud” customers must run Nvidia’s open‑source Fleet Intelligence software, which tracks GPU activity and provides real‑time integrity data for regulatory review without sending data directly to Nvidia. The requirement is intended to make GPU usage data more accessible to U.S. export‑control agencies.",
+      "why": "It creates new compliance obligations for international customers and gives regulators clearer visibility into GPU deployment.",
+      "confidence": "medium",
+      "verified": false,
+      "editor": "Jarvis",
+      "sources": [
+        {
+          "name": "techcrunch.com",
+          "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+          "publishedAt": "2026-11-30T16:15:45+00:00"
+        }
+      ],
+      "firstSeen": "2026-11-30T16:15:45+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-01T02:13:26.277774+00:00",
+      "sourceQuality": "tier-2",
+      "trustedSourceCount": 0,
+      "primarySourceCount": 0,
+      "verificationScope": "single-source-reviewed",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
+    },
+    {
+      "id": "53ad9e9c59addd",
+      "cat": "India",
+      "icon": "🇮🇳",
+      "categories": [
+        "India"
+      ],
+      "title": "SBI Research warns 50 bps RBI rate hike could spark bond volatility and shift foreign flows",
+      "publishedAt": "2026-11-30T04:10:32+00:00",
+      "importanceScore": 10.5,
+      "sourceCount": 1,
+      "source": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/news/economy/policy/rbi-policy-meeting-50-bps-december-rate-hike-could-trigger-bond-volatility-shift-foreign-flows-sbi-research-says/articleshow/136280998.cms",
+      "summary": "The Economic Times reported that SBI Research cautioned a possible 50‑basis‑point increase in the RBI’s policy rate at the December meeting could lead to heightened volatility in India’s bond market and alter the pattern of foreign investment flows. The comment reflects concerns that a tighter monetary stance may prompt market turbulence and affect capital inflows.",
+      "why": "RBI action or currency-market developments can affect rupee volatility, hedging costs and foreign-exchange conditions for businesses and investors.",
+      "confidence": "low",
+      "verified": false,
+      "editor": "Jarvis",
+      "sources": [
+        {
+          "name": "economictimes.indiatimes.com",
+          "url": "https://economictimes.indiatimes.com/news/economy/policy/rbi-policy-meeting-50-bps-december-rate-hike-could-trigger-bond-volatility-shift-foreign-flows-sbi-research-says/articleshow/136280998.cms",
+          "publishedAt": "2026-11-30T04:10:32+00:00"
+        }
+      ],
+      "firstSeen": "2026-11-30T04:10:32+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-01T02:13:26.277774+00:00",
+      "sourceQuality": "tier-2",
+      "trustedSourceCount": 0,
+      "primarySourceCount": 0,
+      "verificationScope": "single-source-reviewed",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
     }
   ],
-  "jarvisEditedCount": 2,
-  "finalRejectedCount": 1,
-  "previousUpdated": "2026-11-30T01:28:08.894726+00:00",
+  "jarvisEditedCount": 5,
+  "finalRejectedCount": 0,
+  "previousUpdated": "2026-11-30T11:40:51.397878+00:00",
   "changeSummary": {
-    "new": 2,
+    "new": 7,
     "updated": 1,
     "continuing": 0
   },
   "sourceQualityModel": "primary / tier-1 / tier-2 / general",
   "verificationPolicy": "Verified requires tier-1/primary evidence or at least two distinct sources.",
   "history": {
-    "availableFrom": "2026-11-27T12:27:56.210836+00:00",
-    "updated": "2026-11-30T11:40:51.397878+00:00",
-    "snapshotCount": 10,
+    "availableFrom": "2026-11-28T03:55:04.659104+00:00",
+    "updated": "2026-12-01T02:13:26.277774+00:00",
+    "snapshotCount": 9,
     "eventCount": 66,
     "retentionHours": 72
   }
