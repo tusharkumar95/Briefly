@@ -1,164 +1,163 @@
 {
-  "updated": "2026-11-30T14:28:21.624736+00:00",
+  "updated": "2026-12-01T05:06:38.822071+00:00",
   "engine": "Briefly Markets Intelligence v1",
   "policy": "Index direction comes from market data; causal drivers are stated only when collected sources explicitly connect them to the same-direction final move. Otherwise items are labeled context.",
   "markets": {
     "Canada": {
       "label": "Canada",
-      "headline": "TSX climbs 1.2% as technology, materials and precious‑metal stocks lift the index",
+      "headline": "TSX closes higher as AI optimism offsets rate concerns after strong GDP data",
       "direction": "up",
-      "move": "S&P/TSX Composite +1.20%",
-      "why": "Technology and materials shares sparked recovery optimism, while a rally in gold and silver prices boosted miners, together outweighing weakness in banks.",
+      "move": "S&P/TSX Composite +0.32%",
+      "why": "AI optimism and strong GDP data lifted the index, offsetting concerns about interest rates.",
       "drivers": [
+        {
+          "label": "AI optimism offsets rate concerns after strong GDP data",
+          "detail": "Investing.com explicitly links the same-direction market move to this factor in its market headline.",
+          "kind": "driver"
+        },
         {
           "label": "Technology and Materials Fuel Recovery Hopes",
           "detail": "kalkine.ca explicitly links the same-direction market move to this factor in its market headline.",
           "kind": "driver"
         },
         {
-          "label": "Technology sector",
-          "detail": "Tech stocks were highlighted as a key source of gains, fueling recovery hopes for the index.",
+          "label": "AI optimism",
+          "detail": "Positive sentiment around artificial intelligence boosted technology stocks.",
           "kind": "driver"
         },
         {
-          "label": "Materials sector",
-          "detail": "Materials stocks were cited as another catalyst for the index’s upward move.",
-          "kind": "driver"
-        },
-        {
-          "label": "Gold price rally",
-          "detail": "Higher gold prices lifted Agnico Eagle Mines, contributing positively to the composite.",
+          "label": "Strong GDP data",
+          "detail": "Robust Canadian GDP figures reassured investors about economic growth.",
           "kind": "driver"
         }
       ],
       "sectors": [
-        "Technology",
-        "Materials",
-        "Precious Metals"
+        "Technology"
       ],
       "confidence": "high",
       "primaryIndex": {
         "symbol": "^GSPTSE",
         "name": "S&P/TSX Composite",
-        "price": 34839.9,
-        "previousClose": 34426.9,
-        "change": 413.0,
-        "changePct": 1.2,
+        "price": 34950.8,
+        "previousClose": 34839.9,
+        "change": 110.9,
+        "changePct": 0.32,
         "currency": "CAD",
         "exchange": "TSI",
         "timezone": "America/Toronto",
-        "asOf": "2026-11-27T21:20:00+00:00",
+        "asOf": "2026-11-30T21:20:00+00:00",
         "source": "Yahoo Finance daily chart feed"
       },
       "secondaryIndex": null,
       "sources": [
         {
+          "name": "Reuters",
+          "title": "TSX set for monthly decline as miners drag; investors assess GDP data - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSU1PZWlEcXR5b3JUQjhDd252Q3pxQWN6R1A1MEZwYmJIYjdEQXVSdy1LM0tBSjJLQjNzcXVvOHFqZkJ0Vk5IZnJPX2ItbFRCenhiWExfSjVFeVlKbkJqcTJpNjNIWFMzSHdjXzFhOXhaSzBTbnlaZmFkWXplYXg5SVZqSEc2am1MeDUwdnV1WGIzV3pnMG45cE1fc0xyZTd1YngyS1JLVC1yTmxPRXZkdHlhMA?oc=5",
+          "publishedAt": "2026-11-30T15:39:30+00:00"
+        },
+        {
+          "name": "Investing.com",
+          "title": "Canada stocks higher at close of trade; S&P/TSX Composite up 0.32% - Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVDd6dEpRNXhOT3ByR3hRcXNmSklnSlBtYWRkaFdBVThQZGxtSFlMbDNVUkJqSV9kM2lIY0dyUkFadHptd1ptNlZGbWZoY2VxemVDOURMQUdnOVJHb3pjSEpVakRqd0trblk2MV9TVElTZWJpVV94bjh3cGU4Z2NaLS1LOVNVaGp4WDZOZnIzUWdMZW9qSlVmSlNEdG5NS3dZYkpsU3NoUENwemtDSnZoVnVPV2xHdDAwd1E?oc=5",
+          "publishedAt": "2026-12-01T02:31:22+00:00"
+        },
+        {
+          "name": "The Globe and Mail",
+          "title": "TSX posts November decline after commodity prices slide - The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOeER6bnQwcWE4MWQ1SG5mRkxIelFvOWVPanF2cUlaVk9wZkcwV0lFT1pFb0VYOUQzMXlTUDM3cEJFWlVZWnJIVXRKN0d6TWM5VFEwU2c0NjJPcEl1WHA0SlF5cmpONF9oc0dCTG95TjBTLTR2eVVwc1BBcDYydjBIamdyXzYxbzVoM3dUSnc3Z0hHQTJHd1RKTmY5ajlIWTdUMEJvVTRBdmppMThoLVJDcHEzLU91aXZHNmRocVQwbk5xeWhtS1poc29qeEhISkpCMXctdWhpYU9DV1lCSzFZeVBBaFB0blIzZ0RORw?oc=5",
+          "publishedAt": "2026-11-30T10:08:25+00:00"
+        },
+        {
+          "name": "Investing.com",
+          "title": "TSX closes higher as AI optimism offsets rate concerns after strong GDP data - Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOOW1SaVZoWXAzSTZLS3VzMV9XOGlVbV9rbkYyVUVZNXFQZ3hob2txRzlqTnJtRXFHeFF3WWR3TjNYVTAxbUZLVnNtTDRsOTdmV2VJSVR6ZXR3Zjc3S21qUXA5RDNxUW00X3U3X0NjS1NObVNubldyQzBRaGxUSzkyaXFFbnJLSGNLN0xEX1JsMW1fdEtwclhHY1NqUmZRTGVzdWo5U0l1Zmx0OFJpRDVYR0ZzeUNVYTFra1dsdVRVNXZtOWlwVmVqbGt1cE9XZw?oc=5",
+          "publishedAt": "2026-11-30T21:50:57+00:00"
+        },
+        {
+          "name": "Investing.com UK",
+          "title": "Canada shares higher at close of trade; S&P/TSX Composite up 0.32% - Investing.com UK",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdTNid09tLWVoWFd5dUd3M2NnVkJPOVdxamhNTXliWnN2S3ZzalVsQnV3aDI4NmtsUFBOTk1IOEpxUkMwUHU1WGJ0bGxfUGIxdi0wYVk0eE5FSUlnVEd3bjQxbUVGYXQ2U3QyUzVnbGZjU0xuV2pJdXlJR0VjTmZPenAwejBicWNNZDBLc252M3RuRFh5VzVGRnpsa2pTNkQwdi1rTGlBLW9MbW5KRjlMZlc0RTJ1NXlJ?oc=5",
+          "publishedAt": "2026-11-30T21:30:00+00:00"
+        },
+        {
           "name": "kalkine.ca",
           "title": "S&P/TSX Composite Index Eyes Further Gains as Technology and Materials Fuel Recovery Hopes - kalkine.ca",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVlpZT1FfWS1TZDVOZGtVQnNOdE9ObmtKSFRlTDIyXzZaa1VrNjJ6a3J0NERXcGlhdEVLM3lyM2k2MXNWZDAxTGU3TmZXNXZQa2lmcDFudHk5TkFtaG9Ma3ZYdjdGd2FOMFE5cHE5cWFzci04eDl1SndudEljTlpuYUhBS2dRelhpX1l3OGp1V0xhWDd2WTdTZ1hPb0ZDV2Z2NUV4ajdwcWZDUXhldHRSb2xfejZ0VDJobG5YTG9vRFU?oc=5",
           "publishedAt": "2026-11-30T12:03:16+00:00"
-        },
-        {
-          "name": "The Globe and Mail",
-          "title": "The most oversold and overbought stocks on the TSX - The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeVJKS29zQ0ZxUUlIdTVRaUtVX3VTdkVwU3ZrV0ZrbGUteTIxMWtnR2M0RnlmczB4cHBXUUNZVC1TaHd2b3lOYnJFZ2xpdmx0Q2ZYbkdNU2xtekFVSW9zTzU1V0NvT1gzVW9sVEV5cEJrdEhvYmkyNy1lNTVNbTlnV2tMaTRXNDRkT2xveWFRWlVuTGJVdDUyc3RrMmU0SGtpMmRTamdfRjl5TUZCS2xXdldHSGRqRWN0aXFCb2ZyRlBVR21GeVZSZEtGSQ?oc=5",
-          "publishedAt": "2026-11-30T13:02:08+00:00"
-        },
-        {
-          "name": "kalkine.ca",
-          "title": "Why National Bank of Canada (TSX:NA) dropped on the S&P/TSX Composite: banks lagged on concern energy-driven inflation could persist - kalkine.ca",
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQb3JYbWVXdUtVM1NHWHFkMlFCS01vQTV3ZWZ4M04zcnF6bjhEeEpOS2w2bk55S0d3elFzQmhXRXptTXhCWkI3OXBlU0JBcGV2a05GRHhESVRYZW96TmFOU2hhYVlSYlo2UDJmWWNDZUVKZE1wSUF0N2xfMVJ0NkhIQ3FoMkN2UE9WQXlOV3VzMHhoeXlnOG1tRUVQaVcyT2EwSFlnSThCMkx5aGgwY0h5Vmt6YUR2WE1ZeUN1QWRoTWt2T3BPYV8taFJRbGRFeEtoMEoyR3I2cEFqWUdHUjBUaE9XNm9QZWJIQWNlRVBodnlqZw?oc=5",
-          "publishedAt": "2026-11-30T08:30:00+00:00"
-        },
-        {
-          "name": "kalkine.ca",
-          "title": "Why CIBC (TSX:CM) dropped on the S&P/TSX Composite: banks lagged on concern energy-driven inflation could persist - kalkine.ca",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPY3k4VnlxU05JVHo2MnF3TGRNV3VBTl8tV2JsbldfMWpwc09vVkgzeFBDWWJwU2tQQWdHVHltR3ZYd0dUX09INElEM2RkNHZSdGVYTVNqMjl0YjhlMU9tTW1XSzRTR0F1Q2d4MnJfZUlRdkxTS01PdTNuVlRxWW14aUhvMjdCLTMzQ3pTR2RueUhRSThsX09xVFpDMWoyNy1SZTFYd2RWQjZkbG1qNG9Zd0V0YnNhUGRyM281dkwzOFVJMldqVzVMZF9sSWRzeVNmUE85NGxzTVE?oc=5",
-          "publishedAt": "2026-11-30T08:30:00+00:00"
-        },
-        {
-          "name": "kalkine.ca",
-          "title": "Why Toronto-Dominion Bank (TSX:TD) climbed on the S&P/TSX Composite: it outperformed the Big Six banks in a broad TSX rally - kalkine.ca",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVVdiVFgtWTl4STR4T0ZyQkJ6ZGU4ZG8wNU1PajlEN09BcW1vMkp3UGpSakhBN3c4RnFwSzAtUzF6b3AyNFRyVjRheldLYk5lLW5qZFkyRmtMTTdycnE0Y3RINUgtNC1XTG1FNkFramlBZEJnWWhjcUdGVU9EQXVEVEVpSDdtTmtpRTBTcEhVNnZzclNJRzIzMGU2UV9WbkJqN2p2ZUd2b2FkQkJHRkI5T0FhNnZOUXcxZmFoYVZwRkIwMjM2SHZVMkRtM3Y1MzE4STNBNV8xdmVoN2F2OVpnZi1XZm9Gdw?oc=5",
-          "publishedAt": "2026-11-30T08:30:00+00:00"
-        },
-        {
-          "name": "kalkine.ca",
-          "title": "Why Agnico Eagle Mines (TSX:AEM) climbed on the S&P/TSX Composite: gold prices rallied - kalkine.ca",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYTdZU3NpczQ3eGlwT1ZXQ3lwU0tKb1YyTFJiVjRMdGNlWkpXVkZKYlhPbWs5TkdkZ3RyVmk4QmZsTWh6T002S1BBRkRQQTQ0NDVmMGpFRjRUR2hCSXhyaF9pLUdRSW5yWXZ0cG1lYVUtME5yR0VpQkhPV3J1NUJxR0pVQWtBazdBRXBJNzFHNGY3VUtDZVl5amZLRjlFSnhYRzZ6S3gtdEkwTV9XYThIcQ?oc=5",
-          "publishedAt": "2026-11-30T08:30:00+00:00"
         }
       ],
       "evidenceCount": 7
     },
     "India": {
       "label": "India",
-      "headline": "Nifty 50 rose 2.12%",
-      "direction": "up",
-      "move": "Nifty 50 +2.12%",
-      "why": "Same-day market coverage explicitly linked the final move to: bank stocks, record FII flows drive gains; Broad Rally; Sensex Jumps 773 Points, Nifty Closes Above 25,250.",
+      "headline": "Nifty 50 fell 0.87%",
+      "direction": "down",
+      "move": "Nifty 50 -0.87%",
+      "why": "No single verified causal driver for the final move was established in the collected sources; the items below are context rather than proven causes.",
       "drivers": [
         {
-          "label": "bank stocks, record FII flows drive gains",
-          "detail": "Business Standard explicitly links the same-direction market move to this factor in its market headline.",
-          "kind": "driver"
+          "label": "Trade Setup for Today: Nifty Surges Past 26,150 as FIIs Pour In; Global Markets Mixed Ahea",
+          "detail": "Relevant same-day market context from the collected source.",
+          "kind": "context"
         },
         {
-          "label": "Broad Rally",
-          "detail": "scanx.trade explicitly links the same-direction market move to this factor in its market headline.",
-          "kind": "driver"
+          "label": "Stock Market Today: Gift Nifty, GDP To Oil Prices; Five Key Factors That May Drive Sensex,",
+          "detail": "Relevant same-day market context from the collected source.",
+          "kind": "context"
         },
         {
-          "label": "Sensex Jumps 773 Points, Nifty Closes Above 25,250",
-          "detail": "INDIA New England News explicitly links the same-direction market move to this factor in its market headline.",
-          "kind": "driver"
-        },
-        {
-          "label": "11 months, Sensex surges nearly 1,700 pts; key",
-          "detail": "Moneycontrol.com explicitly links the same-direction market move to this factor in its market headline.",
-          "kind": "driver"
+          "label": "Closing Bell: Nifty at 26,150, Sensex gains 1,682 pts; IT, metal, banks shine",
+          "detail": "Relevant same-day market context from the collected source.",
+          "kind": "context"
         }
       ],
       "sectors": [],
-      "confidence": "medium",
+      "confidence": "low",
       "primaryIndex": {
         "symbol": "^NSEI",
         "name": "Nifty 50",
-        "price": 26150.55,
-        "previousClose": 25607.2,
-        "change": 543.35,
-        "changePct": 2.12,
+        "price": 25923.6,
+        "previousClose": 26150.55,
+        "change": -226.95,
+        "changePct": -0.87,
         "currency": "INR",
         "exchange": "NSI",
         "timezone": "Asia/Kolkata",
-        "asOf": "2026-11-30T10:01:09+00:00",
+        "asOf": "2026-12-01T05:06:51+00:00",
         "source": "Yahoo Finance daily chart feed"
       },
       "secondaryIndex": {
         "symbol": "^BSESN",
         "name": "Sensex",
-        "price": 85021.02,
-        "previousClose": 83339.26,
-        "change": 1681.77,
-        "changePct": 2.02,
+        "price": 84572.84,
+        "previousClose": 85021.02,
+        "change": -448.18,
+        "changePct": -0.53,
         "currency": "INR",
         "exchange": "BSE",
         "timezone": "Asia/Kolkata",
-        "asOf": "2026-11-30T10:02:29+00:00",
+        "asOf": "2026-12-01T04:51:51+00:00",
         "source": "Yahoo Finance daily chart feed"
       },
       "sources": [
         {
-          "name": "Business Standard",
-          "title": "Sensex zooms 1680 pts intraday as bank stocks, record FII flows drive gains - Business Standard",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVzNNa1p4ZnhVNnFSUUZuRWZYYkRuQzVSR1pjMHB3aHlxa3I0a1Fod3h6cm1hSlRCWkVybVFzTHJRSDA4eGdXSWlYc25ESE1KRFh2Y2tTY3Z5dDFVUngtLXdFTjBpdVJYc0hNVmtrdi1rTU9rMnBfdmk3a1djR1Q4WEtEb18yMHNDem90ZUdYTXdWb19CZkdncXF1akp4MGo0Nl9oRHlBOHZYOFNYWVlDRnMzM2d5OG1RVXBhODIzRE9VUUtUZ1pTQWthRzZIcDB4SVktdmxfOFfSAd4BQVVfeXFMUDJZTnRNeVc5NVdMRUxkUlBrbjE4TG1mamN6UUhKZW1TektDejVhX0FjdVlJd2VadWxWWU9tVU1oTmNFMkVOdlJSbXhaNEdIUDlLN0JwT1pNOEZITG1qQ1E4TVp4dkpLX1J1Mkw1NGVzUFRfbzdhcXFjZHVXX0NsdjN4ZUM0cGdodmEyRGl4ZjlPdWV5SlNBNDhrbWtBaFF0ZjVmU3FsN3M2eXAyVTdEN1gwLW1hTUsycnRfcE9TSlhKNFZEYV8td2ppLTNnUzNQREVPMTVvTkJ5WXVRV1FB?oc=5",
-          "publishedAt": "2026-11-30T04:55:48+00:00"
+          "name": "scanx.trade",
+          "title": "Trade Setup for Today: Nifty Surges Past 26,150 as FIIs Pour In; Global Markets Mixed Ahead of December as of December 1, 2026 - scanx.trade",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNVDVqcEZUMTlHOXgzSzVsM0prb01Jdnk0WDdkR1FGNHJyb1lJRUc4M2dtNzFxcHd6R1N2aWRwalZrVzdhYUR2MFFJM01LVjFIMkNZQTdsS2oyNlUzRHhXckNqRXk5V0tlTVdYVzFwVjZRU21nWVNpY0ZYaEV6QmN1ZmdVSzR4SldKZkZyUWtkZnNYM0FPTVVGaUtqRDUwdXAySElWUl9HRnRDRHpXVF9wdDlmbWpwZ0tiNUhhbVdqd24zdVAtWllxVW9VdG1ldEdpZ21TNGc5elUxaWdQM3ppdjl2LWxCbGFweWVZdEwxcmg1SWZ6NTZxOEVMSC1aRmZV?oc=5",
+          "publishedAt": "2026-12-01T02:57:20+00:00"
         },
         {
-          "name": "DD India",
-          "title": "Sensex jumps 1,502 points, Nifty surges to 25,819 on foreign fund inflows, lower crude oil - DD India",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaThyVDNqN3dHNElMT1Z4U0ZZVzhYd2MtWGpkdlNBYWp0cDcxdGdXX3JOWGVWM2xObVN3OXVHeTdreVlaMDBrZXBPckw4WUluODdpWGhVOHBZODZIYjR1QXF2Z05HZ2JTUjJuWXhZWHpaQ2l0bXhxVmpld1p2Rm43MHg0bHJmd1dpSVVoSDJmazg3V0lIaDBrQWNEeVJtVkNMSjF5STJlbHYzTVB6SFVGX2NuX2g0YmF4?oc=5",
-          "publishedAt": "2026-11-30T11:02:45+00:00"
+          "name": "NDTV Profit",
+          "title": "Stock Market Today: Gift Nifty, GDP To Oil Prices; Five Key Factors That May Drive Sensex, Nifty 50 On December 1 - NDTV Profit",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQMXhOajNraVNDYmp6VzMwd0ZhaVRuYnZfMnY5My1BQ19NWVdYWGZLNUs4R3dsNHA4ZGdPdjJMbl9LTHBJeGpkcHNHbVA5UWZNdzMwTGZZMGNKWVE5S1JJR3JMRV9GeVJJSUU1THYtQnlCZXF3bTgzaDBXb2NGa1ZpYl9Hak94T2JIYjZGS19Ua2J0eGdrNFNZRDFvVkI0VHMzMzdFLWtGSWpWXzR0bnpHWmx1UUM3TEZ6aUNOWGllcU5sZ1Y0TS1MMEJ4OWRHSXhWTm1NRkJ1ODU0T2NLdld3OXd1UEYwZS1m0gHwAUFVX3lxTE1yTWd6bEFoNXVLbXZ5czZ0al9ZUllxOEg2NDF1VlhhazJSNUZ4Y3psUXlQaGp6S3A5NWlrNHJWbU1nX2tLUWdsZ3h0OExCZVoxWFlIN0x2Vml0N2k3SlQ1bzB1My1lYl80d0piMjJvNTNvaGYxZ2w2WUJwZEwzaU1NQjdOTzBoQnJWSWpibVBVV2hMenIyVy1YS3dSeWI1MlRxX3lFSUxjVk9zWDEwRTJSZldKQ1dkUldCVkh2TGxicDA5YUxJeElrMF9tYlVxTnVoRkFUdFpMNXRrX3haMWVEdmp5aVN5a2w1MzluNi1nRg?oc=5",
+          "publishedAt": "2026-12-01T01:21:35+00:00"
+        },
+        {
+          "name": "IndiaIPO",
+          "title": "Closing Bell: Nifty at 26,150, Sensex gains 1,682 pts; IT, metal, banks shine - IndiaIPO",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTmJnaHZUNDl5cEpMQXFYWFlWelA0M0pyVmJDeGdXWE5Vd3lvWnptMWJ0THhsdWJiVHZkZXh1WnZ6YWNfNUdJS1RvUDg2b3JoUkx1WkNYOWplUUdBT1M3Qm9QNWRRMmxsXzNrX1UybXNjWHpvdFl6R3ZCd2NabWxuUVJieEoydWI4THdXQWo0YnVNZHR0NWs1bFJKLUV5N0tUWXdyeG5PUDlwUQ?oc=5",
+          "publishedAt": "2026-11-30T12:57:05+00:00"
         },
         {
           "name": "Kotak Neo",
@@ -173,16 +172,10 @@
           "publishedAt": "2026-11-30T10:25:25+00:00"
         },
         {
-          "name": "INDIA New England News",
-          "title": "Indian Stocks Rally as Sensex Jumps 773 Points, Nifty Closes Above 25,250 - INDIA New England News",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR216Q0l0LWVPSmd5eHZNZGtkWkNSSWg3NHhxT1FHM2NNVHlKZW11VFBRM2FXZTdnZWVjN2hDUjJCZ2VrWlQ3c3RENUFzOElhcUowMjJyeFI1MExaM3FDU1U1X2dqMk8tV0ZDTmY2R1dNVmNXdHFkVXJ5SXZlbWVIU0gzVGE5VnFLYks2aVZTUXVuU05wY2kwSXUwZDJqQXZpTlE?oc=5",
-          "publishedAt": "2026-11-30T07:47:31+00:00"
-        },
-        {
-          "name": "Moneycontrol.com",
-          "title": "Bull run on D-Street: Nifty closes above 26,100 after 11 months, Sensex surges nearly 1,700 pts; key... - Moneycontrol.com",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxONnJFUzFnSDdvUVBCbHRieEFCcVhCR0VudWpKS0ZXa2ZNTHRNb2loZVUydG00b0NmOWhDWEV0UmNaQk1LQnNJVDFqMjJlU3Q2SERBd09qbGdkNEJCN0huSFlqbWs2VFFoSUZMUElzeWFGRk9GNTVmelpNakxiRmtxTU5abEFqbFZyel80RVNMdHhTallhWWVtNThQd3NPTDNZR09hckFjUF9NMlNiSHJNbFl2c2lQcU8tME44alhGRVV3X1R0b1NnR1kwRkgzb1UyUWpMNWJXNThyQkNvMjZScXNBUWFOMU1fcjE2c29UU2dPd2PSAfgBQVVfeXFMUGdTbzdKTE1TWTEyWHVKdHJsMTlqZGpBcjNyZXVzdkdFN09DTE5OanBva3Z5bmV4V0tLSUoyWElaeEk0dk50OHZISjhqWkZQQ05xY0pBY3ZxdWQzdFNpaUllVTBEV1k2WGRiWkdoS3EwTlBYZmtmbVV5NW0wdVplRFhHRFVYS05URXlTZU11ckNIdjJuYjNpQ1RaUTd6Qi13SlM3WDRCTHBzbE5WYkJfdUlzX3NYX1ltQXRFWUNnbDBFSm5YY3hOUFJVMEZpYTRNZmJxYVllOFBLeWtUakxwemJlQ2x4VW5hZWlkSzVkQzlOZ05tRzFvQ3c?oc=5",
-          "publishedAt": "2026-11-30T04:11:29+00:00"
+          "name": "India TV News",
+          "title": "Sensex surges nearly 1700 points, Nifty at 16,150 amid record foreign inflows in November - India TV News",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQM3JQYWd3X2NPY0pJX3J6dXo2eTFBOXNqRUJnQkNySVpNNjJsSFZsdEIxMlVVQW1Cc09nR2NCUjkzU3JWY3ZZblJ6QVloMUdQaXJDb2Z4VFdGbS1JRmdpYTRGVGVuTUhPOV9hWVVPQzNmQ3JaS01XNzRITDdnbzI3bjlHTXlmQkZndy0tbE1TNTZBYUJrX1JCTXZpWG9ZZDBZYXhtSFhzRUNXR3NuX0prd1Z4NWdwVVhCVVFYcFpWbGFQYW9pOFlvbTN2NTYtVGVVVjdXM0xiMVJkeURLTFEzVTVVZ9IB6AFBVV95cUxPQlpsM253N3pOMTIzMzFHQ3IwMFdOOGQzX0tNTDNPa2hONU40aFVtMC0zWlNxcWZLYXBZTDNIajQ3dUl5SzRhVWoyc3lmbkZhSXFJRTFFMFJXZDdJeW9iWWoyWVRQQzRiSFR0WkFsVXo5S1g3ay1SV2FlLXlIWTk0LVZpQmVidGx6dFpzdjVydnVwMUJpZ0hyYzdvQVlHNGhOSlNkODdPTWRHS3owMFNxaVIzQ3Z1ckNOYUNMWHhPeDJSQ2JuaFg0RTFMZDJadHotOHJuZ25uamw0ak4ycDRDN0NsZjFYcTlX?oc=5",
+          "publishedAt": "2026-11-30T10:18:20+00:00"
         }
       ],
       "evidenceCount": 7
