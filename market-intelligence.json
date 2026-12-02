@@ -1,102 +1,106 @@
 {
-  "updated": "2026-12-02T00:22:45.825910+00:00",
+  "updated": "2026-12-02T22:02:58.673898+00:00",
   "engine": "Briefly Markets Intelligence v1",
   "policy": "Index direction comes from market data; causal drivers are stated only when collected sources explicitly connect them to the same-direction final move. Otherwise items are labeled context.",
   "markets": {
     "Canada": {
       "label": "Canada",
-      "headline": "S&P/TSX Composite was little changed 0.12%",
-      "direction": "flat",
-      "move": "S&P/TSX Composite +0.12%",
-      "why": "No single verified causal driver for the final move was established in the collected sources; the items below are context rather than proven causes.",
+      "headline": "TSX rises 1.19% on bank earnings and higher oil prices",
+      "direction": "up",
+      "move": "S&P/TSX Composite +1.19%",
+      "why": "Bank earnings lifted financial stocks, higher oil prices boosted energy shares, and healthcare stocks added to the rally.",
       "drivers": [
         {
-          "label": "Technology stocks",
-          "detail": "Tech stocks were strong, helping the TSX composite gain.",
-          "kind": "context"
+          "label": "bank earnings lift financials; energy shares rally",
+          "detail": "The Globe and Mail explicitly links the same-direction market move to this factor in its market headline.",
+          "kind": "driver"
         },
         {
-          "label": "Oil price jump",
-          "detail": "Higher oil prices lifted energy stocks, contributing to the index rise.",
-          "kind": "context"
+          "label": "Banks and Energy Lead",
+          "detail": "ad-hoc-news.de explicitly links the same-direction market move to this factor in its market headline.",
+          "kind": "driver"
         },
         {
-          "label": "Energy stocks",
-          "detail": "Energy sector led the index higher, as noted for Imperial Oil’s climb.",
-          "kind": "context"
+          "label": "Bank earnings",
+          "detail": "Bank earnings lifted financial sector stocks.",
+          "kind": "driver"
         },
         {
-          "label": "Bank earnings anticipation",
-          "detail": "Bank shares (CIBC, BMO) rose ahead of the week’s earnings, supporting the market.",
-          "kind": "context"
+          "label": "Oil / Energy prices",
+          "detail": "Higher oil prices boosted energy shares.",
+          "kind": "driver"
         }
       ],
-      "sectors": [],
-      "confidence": "low",
+      "sectors": [
+        "Financials",
+        "Energy",
+        "Healthcare"
+      ],
+      "confidence": "high",
       "primaryIndex": {
         "symbol": "^GSPTSE",
         "name": "S&P/TSX Composite",
-        "price": 34991.76,
-        "previousClose": 34950.8,
-        "change": 40.96,
-        "changePct": 0.12,
+        "price": 35408.14,
+        "previousClose": 34991.8,
+        "change": 416.34,
+        "changePct": 1.19,
         "currency": "CAD",
         "exchange": "TSI",
         "timezone": "America/Toronto",
-        "asOf": "2026-12-01T21:20:01+00:00",
+        "asOf": "2026-12-02T21:20:00+00:00",
         "source": "Yahoo Finance daily chart feed"
       },
       "secondaryIndex": null,
       "sources": [
         {
+          "name": "BBN Times",
+          "title": "Toronto Stock Exchange Today: S&P/TSX Composite Climbs 1.19% to 35,408.14 on Bank Earnings and Oil - BBN Times",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeXB2LUVSRkZmLVh2VTdxaFY5VnJwQUVjQjNmTGpyVmtJSC1uQ05lSXVBTkVvUDhIMDRXUVFPLW1IcFhWdEpNVDJPUDlCVzdKOFE1Rmd3RzZTeldWS3pHRDRraV9DT24wT1hWekt2UTlQZDZQRjZNOHFneWJod3FEVzRCaFE3SVZRX2VLWlJXYXF0RmhHb2lraFVldUppd0ZmR1IzOC04Q2hMcnM1cjNJWF9yWDREVWpmX0dIUEY3dGtzSTBCTkp3SmVaNk0?oc=5",
+          "publishedAt": "2026-12-02T21:50:13+00:00"
+        },
+        {
           "name": "Investing.com",
-          "title": "Canada stocks higher at close of trade; S&P/TSX Composite up 0.12% - Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOM0VIVjRzQzFGT0hmVDRZT1A5SFFTOGVpaGpKemhnSnF0Sm5ZbTVaY3h3ZGNGeEJ6N3YzdVZGbFNCcXJta2VjLWNZUUg2djcxQTZjTU9PMlFsc3pKWTBxUGE3bUJDUmZudjhkTHQtdW5OaWhOb21kMkRqckptQUJtZmpvT2NfbDBsTTdBem16QjgxQjF0VkFyVXF5TDhnNkdLejdjaTRMQ0pzaXVoMHF1cXBUYWRIcWZoZXc?oc=5",
-          "publishedAt": "2026-12-01T21:41:56+00:00"
+          "title": "Canada stocks higher at close of trade; S&P/TSX Composite up 1.19% - Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNkJ5dkdPenJKSjFSQjlYTmdUblcwTVNkTjlUOUVOZWo1c0Y4REpjdENvQ1FET3E0bDhKX0dWR3lEeFptaXk5S28yaVlqTW84S1d5N1E5UWFRc2dwbVR1RERseDdLc1h3aDFPOWpjaUVYMnBTd2hNME5Sc09NZGplVHQwdklteXdUX0FPWHRDN1RRNlB4VUF0Z2hGX25nRTBGR2pnQ0JLRWVmMUFZMFp5eWZ3b1V2UU1wdGc?oc=5",
+          "publishedAt": "2026-12-02T21:33:45+00:00"
         },
         {
           "name": "Investing.com UK",
-          "title": "Canada shares higher at close of trade; S&P/TSX Composite up 0.12% - Investing.com UK",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVnZIeWR5TS1mbnAzOEhJUmF5Q1dKVFVIRndmbmNpUGpQd0lxZ3FNeUpOeHpCUU8wY0JfNnVGWnhZWWRMWmJlajZTMzU1X18zd0d6UU1sVV9zVHk3WmE1NldWaDZ4TkpmWUtGNWdpcXVjM0lQUmVfdDFQdl9IanZqWnhRczZJNThUWFZhd2FXSGZjYWhfbTA2Q2hVYXBBNWlzdFBHcjJubHFYdzVUWmp5NEs5djhXQ05K?oc=5",
-          "publishedAt": "2026-12-01T21:30:00+00:00"
-        },
-        {
-          "name": "CTV News",
-          "title": "S&P/TSX composite gains ground amid strength in tech stocks, U.S. markets also up - CTV News",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWVhWNkRiS08zdmgxWHVuTV9tZF9aWVNFNXpEUHVDYldyQVV5VVBEOGtkWW1TdEo0Z1lEcGdrelhPUVNnTGxrNUhXcXVTbnFyQXNzdktJdmNuY3ZJd1V2N1dJd3Vmc1ZnSktINktvTXRIVVJZMzZfdUZ0bGhUUFRybkt4QmJDSmw5RlZBQmQ4SDF3ZGROZDREbWJpZkExWnRmMDZLOEZ2elIyV3pvOFIzOXlYNnJnZw?oc=5",
-          "publishedAt": "2026-12-01T21:26:43+00:00"
+          "title": "Canada shares higher at close of trade; S&P/TSX Composite up 1.19% - Investing.com UK",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWVZENFg1Sk9xcWRZYzVoVDVJeUtiT1l0NVBzNnJEdXJtNk54N0ZiV0ZVOFhQZzlqTVZuV0ZqQW1GSVNYMmFJTXc5ajBlYzVqb09iWDR1LUZtQkNFaXFfRVdEbmhaM0FNa2JNaHlnZjVBaTUtbmxwNWZYblBXRXl6UmRMMFpQNlg0MUV3OHZScU9ianFHQWliaXowUDJZX3VJcF9EcGNDejJhWEgtUjNCYlJZRlhrVVpp?oc=5",
+          "publishedAt": "2026-12-02T21:30:00+00:00"
         },
         {
           "name": "The Globe and Mail",
-          "title": "TSX extends daily winning streak to hit two-week high as oil prices jump - The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNaHlzODlxNk4zQmMwUktwWU1lbExZZ3V2eVV5WHZMcW0zTk40aXczdkZrQ0paSG5pNU1ZeDdaaHRhODQwRzdJUDl6cmtjS25PMTMydzRtU19CMHF0SThTdm82bUtORldFRVlQNjZRWXprb2lSVDVkQXFNZnVyUHk1cXFPZHI5a1k1Z3h4NFVKdEtxYmVGcEV3ZDl3WUo5akM4cDhUZEptTU1LU3Uxai1VRVVJY0I4Z0dqbkdzUGZPam13TE5kR3QxTUdXdnQ1c0lSaU1uaWZTV1gwblNuSEdsUjVwUV9tTzQtZDFCbDRR?oc=5",
-          "publishedAt": "2026-12-01T10:12:17+00:00"
+          "title": "TSX rises for sixth straight day as bank earnings lift financials; energy shares rally - The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQbG96UmJib2xTSmdCelB5UnN4ZGs5eHV5WlJlXzZWcXVnM3lNcEp0OEhIS2JseFJsOTRGZ2JLSnhRMUlaMFpzNGtBS2Y5RVNzb2x5VjMtdEdBZmw4ZFZCd0s5WkhoUjZoTXRIckpoX2cwVkZBS2lxd1d1M0pESkdfLUQzdko1aDdnSkI4ZjlMaFZVSVk5dF9OUlZxbHBzSUxCYWtiT3pjUkhoSHdTLUFhSTBmaHV6SzBrejJzdEw1VjJzZzhnYUVvVWs0ZGZHME5UeVRNM1hIWDRxeENkbU1oYVNzRXcydHd1QktwLWhoSQ?oc=5",
+          "publishedAt": "2026-12-02T09:59:12+00:00"
         },
         {
-          "name": "kalkine.ca",
-          "title": "Why Imperial Oil (TSX:IMO) climbed on the S&P/TSX Composite: energy stocks led the index higher - kalkine.ca",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeVhJVHBhYVplcU1YSzQ1bmhqUld3ZnkzZTJSMWdUejh1cXAzelV4STRuUjFHcEw5a0d4dnNFTzlLQ3RIZE12d1VFWm5tdmdFcVFWVjVYVkl3M2RBZjB5c096UnV4WUExTVhUMkpmeDQ1REM5UW92bERoWjJDWkw2R0M3RHc5dnl5UF9QVkVFUmg3V0JUb2RuTWF6QXFlV190VE5sWTNqRVI4LVZzdm5ScjJ1ck0wOTRRdV9Jdg?oc=5",
-          "publishedAt": "2026-12-01T10:52:00+00:00"
+          "name": "ad-hoc-news.de",
+          "title": "S&P/ TSX Composite Jumps 1.05% as Banks and Energy Lead - ad-hoc-news.de",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQV1dNTExiT3FRcmRua0JkcHNGYmVrVFRkUFI0WWRvcW9CQXNOX2FfQ1o5U21kQXl0dmNuSDEtTjdRTXQ0bnZpN3IwcEJnclVKX1A1NHo3V1EyS1FBM2k2ZHZmalNFcnc5aERYdEtUdFoyelJ5QmplQUNucmtuR1NXVzRPeWNDMW5fMzBZOHh5aEExSzJCTlBTVnBPRTRFWUJFV2xQLWE1VGozSXZrQ01Vd3N4TmJkdw?oc=5",
+          "publishedAt": "2026-12-02T17:46:31+00:00"
         },
         {
-          "name": "kalkine.ca",
-          "title": "Why CIBC (TSX:CM) climbed on the S&P/TSX Composite: banks gained ahead of this week's earnings - kalkine.ca",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZzZMUEs2bXNWbHVUZGFHXzZRY2w2aFlaaG9PQWhTNXdXbzIzY1phell3UFdOMTBhYk5VczZXaUo0NUpLOXZEZ3RBOUtjVDZGRVhITmVQSG9NU0o3ODRQdmlnanhFNTJ2aHFDWFlGbmRnRlJXamh5TFhxbzhFdTJLM2VsbVBJZWtObU1OSkFkM2dsX1hRRDZLazltNzZNU2FIYmxOZWs2R0ZMZk5MUXQxYjR1RkNqSlRnVGZGakNB?oc=5",
-          "publishedAt": "2026-12-01T10:52:00+00:00"
+          "name": "Finimize",
+          "title": "Canada’s TSX Jumped As Healthcare And Energy Led - Finimize",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVHdBQ1pNMXRNWHl0WENLVTJhUEEzbDRrTEdjYnI5YnhwenNfNGV6c05rUUhWUm01NFpTdm9jeFJ4NmdvQ1NRYzhFNURzTGt4VjhaUXFzMVJTdFNsU0NzSkFrbHhVNHhXb285OVQxbmhodEFIQXRKcnRYVVZuaXdkTmNR?oc=5",
+          "publishedAt": "2026-12-02T16:41:50+00:00"
         }
       ],
       "evidenceCount": 7
     },
     "India": {
       "label": "India",
-      "headline": "Nifty 50 rose 2.12%",
-      "direction": "up",
-      "move": "Nifty 50 +2.12%",
-      "why": "Same-day market coverage explicitly linked the final move to: 13.4% November rally.",
+      "headline": "Nifty 50 fell 0.98%",
+      "direction": "down",
+      "move": "Nifty 50 -0.98%",
+      "why": "Same-day market coverage explicitly linked the final move to: India braces for an RBI rate hike on Friday.",
       "drivers": [
         {
-          "label": "13.4% November rally",
-          "detail": "Multibagg AI explicitly links the same-direction market move to this factor in its market headline.",
+          "label": "India braces for an RBI rate hike on Friday",
+          "detail": "MLQ.ai explicitly links the same-direction market move to this factor in its market headline.",
           "kind": "driver"
         }
       ],
@@ -105,65 +109,65 @@
       "primaryIndex": {
         "symbol": "^NSEI",
         "name": "Nifty 50",
-        "price": 26150.55,
-        "previousClose": 25607.2,
-        "change": 543.35,
-        "changePct": 2.12,
+        "price": 25893.25,
+        "previousClose": 26150.55,
+        "change": -257.3,
+        "changePct": -0.98,
         "currency": "INR",
         "exchange": "NSI",
         "timezone": "Asia/Kolkata",
-        "asOf": "2026-12-01T10:01:15+00:00",
+        "asOf": "2026-12-02T10:01:12+00:00",
         "source": "Yahoo Finance daily chart feed"
       },
       "secondaryIndex": {
         "symbol": "^BSESN",
         "name": "Sensex",
-        "price": 85021.02,
-        "previousClose": 83339.26,
-        "change": 1681.77,
-        "changePct": 2.02,
+        "price": 84483.08,
+        "previousClose": 85021.02,
+        "change": -537.95,
+        "changePct": -0.63,
         "currency": "INR",
         "exchange": "BSE",
         "timezone": "Asia/Kolkata",
-        "asOf": "2026-12-01T10:02:25+00:00",
+        "asOf": "2026-12-02T10:02:27+00:00",
         "source": "Yahoo Finance daily chart feed"
       },
       "sources": [
         {
-          "name": "NiftyTrader",
-          "title": "F&O Buildup Report Dec 1: 87 Short Buildup Stocks as Nifty Ends Near Max Pain - NiftyTrader",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPS0NxWGN1cmxRNjJVaXlIa0lpMW1fM0ZFVWcybVFReFU2aEpmLWhQOWhieGNlY0pGYjhWY2UtRHk4LUlIUUtIREVZX3l3WjY3Q0dCSlZkdzR0czkzT2h6WnBsRHUwcDJCb1dtRm16NDg2d3JfeUdlcXFKU3QzaUs5MXJ3?oc=5",
-          "publishedAt": "2026-12-01T15:06:35+00:00"
+          "name": "The Times of India",
+          "title": "After November climb, Dalal Street takes it easy, sensex down 1.4k pts - The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQ09HNm5VN2laR2pCZjM1N3BocHdDdkdKYkxTbTFST3BPSUhWLUpvSGF1RXJ2MXE2S1l3NElPRGdNeDNDVVI5MGxmWXBNcWtXbmRuUG8ycWsxWmxZYjZNbEtWcHBvRnAzWE1kTU1QZ2ZHSzBYUHNNWWc2eEd0WnJpeXNZY2hxNmkyVkRTLTZSejktdmNyZU9zRURVVVRqanVwSUtTQThiNmpEU0hLbnR2RklOTWlCRXpITGk0NmRreHBaSXJVRkhxTFo0cE9rcTd6eFJBZThwb0hXNk14eG1pdmV5RnV2NElaV2fSAe8BQVVfeXFMT0hHUGNFalJhZmxZY2xLdl94QndzV3lfa2sxZ21ncDRqYXZRUlNPMmdHV3ZDRFVzcUN1MkZYQWRSNzdWdUpzbEhPRHpNa1hCRkk1TDdVNEhSaTVZenZndkRKWjdOTU9NdWVzckFLMWJGRDN6cTFFZU5Ed2dZeWQtSXlRcktaWWNmNWJ1UHZnOUhwVUxudHA5RzRBOWRHUHpiTjh4a2RvbTFVYXFvcUY0bkY5MU1Pb002MDFWa1cxbURxN2NFMDlhZmNwckVwMUtoQ3VzZ1pkb2ZGcm1pVGVVTkpnUFpCdnk1TnpOOG9HQzg?oc=5",
+          "publishedAt": "2026-12-02T21:15:00+00:00"
         },
         {
-          "name": "TradingView",
-          "title": "Sensex, Nifty fall on expiry day as autos, rate worries weigh; Tata stocks rally on IPO nod - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQY1BKY1U5ZkxTd2JaRlV4OGx4dno5bUhBSXpqSzhHckFkZ0JoTm1rOGVKNmFpLXowTmY0SVB3TXNMb1NzMzRXdnlFRWtHV2stT2x0bDRzenI4bXFHMUVEay1CWnBGQlZQbjlMOFRKdGszbElHNG1Yc0xkdWMxcGtELWRyZGJkQXlsS24zeURhLVZiOTdvb0pNODlmTU1ZQVhKSGw3SnB5WUZFWjZFaEJ6cWgtTnMxWXpHRFB0eUxXMktUNEZ2RUpDT0NoNDJHQlFqTVpiOVp6OHA2TV9fbUE?oc=5",
-          "publishedAt": "2026-12-01T14:09:16+00:00"
+          "name": "IndiaIPO",
+          "title": "Global cues, rising crude oil prices drag Sensex 852 points lower; Nifty slips below 25,700 - IndiaIPO",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPc19mdFlDaWdtbVcxOVpjVUd0cmVLRkNUdG5kTkl0LURDWnNWc2hHbDYxeUptR1ZjR1Y4VkF3LV9nVzJiRmtLWGc3MUZ5Y3VLTFhJWFk2M3RlRm5TUkhsUzUwOGZmMFN0OE8zTXFxR3NhcElWam81T1k2a0Ytc0pPVzM2R1AxTl81eWFrTFQxeW4tNmNlV3NpN1Z2MWpPMVUyY2hVWl81VDZIMEdVRGNpazh5MUN1OUxTQnNHejVDOG9sUQ?oc=5",
+          "publishedAt": "2026-12-02T10:36:17+00:00"
         },
         {
-          "name": "Hindusthan Samachar English",
-          "title": "Domestic Stock Market Ends in Red as Profit Booking Drags Sensex Down 538 Points - Hindusthan Samachar English",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNi1mTlZTalRkYzR0azBycGxMOGhHQ0EzSXlFRFVVMXltd2FJWTI1LVV1VlIwTWZ3b0ZjRDVBYUJRVUV4ZHVrSWZoTDVVTjhYMkxwbVhfNFpwOG9sWHVmWXN6cXNPU1VnWU5mbnE1NFBuUHh4cnJNSjJ5eGktRHRzd1phZnBUZlZLdWR6R0k2dEt3dw?oc=5",
-          "publishedAt": "2026-12-01T13:41:54+00:00"
+          "name": "MLQ.ai",
+          "title": "Sensex closes 852 points lower as India braces for an RBI rate hike on Friday - MLQ.ai",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSnoyUGQ2VFpLN3d3bkZMelBVak5rd2hRLWJGb1JtNnZDb1lFeVZlR1FOMFVoYTRLMUxyR3V6NHZMd2hIdFNQeXBYQTRicjZYN2ZuamZpSm5WNzlRU3gxR1VYZzN0Z215enR6aHh1THBUb0F6OEhJd2VyQk9iWXJ2WkZNdWNQR3BPOXBhVnptRDBJRTI5S1I5M2g2a21OQQ?oc=5",
+          "publishedAt": "2026-12-02T10:25:00+00:00"
         },
         {
-          "name": "Multibagg AI",
-          "title": "Nifty 50 closes at 26,150.55 after 13.4% November rally - Multibagg AI",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWThoVnU1V3JKdmNFTnRVUUZPTkhBM3JFUDc0eV9LUXd5Q1VsMzBjb2lodWQwOTU5bExWUE9zVnVzeEZfdXEtU20yQktNNXBJSXlSS1hDM0NESS03cGk4MHAzbFRnT1I2VkIwXzRDajR1YTZuaGQ5SVdTdFo1b2xER0RiaGRPaFBDZEdfUzRBUkdZRzVvaEdIYjVQWUFHNFJOTEpiWFhwYi1xYmE5?oc=5",
-          "publishedAt": "2026-12-01T13:00:41+00:00"
+          "name": "theopenpress.in",
+          "title": "Stock Market: Sensex Plunges 852 Points, Nifty Falls Below 25,700; TCS and Titan Among Top Losers - theopenpress.in",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOVRxdE5xODYxZ2cwR1RlVm9SdjJyUVpaT3Y0M0JhNjBSNEtnQkpNNjFYWjJaMEZaQm9RT3hiVHU2NmhfcEp2Wmd3WHd6U1VIR0RjaDA5ZG54OFpnU0R4T05UX0c4QmNRMm9jT2J1eTBHT010TFNjV2JVU0RGMzM3cXRlQVluMTU4aEp5Mg?oc=5",
+          "publishedAt": "2026-12-02T21:41:30+00:00"
         },
         {
-          "name": "Moneycontrol.com",
-          "title": "NIFTY BANK Stock Price, Nifty Bank Market Indices, Nifty Bank Price, Stock Performance & Comparison - Moneycontrol.com",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAyMlF3dnFDT0RCNF9EdUp3dXNRbEpnRFJMVmJiTjVYQ2dDTTlzUWU0c3NtX1cxc3ZBOTZuV2N4aWRCMEZWbUc2OEo1WjlFV29VdXg2Sk1oUHNKd2drN213MUg1NDVldnB0cmJKcWg4VQ?oc=5",
-          "publishedAt": "2026-12-01T20:45:26+00:00"
+          "name": "The Economic Times",
+          "title": "Why did market fall today? Sensex plunges over 850 pts, Nifty ends below 25,700. 5 major reasons behind Rs - The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNRjRiT3pYWjNScGRYcERVM3UwMlJJc1h3aDJudGk1YVJZbm4zVXlacG9YTXNnRFFXRWlDbFROTFhEZFlWV3VMQmpjZDR0QXhrQ0U5SWwzRXlwLVVsdkt2X1dOSHZfS1NMejhETWM4V010ZGRqbXlST1BERWVnbnY4clBYOER4Q25TUHJJcTl2dFhEeXlXSUVXN2Z1VGtTMEk2NjE2cDdkaFlFTWYxQ0FqS24yTFd1T2w5eDNYS1VUTHhYMUltUGxSZWxDWTNxcFN4dFppbm5VY1FMUnEyTjNLMkNJMFBfbm1CU1JRM1h3cE1GN2FGODdMV0tfd2xxUmlxODIybmxucms3aU8xenF0cmJsY0trWm9WLVZWdlY3b9IBpAJBVV95cUxPSFlYLUhKYWh5b1pkUzB2Y0JZTFRhME1HT1ZaZ0o3eE1XWnpDdDE1VVBRVVRDYzUwZFhJclp0bGw2OFBCOC1xdERGeS1ZZUhoQTgzWDA4bVUwN0taUzByNlNBUUEyNWRKSjQzLWJBY2RlUjNCRlJZcVpLYVdLZFlsX2RSLUtWYWJ2MDYwUHBuQi05RXVNYTVWTkJyUm93YnNSUGdvN3BoeXJ6aDFtcjFBZTE3RGNUR3V4UVMtbkpCczYtX0I5YWtHUGFlbkpKcmRmYWRhOHRMYXdvMWZSY24wMmV0TWxWR0p0NUNIMGI0NTFOMnJpZ0VkVF83UFAtS1dYQUhjbFFpR2poQmxhbG9rRHdFNllWZkhlWWFsM29LOUVsY1lM?oc=5",
+          "publishedAt": "2026-12-02T04:15:57+00:00"
         },
         {
-          "name": "Rediff Money",
-          "title": "Stock Markets Decline: Sensex Falls 538 Pts After Rally - Rediff Money",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLWItbmVDWDJxNEtGMVl5NmlMTG9nSUxXR3VDcGNpWHJmQWp5OERpbVZiR3l5YlZrbFdDN3V1d0pWR21ZSkJaWWRNRnhGNTJ6T2ZHR3NrMUdZVFhaNXh1TEVkTVJWQ1p5MEtFYWFxNkdZbFFLcXdKQVB2VFcwYlo3Sk8xdXl6bnBsV2RIVFpXemdhaXV2UEg4bVJEbk96ZUhVdmoyT1hvcDA5UdIBrwFBVV95cUxOR2VPeE5VN2l6N0R1R0RvN05MeFV6SWctempFZ1JzN1VlaVZ1czhyQzNMWXNWcFZOSm5KNUJ6SDM1R2V6Ny1zRGdLUEpRQURMX3J1cW9JcU9tTjdfNUNWX2RHT29oMExSa3hCcDV0cGk4eFJ1aF90U09mTEhWODVUUlFTSGUtUWpBY3lXOUFTUDVZdlVPdWppV0lPb2xpNUU3YWZ5eFAzdzF2Rkw1TEZN?oc=5",
-          "publishedAt": "2026-12-01T10:40:11+00:00"
+          "name": "Kotak Neo",
+          "title": "Pre-Market 2 December 2026: GIFT Nifty Hints at Flat Start; Global Cues, RBI Policy and Crude Oil in Focus - Kotak Neo",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOejN1UEdUNkxTSDBaaVFRVE9zckh0VktFb0xVRWFTOC01aWdlbEc4M1pfSFR6dnBQQ0xQOGtwQUYydWdOR2I4LTNEQmNEd3JJRHc2T3RMVXNnTXF3MW0tb0RKUTh6VElOMFJoYXo3c1B1aTdJRTJDdzRaeUJxb3FPNVVpN3VJVEl4TjVwZGJubG5GYzNGZ3I3V0Vn?oc=5",
+          "publishedAt": "2026-12-02T02:45:03+00:00"
         }
       ],
       "evidenceCount": 7
