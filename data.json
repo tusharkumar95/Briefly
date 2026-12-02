@@ -1,52 +1,59 @@
 {
-  "updated": "2026-12-01T02:13:26.277774+00:00",
+  "updated": "2026-12-02T16:10:51.068514+00:00",
   "engine": "Briefly Intelligence v2",
   "editor": "Jarvis verified when evidence supports it; source-backed fallback otherwise",
   "windowHours": 24,
   "coverage": {
     "rawCandidates": 80,
-    "nonNoiseCandidates": 80,
-    "officialOrPrimaryCandidates": 16,
+    "nonNoiseCandidates": 78,
+    "officialOrPrimaryCandidates": 23,
     "enrichedCandidates": 78,
-    "readableCandidates": 54,
-    "eventClusters": 52,
-    "materialEvents": 23,
+    "readableCandidates": 51,
+    "eventClusters": 51,
+    "materialEvents": 28,
     "selectedEvents": 10,
-    "seededStories": 8,
-    "corroboratedStories": 0,
-    "addedCorroboratingSources": 0
+    "seededStories": 9,
+    "corroboratedStories": 2,
+    "addedCorroboratingSources": 2
   },
   "stories": [
     {
-      "id": "c346238f9fada7",
-      "cat": "Canada",
-      "icon": "🇨🇦",
+      "id": "34d0708f765c75",
+      "cat": "Indian Markets",
+      "icon": "IN",
       "categories": [
-        "Canada"
+        "Indian Markets"
       ],
-      "title": "Canada Q3 GDP grows 2.2% annualized, beating expectations",
-      "publishedAt": "2026-11-30T14:35:35+00:00",
-      "importanceScore": 17.8,
-      "sourceCount": 1,
-      "source": "cbc.ca",
-      "url": "https://www.cbc.ca/news/business/canada-gdp-q3-2026-9.7441555?cmp=rss",
-      "summary": "Real gross domestic product rose at an annualized 2.2 % in the third quarter, according to Statistics Canada. The stronger performance was driven by construction, real‑estate investment and robust consumer spending. The pace exceeded forecasts from economists and the Bank of Canada, reinforcing expectations that the central bank will raise its policy rate next month.",
-      "why": "Faster growth could lead the Bank of Canada to increase rates, affecting borrowing costs across the economy.",
+      "title": "Four of Warren Buffett’s biggest Berkshire bets",
+      "publishedAt": "2026-12-02T12:16:55+00:00",
+      "importanceScore": 15.2,
+      "sourceCount": 2,
+      "source": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/these-4-investments-became-warren-buffetts-best-bets/slideshow/136374707.cms",
+      "summary": "Warren Buffett died on December 1, 2026, at age 96. Bloomberg highlighted four of his most successful Berkshire Hathaway investments: a 1960s purchase of American Express that grew from a $13 million stake to a $46 billion holding after a $300 million 1991 infusion; a Cherry Coke position started in 1988; an Apple stake begun in 2016 that was valued at $76 billion by September 2026; and a BYD investment begun in 2008, expanded to over 20% before Berkshire began reducing the holding in 2022.",
+      "why": "The story illustrates how disciplined, long‑term value investing produced extraordinary returns for Berkshire Hathaway.",
       "confidence": "high",
       "verified": true,
       "editor": "Jarvis",
       "sources": [
         {
-          "name": "cbc.ca",
-          "url": "https://www.cbc.ca/news/business/canada-gdp-q3-2026-9.7441555?cmp=rss",
-          "publishedAt": "2026-11-30T14:35:35+00:00"
+          "name": "economictimes.indiatimes.com",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/these-4-investments-became-warren-buffetts-best-bets/slideshow/136374707.cms",
+          "publishedAt": "2026-12-02T12:16:55+00:00"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMzZsU0xsUDVyOC00MDdjSW9JaFZob2lYNWRhYW05c25iMW9JeUQ0anJmcUdTMTl0bEZKdDN5N0c0d2NmajF6cEM2U3YwakFKNnVnU3JHbUdReEdrdHNxR3JrSEZXeUxEaGp6RVFYWnZXTmRGbWxVdDJndG5kREV2SUZadU82Q1pXWmpEOEplV0t6WHFhUC1UNDd2RS1BTUdvQ2tpdG5sOTlJU1Q5Y1NwdWJKa1BoQlpFS0FEZTh2X2ZuOXNGazEzOHVhMVBvaUlhTnJBNFBhTEJiOExuV19IN2ZsYw?oc=5",
+          "publishedAt": "2026-12-02T12:23:10+00:00"
         }
       ],
-      "firstSeen": "2026-11-30T14:35:35+00:00",
+      "firstSeen": "2026-12-02T12:16:55+00:00",
       "status": "New",
-      "lastChecked": "2026-12-01T02:13:26.277774+00:00",
-      "sourceQuality": "tier-1",
-      "trustedSourceCount": 1,
+      "lastChecked": "2026-12-02T16:10:51.068514+00:00",
+      "corroborated": true,
+      "corroboratingSourcesAdded": 1,
+      "sourceQuality": "tier-2",
+      "trustedSourceCount": 0,
       "primarySourceCount": 0,
       "verificationScope": "strong-source-or-corroborated",
       "changed": true,
@@ -54,33 +61,33 @@
       "lifecycle": "New"
     },
     {
-      "id": "105652ddcacc4f",
+      "id": "6279e7cf6ddd40",
       "cat": "World",
       "icon": "🌍",
       "categories": [
         "World"
       ],
-      "title": "Ghana central bank caps withdrawals after cyber‑attack",
-      "publishedAt": "2026-11-30T12:45:13+00:00",
-      "importanceScore": 12.9,
+      "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+      "publishedAt": "2026-12-01T17:47:29+00:00",
+      "importanceScore": 14.5,
       "sourceCount": 1,
       "source": "feeds.bbci.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go?at_medium=RSS&at_campaign=rss",
-      "summary": "Ghana’s central bank has temporarily limited the amount customers can withdraw from banks and mobile‑money wallets following cyber‑attacks on financial service providers over the weekend. The bank and the cyber‑security authority are assessing the situation, have asked banks to extend opening hours, and have ordered the immediate use of smart fraud‑monitoring tools. The bank says no customer funds have been tampered with and all transactions are being closely monitored.",
-      "why": "The limits affect cash access for individuals and could strain the country’s financial stability.",
+      "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
+      "summary": "UN human‑rights investigators said there are reasonable grounds to believe Israel’s air strikes deliberately targeted identifiable first responders and journalists and forced the forcible transfer of hundreds of thousands of civilians in southern Lebanon, actions that could constitute war crimes and crimes against humanity. The report also said Hezbollah’s indiscriminate and targeted attacks on civilians in northern Israel may amount to war crimes. Lebanese authorities say at least 135 first responders and healthcare workers were killed in Israeli attacks.",
+      "why": "The findings could trigger international legal scrutiny and affect accountability for actions in the conflict.",
       "confidence": "high",
       "verified": true,
       "editor": "Jarvis",
       "sources": [
         {
           "name": "feeds.bbci.co.uk",
-          "url": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-11-30T12:45:13+00:00"
+          "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-01T17:47:29+00:00"
         }
       ],
-      "firstSeen": "2026-11-30T12:45:13+00:00",
+      "firstSeen": "2026-12-01T17:47:29+00:00",
       "status": "New",
-      "lastChecked": "2026-12-01T02:13:26.277774+00:00",
+      "lastChecked": "2026-12-02T16:10:51.068514+00:00",
       "sourceQuality": "tier-1",
       "trustedSourceCount": 1,
       "primarySourceCount": 0,
@@ -90,33 +97,69 @@
       "lifecycle": "New"
     },
     {
-      "id": "c3036e3060ee18",
+      "id": "c7d107e0534af4",
+      "cat": "World",
+      "icon": "🌍",
+      "categories": [
+        "World"
+      ],
+      "title": "Rubio warns Ukraine war risks spreading into other countries",
+      "publishedAt": "2026-12-02T15:39:51+00:00",
+      "importanceScore": 13.7,
+      "sourceCount": 1,
+      "source": "feeds.bbci.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+      "summary": "US Secretary of State Marco Rubio has warned that Russia's war on Ukraine is running the risk of \"metastasising\" elsewhere, because of the increasing use of drones and attacks on countries not directly involved in the conflict. \"The only thing worse than the war that currently exists, is a war that spreads into other countries,\" Rubio said ahead of a Nato summit of foreign ministers in Brussels.",
+      "why": "This matters because it could affect economic conditions, trade, technology, public systems or international decisions.",
+      "confidence": "low",
+      "verified": false,
+      "editor": "Source-backed fallback",
+      "sources": [
+        {
+          "name": "feeds.bbci.co.uk",
+          "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-02T15:39:51+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-02T15:39:51+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-02T16:10:51.068514+00:00",
+      "sourceQuality": "tier-1",
+      "trustedSourceCount": 1,
+      "primarySourceCount": 0,
+      "verificationScope": "source-backed",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
+    },
+    {
+      "id": "4422b6481dc5b0",
       "cat": "Indian Markets",
       "icon": "IN",
       "categories": [
         "Indian Markets"
       ],
-      "title": "Lock‑in expiry to free ~199 million shares from 26 Indian firms in Dec 2026",
-      "publishedAt": "2026-11-30T09:41:26+00:00",
-      "importanceScore": 12.4,
+      "title": "Zip proposes US business demerger and Nasdaq listing",
+      "publishedAt": "2026-12-02T05:29:04+00:00",
+      "importanceScore": 13.4,
       "sourceCount": 1,
       "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-lock-in-expiry-26-companies-to-see-nearly-199-million-shares-unlock-in-dec-2026/slideshow/136290310.cms",
-      "summary": "The lock‑in periods for shares issued in initial public offerings of 26 Indian listed companies are set to expire in December 2026. When the restrictions lift, approximately 199 million shares will become tradable, increasing the free‑float of the affected stocks. The release of this supply could influence liquidity and price dynamics in the market.",
-      "why": "Investors should anticipate a potential shift in trading volumes and price behavior for the stocks once the locked shares become available.",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/nasdaq-listing-can-zip-unlock-value-through-us-business-demerger/slideshow/136360550.cms",
+      "summary": "Zip’s US unit, serving 4.7 million customers, has grown transaction volumes and revenue by more than 40 % annually for the past two years and processed over $1 billion in November. The company plans to separate the US business from Zip Australia, which serves 1.7 million customers and doubled cash earnings in FY26, giving existing shareholders proportionate ownership in both entities while Zip Australia retains a minority strategic stake in the US business. The demerger, subject to board, shareholder and regulatory approvals, could be completed by the end of 2027 and may result in a separate Nasdaq listing that could attract higher valuation multiples.",
+      "why": "The split aims to unlock distinct market valuations for the faster‑growing US operation and provide investors with separate exposure to each business.",
       "confidence": "medium",
       "verified": false,
       "editor": "Jarvis",
       "sources": [
         {
           "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-lock-in-expiry-26-companies-to-see-nearly-199-million-shares-unlock-in-dec-2026/slideshow/136290310.cms",
-          "publishedAt": "2026-11-30T09:41:26+00:00"
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/nasdaq-listing-can-zip-unlock-value-through-us-business-demerger/slideshow/136360550.cms",
+          "publishedAt": "2026-12-02T05:29:04+00:00"
         }
       ],
-      "firstSeen": "2026-11-30T09:41:26+00:00",
+      "firstSeen": "2026-12-02T05:29:04+00:00",
       "status": "New",
-      "lastChecked": "2026-12-01T02:13:26.277774+00:00",
+      "lastChecked": "2026-12-02T16:10:51.068514+00:00",
       "sourceQuality": "tier-2",
       "trustedSourceCount": 0,
       "primarySourceCount": 0,
@@ -126,19 +169,55 @@
       "lifecycle": "New"
     },
     {
-      "id": "b1dcefdc02e01b",
+      "id": "172079b119f144",
+      "cat": "World",
+      "icon": "🌍",
+      "categories": [
+        "World"
+      ],
+      "title": "Several injured in fire at Central African Republic facility housing US-deported migrants",
+      "publishedAt": "2026-12-02T11:26:40+00:00",
+      "importanceScore": 13.3,
+      "sourceCount": 1,
+      "source": "feeds.bbci.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cme8766k31l5o?at_medium=RSS&at_campaign=rss",
+      "summary": "Several people have been injured after a fire broke out at a building in the Central African Republic (CAR) housing migrants deported from the United States. The fire started on Tuesday night at the facility in the capital, Bangui, with some residents reportedly jumping from windows to escape the flames.",
+      "why": "This matters because it can affect economic growth, prices, employment, borrowing costs or trade decisions.",
+      "confidence": "low",
+      "verified": false,
+      "editor": "Source-backed fallback",
+      "sources": [
+        {
+          "name": "feeds.bbci.co.uk",
+          "url": "https://www.bbc.co.uk/news/articles/cme8766k31l5o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-02T11:26:40+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-02T11:26:40+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-02T16:10:51.068514+00:00",
+      "sourceQuality": "tier-1",
+      "trustedSourceCount": 1,
+      "primarySourceCount": 0,
+      "verificationScope": "source-backed",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
+    },
+    {
+      "id": "2b0e0a1e9b9cbe",
       "cat": "AI",
       "icon": "✦",
       "categories": [
         "AI"
       ],
-      "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
-      "publishedAt": "2026-11-30T20:09:28+00:00",
-      "importanceScore": 12.2,
-      "sourceCount": 1,
+      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+      "publishedAt": "2026-12-01T21:31:12+00:00",
+      "importanceScore": 12.7,
+      "sourceCount": 2,
       "source": "techcrunch.com",
-      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-      "summary": "OpenAI’s newest model was able to plumb historical archives to identify the unknown artist behind a sketchbook depicting colonial Canada in just 20 minutes. But for one sketchbook that depicted the sights seen by an artist along the Great Lakes in 1808, the model struck pay dirt in just 20 minutes.",
+      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+      "summary": "If SpaceX actually builds one million data center satellites, that tots up to $4 trillion for chips alone, before accounting for the cost of the rest of the computer, the spacecraft, and the launch vehicles. More reasonably, if the company meets Musk’s expectation of deploying 1 GW of compute at an annual rate by the end of 2027 (which would be about 4,500 satellites launched each year), the annual cost of chips alone would be something like $19 billion.",
       "why": "This matters because it could change AI capabilities, costs, adoption, regulation or competitive positioning.",
       "confidence": "low",
       "verified": false,
@@ -146,13 +225,20 @@
       "sources": [
         {
           "name": "techcrunch.com",
-          "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-          "publishedAt": "2026-11-30T20:09:28+00:00"
+          "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+          "publishedAt": "2026-12-01T21:31:12+00:00"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVnNSLUNTeHhxZFdjWkl0cDJTZHZSMFhGbnFENjBGYk1mRzlQRzlTaFV1bDItem84WUxTX0FXRUNnb21zYUpkZy1PX2hlTXVWa2hoSlByRmNpTWxGY1dJd0RBZkU3X25aNFJIeDVEcU8ta3k0RUJWQWNHcVZvbVBQVXR6cjJLUnFDRTNndk92eW1mN0dHV0FZaTJieWVoS2IzVk1nSHdZSjc?oc=5",
+          "publishedAt": "2026-12-01T21:31:12+00:00"
         }
       ],
-      "firstSeen": "2026-11-30T20:09:28+00:00",
+      "firstSeen": "2026-12-01T21:31:12+00:00",
       "status": "New",
-      "lastChecked": "2026-12-01T02:13:26.277774+00:00",
+      "lastChecked": "2026-12-02T16:10:51.068514+00:00",
+      "corroborated": true,
+      "corroboratingSourcesAdded": 1,
       "sourceQuality": "tier-2",
       "trustedSourceCount": 0,
       "primarySourceCount": 0,
@@ -162,170 +248,129 @@
       "lifecycle": "New"
     },
     {
-      "id": "5c25798ad2c7ef",
-      "cat": "World",
-      "icon": "🌍",
-      "categories": [
-        "World"
-      ],
-      "title": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
-      "publishedAt": "2026-11-30T10:37:42+00:00",
-      "importanceScore": 12.0,
-      "sourceCount": 1,
-      "source": "feeds.bbci.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
-      "summary": "More than 100 aftershocks have so far been recorded after a powerful earthquake struck near Los Angeles over the weekend. Households and businesses across LA, the second largest city in the US, were damaged when the 5.0-magnitude earthquake on Saturday morning.",
-      "why": "This matters because it could affect economic conditions, trade, technology, public systems or international decisions.",
-      "confidence": "low",
-      "verified": false,
-      "editor": "Source-backed fallback",
-      "sources": [
-        {
-          "name": "feeds.bbci.co.uk",
-          "url": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-11-30T10:37:42+00:00"
-        }
-      ],
-      "firstSeen": "2026-11-29T02:00:28+00:00",
-      "status": "Updated",
-      "lastChecked": "2026-12-01T02:13:26.277774+00:00",
-      "sourceQuality": "tier-1",
-      "trustedSourceCount": 1,
-      "primarySourceCount": 0,
-      "verificationScope": "source-backed",
-      "previousTitle": "100+ aftershocks follow 5.0‑magnitude quake off Los Angeles coast",
-      "previousSummary": "A 5.0‑magnitude earthquake struck off the California coast on Saturday morning, shattering windows at Los Angeles International Airport and damaging households and businesses throughout the city. More than 100 aftershocks have been recorded in the days since the main shock, a relatively uncommon pattern for an event of this size. The aftershocks continue to pose additional risk to already weakened structures.",
-      "previousPublishedAt": "2026-11-30T10:37:42+00:00",
-      "previousSourceCount": 1,
-      "previousImportanceScore": 13.9,
-      "changed": true,
-      "change": "Material details changed since the previous brief.",
-      "lifecycle": "Updated"
-    },
-    {
-      "id": "fc45f35895b4f4",
-      "cat": "World",
-      "icon": "🌍",
-      "categories": [
-        "World"
-      ],
-      "title": "Russian tourist killed in South Africa hippo attack",
-      "publishedAt": "2026-11-30T12:09:09+00:00",
-      "importanceScore": 11.7,
-      "sourceCount": 1,
-      "source": "feeds.bbci.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/c6qj5wedydrzo?at_medium=RSS&at_campaign=rss",
-      "summary": "St Lucia estuary is home to one of South Africa's largest hippo populations (file photo) A Russian tourist has died after she was attacked by a hippopotamus in South Africa's KwaZulu-Natal (KZN) province, officials said. The St Lucia estuary where the attack happened, and surrounding wetlands, are home to one of the largest hippo populations in South Africa but there have been very few attacks on humans in the area, Musa Mntambo added.",
-      "why": "This matters because it could affect economic conditions, trade, technology, public systems or international decisions.",
-      "confidence": "low",
-      "verified": false,
-      "editor": "Source-backed fallback",
-      "sources": [
-        {
-          "name": "feeds.bbci.co.uk",
-          "url": "https://www.bbc.co.uk/news/articles/c6qj5wedydrzo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-11-30T12:09:09+00:00"
-        }
-      ],
-      "firstSeen": "2026-11-30T12:09:09+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-01T02:13:26.277774+00:00",
-      "sourceQuality": "tier-1",
-      "trustedSourceCount": 1,
-      "primarySourceCount": 0,
-      "verificationScope": "source-backed",
-      "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
-    },
-    {
-      "id": "1f15b6de133fd8",
-      "cat": "AI",
-      "icon": "✦",
-      "categories": [
-        "AI"
-      ],
-      "title": "Nvidia adds C‑suite security roles and requires Fleet Intelligence for non‑U.S. cloud customers",
-      "publishedAt": "2026-11-30T16:15:45+00:00",
-      "importanceScore": 10.9,
-      "sourceCount": 1,
-      "source": "techcrunch.com",
-      "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
-      "summary": "Nvidia announced new C‑suite positions focused on security and governance, including a chief compliance officer and a chief security officer. Effective immediately, all non‑U.S. “neocloud” customers must run Nvidia’s open‑source Fleet Intelligence software, which tracks GPU activity and provides real‑time integrity data for regulatory review without sending data directly to Nvidia. The requirement is intended to make GPU usage data more accessible to U.S. export‑control agencies.",
-      "why": "It creates new compliance obligations for international customers and gives regulators clearer visibility into GPU deployment.",
-      "confidence": "medium",
-      "verified": false,
-      "editor": "Jarvis",
-      "sources": [
-        {
-          "name": "techcrunch.com",
-          "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
-          "publishedAt": "2026-11-30T16:15:45+00:00"
-        }
-      ],
-      "firstSeen": "2026-11-30T16:15:45+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-01T02:13:26.277774+00:00",
-      "sourceQuality": "tier-2",
-      "trustedSourceCount": 0,
-      "primarySourceCount": 0,
-      "verificationScope": "single-source-reviewed",
-      "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
-    },
-    {
-      "id": "53ad9e9c59addd",
+      "id": "957b631f0e57ef",
       "cat": "India",
       "icon": "🇮🇳",
       "categories": [
         "India"
       ],
-      "title": "SBI Research warns 50 bps RBI rate hike could spark bond volatility and shift foreign flows",
-      "publishedAt": "2026-11-30T04:10:32+00:00",
-      "importanceScore": 10.5,
+      "title": "RBI MPC begins repo rate review as growth, inflation test policy stance",
+      "publishedAt": "2026-12-02T06:01:46+00:00",
+      "importanceScore": 11.8,
       "sourceCount": 1,
       "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/news/economy/policy/rbi-policy-meeting-50-bps-december-rate-hike-could-trigger-bond-volatility-shift-foreign-flows-sbi-research-says/articleshow/136280998.cms",
-      "summary": "The Economic Times reported that SBI Research cautioned a possible 50‑basis‑point increase in the RBI’s policy rate at the December meeting could lead to heightened volatility in India’s bond market and alter the pattern of foreign investment flows. The comment reflects concerns that a tighter monetary stance may prompt market turbulence and affect capital inflows.",
+      "url": "https://economictimes.indiatimes.com/news/economy/policy/rbi-mpc-begins-repo-rate-review-as-growth-inflation-test-policy-stance/articleshow/136361034.cms",
+      "summary": "The Reserve Bank of India's (RBI) Monetary Policy Committee has begun its three day policy review this week, which has economists split over the anticipated repo rate increase, amid strong economic growth and rising inflation. The Reserve Bank of India’s (RBI) Monetary Policy Committee (MPC) began its three day policy review on Wednesday, testing its policy stance amid India's strong economic growth and rising inflation.",
       "why": "RBI action or currency-market developments can affect rupee volatility, hedging costs and foreign-exchange conditions for businesses and investors.",
       "confidence": "low",
       "verified": false,
-      "editor": "Jarvis",
+      "editor": "Source-backed fallback",
       "sources": [
         {
           "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/news/economy/policy/rbi-policy-meeting-50-bps-december-rate-hike-could-trigger-bond-volatility-shift-foreign-flows-sbi-research-says/articleshow/136280998.cms",
-          "publishedAt": "2026-11-30T04:10:32+00:00"
+          "url": "https://economictimes.indiatimes.com/news/economy/policy/rbi-mpc-begins-repo-rate-review-as-growth-inflation-test-policy-stance/articleshow/136361034.cms",
+          "publishedAt": "2026-12-02T06:01:46+00:00"
         }
       ],
-      "firstSeen": "2026-11-30T04:10:32+00:00",
+      "firstSeen": "2026-12-02T06:01:46+00:00",
       "status": "New",
-      "lastChecked": "2026-12-01T02:13:26.277774+00:00",
+      "lastChecked": "2026-12-02T16:10:51.068514+00:00",
       "sourceQuality": "tier-2",
       "trustedSourceCount": 0,
       "primarySourceCount": 0,
-      "verificationScope": "single-source-reviewed",
+      "verificationScope": "source-backed",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
+    },
+    {
+      "id": "f8d86ece84be91",
+      "cat": "AI",
+      "icon": "✦",
+      "categories": [
+        "AI"
+      ],
+      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "publishedAt": "2026-12-02T14:35:00+00:00",
+      "importanceScore": 10.7,
+      "sourceCount": 1,
+      "source": "techcrunch.com",
+      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "summary": "The agent can use more than 10,000 plugins, including Slack, Google Drive, Gmail, OpenTable, Figma, Atlassian and Instacart, and can even use data from those services. Notably, ChatGPT already has a meeting recording feature, but OpenAI wants to offer live assistance with Dots in meetings instead of simply providing summaries and post-conversational insights.",
+      "why": "This matters because it could change AI capabilities, costs, adoption, regulation or competitive positioning.",
+      "confidence": "low",
+      "verified": false,
+      "editor": "Source-backed fallback",
+      "sources": [
+        {
+          "name": "techcrunch.com",
+          "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+          "publishedAt": "2026-12-02T14:35:00+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-02T14:35:00+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-02T16:10:51.068514+00:00",
+      "sourceQuality": "tier-2",
+      "trustedSourceCount": 0,
+      "primarySourceCount": 0,
+      "verificationScope": "source-backed",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
+    },
+    {
+      "id": "f7e0afac56bc5e",
+      "cat": "AI",
+      "icon": "✦",
+      "categories": [
+        "AI"
+      ],
+      "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+      "publishedAt": "2026-12-01T20:16:23+00:00",
+      "importanceScore": 10.2,
+      "sourceCount": 1,
+      "source": "techcrunch.com",
+      "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+      "summary": "SpaceX will power its Starmind data center in Texas using 4.3 gigawatts worth of Bloom fuel cells, and the air pollution permits it has applied for hinge on a detailed legal interpretation of federal air pollution regulations. The planned data center in Boca Chica, Texas, will host specialized chips that SpaceX is designing for its orbital data centers .",
+      "why": "This matters because it could change AI capabilities, costs, adoption, regulation or competitive positioning.",
+      "confidence": "low",
+      "verified": false,
+      "editor": "Source-backed fallback",
+      "sources": [
+        {
+          "name": "techcrunch.com",
+          "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+          "publishedAt": "2026-12-01T20:16:23+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-01T20:16:23+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-02T16:10:51.068514+00:00",
+      "sourceQuality": "tier-2",
+      "trustedSourceCount": 0,
+      "primarySourceCount": 0,
+      "verificationScope": "source-backed",
       "changed": true,
       "change": "New high-signal event entered the brief.",
       "lifecycle": "New"
     }
   ],
-  "jarvisEditedCount": 5,
+  "jarvisEditedCount": 3,
   "finalRejectedCount": 0,
-  "previousUpdated": "2026-11-30T11:40:51.397878+00:00",
+  "previousUpdated": "2026-12-01T02:13:26.277774+00:00",
   "changeSummary": {
-    "new": 7,
-    "updated": 1,
+    "new": 9,
+    "updated": 0,
     "continuing": 0
   },
   "sourceQualityModel": "primary / tier-1 / tier-2 / general",
   "verificationPolicy": "Verified requires tier-1/primary evidence or at least two distinct sources.",
   "history": {
-    "availableFrom": "2026-11-28T03:55:04.659104+00:00",
-    "updated": "2026-12-01T02:13:26.277774+00:00",
-    "snapshotCount": 9,
-    "eventCount": 66,
+    "availableFrom": "2026-11-29T19:17:00.515600+00:00",
+    "updated": "2026-12-02T16:10:51.068514+00:00",
+    "snapshotCount": 5,
+    "eventCount": 58,
     "retentionHours": 72
   }
 }
