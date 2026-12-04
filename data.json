@@ -1,50 +1,57 @@
 {
-  "updated": "2026-12-04T09:43:12.704112+00:00",
+  "updated": "2026-12-04T19:08:04.994407+00:00",
   "engine": "Briefly Intelligence v2",
   "editor": "Jarvis verified when evidence supports it; source-backed fallback otherwise",
   "windowHours": 24,
   "coverage": {
     "rawCandidates": 80,
-    "nonNoiseCandidates": 80,
-    "officialOrPrimaryCandidates": 15,
-    "enrichedCandidates": 79,
-    "readableCandidates": 56,
-    "eventClusters": 55,
-    "materialEvents": 32,
+    "nonNoiseCandidates": 79,
+    "officialOrPrimaryCandidates": 17,
+    "enrichedCandidates": 78,
+    "readableCandidates": 53,
+    "eventClusters": 51,
+    "materialEvents": 28,
     "selectedEvents": 10,
-    "seededStories": 7,
-    "corroboratedStories": 0,
-    "addedCorroboratingSources": 0
+    "seededStories": 9,
+    "corroboratedStories": 2,
+    "addedCorroboratingSources": 2
   },
   "stories": [
     {
-      "id": "01b67b8d5691d0",
-      "cat": "World",
-      "icon": "🌍",
+      "id": "879ebf82e81425",
+      "cat": "Canada",
+      "icon": "🇨🇦",
       "categories": [
-        "World"
+        "Canada"
       ],
-      "title": "Five killed in accident at Russia's Sarov nuclear research centre",
-      "publishedAt": "2026-12-04T09:21:24+00:00",
-      "importanceScore": 13.5,
-      "sourceCount": 1,
-      "source": "feeds.bbci.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-      "summary": "Five people were killed in an accident at the Sarov nuclear research centre, a Rosatom subsidiary in the Nizhny Novgorod region, during scheduled maintenance at a non‑nuclear production site. Local officials said there was no threat to the public or the environment and that the consequences have been cleaned up.",
-      "why": "The event highlights safety and emergency‑response risks at nuclear‑related facilities even when work is non‑nuclear, informing public‑safety assessments.",
+      "title": "Canada unemployment falls to 6.4% as November adds 24,000 jobs",
+      "publishedAt": "2026-12-04T13:38:36+00:00",
+      "importanceScore": 17.4,
+      "sourceCount": 2,
+      "source": "cbc.ca",
+      "url": "https://www.cbc.ca/news/business/canada-jobs-unemployment-november-9.7447796?cmp=rss",
+      "summary": "Statistics Canada reported that the Canadian economy added 24,000 jobs in November, ending a three‑month streak of job losses from August through October. The increase in employment and a decline in job seekers lowered the national unemployment rate to 6.4 percent, matching August’s level and improving from 6.7 percent in October.",
+      "why": "The drop in unemployment supports expectations of a Bank of Canada interest‑rate hike at its upcoming policy meeting.",
       "confidence": "high",
       "verified": true,
       "editor": "Jarvis",
       "sources": [
         {
-          "name": "feeds.bbci.co.uk",
-          "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-04T09:21:24+00:00"
+          "name": "cbc.ca",
+          "url": "https://www.cbc.ca/news/business/canada-jobs-unemployment-november-9.7447796?cmp=rss",
+          "publishedAt": "2026-12-04T13:38:36+00:00"
+        },
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOaTlkX19hR2RicDB3bldma0hRa21yLVp5c3A1ZTRXcW5GXzNjSUJfV2l0c0s4UTZhTkQ3dFZkaEVyNGxBbDV3NWItY0p3aElKNzNkeTlWVjFIMWRBWi0zSXhFbXNtVWlHOThKWWVpY1NqdXlWaml3OFdzV3F4RkhQN0FEVlZUZXNYSmxsX0huRGdnUFJJQjJqQzRCVEZoMTd3cDN2V0g1ZTdOWjZ2VmNGMlJDdTZwOGgyZjNfaGVxaFA3NVB6MXBCT2lCTjA1cXF6SW53R284ZFBSaFJ4cmx4QjVCNlNoYmZFYk9SYQ?oc=5",
+          "publishedAt": "2026-12-04T14:19:45+00:00"
         }
       ],
-      "firstSeen": "2026-12-04T09:21:24+00:00",
+      "firstSeen": "2026-12-04T13:38:36+00:00",
       "status": "New",
-      "lastChecked": "2026-12-04T09:43:12.704112+00:00",
+      "lastChecked": "2026-12-04T19:08:04.994407+00:00",
+      "corroborated": true,
+      "corroboratingSourcesAdded": 1,
       "sourceQuality": "tier-1",
       "trustedSourceCount": 1,
       "primarySourceCount": 0,
@@ -54,37 +61,162 @@
       "lifecycle": "New"
     },
     {
-      "id": "3b7849e7054546",
+      "id": "b816a4b511d12a",
       "cat": "Indian Markets",
       "icon": "IN",
       "categories": [
         "Indian Markets"
       ],
-      "title": "Anthropic shares hit record high, market cap $1.63 trillion",
-      "publishedAt": "2026-12-04T05:27:34+00:00",
-      "importanceScore": 13.4,
-      "sourceCount": 1,
+      "title": "Nasdaq to pay $8 mln to settle US SEC charges over microcap IPOs",
+      "publishedAt": "2026-12-04T15:58:06+00:00",
+      "importanceScore": 14.3,
+      "sourceCount": 2,
       "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/anthropics-post-ipo-comeback-7-things-to-know-about-the-stock-rally/slideshow/136441902.cms",
-      "summary": "Anthropic shares surged on Dec 3, rising up to 9.3% to $122.18 and extending a six‑day winning streak. The rally lifted the company’s market value to roughly $1.63 trillion and erased the steep losses recorded in its first week as a public company. Investor enthusiasm was driven by expectations of Nasdaq‑100 inclusion and growing interest in the firm’s cybersecurity opportunities.",
-      "why": "The rally reflects investor optimism about the company’s potential Nasdaq‑100 inclusion and its cybersecurity prospects.",
-      "confidence": "medium",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/nasdaq-to-pay-8-mln-to-settle-us-sec-charges-over-microcap-ipos/articleshow/136459554.cms",
+      "summary": "Nasdaq allegedly mishandled over 50 applications for initial public offerings from companies with high risk of volatility. Part 1 of 3 ‘I'm going quiet’: What Warren Buffett left behind in 48 letters, and the line he chose to end with Log out of your current logged-in account and log in again using your ET Prime credentials to enjoy all member benefits.",
+      "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
+      "confidence": "low",
       "verified": false,
-      "editor": "Jarvis",
+      "editor": "Source-backed fallback",
       "sources": [
         {
           "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/anthropics-post-ipo-comeback-7-things-to-know-about-the-stock-rally/slideshow/136441902.cms",
-          "publishedAt": "2026-12-04T05:27:34+00:00"
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/nasdaq-to-pay-8-mln-to-settle-us-sec-charges-over-microcap-ipos/articleshow/136459554.cms",
+          "publishedAt": "2026-12-04T15:58:06+00:00"
+        },
+        {
+          "name": "economictimes.indiatimes.com",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/nasdaq-to-pay-8million-to-settle-us-sec-charges-over-microcap-ipo-applications/articleshow/136458201.cms",
+          "publishedAt": "2026-12-04T14:56:19+00:00"
+        },
+        {
+          "name": "The Lufkin Daily News",
+          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPbjQxTTNiTml4WVV6YnlWSi00NzVSY09yc3lwSWxxYnFfbGFiRXBiZlBzMHdhYlFhZFREOExGd3NuODNKci0wdkNGR2RNdlRSQXBnT0NOcEEtVDExM2hNM3pvNVdHa2o1VmJFV2pGbGE5eHEtSXlSaTlWX0trM01DcFc3cWJSeXNGTXF3WFEzUG9tdDlTS09OUUlrZmhyY1k4d2o5blJqU2dMLWtfVzJwbmRQeTdXeVhpblJRaWgzblFCWXBCXzlEUTRLS2RIVmpEUDZ5eVBiNHpDc0RMVldra0swVUlWc29EeEktaE92VUNwa3Awd3p0QkJKbWxBbHdjTVdOZ1ltVUtEZw?oc=5",
+          "publishedAt": "2026-12-04T14:12:21+00:00"
         }
       ],
-      "firstSeen": "2026-12-04T05:27:34+00:00",
+      "firstSeen": "2026-12-04T15:58:06+00:00",
       "status": "New",
-      "lastChecked": "2026-12-04T09:43:12.704112+00:00",
+      "lastChecked": "2026-12-04T19:08:04.994407+00:00",
+      "corroborated": true,
+      "corroboratingSourcesAdded": 1,
       "sourceQuality": "tier-2",
       "trustedSourceCount": 0,
       "primarySourceCount": 0,
-      "verificationScope": "single-source-reviewed",
+      "verificationScope": "source-backed",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
+    },
+    {
+      "id": "01b67b8d5691d0",
+      "cat": "World",
+      "icon": "🌍",
+      "categories": [
+        "World"
+      ],
+      "title": "Five killed in explosion at Russia's Sarov nuclear research centre",
+      "publishedAt": "2026-12-04T18:19:52+00:00",
+      "importanceScore": 13.7,
+      "sourceCount": 1,
+      "source": "feeds.bbci.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+      "summary": "An explosion at the All‑Russian Scientific Research Institute of Experimental Physics (VNIIEF) in Sarov, Nizhny Novgorod region, killed five people on Thursday evening. Officials said a “powder charge” self‑detonated in a section of the facility that manufactures regular ammunition. They added that there was no threat to people or the environment and that the incident’s consequences had been cleaned up.",
+      "why": "The event highlights safety and security risks at a key Russian nuclear weapons research site.",
+      "confidence": "high",
+      "verified": true,
+      "editor": "Jarvis",
+      "sources": [
+        {
+          "name": "feeds.bbci.co.uk",
+          "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-04T18:19:52+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-04T09:21:24+00:00",
+      "status": "Updated",
+      "lastChecked": "2026-12-04T19:08:04.994407+00:00",
+      "sourceQuality": "tier-1",
+      "trustedSourceCount": 1,
+      "primarySourceCount": 0,
+      "verificationScope": "strong-source-or-corroborated",
+      "previousTitle": "Five killed in accident at Russia's Sarov nuclear research centre",
+      "previousSummary": "Five people were killed in an accident at the Sarov nuclear research centre, a Rosatom subsidiary in the Nizhny Novgorod region, during scheduled maintenance at a non‑nuclear production site. Local officials said there was no threat to the public or the environment and that the consequences have been cleaned up.",
+      "previousPublishedAt": "2026-12-04T09:21:24+00:00",
+      "previousSourceCount": 1,
+      "previousImportanceScore": 13.5,
+      "changed": true,
+      "change": "Material details changed since the previous brief.",
+      "lifecycle": "Updated"
+    },
+    {
+      "id": "f31f38f868b229",
+      "cat": "Indian Markets",
+      "icon": "IN",
+      "categories": [
+        "Indian Markets"
+      ],
+      "title": "RBI hikes rates, opens corporate debt market to FPIs: 7 big takeaways from MPC",
+      "publishedAt": "2026-12-04T11:52:24+00:00",
+      "importanceScore": 12.9,
+      "sourceCount": 1,
+      "source": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/rbi-hikes-rates-opens-corporate-debt-market-to-fpis-7-big-takeaways-from-mpc/slideshow/136452982.cms",
+      "summary": "The RBI raised the repo rate by 50 basis points to 6%, raised its growth forecast for FY27 and revised its inflation outlook. The RBI raised its FY27 CPI inflation forecast to 5.3% from 5.2%, while its Q1FY28 estimate went up to 5.8% from 5.6%.",
+      "why": "RBI action or currency-market developments can affect rupee volatility, hedging costs and foreign-exchange conditions for businesses and investors.",
+      "confidence": "low",
+      "verified": false,
+      "editor": "Source-backed fallback",
+      "sources": [
+        {
+          "name": "economictimes.indiatimes.com",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/rbi-hikes-rates-opens-corporate-debt-market-to-fpis-7-big-takeaways-from-mpc/slideshow/136452982.cms",
+          "publishedAt": "2026-12-04T11:52:24+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-04T11:52:24+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-04T19:08:04.994407+00:00",
+      "sourceQuality": "tier-2",
+      "trustedSourceCount": 0,
+      "primarySourceCount": 0,
+      "verificationScope": "source-backed",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
+    },
+    {
+      "id": "70e354a8e36740",
+      "cat": "Indian Markets",
+      "icon": "IN",
+      "categories": [
+        "Indian Markets"
+      ],
+      "title": "Puravankara eyes Rs 650cr revenue from new housing project in Bengaluru",
+      "publishedAt": "2026-12-04T13:01:22+00:00",
+      "importanceScore": 12.6,
+      "sourceCount": 1,
+      "source": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/puravankara-eyes-rs-650cr-revenue-from-new-housing-project-in-bengaluru/articleshow/136454974.cms",
+      "summary": "Puravankara Ltd plans to launch a new luxury residential project named Purva Horizon in Bengaluru soon. The project is expected to generate an estimated revenue of Rs 650 crore upon completion.",
+      "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
+      "confidence": "low",
+      "verified": false,
+      "editor": "Source-backed fallback",
+      "sources": [
+        {
+          "name": "economictimes.indiatimes.com",
+          "url": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/puravankara-eyes-rs-650cr-revenue-from-new-housing-project-in-bengaluru/articleshow/136454974.cms",
+          "publishedAt": "2026-12-04T13:01:22+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-04T13:01:22+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-04T19:08:04.994407+00:00",
+      "sourceQuality": "tier-2",
+      "trustedSourceCount": 0,
+      "primarySourceCount": 0,
+      "verificationScope": "source-backed",
       "changed": true,
       "change": "New high-signal event entered the brief.",
       "lifecycle": "New"
@@ -98,7 +230,7 @@
       ],
       "title": "India targets $1 trillion exports in FY27, eyes 16% growth against 3% global trade expansion: Piyush Goyal at Global Technology Summit",
       "publishedAt": "2026-12-04T07:11:48+00:00",
-      "importanceScore": 12.8,
+      "importanceScore": 11.8,
       "sourceCount": 2,
       "source": "economictimes.indiatimes.com",
       "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-targets-1-trillion-exports-in-fy27-eyes-16-growth-against-3-global-trade-expansion-piyush-goyal-at-global-technology-summit/articleshow/136437084.cms",
@@ -115,51 +247,20 @@
         }
       ],
       "firstSeen": "2026-12-04T07:11:48+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-04T09:43:12.704112+00:00",
+      "status": "Updated",
+      "lastChecked": "2026-12-04T19:08:04.994407+00:00",
       "sourceQuality": "tier-2",
       "trustedSourceCount": 0,
       "primarySourceCount": 0,
       "verificationScope": "source-backed",
-      "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
-    },
-    {
-      "id": "1958302140839f",
-      "cat": "Canada",
-      "icon": "🇨🇦",
-      "categories": [
-        "Canada"
-      ],
-      "title": "Alberta government issues letter opposing Quebecor's potential takeover of Telus",
-      "publishedAt": "2026-12-03T18:03:57+00:00",
-      "importanceScore": 12.7,
-      "sourceCount": 1,
-      "source": "cbc.ca",
-      "url": "https://www.cbc.ca/news/canada/edmonton/quebecor-telus-merger-alberta-govnernment-9.7446655?cmp=rss",
-      "summary": "The province is taking a stand against Quebecor Inc.'s proposed takeover of Telus Corp., urging the federal government to consider the effect that such a merger could have on Alberta's economy, local jobs and competition in the telecom sector. $31-billion bid would mark the largest transaction in Canada's telecom sector since Rogers-Shaw deal in 2023 The audio version of this article is generated by AI-based technology.",
-      "why": "This matters because it could affect Canada’s economy, major industries, investment, jobs or household costs.",
-      "confidence": "low",
-      "verified": false,
-      "editor": "Source-backed fallback",
-      "sources": [
-        {
-          "name": "cbc.ca",
-          "url": "https://www.cbc.ca/news/canada/edmonton/quebecor-telus-merger-alberta-govnernment-9.7446655?cmp=rss",
-          "publishedAt": "2026-12-03T18:03:57+00:00"
-        }
-      ],
-      "firstSeen": "2026-12-03T18:03:57+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-04T09:43:12.704112+00:00",
-      "sourceQuality": "tier-1",
-      "trustedSourceCount": 1,
-      "primarySourceCount": 0,
-      "verificationScope": "source-backed",
-      "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
+      "previousTitle": "India targets $1 trillion exports in FY27, eyes 16% growth against 3% global trade expansion: Piyush Goyal at Global Technology Summit",
+      "previousSummary": "India has set an ambitious target of achieving USD 1 trillion in exports this financial year. The country expects a growth rate of 16%, significantly higher than the global trade growth rate.",
+      "previousPublishedAt": "2026-12-04T07:11:48+00:00",
+      "previousSourceCount": 2,
+      "previousImportanceScore": 12.8,
+      "changed": false,
+      "change": "No material change since the previous brief.",
+      "lifecycle": "Continuing"
     },
     {
       "id": "e8c87a8940eb7e",
@@ -170,7 +271,7 @@
       ],
       "title": "New York City to ban fast e-bikes after fatal crashes",
       "publishedAt": "2026-12-04T00:19:25+00:00",
-      "importanceScore": 12.5,
+      "importanceScore": 11.5,
       "sourceCount": 1,
       "source": "feeds.bbci.co.uk",
       "url": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&at_campaign=rss",
@@ -187,56 +288,20 @@
         }
       ],
       "firstSeen": "2026-12-04T00:19:25+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-04T09:43:12.704112+00:00",
+      "status": "Updated",
+      "lastChecked": "2026-12-04T19:08:04.994407+00:00",
       "sourceQuality": "tier-1",
       "trustedSourceCount": 1,
       "primarySourceCount": 0,
       "verificationScope": "source-backed",
-      "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
-    },
-    {
-      "id": "98f65e497c5bc5",
-      "cat": "India",
-      "icon": "🇮🇳",
-      "categories": [
-        "India"
-      ],
-      "title": "LIVE | Post Monetary Policy Press Conference by RBI Governor Shri Sanjay Malhotra",
-      "publishedAt": "2026-12-04T06:49:50+00:00",
-      "importanceScore": 11.8,
-      "sourceCount": 1,
-      "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/news/economy/policy/live-post-monetary-policy-press-conference-by-rbi-governor-shri-sanjay-malhotra/videoshow/136443597.cms",
-      "summary": "Watch Post Monetary Policy Press Conference by Shri Sanjay Malhotra, RBI Governor. Markets are awaiting a crucial decision as Governor Sanjay Malhotra announces the Monetary Policy Committee’s verdict.",
-      "why": "RBI action or currency-market developments can affect rupee volatility, hedging costs and foreign-exchange conditions for businesses and investors.",
-      "confidence": "low",
-      "verified": false,
-      "editor": "Source-backed fallback",
-      "sources": [
-        {
-          "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/news/economy/policy/live-post-monetary-policy-press-conference-by-rbi-governor-shri-sanjay-malhotra/videoshow/136443597.cms",
-          "publishedAt": "2026-12-04T06:49:50+00:00"
-        },
-        {
-          "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/news/economy/policy/live-rbi-governor-sanjay-malhotra-delivers-monetary-policy-statement/videoshow/136440312.cms",
-          "publishedAt": "2026-12-04T04:31:17+00:00"
-        }
-      ],
-      "firstSeen": "2026-12-04T06:49:50+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-04T09:43:12.704112+00:00",
-      "sourceQuality": "tier-2",
-      "trustedSourceCount": 0,
-      "primarySourceCount": 0,
-      "verificationScope": "source-backed",
-      "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
+      "previousTitle": "New York City to ban fast e-bikes after fatal crashes",
+      "previousSummary": "Sign In Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live Documentaries The New York City Council has voted to restrict high-speed e-bikes following a series of fatal crashes this summer. Nineteen people have died in incidents involving e-bikes so far this year, according to New York police, and the council says these new measures will increase safety.",
+      "previousPublishedAt": "2026-12-04T00:19:25+00:00",
+      "previousSourceCount": 1,
+      "previousImportanceScore": 12.5,
+      "changed": false,
+      "change": "No material change since the previous brief.",
+      "lifecycle": "Continuing"
     },
     {
       "id": "213a4cec256dbb",
@@ -264,8 +329,49 @@
         }
       ],
       "firstSeen": "2026-12-03T19:52:11+00:00",
+      "status": "Updated",
+      "lastChecked": "2026-12-04T19:08:04.994407+00:00",
+      "sourceQuality": "tier-2",
+      "trustedSourceCount": 0,
+      "primarySourceCount": 0,
+      "verificationScope": "source-backed",
+      "previousTitle": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "previousSummary": "Nvidia CEO Jensen Huang was questioned aggressively by the Senate Banking Committee on Thursday over how his company’s powerful chips wound up in China in violation of export bans. In line with his previous statements, Huang repeatedly claimed that when Nvidia was selling billions of dollars’ worth of chips to Megaspeed — the Singaporean neocloud where Huang’s affair partner and suspected Chinese spy Alice Huang was an executive — he did not believe it was diverting chips to China.",
+      "previousPublishedAt": "2026-12-03T19:52:11+00:00",
+      "previousSourceCount": 1,
+      "previousImportanceScore": 11.5,
+      "changed": false,
+      "change": "No material change since the previous brief.",
+      "lifecycle": "Continuing"
+    },
+    {
+      "id": "98225738f91fd4",
+      "cat": "India",
+      "icon": "🇮🇳",
+      "categories": [
+        "India"
+      ],
+      "title": "India, US trade pact: Piyush Goyal says tariff rates matter less than securing better market access",
+      "publishedAt": "2026-12-03T19:16:48+00:00",
+      "importanceScore": 11.0,
+      "sourceCount": 1,
+      "source": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-pact-piyush-goyal-says-tariff-rates-matter-less-than-securing-better-market-access/articleshow/136432992.cms",
+      "summary": "The Indian Commerce and Industry Minister Piyush Goyal stated that India and the US are nearing a trade agreement. Additionally, India has finalized a free trade agreement with the EU, which is expected to be signed soon.",
+      "why": "Trade developments can affect currencies, business costs, market access and the external balance of the economies involved.",
+      "confidence": "low",
+      "verified": false,
+      "editor": "Source-backed fallback",
+      "sources": [
+        {
+          "name": "economictimes.indiatimes.com",
+          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-pact-piyush-goyal-says-tariff-rates-matter-less-than-securing-better-market-access/articleshow/136432992.cms",
+          "publishedAt": "2026-12-03T19:16:48+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-03T19:16:48+00:00",
       "status": "New",
-      "lastChecked": "2026-12-04T09:43:12.704112+00:00",
+      "lastChecked": "2026-12-04T19:08:04.994407+00:00",
       "sourceQuality": "tier-2",
       "trustedSourceCount": 0,
       "primarySourceCount": 0,
@@ -277,19 +383,19 @@
   ],
   "jarvisEditedCount": 2,
   "finalRejectedCount": 0,
-  "previousUpdated": "2026-12-03T18:13:38.648218+00:00",
+  "previousUpdated": "2026-12-04T09:43:12.704112+00:00",
   "changeSummary": {
-    "new": 7,
-    "updated": 0,
-    "continuing": 0
+    "new": 5,
+    "updated": 1,
+    "continuing": 3
   },
   "sourceQualityModel": "primary / tier-1 / tier-2 / general",
   "verificationPolicy": "Verified requires tier-1/primary evidence or at least two distinct sources.",
   "history": {
     "availableFrom": "2026-12-02T16:10:51.068514+00:00",
-    "updated": "2026-12-04T09:43:12.704112+00:00",
-    "snapshotCount": 3,
-    "eventCount": 57,
+    "updated": "2026-12-04T19:08:04.994407+00:00",
+    "snapshotCount": 4,
+    "eventCount": 58,
     "retentionHours": 72
   }
 }
