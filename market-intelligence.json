@@ -1,49 +1,39 @@
 {
-  "updated": "2026-12-04T11:16:54.940197+00:00",
+  "updated": "2026-12-04T19:53:50.964385+00:00",
   "engine": "Briefly Markets Intelligence v1",
   "policy": "Index direction comes from market data; causal drivers are stated only when collected sources explicitly connect them to the same-direction final move. Otherwise items are labeled context.",
   "markets": {
     "Canada": {
       "label": "Canada",
-      "headline": "S&P/TSX Composite rose 0.18%",
-      "direction": "up",
-      "move": "S&P/TSX Composite +0.18%",
-      "why": "Same-day market coverage explicitly linked the final move to: gold rallies; Gold Rallied and Drill Results Were Reported; Gold and Silver Rallied.",
+      "headline": "S&P/TSX Composite was little changed 0.02%",
+      "direction": "flat",
+      "move": "S&P/TSX Composite +0.02%",
+      "why": "No single verified causal driver for the final move was established in the collected sources; the items below are context rather than proven causes.",
       "drivers": [
         {
-          "label": "gold rallies",
-          "detail": "Reuters explicitly links the same-direction market move to this factor in its market headline.",
-          "kind": "driver"
+          "label": "Gold rally",
+          "detail": "Higher gold prices lifted precious‑metal stocks such as Wheaton Precious Metals, Agnico Eagle and Barrick, providing upward pressure on the index.",
+          "kind": "context"
         },
         {
-          "label": "Gold Rallied and Drill Results Were Reported",
-          "detail": "kalkine.ca explicitly links the same-direction market move to this factor in its market headline.",
-          "kind": "driver"
-        },
-        {
-          "label": "Gold and Silver Rallied",
-          "detail": "kalkine.ca explicitly links the same-direction market move to this factor in its market headline.",
-          "kind": "driver"
-        },
-        {
-          "label": "bank earnings offset crypto rout and global tech weakness",
-          "detail": "Investing.com Canada explicitly links the same-direction market move to this factor in its market headline.",
-          "kind": "driver"
+          "label": "Canadian jobs rebound",
+          "detail": "Better‑than‑expected Canadian employment data reduced labour‑market worries, supporting a broader market advance.",
+          "kind": "context"
         }
       ],
       "sectors": [],
-      "confidence": "medium",
+      "confidence": "low",
       "primaryIndex": {
         "symbol": "^GSPTSE",
         "name": "S&P/TSX Composite",
-        "price": 35471.6,
-        "previousClose": 35408.1,
-        "change": 63.5,
-        "changePct": 0.18,
+        "price": 35479.66,
+        "previousClose": 35471.6,
+        "change": 8.06,
+        "changePct": 0.02,
         "currency": "CAD",
         "exchange": "TSI",
         "timezone": "America/Toronto",
-        "asOf": "2026-12-03T21:20:01+00:00",
+        "asOf": "2026-12-04T19:53:46+00:00",
         "source": "Yahoo Finance daily chart feed"
       },
       "secondaryIndex": null,
@@ -55,65 +45,70 @@
           "publishedAt": "2026-12-03T23:29:26+00:00"
         },
         {
+          "name": "Investing.com Canada",
+          "title": "TSX climbs as Canada jobs rebound eases labour market concerns despite trade risks - Investing.com Canada",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVjl6U1JnX21FTU0wSlpfOVVFbmdielhidlVvOHpDbWx6TlFNRGVEcTdjZkY2NmRHV19ZRmlSMDd4TjR5Z19FS1dyVGpzUktaLV9wVUg5ZF9TY0t0UWVaUVFjdlk3Rjc0bDV1ODJvZkZNRVppYUp2VzRCbUQ5RmhFc1NwMnM5MEdGSC1lRmlNazVMNXU1SVRNQW1hZWtkVzNoRG1OWXhUVl9EdEhVREFn?oc=5",
+          "publishedAt": "2026-12-04T18:20:04+00:00"
+        },
+        {
+          "name": "Investing.com",
+          "title": "TSX futures inch higher after mixed U.S., Canadian employment data - Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQ3lNT0o1eDIyaVpPb0FZTDJaNTN5S1FnbzFGdVg2LXZ6TFR4UTdQMDA0SjdzVDlJUVIzRGhaZV9LVkh2UEFtel96M1BXUWp2bjVzYXdZZE9wdDNjc09XalJUemNkR3NBLUpfOGlYSFVrVXp3X0hwRUNManVLa01pMFBDcVNOTkZmZmw4b2p0RnFOcnAzQ1R4ZzhJSmVNN1I3eFJnWHVNMC1jWXZ2R1JkSg?oc=5",
+          "publishedAt": "2026-12-04T18:04:46+00:00"
+        },
+        {
           "name": "kalkine.ca",
-          "title": "Why Hemlo Mining (TSX:HMMC) Shares Climbed as Gold Rallied and Drill Results Were Reported - kalkine.ca",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZC1WQ0NJOWxub052d3MxTjNCY0pXLXR2czlibUZXbXUzWGY0NzBaR3dxaUxla2lHam9JV2NrcmJMTVdtNC01YzVaanlNSWJ5Y045U2JXUnRMZHg2aXU3UGVNR21LYlVvMzJMU0tkOENIMExfakNybUFoWXI3RW5UUDhWUnFQdnktcnNmaEctMHdXelBSMy00MnhCclVwRmM1Tk1IYmFSX2pyUG9SblNtWnRick5JVUlPcVE?oc=5",
-          "publishedAt": "2026-12-04T10:33:00+00:00"
+          "title": "Why Did the TSX Edge Higher on December 3 Despite a Drag From Bank Earnings? - kalkine.ca",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPM2JDSDlTUzNmdF80a0V0ZTl0ZERyYUttak1MWGpNcmVDWFozMHlrX0JvZy16dUtZMkZsMXNnRVRnTmxkZ0NKWkJDaW0zNXNTT2U0X3B4cTlJODBJRDRKSlhQb2pkQXRUU2FUUDJXS2RFZnpkLWRvazhoOWE0UGNRUDh0akNGN2FKSHhpbTFqX2h3YjhLbWZfY3FCZkh2cWpuMloxWl9PenkxSERHWGc?oc=5",
+          "publishedAt": "2026-12-04T11:28:00+00:00"
+        },
+        {
+          "name": "kalkine.ca",
+          "title": "Why Bank of Montreal (TSX:BMO) Shares Rose After Higher Fourth-Quarter Profit and Lower Loan-Loss Provisions - kalkine.ca",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRXFJVEplNVEtd2FHNTQwQW9HMnZ6N2xqTDJKZkRaSDRYaFRlbkRtMEpFNjdFWnN5WFJaUk9RbXh5NF9Bdm1NRGFJZTFqSmxub1hOaEt3SVo4MnE5akxscm03TmFHX0k4VmxyMHItR2pjZW5wX1EwMEkwZTFYNG13ZDAyTUJWWjNnZE1DR2g5NGJSWmdwWnJXNnhWX216ekl5SDZJT3NsVVF2ZXVvcFhiYnpxakJQS2dkR2FMVW1vYUwyWEhWUmJLWHBIdTFFNU1UM1pxTVZB?oc=5",
+          "publishedAt": "2026-12-04T11:28:00+00:00"
         },
         {
           "name": "kalkine.ca",
           "title": "Why Constellation Software (TSX:CSU) and Shopify (TSX:SHOP) Moved Lower After an NSA Encryption Warning - kalkine.ca",
           "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcWZ0NEJnQ1N4NEVwSS16aUlpUkVkWTVnRGptS3lfclJLU2wwSHJGN3ZLMF9Xb2ZmTGtZcWJjTTVQTzBoTXgxZjAxVFVCUkVVM2RoOUNfVUdBOWx6THJqWElSZnBGS0tocS1IYjY1dzJZanFULVZGYWpRR013TVB6dEp6TUVzc1RWcmo3V1F0cFEtd0FhNGRzSnk2dnMzRlFpdFJ6TEQtRFNzNjIzRUNRRGptQ0dyNEFaNmN5T0diYmE4cGt4c2JkWHowR3E?oc=5",
           "publishedAt": "2026-12-04T10:33:00+00:00"
-        },
-        {
-          "name": "kalkine.ca",
-          "title": "Why Wheaton Precious Metals (TSX:WPM), Agnico Eagle (TSX:AEM) and Barrick (TSX:ABX) Climbed as Gold and Silver Rallied - kalkine.ca",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObEc1TnZlYVBOMGhmcGo2WWRiODVqTmRJZnFWdlZVYzBpTlVGYTNTTjduZ3R1bWE4QWV1eDhDZ3NoQ01mZVlQRWJaWU5tNWlPM0FxalhkNFk2ZHFxa2hCcDN6YmVwUHZqR05BTDZVYkx3Mlh5TU8yeVZwSnJIaVlOUnFoeVRhTHhVMUlwa0Joa0p2YlJ3aVpBY2lpNlVKS01JbXNabkUxOVl0eEZUYklzejVqclBpNEU2MDl6Q0hVckU5cXlzSlNPM0htSjI2Z3c2UzBOZUZB?oc=5",
-          "publishedAt": "2026-12-04T10:33:00+00:00"
-        },
-        {
-          "name": "Investing.com",
-          "title": "Canada stocks higher at close of trade; S&P/TSX Composite up 0.18% - Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeC1Kb0xnSVBOSDlyV1FmdzJOMDhZU2R4amp4TmR2aGNEZXgyLW4yLTYyQkJzeTJDbnFlUm1CMG5LQ0VKYkU4UmZMSDcwUkFxSE56VlNyRnNZSVRVcGM1aDdLRERKaGphYldPZTRMNkEtaGNVTjVCRklkak5TQVJPalY5cGZySVdPXzVNRXpaWlZlVmhzWnA2X3lMR0ZNNEdNVVZySmIwTVM5eUFfT1JzeUFOcmdic1ZjVmc?oc=5",
-          "publishedAt": "2026-12-04T02:18:48+00:00"
-        },
-        {
-          "name": "Investing.com Canada",
-          "title": "TSX closes higher as bank earnings offset crypto rout and global tech weakness - Investing.com Canada",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNd3VZUy1HRDMwNGFVcEVVanVsX1BoQ1Y3YmhFekZNV2tqM3ZUYkZOS1NwZ05pYUxDcVh2REZ3ejUxbFpzaW13c28yNVJVNU9lcDVTQWhFVjdUUnZEb0Y1NGxqX3VCSVJtZm1UMGVwSENNZFVianNvbnJlczk1VVlCNl9WN21Ic25PUzVuV2VpZ0JzdGh2QkhjbXZ0YndqR2FKX1lSMHJpV3NiWmdWTWEzYklhdUlrS2wwNDVYbG9aNm96YVBwcnZHUEstUm5VUm5ZRng4?oc=5",
-          "publishedAt": "2026-12-04T00:52:57+00:00"
         }
       ],
       "evidenceCount": 7
     },
     "India": {
       "label": "India",
-      "headline": "Nifty 50 rose 0.20%",
-      "direction": "up",
-      "move": "Nifty 50 +0.20%",
-      "why": "Same-day market coverage explicitly linked the final move to: Auto and IT Lead Nifty's Modest Gain; Three Sessions of Losses as HCL Tech, Infosys and TCS Gain.",
+      "headline": "Nifty 50 was little changed 0.08%",
+      "direction": "flat",
+      "move": "Nifty 50 -0.08%",
+      "why": "No single verified causal driver for the final move was established in the collected sources; the items below are context rather than proven causes.",
       "drivers": [
         {
-          "label": "Auto and IT Lead Nifty's Modest Gain",
-          "detail": "scanx.trade explicitly links the same-direction market move to this factor in its market headline.",
-          "kind": "driver"
+          "label": "Trade Setup for Today: GIFT Nifty Signals Gap-Up as Asian Markets Rally; FIIs Turn Buyers ",
+          "detail": "Relevant same-day market context from the collected source.",
+          "kind": "context"
         },
         {
-          "label": "Three Sessions of Losses as HCL Tech, Infosys and TCS Gain",
-          "detail": "Kotak Neo explicitly links the same-direction market move to this factor in its market headline.",
-          "kind": "driver"
+          "label": "Sensex Surges 429 Points as Auto and IT Lead Nifty's Modest Gain",
+          "detail": "Relevant same-day market context from the collected source.",
+          "kind": "context"
+        },
+        {
+          "label": "Dixon Share Price Falls Over 3% as Nifty Midcap Stocks Come Under Pressure After RBI Rate ",
+          "detail": "Relevant same-day market context from the collected source.",
+          "kind": "context"
         }
       ],
       "sectors": [],
-      "confidence": "medium",
+      "confidence": "low",
       "primaryIndex": {
         "symbol": "^NSEI",
         "name": "Nifty 50",
-        "price": 25698.9,
-        "previousClose": 25648.5,
-        "change": 50.4,
-        "changePct": 0.2,
+        "price": 25648.5,
+        "previousClose": 25670.0,
+        "change": -21.5,
+        "changePct": -0.08,
         "currency": "INR",
         "exchange": "NSI",
         "timezone": "Asia/Kolkata",
@@ -123,10 +118,10 @@
       "secondaryIndex": {
         "symbol": "^BSESN",
         "name": "Sensex",
-        "price": 83796.94,
-        "previousClose": 83367.37,
-        "change": 429.57,
-        "changePct": 0.52,
+        "price": 83367.37,
+        "previousClose": 83630.69,
+        "change": -263.32,
+        "changePct": -0.31,
         "currency": "INR",
         "exchange": "BSE",
         "timezone": "Asia/Kolkata",
@@ -136,9 +131,21 @@
       "sources": [
         {
           "name": "scanx.trade",
+          "title": "Trade Setup for Today: GIFT Nifty Signals Gap-Up as Asian Markets Rally; FIIs Turn Buyers as of December 3, 2026 - scanx.trade",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQSDRnZmpDZnp1VHlvbDJrOF9MdVpZQ282RkxPN3E1aVZNNmFLRnA3ci1MRlhnalJnVGEtTVl1YXlUT0FOYmZ4c2hlTUxuYV9TbGJBUFk0djhzN3d1TXA2ZDFtc190Vk1ZNE95UkxnTVJXWTV5QWU1TDhrNnJFc3kzRXE3TVZVVFJCekxQSXBBSlhNdHZRWDdzUUdOZU1OVFZxb1FzZkxWRDdEVkNwbnBJN2JlUXJhODBBUGV1aUdyaEMyVk4xcERHOHJGMkxlOFN4MHFXXzMwLWpLUHpQOHNmYkk5NUpPTmxuVnhvdE4xN0JBNUdlYUxmQUZYZlI5MVZT?oc=5",
+          "publishedAt": "2026-12-04T14:15:38+00:00"
+        },
+        {
+          "name": "scanx.trade",
           "title": "Sensex Surges 429 Points as Auto and IT Lead Nifty's Modest Gain - scanx.trade",
           "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQb3Rnd1lLYzJVcTVhRWQ0eXNHYnFidk1HMk9sV0RlYUNUbWo5dm9YR1FQclZUT2VyRDhqMklBQTVnVzNweHpQMHY3Q2FFNFVsTGMwQ3REQXBETzk4Y2xQZk9Vb1pxd2R2VUEwX1FrYnhwdGpVeXRrSTBYQkVXdUlYdUZiS1l1M3Y0QkpUMnZvXzRrX0puaEtRMjFqU2Y2Y2ZEUk95OHhLcXpCYjFhTy1DWEdKMExCNmU0alhqNWJrS1dqMHNfbU5OaUdyS2ZMVVd0QjF2ZVhfc1JQN3A5Ti1qbXZJekJGcTZGMjVuY3BmdGYzR2gyX1M2N054TmUySjVw?oc=5",
           "publishedAt": "2026-12-04T10:39:50+00:00"
+        },
+        {
+          "name": "Kotak Neo",
+          "title": "Dixon Share Price Falls Over 3% as Nifty Midcap Stocks Come Under Pressure After RBI Rate Hike - Kotak Neo",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVmJRSVRyNmdFLUQwZTJFLUdEOUpvMnJQWmhQZGpWMnIzQjlaU1NfNzE3dnZZZ28xTVZzLVlHS0dZeG9EeWFtVlNXbDNsRTNmOVE5ZnpBd3NrUmFIb00yemZlLUc0Qjh1SjhBUWdRaEZnWXdhcmRwcDNZWkt1WlNTdWhDcHpULUNubzF4aGNIQWdZSXpxbmpIc0szNGw5VmxyZEtQNW1helhDZU1VclQtbmpxUjh0TGtvRlRlY3lMLUs0ZHJuVnNUV2Z3?oc=5",
+          "publishedAt": "2026-12-04T10:39:47+00:00"
         },
         {
           "name": "Dalal Street Investment Journal",
@@ -147,28 +154,16 @@
           "publishedAt": "2026-12-04T10:36:45+00:00"
         },
         {
-          "name": "Investing.com India",
-          "title": "India shares higher at close of trade; Nifty 50 up 0.20% - Investing.com India",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMHYwUWFTckZUSnhtcENUWmlBOEhXYjN6bWQ5UzJKOXJteEdYd0JfcmJFV3hHNEN6TThvS2NzX0Z4VHNKRnpfQlNaTVhlNWNWUDc2NDJHdExWYVhzdUpJM2VKV1JQc2NEcnBPMEpTLThSTG1vSkdkV0JxSTZ4MTYxNFJVdW1MdVBWY0pLN21iLWhnRW9BSXZ3a2piNTdwMG1nVUNGNmxUR2JESVRJeVE?oc=5",
-          "publishedAt": "2026-12-04T10:33:57+00:00"
+          "name": "Telegraph India",
+          "title": "Sensex rallies 430 points, Nifty ends higher after RBI rate hike; bank stocks lead recovery - Telegraph India",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdXU2Z1owMWZ4MHFFUWh3a191cmJOQ1BSWXppTzJodWQyMG5wUnZncmVDYWtQSmFKVEcxSEpHX3pmYzNTcTM0VGkySGRKelpsOWxVdnVVMFZXanNoMm1QMEhsbU5pX2Z2WUh2aUZ5NFVYeUVVQzdWb3ZMVGlabGw1a3A0ZFBzTDU3d0lCd29aVl9qWGl6Z0UtZXpMSEdrOU5PQU45dFphb2tDcUp6OTZBSDV3VkhwYk16aDBrWXV4M3V0dGVZU285NTZ30gHKAUFVX3lxTE91dTZnWjAxZngwcUVRaHdrX3VyYk5DUFJZemlPMmh1ZDIwbnBSdmdyZUNha1BKYUpURzFISkdfemZjM1NxMzRUaTJIZEp6Wmw5bFV2dVUwVldqc2gybVAwSGxtTmlfZnZZSHZpRnk0VVh5RVVDN1ZvdkxUaVpsbDVrcDRkUHNMNTd3SUJ3b1pWX2pYaXpnRS1lekxIR2s5Tk9BTjl0WmFva0NxSno5NkFINXdWSHBiTXpoMGtZdXgzdXR0ZVlTbzk1Nnc?oc=5",
+          "publishedAt": "2026-12-04T10:30:06+00:00"
         },
         {
-          "name": "Investing.com",
-          "title": "India stocks higher at close of trade; Nifty 50 up 0.20% - Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOGV3Z3A5eW56b19ZYU5xVngxUk1KYXVZWHpheVJmZ3g3UVJqdEtIMHVxbnA4Qi00amEwTEwwZ1BoaFJkckFNVUcyQVBsV3Y4Mm1aSWlUZzZMNzR0eWg2M01Gc1VhSjlZdWhfVlNEd1hZYWR1WmREYVQ3cngwYk5VSnE5bG93VTdfN3FpWGF3VGQ4Qk9vTFRiM1pUR2M0Q2Z2T0lYd05WT3Z2TzVtWVNV?oc=5",
-          "publishedAt": "2026-12-04T10:33:11+00:00"
-        },
-        {
-          "name": "Dalal Street Investment Journal",
-          "title": "Sensex Rises 527 Points, Nifty 50 Gains 0.30% Despite RBI’s 50-Basis-Point Rate Hike - Dalal Street Investment Journal",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWlRsV0hfMHIxYVcxbUFUWWJfWlUwODF3SEdGOWl3UGI2NkFGMHNKekFlTE0tTHFVd3oxdlg0T1duMDVYSlIxV0JTUTZNZi1sbEdwTmgtUjFuVktIR3ZTd1lUZ190M3dFRmE2YVI5dlZFdkdPTXRNYjduVHhTaWVfTUxKWlN1Wk1SY0JMX3kxRldrb21ZYXFpYlZxTnhlVDNVMkd2WHdPdmNzMmhHajRpNDFTMURuLWRjOHk1VzdtcjNjb2RBMVFjdQ?oc=5",
-          "publishedAt": "2026-12-04T08:46:29+00:00"
-        },
-        {
-          "name": "Kotak Neo",
-          "title": "IT Sector Stock Rally: Nifty IT Rebounds After Three Sessions of Losses as HCL Tech, Infosys and TCS Gain - Kotak Neo",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPV29iVWZ4ZW5aejBUVGZFUXMxY0dvTG02bXJvOWhNTTJFTVR0V2FlbjhVdnUwMGJHa1FNR0RvTGNuNHpjX3BsR0VPWW9vNDJOVHNiSkRncDNjbFB5amNoV3EtZGJzSm9mZ2hkRDZOUm5lYklnSEdqR0p4alJJZlhYR2UxVU95aVVMR2JtSE9Gd0ZGc1N4bGtORlYyN2xJZTl3U1ozUW9abE9GYmg0X2hXdWJNNXB1S3pCQ2ZKR2o3eVhYN1dKZUhkSXVVVnI2SUZzUDZjNzdtT3o?oc=5",
-          "publishedAt": "2026-12-04T07:42:05+00:00"
+          "name": "DD News",
+          "title": "Sensex, Nifty fall nearly 2 percent amid US–Iran war - DD News",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTWdyUGx3OUdGVnNSd0lzX1VyNS1FQ1ZrSXNIaVZySm1DYUwxQ0F5LUhGdHFSenJGbWhrZmZsZW1oTmV5UWhjdDRRMmxpX2hsMlM3aFNFeW96SzF3QzA5MUYxNVhOaEF4N0dzcTJpUHBrYUVKdlNmYk5aNzllYUU0b3dVRHM?oc=5",
+          "publishedAt": "2026-12-04T09:04:56+00:00"
         }
       ],
       "evidenceCount": 7
