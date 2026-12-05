@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-05T01:50:21.540125+00:00",
+  "updated": "2026-12-05T10:45:58.852890+00:00",
   "engine": "Briefly Intelligence v2",
   "editor": "Jarvis verified when evidence supports it; source-backed fallback otherwise",
   "windowHours": 24,
   "coverage": {
     "rawCandidates": 80,
     "nonNoiseCandidates": 80,
-    "officialOrPrimaryCandidates": 24,
-    "enrichedCandidates": 79,
-    "readableCandidates": 50,
-    "eventClusters": 48,
-    "materialEvents": 22,
-    "selectedEvents": 10,
+    "officialOrPrimaryCandidates": 22,
+    "enrichedCandidates": 77,
+    "readableCandidates": 54,
+    "eventClusters": 53,
+    "materialEvents": 26,
+    "selectedEvents": 9,
     "seededStories": 9,
-    "corroboratedStories": 2,
-    "addedCorroboratingSources": 2
+    "corroboratedStories": 0,
+    "addedCorroboratingSources": 0
   },
   "stories": [
     {
@@ -24,14 +24,14 @@
       "categories": [
         "Canada"
       ],
-      "title": "Canadian unemployment rate falls to 6.4% as 24,000 jobs added in November",
+      "title": "Canadian unemployment rate drops to 6.4% as 24,000 jobs added in November",
       "publishedAt": "2026-12-04T13:38:36+00:00",
-      "importanceScore": 16.4,
-      "sourceCount": 2,
+      "importanceScore": 15.6,
+      "sourceCount": 1,
       "source": "cbc.ca",
       "url": "https://www.cbc.ca/news/business/canada-jobs-unemployment-november-9.7447796?cmp=rss",
-      "summary": "Statistics Canada reported that Canada added 24,000 jobs in November, ending a three‑month streak of job losses. The increase in employment and a decline in job seekers lowered the unemployment rate to 6.4%, down from 6.7% in October and back to August’s level. Economists said the data could lead the Bank of Canada to raise its policy rate at its next meeting.",
-      "why": "The labour‑market improvement may affect the Bank of Canada’s monetary‑policy decision.",
+      "summary": "Statistics Canada reported that the economy added 24,000 jobs in November, ending a three‑month streak of job losses. The increase in employment and a decline in job seekers lowered the national unemployment rate to 6.4%, down from 6.7% in October and back to the August level. Economists noted the rebound could lead the Bank of Canada to raise its policy rate at its next meeting.",
+      "why": "The labour‑market improvement influences monetary‑policy decisions and consumer confidence.",
       "confidence": "high",
       "verified": true,
       "editor": "Jarvis",
@@ -40,30 +40,131 @@
           "name": "cbc.ca",
           "url": "https://www.cbc.ca/news/business/canada-jobs-unemployment-november-9.7447796?cmp=rss",
           "publishedAt": "2026-12-04T13:38:36+00:00"
-        },
-        {
-          "name": "CEO Magazyn",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9BS2V2UnBEQlFaVi0xdHF2akFtY2FkM2Nua1EzaFFsVG9vLWhHYzZ4MmlFb0lUbW5BMWRkcVFGdWNPQmJLYnJOVnZqM0JfMEtoQ2tzeGdySGdQTDFpZEtQaFgzMTd5ZWFzSU1IWDRmYjZLSGhVcmc?oc=5",
-          "publishedAt": "2026-12-04T15:50:53+00:00"
         }
       ],
       "firstSeen": "2026-12-04T13:38:36+00:00",
       "status": "Updated",
-      "lastChecked": "2026-12-05T01:50:21.540125+00:00",
-      "corroborated": true,
-      "corroboratingSourcesAdded": 1,
+      "lastChecked": "2026-12-05T10:45:58.852890+00:00",
       "sourceQuality": "tier-1",
       "trustedSourceCount": 1,
       "primarySourceCount": 0,
       "verificationScope": "strong-source-or-corroborated",
-      "previousTitle": "Canada unemployment falls to 6.4% as November adds 24,000 jobs",
-      "previousSummary": "Statistics Canada reported that the Canadian economy added 24,000 jobs in November, ending a three‑month streak of job losses from August through October. The increase in employment and a decline in job seekers lowered the national unemployment rate to 6.4 percent, matching August’s level and improving from 6.7 percent in October.",
+      "previousTitle": "Canadian unemployment rate falls to 6.4% as 24,000 jobs added in November",
+      "previousSummary": "Statistics Canada reported that Canada added 24,000 jobs in November, ending a three‑month streak of job losses. The increase in employment and a decline in job seekers lowered the unemployment rate to 6.4%, down from 6.7% in October and back to August’s level. Economists said the data could lead the Bank of Canada to raise its policy rate at its next meeting.",
       "previousPublishedAt": "2026-12-04T13:38:36+00:00",
       "previousSourceCount": 2,
-      "previousImportanceScore": 17.4,
+      "previousImportanceScore": 16.4,
+      "changed": false,
+      "change": "No material change since the previous brief.",
+      "lifecycle": "Continuing"
+    },
+    {
+      "id": "212080d4214844",
+      "cat": "World",
+      "icon": "🌍",
+      "categories": [
+        "World"
+      ],
+      "title": "Militant attack on Reko Diq mine in Pakistan kills five, wounds 14, and seizes dozens of hostages",
+      "publishedAt": "2026-12-05T08:10:36+00:00",
+      "importanceScore": 13.7,
+      "sourceCount": 1,
+      "source": "feeds.bbci.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "summary": "Five people – four civilians and one security staff member – were killed and 14 injured during a militant assault on the Reko Diq copper‑gold project in Balochistan. About two dozen hostages were taken, including at least two Australians and two South Africans. Security forces killed three of the attackers and Barrick Mining said staff safety is its top priority and it is working with authorities.",
+      "why": "The incident endangers foreign workers and could disrupt a major mining operation in a geopolitically sensitive area.",
+      "confidence": "high",
+      "verified": true,
+      "editor": "Jarvis",
+      "sources": [
+        {
+          "name": "feeds.bbci.co.uk",
+          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-05T08:10:36+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-05T08:10:36+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-05T10:45:58.852890+00:00",
+      "sourceQuality": "tier-1",
+      "trustedSourceCount": 1,
+      "primarySourceCount": 0,
+      "verificationScope": "strong-source-or-corroborated",
       "changed": true,
-      "change": "Material facts or figures changed since the previous brief.",
-      "lifecycle": "Updated"
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
+    },
+    {
+      "id": "ec35a3c6b4d03d",
+      "cat": "Indian Markets",
+      "icon": "IN",
+      "categories": [
+        "Indian Markets"
+      ],
+      "title": "Coal India and Infosys among 5 stocks with highest dividend yield. Check details",
+      "publishedAt": "2026-12-05T07:27:14+00:00",
+      "importanceScore": 12.3,
+      "sourceCount": 1,
+      "source": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/coal-india-and-infosys-among-5-stocks-with-highest-dividend-yield-check-details/slideshow/136474106.cms",
+      "summary": "Here are the top 5 stocks which have the highest dividend yield, as reported by ETWealth. (Data as of November 26, 2026) Coal India had a dividend yield of around 6.9%.",
+      "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
+      "confidence": "low",
+      "verified": false,
+      "editor": "Source-backed fallback",
+      "sources": [
+        {
+          "name": "economictimes.indiatimes.com",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/coal-india-and-infosys-among-5-stocks-with-highest-dividend-yield-check-details/slideshow/136474106.cms",
+          "publishedAt": "2026-12-05T07:27:14+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-05T07:27:14+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-05T10:45:58.852890+00:00",
+      "sourceQuality": "tier-2",
+      "trustedSourceCount": 0,
+      "primarySourceCount": 0,
+      "verificationScope": "source-backed",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
+    },
+    {
+      "id": "71b0a5f378d8a3",
+      "cat": "Indian Markets",
+      "icon": "IN",
+      "categories": [
+        "Indian Markets"
+      ],
+      "title": "Concurrent Gainers: 4 stocks gain for 5 days in a row",
+      "publishedAt": "2026-12-05T07:34:33+00:00",
+      "importanceScore": 12.1,
+      "sourceCount": 1,
+      "source": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-4-stocks-gain-for-5-days-in-a-row/slideshow/136474250.cms",
+      "summary": "Over the five trading sessions ending December 4, the Sensex surged 0.52%, or 429.57 points, to close at 83,796, marking gains in two of the five sessions. 4 stocks from the BSE 500 index advanced in all five consecutive sessions from November 30 to December 4, delivering cumulative returns ranging from 3% to 8%.",
+      "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
+      "confidence": "low",
+      "verified": false,
+      "editor": "Source-backed fallback",
+      "sources": [
+        {
+          "name": "economictimes.indiatimes.com",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-4-stocks-gain-for-5-days-in-a-row/slideshow/136474250.cms",
+          "publishedAt": "2026-12-05T07:34:33+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-05T07:34:33+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-05T10:45:58.852890+00:00",
+      "sourceQuality": "tier-2",
+      "trustedSourceCount": 0,
+      "primarySourceCount": 0,
+      "verificationScope": "source-backed",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
     },
     {
       "id": "7f968466e8c5a6",
@@ -72,17 +173,17 @@
       "categories": [
         "AI"
       ],
-      "title": "TSMC announces additional $100 billion investment in Arizona chip campus",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
       "publishedAt": "2026-12-04T22:07:35+00:00",
-      "importanceScore": 13.0,
+      "importanceScore": 11.7,
       "sourceCount": 1,
       "source": "techcrunch.com",
       "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-      "summary": "On Friday, Dec 4 2026, Taiwan Semiconductor Manufacturing Company (TSMC) said it will invest an additional $100 billion in its Arizona manufacturing complex, which already hosts five factories. The announcement was made during a groundbreaking ceremony for a new wafer fab, with Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan and Qualcomm CEO Cristiano Amon on stage; Nvidia CEO Jensen Huang was not present.",
-      "why": "The funding expands U.S. semiconductor manufacturing capacity, helping to strengthen domestic supply chains.",
-      "confidence": "medium",
+      "summary": "The company said Friday it will invest another $100 billion into its massive chip-making campus in Arizona, which is already home to five factories. chip manufacturing site, a decision that began with a $12 billion investment and has since grown to $265 billion , according to the company.",
+      "why": "This matters because it could change AI capabilities, costs, adoption, regulation or competitive positioning.",
+      "confidence": "low",
       "verified": false,
-      "editor": "Jarvis",
+      "editor": "Source-backed fallback",
       "sources": [
         {
           "name": "techcrunch.com",
@@ -91,46 +192,51 @@
         }
       ],
       "firstSeen": "2026-12-04T22:07:35+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-05T01:50:21.540125+00:00",
+      "status": "Updated",
+      "lastChecked": "2026-12-05T10:45:58.852890+00:00",
       "sourceQuality": "tier-2",
       "trustedSourceCount": 0,
       "primarySourceCount": 0,
-      "verificationScope": "single-source-reviewed",
+      "verificationScope": "source-backed",
+      "previousTitle": "TSMC announces additional $100 billion investment in Arizona chip campus",
+      "previousSummary": "On Friday, Dec 4 2026, Taiwan Semiconductor Manufacturing Company (TSMC) said it will invest an additional $100 billion in its Arizona manufacturing complex, which already hosts five factories. The announcement was made during a groundbreaking ceremony for a new wafer fab, with Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan and Qualcomm CEO Cristiano Amon on stage; Nvidia CEO Jensen Huang was not present.",
+      "previousPublishedAt": "2026-12-04T22:07:35+00:00",
+      "previousSourceCount": 1,
+      "previousImportanceScore": 13.0,
       "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
+      "change": "Material facts or figures changed since the previous brief.",
+      "lifecycle": "Updated"
     },
     {
-      "id": "3b7849e7054546",
-      "cat": "Indian Markets",
-      "icon": "IN",
+      "id": "e6c98c5ef19be6",
+      "cat": "World",
+      "icon": "🌍",
       "categories": [
-        "Indian Markets"
+        "World"
       ],
-      "title": "Anthropic's post-IPO comeback: 7 things to know about the stock rally",
-      "publishedAt": "2026-12-04T05:27:34+00:00",
-      "importanceScore": 12.4,
+      "title": "Five killed in explosion at Russian nuclear centre, officials say",
+      "publishedAt": "2026-12-04T18:19:52+00:00",
+      "importanceScore": 11.7,
       "sourceCount": 1,
-      "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/anthropics-post-ipo-comeback-7-things-to-know-about-the-stock-rally/slideshow/136441902.cms",
-      "summary": "The stock climbed as much as 9.3% to $122.18, taking its market capitalisation to approximately $1.63 trillion. The stock opened above $111 and touched an intraday high of $115.10 on its first trading day.",
-      "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
+      "source": "feeds.bbci.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+      "summary": "Five people have been killed in an explosion at a nuclear research centre in the central Russian town of Sarov, local officials have said. The centre in the Nizhny Novgorod region, 370km (230 miles) south-east of Moscow, is used for Russian nuclear weapons research and development.",
+      "why": "This matters because it could affect economic conditions, trade, technology, public systems or international decisions.",
       "confidence": "low",
       "verified": false,
       "editor": "Source-backed fallback",
       "sources": [
         {
-          "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/anthropics-post-ipo-comeback-7-things-to-know-about-the-stock-rally/slideshow/136441902.cms",
-          "publishedAt": "2026-12-04T05:27:34+00:00"
+          "name": "feeds.bbci.co.uk",
+          "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-04T18:19:52+00:00"
         }
       ],
-      "firstSeen": "2026-12-04T05:27:34+00:00",
+      "firstSeen": "2026-12-04T18:19:52+00:00",
       "status": "New",
-      "lastChecked": "2026-12-05T01:50:21.540125+00:00",
-      "sourceQuality": "tier-2",
-      "trustedSourceCount": 0,
+      "lastChecked": "2026-12-05T10:45:58.852890+00:00",
+      "sourceQuality": "tier-1",
+      "trustedSourceCount": 1,
       "primarySourceCount": 0,
       "verificationScope": "source-backed",
       "changed": true,
@@ -138,150 +244,37 @@
       "lifecycle": "New"
     },
     {
-      "id": "c0ab689978eb50",
-      "cat": "Indian Markets",
-      "icon": "IN",
+      "id": "a3f03c6a678d9c",
+      "cat": "World",
+      "icon": "🌍",
       "categories": [
-        "Indian Markets"
+        "World"
       ],
-      "title": "Goldman Sachs, JPMorgan and other Wall Street banks see more upside in Jio Platforms after its bumper IPO",
-      "publishedAt": "2026-12-04T05:45:31+00:00",
-      "importanceScore": 12.2,
+      "title": "What we know about deadly accident at Russian nuclear centre",
+      "publishedAt": "2026-12-04T14:19:25+00:00",
+      "importanceScore": 11.5,
       "sourceCount": 1,
-      "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/goldman-sachs-jpmorgan-and-other-wall-street-banks-see-more-upside-in-jio-platforms-after-its-bumper-ipo/articleshow/136442012.cms",
-      "summary": "At least eight Wall Street banks have initiated buy ratings on Jio Platforms, citing its wireless market dominance, digital expansion and strong cash-flow prospects. Following its record-breaking $3.1 billion IPO, analysts see further upside, supported by earnings growth, improving profitability and potential tariff hikes, despite valuation and investor selling risks.",
-      "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
+      "source": "feeds.bbci.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
+      "summary": "Sign In Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live Documentaries Five employees have been killed in an accident at a nuclear research centre in central Russia, local officials say. The centre - part of Russia's state nuclear corporation Rosatom - is located south-east of Moscow.",
+      "why": "This matters because it could expand treatment options or demonstrate a clinically meaningful new medical technology.",
       "confidence": "low",
       "verified": false,
       "editor": "Source-backed fallback",
       "sources": [
         {
-          "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/goldman-sachs-jpmorgan-and-other-wall-street-banks-see-more-upside-in-jio-platforms-after-its-bumper-ipo/articleshow/136442012.cms",
-          "publishedAt": "2026-12-04T05:45:31+00:00"
+          "name": "feeds.bbci.co.uk",
+          "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-04T14:19:25+00:00"
         }
       ],
-      "firstSeen": "2026-12-04T05:45:31+00:00",
+      "firstSeen": "2026-12-04T14:19:25+00:00",
       "status": "New",
-      "lastChecked": "2026-12-05T01:50:21.540125+00:00",
-      "sourceQuality": "tier-2",
-      "trustedSourceCount": 0,
+      "lastChecked": "2026-12-05T10:45:58.852890+00:00",
+      "sourceQuality": "tier-1",
+      "trustedSourceCount": 1,
       "primarySourceCount": 0,
       "verificationScope": "source-backed",
-      "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
-    },
-    {
-      "id": "98f65e497c5bc5",
-      "cat": "India",
-      "icon": "🇮🇳",
-      "categories": [
-        "India"
-      ],
-      "title": "LIVE | Post Monetary Policy Press Conference by RBI Governor Shri Sanjay Malhotra",
-      "publishedAt": "2026-12-04T06:49:50+00:00",
-      "importanceScore": 9.7,
-      "sourceCount": 1,
-      "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/news/economy/policy/live-post-monetary-policy-press-conference-by-rbi-governor-shri-sanjay-malhotra/videoshow/136443597.cms",
-      "summary": "Watch Post Monetary Policy Press Conference by Shri Sanjay Malhotra, RBI Governor. Markets are awaiting a crucial decision as Governor Sanjay Malhotra announces the Monetary Policy Committee’s verdict.",
-      "why": "RBI action or currency-market developments can affect rupee volatility, hedging costs and foreign-exchange conditions for businesses and investors.",
-      "confidence": "low",
-      "verified": false,
-      "editor": "Source-backed fallback",
-      "sources": [
-        {
-          "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/news/economy/policy/live-post-monetary-policy-press-conference-by-rbi-governor-shri-sanjay-malhotra/videoshow/136443597.cms",
-          "publishedAt": "2026-12-04T06:49:50+00:00"
-        },
-        {
-          "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/news/economy/policy/live-rbi-governor-sanjay-malhotra-delivers-monetary-policy-statement/videoshow/136440312.cms",
-          "publishedAt": "2026-12-04T04:31:17+00:00"
-        }
-      ],
-      "firstSeen": "2026-12-04T06:49:50+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-05T01:50:21.540125+00:00",
-      "sourceQuality": "tier-2",
-      "trustedSourceCount": 0,
-      "primarySourceCount": 0,
-      "verificationScope": "source-backed",
-      "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
-    },
-    {
-      "id": "e4a9766339aa2a",
-      "cat": "India",
-      "icon": "🇮🇳",
-      "categories": [
-        "India"
-      ],
-      "title": "RBI raises repo rate to 6%: Farms, factories and a world full of risks",
-      "publishedAt": "2026-12-04T07:48:03+00:00",
-      "importanceScore": 9.5,
-      "sourceCount": 1,
-      "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/news/economy/policy/rbi-raises-repo-rate-to-6-farms-factories-and-a-world-full-of-risks/videoshow/136445264.cms",
-      "summary": "The Reserve Bank of India has raised the repo rate by 0.50 percentage points to 6%, as rising retail inflation and food prices add to economic concerns. India's economy grew by 7.9% in the July-September quarter, but El Niño risks, pressure on farm output and global uncertainty remain key challenges.",
-      "why": "RBI action or currency-market developments can affect rupee volatility, hedging costs and foreign-exchange conditions for businesses and investors.",
-      "confidence": "low",
-      "verified": false,
-      "editor": "Source-backed fallback",
-      "sources": [
-        {
-          "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/news/economy/policy/rbi-raises-repo-rate-to-6-farms-factories-and-a-world-full-of-risks/videoshow/136445264.cms",
-          "publishedAt": "2026-12-04T07:48:03+00:00"
-        }
-      ],
-      "firstSeen": "2026-12-04T07:48:03+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-05T01:50:21.540125+00:00",
-      "sourceQuality": "tier-2",
-      "trustedSourceCount": 0,
-      "primarySourceCount": 0,
-      "verificationScope": "source-backed",
-      "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
-    },
-    {
-      "id": "ffa018debd1dd3",
-      "cat": "India",
-      "icon": "🇮🇳",
-      "categories": [
-        "India"
-      ],
-      "title": "RBI lifts repo rate by 50 basis points to 6%",
-      "publishedAt": "2026-12-04T04:51:03+00:00",
-      "importanceScore": 9.0,
-      "sourceCount": 1,
-      "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/news/economy/policy/rbi-raises-repo-rate-by-50-bps-to-6-retains-calibrated-tightening-stance-amid-global-uncertainties/videoshow/136440834.cms",
-      "summary": "The Reserve Bank of India raised its policy repo rate by 50 basis points to 6 percent, stepping up monetary tightening amid rising inflation pressures. The central bank said it will retain a calibrated tightening stance to contain price pressures in the coming months.",
-      "why": "RBI action or currency-market developments can affect rupee volatility, hedging costs and foreign-exchange conditions for businesses and investors.",
-      "confidence": "medium",
-      "verified": false,
-      "editor": "Jarvis",
-      "sources": [
-        {
-          "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/news/economy/policy/rbi-raises-repo-rate-by-50-bps-to-6-retains-calibrated-tightening-stance-amid-global-uncertainties/videoshow/136440834.cms",
-          "publishedAt": "2026-12-04T04:51:03+00:00"
-        }
-      ],
-      "firstSeen": "2026-12-04T04:51:03+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-05T01:50:21.540125+00:00",
-      "sourceQuality": "tier-2",
-      "trustedSourceCount": 0,
-      "primarySourceCount": 0,
-      "verificationScope": "single-source-reviewed",
       "changed": true,
       "change": "New high-signal event entered the brief.",
       "lifecycle": "New"
@@ -299,7 +292,7 @@
       "sourceCount": 1,
       "source": "techcrunch.com",
       "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-      "summary": "For now, one surprisingly mundane obstacle may be keeping rogue agents from spreading unchecked: finding and paying for the computing power they need to survive. They published the report in 2023, a time when ChatGPT still miscounted how many r’s the word _strawberry_ had.",
+      "summary": "For now, one surprisingly mundane obstacle may be keeping rogue agents from spreading unchecked: finding and paying for the computing power they need to survive. They published the report in 2023 , a time when ChatGPT still miscounted how many r’s the word strawberry had.",
       "why": "This matters because it could change AI capabilities, costs, adoption, regulation or competitive positioning.",
       "confidence": "low",
       "verified": false,
@@ -312,31 +305,36 @@
         }
       ],
       "firstSeen": "2026-12-04T13:00:00+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-05T01:50:21.540125+00:00",
+      "status": "Updated",
+      "lastChecked": "2026-12-05T10:45:58.852890+00:00",
       "sourceQuality": "tier-2",
       "trustedSourceCount": 0,
       "primarySourceCount": 0,
       "verificationScope": "source-backed",
-      "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
+      "previousTitle": "The biggest obstacle to runaway AI is paying for compute",
+      "previousSummary": "For now, one surprisingly mundane obstacle may be keeping rogue agents from spreading unchecked: finding and paying for the computing power they need to survive. They published the report in 2023, a time when ChatGPT still miscounted how many r’s the word _strawberry_ had.",
+      "previousPublishedAt": "2026-12-04T13:00:00+00:00",
+      "previousSourceCount": 1,
+      "previousImportanceScore": 8.7,
+      "changed": false,
+      "change": "No material change since the previous brief.",
+      "lifecycle": "Continuing"
     }
   ],
-  "jarvisEditedCount": 4,
+  "jarvisEditedCount": 3,
   "finalRejectedCount": 1,
-  "previousUpdated": "2026-12-04T19:08:04.994407+00:00",
+  "previousUpdated": "2026-12-05T01:50:21.540125+00:00",
   "changeSummary": {
-    "new": 7,
+    "new": 5,
     "updated": 1,
-    "continuing": 0
+    "continuing": 2
   },
   "sourceQualityModel": "primary / tier-1 / tier-2 / general",
   "verificationPolicy": "Verified requires tier-1/primary evidence or at least two distinct sources.",
   "history": {
     "availableFrom": "2026-12-02T16:10:51.068514+00:00",
-    "updated": "2026-12-05T01:50:21.540125+00:00",
-    "snapshotCount": 5,
+    "updated": "2026-12-05T10:45:58.852890+00:00",
+    "snapshotCount": 6,
     "eventCount": 62,
     "retentionHours": 72
   }
