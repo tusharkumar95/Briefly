@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-04T19:08:04.994407+00:00",
+  "updated": "2026-12-05T01:50:21.540125+00:00",
   "engine": "Briefly Intelligence v2",
   "editor": "Jarvis verified when evidence supports it; source-backed fallback otherwise",
   "windowHours": 24,
   "coverage": {
     "rawCandidates": 80,
-    "nonNoiseCandidates": 79,
-    "officialOrPrimaryCandidates": 17,
-    "enrichedCandidates": 78,
-    "readableCandidates": 53,
-    "eventClusters": 51,
-    "materialEvents": 28,
+    "nonNoiseCandidates": 80,
+    "officialOrPrimaryCandidates": 24,
+    "enrichedCandidates": 79,
+    "readableCandidates": 50,
+    "eventClusters": 48,
+    "materialEvents": 22,
     "selectedEvents": 10,
     "seededStories": 9,
     "corroboratedStories": 2,
@@ -24,14 +24,14 @@
       "categories": [
         "Canada"
       ],
-      "title": "Canada unemployment falls to 6.4% as November adds 24,000 jobs",
+      "title": "Canadian unemployment rate falls to 6.4% as 24,000 jobs added in November",
       "publishedAt": "2026-12-04T13:38:36+00:00",
-      "importanceScore": 17.4,
+      "importanceScore": 16.4,
       "sourceCount": 2,
       "source": "cbc.ca",
       "url": "https://www.cbc.ca/news/business/canada-jobs-unemployment-november-9.7447796?cmp=rss",
-      "summary": "Statistics Canada reported that the Canadian economy added 24,000 jobs in November, ending a three‑month streak of job losses from August through October. The increase in employment and a decline in job seekers lowered the national unemployment rate to 6.4 percent, matching August’s level and improving from 6.7 percent in October.",
-      "why": "The drop in unemployment supports expectations of a Bank of Canada interest‑rate hike at its upcoming policy meeting.",
+      "summary": "Statistics Canada reported that Canada added 24,000 jobs in November, ending a three‑month streak of job losses. The increase in employment and a decline in job seekers lowered the unemployment rate to 6.4%, down from 6.7% in October and back to August’s level. Economists said the data could lead the Bank of Canada to raise its policy rate at its next meeting.",
+      "why": "The labour‑market improvement may affect the Bank of Canada’s monetary‑policy decision.",
       "confidence": "high",
       "verified": true,
       "editor": "Jarvis",
@@ -42,38 +42,79 @@
           "publishedAt": "2026-12-04T13:38:36+00:00"
         },
         {
-          "name": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOaTlkX19hR2RicDB3bldma0hRa21yLVp5c3A1ZTRXcW5GXzNjSUJfV2l0c0s4UTZhTkQ3dFZkaEVyNGxBbDV3NWItY0p3aElKNzNkeTlWVjFIMWRBWi0zSXhFbXNtVWlHOThKWWVpY1NqdXlWaml3OFdzV3F4RkhQN0FEVlZUZXNYSmxsX0huRGdnUFJJQjJqQzRCVEZoMTd3cDN2V0g1ZTdOWjZ2VmNGMlJDdTZwOGgyZjNfaGVxaFA3NVB6MXBCT2lCTjA1cXF6SW53R284ZFBSaFJ4cmx4QjVCNlNoYmZFYk9SYQ?oc=5",
-          "publishedAt": "2026-12-04T14:19:45+00:00"
+          "name": "CEO Magazyn",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9BS2V2UnBEQlFaVi0xdHF2akFtY2FkM2Nua1EzaFFsVG9vLWhHYzZ4MmlFb0lUbW5BMWRkcVFGdWNPQmJLYnJOVnZqM0JfMEtoQ2tzeGdySGdQTDFpZEtQaFgzMTd5ZWFzSU1IWDRmYjZLSGhVcmc?oc=5",
+          "publishedAt": "2026-12-04T15:50:53+00:00"
         }
       ],
       "firstSeen": "2026-12-04T13:38:36+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-04T19:08:04.994407+00:00",
+      "status": "Updated",
+      "lastChecked": "2026-12-05T01:50:21.540125+00:00",
       "corroborated": true,
       "corroboratingSourcesAdded": 1,
       "sourceQuality": "tier-1",
       "trustedSourceCount": 1,
       "primarySourceCount": 0,
       "verificationScope": "strong-source-or-corroborated",
+      "previousTitle": "Canada unemployment falls to 6.4% as November adds 24,000 jobs",
+      "previousSummary": "Statistics Canada reported that the Canadian economy added 24,000 jobs in November, ending a three‑month streak of job losses from August through October. The increase in employment and a decline in job seekers lowered the national unemployment rate to 6.4 percent, matching August’s level and improving from 6.7 percent in October.",
+      "previousPublishedAt": "2026-12-04T13:38:36+00:00",
+      "previousSourceCount": 2,
+      "previousImportanceScore": 17.4,
+      "changed": true,
+      "change": "Material facts or figures changed since the previous brief.",
+      "lifecycle": "Updated"
+    },
+    {
+      "id": "7f968466e8c5a6",
+      "cat": "AI",
+      "icon": "✦",
+      "categories": [
+        "AI"
+      ],
+      "title": "TSMC announces additional $100 billion investment in Arizona chip campus",
+      "publishedAt": "2026-12-04T22:07:35+00:00",
+      "importanceScore": 13.0,
+      "sourceCount": 1,
+      "source": "techcrunch.com",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "summary": "On Friday, Dec 4 2026, Taiwan Semiconductor Manufacturing Company (TSMC) said it will invest an additional $100 billion in its Arizona manufacturing complex, which already hosts five factories. The announcement was made during a groundbreaking ceremony for a new wafer fab, with Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan and Qualcomm CEO Cristiano Amon on stage; Nvidia CEO Jensen Huang was not present.",
+      "why": "The funding expands U.S. semiconductor manufacturing capacity, helping to strengthen domestic supply chains.",
+      "confidence": "medium",
+      "verified": false,
+      "editor": "Jarvis",
+      "sources": [
+        {
+          "name": "techcrunch.com",
+          "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+          "publishedAt": "2026-12-04T22:07:35+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-04T22:07:35+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-05T01:50:21.540125+00:00",
+      "sourceQuality": "tier-2",
+      "trustedSourceCount": 0,
+      "primarySourceCount": 0,
+      "verificationScope": "single-source-reviewed",
       "changed": true,
       "change": "New high-signal event entered the brief.",
       "lifecycle": "New"
     },
     {
-      "id": "b816a4b511d12a",
+      "id": "3b7849e7054546",
       "cat": "Indian Markets",
       "icon": "IN",
       "categories": [
         "Indian Markets"
       ],
-      "title": "Nasdaq to pay $8 mln to settle US SEC charges over microcap IPOs",
-      "publishedAt": "2026-12-04T15:58:06+00:00",
-      "importanceScore": 14.3,
-      "sourceCount": 2,
+      "title": "Anthropic's post-IPO comeback: 7 things to know about the stock rally",
+      "publishedAt": "2026-12-04T05:27:34+00:00",
+      "importanceScore": 12.4,
+      "sourceCount": 1,
       "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/nasdaq-to-pay-8-mln-to-settle-us-sec-charges-over-microcap-ipos/articleshow/136459554.cms",
-      "summary": "Nasdaq allegedly mishandled over 50 applications for initial public offerings from companies with high risk of volatility. Part 1 of 3 ‘I'm going quiet’: What Warren Buffett left behind in 48 letters, and the line he chose to end with Log out of your current logged-in account and log in again using your ET Prime credentials to enjoy all member benefits.",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/anthropics-post-ipo-comeback-7-things-to-know-about-the-stock-rally/slideshow/136441902.cms",
+      "summary": "The stock climbed as much as 9.3% to $122.18, taking its market capitalisation to approximately $1.63 trillion. The stock opened above $111 and touched an intraday high of $115.10 on its first trading day.",
       "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
       "confidence": "low",
       "verified": false,
@@ -81,25 +122,13 @@
       "sources": [
         {
           "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/nasdaq-to-pay-8-mln-to-settle-us-sec-charges-over-microcap-ipos/articleshow/136459554.cms",
-          "publishedAt": "2026-12-04T15:58:06+00:00"
-        },
-        {
-          "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/nasdaq-to-pay-8million-to-settle-us-sec-charges-over-microcap-ipo-applications/articleshow/136458201.cms",
-          "publishedAt": "2026-12-04T14:56:19+00:00"
-        },
-        {
-          "name": "The Lufkin Daily News",
-          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPbjQxTTNiTml4WVV6YnlWSi00NzVSY09yc3lwSWxxYnFfbGFiRXBiZlBzMHdhYlFhZFREOExGd3NuODNKci0wdkNGR2RNdlRSQXBnT0NOcEEtVDExM2hNM3pvNVdHa2o1VmJFV2pGbGE5eHEtSXlSaTlWX0trM01DcFc3cWJSeXNGTXF3WFEzUG9tdDlTS09OUUlrZmhyY1k4d2o5blJqU2dMLWtfVzJwbmRQeTdXeVhpblJRaWgzblFCWXBCXzlEUTRLS2RIVmpEUDZ5eVBiNHpDc0RMVldra0swVUlWc29EeEktaE92VUNwa3Awd3p0QkJKbWxBbHdjTVdOZ1ltVUtEZw?oc=5",
-          "publishedAt": "2026-12-04T14:12:21+00:00"
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/anthropics-post-ipo-comeback-7-things-to-know-about-the-stock-rally/slideshow/136441902.cms",
+          "publishedAt": "2026-12-04T05:27:34+00:00"
         }
       ],
-      "firstSeen": "2026-12-04T15:58:06+00:00",
+      "firstSeen": "2026-12-04T05:27:34+00:00",
       "status": "New",
-      "lastChecked": "2026-12-04T19:08:04.994407+00:00",
-      "corroborated": true,
-      "corroboratingSourcesAdded": 1,
+      "lastChecked": "2026-12-05T01:50:21.540125+00:00",
       "sourceQuality": "tier-2",
       "trustedSourceCount": 0,
       "primarySourceCount": 0,
@@ -109,60 +138,55 @@
       "lifecycle": "New"
     },
     {
-      "id": "01b67b8d5691d0",
-      "cat": "World",
-      "icon": "🌍",
-      "categories": [
-        "World"
-      ],
-      "title": "Five killed in explosion at Russia's Sarov nuclear research centre",
-      "publishedAt": "2026-12-04T18:19:52+00:00",
-      "importanceScore": 13.7,
-      "sourceCount": 1,
-      "source": "feeds.bbci.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-      "summary": "An explosion at the All‑Russian Scientific Research Institute of Experimental Physics (VNIIEF) in Sarov, Nizhny Novgorod region, killed five people on Thursday evening. Officials said a “powder charge” self‑detonated in a section of the facility that manufactures regular ammunition. They added that there was no threat to people or the environment and that the incident’s consequences had been cleaned up.",
-      "why": "The event highlights safety and security risks at a key Russian nuclear weapons research site.",
-      "confidence": "high",
-      "verified": true,
-      "editor": "Jarvis",
-      "sources": [
-        {
-          "name": "feeds.bbci.co.uk",
-          "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-04T18:19:52+00:00"
-        }
-      ],
-      "firstSeen": "2026-12-04T09:21:24+00:00",
-      "status": "Updated",
-      "lastChecked": "2026-12-04T19:08:04.994407+00:00",
-      "sourceQuality": "tier-1",
-      "trustedSourceCount": 1,
-      "primarySourceCount": 0,
-      "verificationScope": "strong-source-or-corroborated",
-      "previousTitle": "Five killed in accident at Russia's Sarov nuclear research centre",
-      "previousSummary": "Five people were killed in an accident at the Sarov nuclear research centre, a Rosatom subsidiary in the Nizhny Novgorod region, during scheduled maintenance at a non‑nuclear production site. Local officials said there was no threat to the public or the environment and that the consequences have been cleaned up.",
-      "previousPublishedAt": "2026-12-04T09:21:24+00:00",
-      "previousSourceCount": 1,
-      "previousImportanceScore": 13.5,
-      "changed": true,
-      "change": "Material details changed since the previous brief.",
-      "lifecycle": "Updated"
-    },
-    {
-      "id": "f31f38f868b229",
+      "id": "c0ab689978eb50",
       "cat": "Indian Markets",
       "icon": "IN",
       "categories": [
         "Indian Markets"
       ],
-      "title": "RBI hikes rates, opens corporate debt market to FPIs: 7 big takeaways from MPC",
-      "publishedAt": "2026-12-04T11:52:24+00:00",
-      "importanceScore": 12.9,
+      "title": "Goldman Sachs, JPMorgan and other Wall Street banks see more upside in Jio Platforms after its bumper IPO",
+      "publishedAt": "2026-12-04T05:45:31+00:00",
+      "importanceScore": 12.2,
       "sourceCount": 1,
       "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/rbi-hikes-rates-opens-corporate-debt-market-to-fpis-7-big-takeaways-from-mpc/slideshow/136452982.cms",
-      "summary": "The RBI raised the repo rate by 50 basis points to 6%, raised its growth forecast for FY27 and revised its inflation outlook. The RBI raised its FY27 CPI inflation forecast to 5.3% from 5.2%, while its Q1FY28 estimate went up to 5.8% from 5.6%.",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/goldman-sachs-jpmorgan-and-other-wall-street-banks-see-more-upside-in-jio-platforms-after-its-bumper-ipo/articleshow/136442012.cms",
+      "summary": "At least eight Wall Street banks have initiated buy ratings on Jio Platforms, citing its wireless market dominance, digital expansion and strong cash-flow prospects. Following its record-breaking $3.1 billion IPO, analysts see further upside, supported by earnings growth, improving profitability and potential tariff hikes, despite valuation and investor selling risks.",
+      "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
+      "confidence": "low",
+      "verified": false,
+      "editor": "Source-backed fallback",
+      "sources": [
+        {
+          "name": "economictimes.indiatimes.com",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/goldman-sachs-jpmorgan-and-other-wall-street-banks-see-more-upside-in-jio-platforms-after-its-bumper-ipo/articleshow/136442012.cms",
+          "publishedAt": "2026-12-04T05:45:31+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-04T05:45:31+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-05T01:50:21.540125+00:00",
+      "sourceQuality": "tier-2",
+      "trustedSourceCount": 0,
+      "primarySourceCount": 0,
+      "verificationScope": "source-backed",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
+    },
+    {
+      "id": "98f65e497c5bc5",
+      "cat": "India",
+      "icon": "🇮🇳",
+      "categories": [
+        "India"
+      ],
+      "title": "LIVE | Post Monetary Policy Press Conference by RBI Governor Shri Sanjay Malhotra",
+      "publishedAt": "2026-12-04T06:49:50+00:00",
+      "importanceScore": 9.7,
+      "sourceCount": 1,
+      "source": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/news/economy/policy/live-post-monetary-policy-press-conference-by-rbi-governor-shri-sanjay-malhotra/videoshow/136443597.cms",
+      "summary": "Watch Post Monetary Policy Press Conference by Shri Sanjay Malhotra, RBI Governor. Markets are awaiting a crucial decision as Governor Sanjay Malhotra announces the Monetary Policy Committee’s verdict.",
       "why": "RBI action or currency-market developments can affect rupee volatility, hedging costs and foreign-exchange conditions for businesses and investors.",
       "confidence": "low",
       "verified": false,
@@ -170,49 +194,18 @@
       "sources": [
         {
           "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/rbi-hikes-rates-opens-corporate-debt-market-to-fpis-7-big-takeaways-from-mpc/slideshow/136452982.cms",
-          "publishedAt": "2026-12-04T11:52:24+00:00"
-        }
-      ],
-      "firstSeen": "2026-12-04T11:52:24+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-04T19:08:04.994407+00:00",
-      "sourceQuality": "tier-2",
-      "trustedSourceCount": 0,
-      "primarySourceCount": 0,
-      "verificationScope": "source-backed",
-      "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
-    },
-    {
-      "id": "70e354a8e36740",
-      "cat": "Indian Markets",
-      "icon": "IN",
-      "categories": [
-        "Indian Markets"
-      ],
-      "title": "Puravankara eyes Rs 650cr revenue from new housing project in Bengaluru",
-      "publishedAt": "2026-12-04T13:01:22+00:00",
-      "importanceScore": 12.6,
-      "sourceCount": 1,
-      "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/puravankara-eyes-rs-650cr-revenue-from-new-housing-project-in-bengaluru/articleshow/136454974.cms",
-      "summary": "Puravankara Ltd plans to launch a new luxury residential project named Purva Horizon in Bengaluru soon. The project is expected to generate an estimated revenue of Rs 650 crore upon completion.",
-      "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
-      "confidence": "low",
-      "verified": false,
-      "editor": "Source-backed fallback",
-      "sources": [
+          "url": "https://economictimes.indiatimes.com/news/economy/policy/live-post-monetary-policy-press-conference-by-rbi-governor-shri-sanjay-malhotra/videoshow/136443597.cms",
+          "publishedAt": "2026-12-04T06:49:50+00:00"
+        },
         {
           "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/puravankara-eyes-rs-650cr-revenue-from-new-housing-project-in-bengaluru/articleshow/136454974.cms",
-          "publishedAt": "2026-12-04T13:01:22+00:00"
+          "url": "https://economictimes.indiatimes.com/news/economy/policy/live-rbi-governor-sanjay-malhotra-delivers-monetary-policy-statement/videoshow/136440312.cms",
+          "publishedAt": "2026-12-04T04:31:17+00:00"
         }
       ],
-      "firstSeen": "2026-12-04T13:01:22+00:00",
+      "firstSeen": "2026-12-04T06:49:50+00:00",
       "status": "New",
-      "lastChecked": "2026-12-04T19:08:04.994407+00:00",
+      "lastChecked": "2026-12-05T01:50:21.540125+00:00",
       "sourceQuality": "tier-2",
       "trustedSourceCount": 0,
       "primarySourceCount": 0,
@@ -222,156 +215,105 @@
       "lifecycle": "New"
     },
     {
-      "id": "122e0f062c2de0",
+      "id": "e4a9766339aa2a",
       "cat": "India",
       "icon": "🇮🇳",
       "categories": [
         "India"
       ],
-      "title": "India targets $1 trillion exports in FY27, eyes 16% growth against 3% global trade expansion: Piyush Goyal at Global Technology Summit",
-      "publishedAt": "2026-12-04T07:11:48+00:00",
-      "importanceScore": 11.8,
-      "sourceCount": 2,
-      "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-targets-1-trillion-exports-in-fy27-eyes-16-growth-against-3-global-trade-expansion-piyush-goyal-at-global-technology-summit/articleshow/136437084.cms",
-      "summary": "India has set an ambitious target of achieving USD 1 trillion in exports this financial year. The country expects a growth rate of 16%, significantly higher than the global trade growth rate.",
-      "why": "Trade developments can affect currencies, business costs, market access and the external balance of the economies involved.",
-      "confidence": "medium",
-      "verified": false,
-      "editor": "Source-backed fallback",
-      "sources": [
-        {
-          "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-targets-1-trillion-exports-in-fy27-eyes-16-growth-against-3-global-trade-expansion-piyush-goyal-at-global-technology-summit/articleshow/136437084.cms",
-          "publishedAt": "2026-12-04T00:57:03+00:00"
-        }
-      ],
-      "firstSeen": "2026-12-04T07:11:48+00:00",
-      "status": "Updated",
-      "lastChecked": "2026-12-04T19:08:04.994407+00:00",
-      "sourceQuality": "tier-2",
-      "trustedSourceCount": 0,
-      "primarySourceCount": 0,
-      "verificationScope": "source-backed",
-      "previousTitle": "India targets $1 trillion exports in FY27, eyes 16% growth against 3% global trade expansion: Piyush Goyal at Global Technology Summit",
-      "previousSummary": "India has set an ambitious target of achieving USD 1 trillion in exports this financial year. The country expects a growth rate of 16%, significantly higher than the global trade growth rate.",
-      "previousPublishedAt": "2026-12-04T07:11:48+00:00",
-      "previousSourceCount": 2,
-      "previousImportanceScore": 12.8,
-      "changed": false,
-      "change": "No material change since the previous brief.",
-      "lifecycle": "Continuing"
-    },
-    {
-      "id": "e8c87a8940eb7e",
-      "cat": "World",
-      "icon": "🌍",
-      "categories": [
-        "World"
-      ],
-      "title": "New York City to ban fast e-bikes after fatal crashes",
-      "publishedAt": "2026-12-04T00:19:25+00:00",
-      "importanceScore": 11.5,
+      "title": "RBI raises repo rate to 6%: Farms, factories and a world full of risks",
+      "publishedAt": "2026-12-04T07:48:03+00:00",
+      "importanceScore": 9.5,
       "sourceCount": 1,
-      "source": "feeds.bbci.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&at_campaign=rss",
-      "summary": "Sign In Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live Documentaries The New York City Council has voted to restrict high-speed e-bikes following a series of fatal crashes this summer. Nineteen people have died in incidents involving e-bikes so far this year, according to New York police, and the council says these new measures will increase safety.",
-      "why": "This matters because it could expand treatment options or demonstrate a clinically meaningful new medical technology.",
+      "source": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/news/economy/policy/rbi-raises-repo-rate-to-6-farms-factories-and-a-world-full-of-risks/videoshow/136445264.cms",
+      "summary": "The Reserve Bank of India has raised the repo rate by 0.50 percentage points to 6%, as rising retail inflation and food prices add to economic concerns. India's economy grew by 7.9% in the July-September quarter, but El Niño risks, pressure on farm output and global uncertainty remain key challenges.",
+      "why": "RBI action or currency-market developments can affect rupee volatility, hedging costs and foreign-exchange conditions for businesses and investors.",
       "confidence": "low",
       "verified": false,
       "editor": "Source-backed fallback",
       "sources": [
         {
-          "name": "feeds.bbci.co.uk",
-          "url": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-04T00:19:25+00:00"
+          "name": "economictimes.indiatimes.com",
+          "url": "https://economictimes.indiatimes.com/news/economy/policy/rbi-raises-repo-rate-to-6-farms-factories-and-a-world-full-of-risks/videoshow/136445264.cms",
+          "publishedAt": "2026-12-04T07:48:03+00:00"
         }
       ],
-      "firstSeen": "2026-12-04T00:19:25+00:00",
-      "status": "Updated",
-      "lastChecked": "2026-12-04T19:08:04.994407+00:00",
-      "sourceQuality": "tier-1",
-      "trustedSourceCount": 1,
+      "firstSeen": "2026-12-04T07:48:03+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-05T01:50:21.540125+00:00",
+      "sourceQuality": "tier-2",
+      "trustedSourceCount": 0,
       "primarySourceCount": 0,
       "verificationScope": "source-backed",
-      "previousTitle": "New York City to ban fast e-bikes after fatal crashes",
-      "previousSummary": "Sign In Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live Documentaries The New York City Council has voted to restrict high-speed e-bikes following a series of fatal crashes this summer. Nineteen people have died in incidents involving e-bikes so far this year, according to New York police, and the council says these new measures will increase safety.",
-      "previousPublishedAt": "2026-12-04T00:19:25+00:00",
-      "previousSourceCount": 1,
-      "previousImportanceScore": 12.5,
-      "changed": false,
-      "change": "No material change since the previous brief.",
-      "lifecycle": "Continuing"
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
     },
     {
-      "id": "213a4cec256dbb",
+      "id": "ffa018debd1dd3",
+      "cat": "India",
+      "icon": "🇮🇳",
+      "categories": [
+        "India"
+      ],
+      "title": "RBI lifts repo rate by 50 basis points to 6%",
+      "publishedAt": "2026-12-04T04:51:03+00:00",
+      "importanceScore": 9.0,
+      "sourceCount": 1,
+      "source": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/news/economy/policy/rbi-raises-repo-rate-by-50-bps-to-6-retains-calibrated-tightening-stance-amid-global-uncertainties/videoshow/136440834.cms",
+      "summary": "The Reserve Bank of India raised its policy repo rate by 50 basis points to 6 percent, stepping up monetary tightening amid rising inflation pressures. The central bank said it will retain a calibrated tightening stance to contain price pressures in the coming months.",
+      "why": "RBI action or currency-market developments can affect rupee volatility, hedging costs and foreign-exchange conditions for businesses and investors.",
+      "confidence": "medium",
+      "verified": false,
+      "editor": "Jarvis",
+      "sources": [
+        {
+          "name": "economictimes.indiatimes.com",
+          "url": "https://economictimes.indiatimes.com/news/economy/policy/rbi-raises-repo-rate-by-50-bps-to-6-retains-calibrated-tightening-stance-amid-global-uncertainties/videoshow/136440834.cms",
+          "publishedAt": "2026-12-04T04:51:03+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-04T04:51:03+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-05T01:50:21.540125+00:00",
+      "sourceQuality": "tier-2",
+      "trustedSourceCount": 0,
+      "primarySourceCount": 0,
+      "verificationScope": "single-source-reviewed",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
+    },
+    {
+      "id": "cfc02e97cb29e6",
       "cat": "AI",
       "icon": "✦",
       "categories": [
         "AI"
       ],
-      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-      "publishedAt": "2026-12-03T19:52:11+00:00",
-      "importanceScore": 11.5,
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "publishedAt": "2026-12-04T13:00:00+00:00",
+      "importanceScore": 8.7,
       "sourceCount": 1,
       "source": "techcrunch.com",
-      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-      "summary": "Nvidia CEO Jensen Huang was questioned aggressively by the Senate Banking Committee on Thursday over how his company’s powerful chips wound up in China in violation of export bans. In line with his previous statements, Huang repeatedly claimed that when Nvidia was selling billions of dollars’ worth of chips to Megaspeed — the Singaporean neocloud where Huang’s affair partner and suspected Chinese spy Alice Huang was an executive — he did not believe it was diverting chips to China.",
-      "why": "Trade developments can affect currencies, business costs, market access and the external balance of the economies involved.",
+      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "summary": "For now, one surprisingly mundane obstacle may be keeping rogue agents from spreading unchecked: finding and paying for the computing power they need to survive. They published the report in 2023, a time when ChatGPT still miscounted how many r’s the word _strawberry_ had.",
+      "why": "This matters because it could change AI capabilities, costs, adoption, regulation or competitive positioning.",
       "confidence": "low",
       "verified": false,
       "editor": "Source-backed fallback",
       "sources": [
         {
           "name": "techcrunch.com",
-          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-          "publishedAt": "2026-12-03T19:52:11+00:00"
+          "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+          "publishedAt": "2026-12-04T13:00:00+00:00"
         }
       ],
-      "firstSeen": "2026-12-03T19:52:11+00:00",
-      "status": "Updated",
-      "lastChecked": "2026-12-04T19:08:04.994407+00:00",
-      "sourceQuality": "tier-2",
-      "trustedSourceCount": 0,
-      "primarySourceCount": 0,
-      "verificationScope": "source-backed",
-      "previousTitle": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-      "previousSummary": "Nvidia CEO Jensen Huang was questioned aggressively by the Senate Banking Committee on Thursday over how his company’s powerful chips wound up in China in violation of export bans. In line with his previous statements, Huang repeatedly claimed that when Nvidia was selling billions of dollars’ worth of chips to Megaspeed — the Singaporean neocloud where Huang’s affair partner and suspected Chinese spy Alice Huang was an executive — he did not believe it was diverting chips to China.",
-      "previousPublishedAt": "2026-12-03T19:52:11+00:00",
-      "previousSourceCount": 1,
-      "previousImportanceScore": 11.5,
-      "changed": false,
-      "change": "No material change since the previous brief.",
-      "lifecycle": "Continuing"
-    },
-    {
-      "id": "98225738f91fd4",
-      "cat": "India",
-      "icon": "🇮🇳",
-      "categories": [
-        "India"
-      ],
-      "title": "India, US trade pact: Piyush Goyal says tariff rates matter less than securing better market access",
-      "publishedAt": "2026-12-03T19:16:48+00:00",
-      "importanceScore": 11.0,
-      "sourceCount": 1,
-      "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-pact-piyush-goyal-says-tariff-rates-matter-less-than-securing-better-market-access/articleshow/136432992.cms",
-      "summary": "The Indian Commerce and Industry Minister Piyush Goyal stated that India and the US are nearing a trade agreement. Additionally, India has finalized a free trade agreement with the EU, which is expected to be signed soon.",
-      "why": "Trade developments can affect currencies, business costs, market access and the external balance of the economies involved.",
-      "confidence": "low",
-      "verified": false,
-      "editor": "Source-backed fallback",
-      "sources": [
-        {
-          "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-pact-piyush-goyal-says-tariff-rates-matter-less-than-securing-better-market-access/articleshow/136432992.cms",
-          "publishedAt": "2026-12-03T19:16:48+00:00"
-        }
-      ],
-      "firstSeen": "2026-12-03T19:16:48+00:00",
+      "firstSeen": "2026-12-04T13:00:00+00:00",
       "status": "New",
-      "lastChecked": "2026-12-04T19:08:04.994407+00:00",
+      "lastChecked": "2026-12-05T01:50:21.540125+00:00",
       "sourceQuality": "tier-2",
       "trustedSourceCount": 0,
       "primarySourceCount": 0,
@@ -381,21 +323,21 @@
       "lifecycle": "New"
     }
   ],
-  "jarvisEditedCount": 2,
-  "finalRejectedCount": 0,
-  "previousUpdated": "2026-12-04T09:43:12.704112+00:00",
+  "jarvisEditedCount": 4,
+  "finalRejectedCount": 1,
+  "previousUpdated": "2026-12-04T19:08:04.994407+00:00",
   "changeSummary": {
-    "new": 5,
+    "new": 7,
     "updated": 1,
-    "continuing": 3
+    "continuing": 0
   },
   "sourceQualityModel": "primary / tier-1 / tier-2 / general",
   "verificationPolicy": "Verified requires tier-1/primary evidence or at least two distinct sources.",
   "history": {
     "availableFrom": "2026-12-02T16:10:51.068514+00:00",
-    "updated": "2026-12-04T19:08:04.994407+00:00",
-    "snapshotCount": 4,
-    "eventCount": 58,
+    "updated": "2026-12-05T01:50:21.540125+00:00",
+    "snapshotCount": 5,
+    "eventCount": 62,
     "retentionHours": 72
   }
 }
