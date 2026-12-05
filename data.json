@@ -1,62 +1,57 @@
 {
-  "updated": "2026-12-05T10:45:58.852890+00:00",
+  "updated": "2026-12-05T19:17:04.715534+00:00",
   "engine": "Briefly Intelligence v2",
   "editor": "Jarvis verified when evidence supports it; source-backed fallback otherwise",
   "windowHours": 24,
   "coverage": {
-    "rawCandidates": 80,
-    "nonNoiseCandidates": 80,
-    "officialOrPrimaryCandidates": 22,
-    "enrichedCandidates": 77,
-    "readableCandidates": 54,
-    "eventClusters": 53,
-    "materialEvents": 26,
-    "selectedEvents": 9,
-    "seededStories": 9,
+    "rawCandidates": 74,
+    "nonNoiseCandidates": 73,
+    "officialOrPrimaryCandidates": 14,
+    "enrichedCandidates": 73,
+    "readableCandidates": 48,
+    "eventClusters": 48,
+    "materialEvents": 19,
+    "selectedEvents": 6,
+    "seededStories": 6,
     "corroboratedStories": 0,
     "addedCorroboratingSources": 0
   },
   "stories": [
     {
-      "id": "879ebf82e81425",
-      "cat": "Canada",
-      "icon": "🇨🇦",
+      "id": "4b4387dcb1f670",
+      "cat": "India",
+      "icon": "🇮🇳",
       "categories": [
-        "Canada"
+        "India"
       ],
-      "title": "Canadian unemployment rate drops to 6.4% as 24,000 jobs added in November",
-      "publishedAt": "2026-12-04T13:38:36+00:00",
-      "importanceScore": 15.6,
+      "title": "Bank of Baroda Research warns El Nino and global inflation could prompt two RBI rate hikes",
+      "publishedAt": "2026-12-05T09:05:03+00:00",
+      "importanceScore": 15.3,
       "sourceCount": 1,
-      "source": "cbc.ca",
-      "url": "https://www.cbc.ca/news/business/canada-jobs-unemployment-november-9.7447796?cmp=rss",
-      "summary": "Statistics Canada reported that the economy added 24,000 jobs in November, ending a three‑month streak of job losses. The increase in employment and a decline in job seekers lowered the national unemployment rate to 6.4%, down from 6.7% in October and back to the August level. Economists noted the rebound could lead the Bank of Canada to raise its policy rate at its next meeting.",
-      "why": "The labour‑market improvement influences monetary‑policy decisions and consumer confidence.",
-      "confidence": "high",
-      "verified": true,
+      "source": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/news/economy/policy/el-nino-global-inflation-risks-may-push-rbi-to-deliver-two-more-rate-hikes-bank-of-baroda-research/articleshow/136475546.cms",
+      "summary": "Bank of Baroda Research said that the combination of El Nino‑related weather impacts and broader global inflation pressures may compel the Reserve Bank of India to enact two further interest‑rate hikes. The note cautioned that rising price pressures could force tighter monetary policy.",
+      "why": "RBI action or currency-market developments can affect rupee volatility, hedging costs and foreign-exchange conditions for businesses and investors.",
+      "confidence": "medium",
+      "verified": false,
       "editor": "Jarvis",
       "sources": [
         {
-          "name": "cbc.ca",
-          "url": "https://www.cbc.ca/news/business/canada-jobs-unemployment-november-9.7447796?cmp=rss",
-          "publishedAt": "2026-12-04T13:38:36+00:00"
+          "name": "economictimes.indiatimes.com",
+          "url": "https://economictimes.indiatimes.com/news/economy/policy/el-nino-global-inflation-risks-may-push-rbi-to-deliver-two-more-rate-hikes-bank-of-baroda-research/articleshow/136475546.cms",
+          "publishedAt": "2026-12-05T09:05:03+00:00"
         }
       ],
-      "firstSeen": "2026-12-04T13:38:36+00:00",
-      "status": "Updated",
-      "lastChecked": "2026-12-05T10:45:58.852890+00:00",
-      "sourceQuality": "tier-1",
-      "trustedSourceCount": 1,
+      "firstSeen": "2026-12-05T09:05:03+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-05T19:17:04.715534+00:00",
+      "sourceQuality": "tier-2",
+      "trustedSourceCount": 0,
       "primarySourceCount": 0,
-      "verificationScope": "strong-source-or-corroborated",
-      "previousTitle": "Canadian unemployment rate falls to 6.4% as 24,000 jobs added in November",
-      "previousSummary": "Statistics Canada reported that Canada added 24,000 jobs in November, ending a three‑month streak of job losses. The increase in employment and a decline in job seekers lowered the unemployment rate to 6.4%, down from 6.7% in October and back to August’s level. Economists said the data could lead the Bank of Canada to raise its policy rate at its next meeting.",
-      "previousPublishedAt": "2026-12-04T13:38:36+00:00",
-      "previousSourceCount": 2,
-      "previousImportanceScore": 16.4,
-      "changed": false,
-      "change": "No material change since the previous brief.",
-      "lifecycle": "Continuing"
+      "verificationScope": "single-source-reviewed",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
     },
     {
       "id": "212080d4214844",
@@ -65,14 +60,14 @@
       "categories": [
         "World"
       ],
-      "title": "Militant attack on Reko Diq mine in Pakistan kills five, wounds 14, and seizes dozens of hostages",
-      "publishedAt": "2026-12-05T08:10:36+00:00",
-      "importanceScore": 13.7,
+      "title": "Militant attack on Reko Diq copper mine kills three foreigners and five Pakistanis",
+      "publishedAt": "2026-12-05T18:08:07+00:00",
+      "importanceScore": 13.9,
       "sourceCount": 1,
       "source": "feeds.bbci.co.uk",
       "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "summary": "Five people – four civilians and one security staff member – were killed and 14 injured during a militant assault on the Reko Diq copper‑gold project in Balochistan. About two dozen hostages were taken, including at least two Australians and two South Africans. Security forces killed three of the attackers and Barrick Mining said staff safety is its top priority and it is working with authorities.",
-      "why": "The incident endangers foreign workers and could disrupt a major mining operation in a geopolitically sensitive area.",
+      "summary": "Three foreign nationals – one Australian and two South Africans – and five Pakistani workers were killed in a militant assault on the Reko Diq copper mining project in Balochistan. Seven attackers were killed during a rescue operation, 14 people were wounded, and the Balochistan Liberation Front said it was holding dozens of hostages.",
+      "why": "The incident underscores the security risks faced by foreign workers and investors in Balochistan.",
       "confidence": "high",
       "verified": true,
       "editor": "Jarvis",
@@ -80,91 +75,24 @@
         {
           "name": "feeds.bbci.co.uk",
           "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-05T08:10:36+00:00"
+          "publishedAt": "2026-12-05T18:08:07+00:00"
         }
       ],
       "firstSeen": "2026-12-05T08:10:36+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-05T10:45:58.852890+00:00",
+      "status": "Updated",
+      "lastChecked": "2026-12-05T19:17:04.715534+00:00",
       "sourceQuality": "tier-1",
       "trustedSourceCount": 1,
       "primarySourceCount": 0,
       "verificationScope": "strong-source-or-corroborated",
+      "previousTitle": "Militant attack on Reko Diq mine in Pakistan kills five, wounds 14, and seizes dozens of hostages",
+      "previousSummary": "Five people – four civilians and one security staff member – were killed and 14 injured during a militant assault on the Reko Diq copper‑gold project in Balochistan. About two dozen hostages were taken, including at least two Australians and two South Africans. Security forces killed three of the attackers and Barrick Mining said staff safety is its top priority and it is working with authorities.",
+      "previousPublishedAt": "2026-12-05T08:10:36+00:00",
+      "previousSourceCount": 1,
+      "previousImportanceScore": 13.7,
       "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
-    },
-    {
-      "id": "ec35a3c6b4d03d",
-      "cat": "Indian Markets",
-      "icon": "IN",
-      "categories": [
-        "Indian Markets"
-      ],
-      "title": "Coal India and Infosys among 5 stocks with highest dividend yield. Check details",
-      "publishedAt": "2026-12-05T07:27:14+00:00",
-      "importanceScore": 12.3,
-      "sourceCount": 1,
-      "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/coal-india-and-infosys-among-5-stocks-with-highest-dividend-yield-check-details/slideshow/136474106.cms",
-      "summary": "Here are the top 5 stocks which have the highest dividend yield, as reported by ETWealth. (Data as of November 26, 2026) Coal India had a dividend yield of around 6.9%.",
-      "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
-      "confidence": "low",
-      "verified": false,
-      "editor": "Source-backed fallback",
-      "sources": [
-        {
-          "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/coal-india-and-infosys-among-5-stocks-with-highest-dividend-yield-check-details/slideshow/136474106.cms",
-          "publishedAt": "2026-12-05T07:27:14+00:00"
-        }
-      ],
-      "firstSeen": "2026-12-05T07:27:14+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-05T10:45:58.852890+00:00",
-      "sourceQuality": "tier-2",
-      "trustedSourceCount": 0,
-      "primarySourceCount": 0,
-      "verificationScope": "source-backed",
-      "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
-    },
-    {
-      "id": "71b0a5f378d8a3",
-      "cat": "Indian Markets",
-      "icon": "IN",
-      "categories": [
-        "Indian Markets"
-      ],
-      "title": "Concurrent Gainers: 4 stocks gain for 5 days in a row",
-      "publishedAt": "2026-12-05T07:34:33+00:00",
-      "importanceScore": 12.1,
-      "sourceCount": 1,
-      "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-4-stocks-gain-for-5-days-in-a-row/slideshow/136474250.cms",
-      "summary": "Over the five trading sessions ending December 4, the Sensex surged 0.52%, or 429.57 points, to close at 83,796, marking gains in two of the five sessions. 4 stocks from the BSE 500 index advanced in all five consecutive sessions from November 30 to December 4, delivering cumulative returns ranging from 3% to 8%.",
-      "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
-      "confidence": "low",
-      "verified": false,
-      "editor": "Source-backed fallback",
-      "sources": [
-        {
-          "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-4-stocks-gain-for-5-days-in-a-row/slideshow/136474250.cms",
-          "publishedAt": "2026-12-05T07:34:33+00:00"
-        }
-      ],
-      "firstSeen": "2026-12-05T07:34:33+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-05T10:45:58.852890+00:00",
-      "sourceQuality": "tier-2",
-      "trustedSourceCount": 0,
-      "primarySourceCount": 0,
-      "verificationScope": "source-backed",
-      "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
+      "change": "Material details changed since the previous brief.",
+      "lifecycle": "Updated"
     },
     {
       "id": "7f968466e8c5a6",
@@ -193,149 +121,154 @@
       ],
       "firstSeen": "2026-12-04T22:07:35+00:00",
       "status": "Updated",
-      "lastChecked": "2026-12-05T10:45:58.852890+00:00",
+      "lastChecked": "2026-12-05T19:17:04.715534+00:00",
       "sourceQuality": "tier-2",
       "trustedSourceCount": 0,
       "primarySourceCount": 0,
       "verificationScope": "source-backed",
-      "previousTitle": "TSMC announces additional $100 billion investment in Arizona chip campus",
-      "previousSummary": "On Friday, Dec 4 2026, Taiwan Semiconductor Manufacturing Company (TSMC) said it will invest an additional $100 billion in its Arizona manufacturing complex, which already hosts five factories. The announcement was made during a groundbreaking ceremony for a new wafer fab, with Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan and Qualcomm CEO Cristiano Amon on stage; Nvidia CEO Jensen Huang was not present.",
+      "previousTitle": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "previousSummary": "The company said Friday it will invest another $100 billion into its massive chip-making campus in Arizona, which is already home to five factories. chip manufacturing site, a decision that began with a $12 billion investment and has since grown to $265 billion , according to the company.",
       "previousPublishedAt": "2026-12-04T22:07:35+00:00",
       "previousSourceCount": 1,
-      "previousImportanceScore": 13.0,
-      "changed": true,
-      "change": "Material facts or figures changed since the previous brief.",
-      "lifecycle": "Updated"
+      "previousImportanceScore": 11.7,
+      "changed": false,
+      "change": "No material change since the previous brief.",
+      "lifecycle": "Continuing"
     },
     {
-      "id": "e6c98c5ef19be6",
-      "cat": "World",
-      "icon": "🌍",
+      "id": "e7fd4081ede6c4",
+      "cat": "Indian Markets",
+      "icon": "IN",
       "categories": [
-        "World"
+        "Indian Markets"
       ],
-      "title": "Five killed in explosion at Russian nuclear centre, officials say",
-      "publishedAt": "2026-12-04T18:19:52+00:00",
-      "importanceScore": 11.7,
+      "title": "Wall Street's big money-makers: These 11 S&P 500 stocks deliver up to 759% returns in 2026",
+      "publishedAt": "2026-12-05T09:34:37+00:00",
+      "importanceScore": 11.3,
       "sourceCount": 1,
-      "source": "feeds.bbci.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-      "summary": "Five people have been killed in an explosion at a nuclear research centre in the central Russian town of Sarov, local officials have said. The centre in the Nizhny Novgorod region, 370km (230 miles) south-east of Moscow, is used for Russian nuclear weapons research and development.",
-      "why": "This matters because it could affect economic conditions, trade, technology, public systems or international decisions.",
+      "source": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/wall-streets-big-money-makers-these-11-sampp-500-stocks-deliver-up-to-759-returns-in-2026/slideshow/136476634.cms",
+      "summary": "Wall Street has produced some spectacular stock market winners in 2026, with shares of Moderna surging 759.07% year-to-date, while several other S&P 500 companies have delivered gains of more than 100%. According to data from Vested Finance, 11 S&P 500 stocks have generated returns ranging from 110.66% to 759.07% in 2026.",
+      "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
       "confidence": "low",
       "verified": false,
       "editor": "Source-backed fallback",
       "sources": [
         {
-          "name": "feeds.bbci.co.uk",
-          "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-04T18:19:52+00:00"
+          "name": "economictimes.indiatimes.com",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/wall-streets-big-money-makers-these-11-sampp-500-stocks-deliver-up-to-759-returns-in-2026/slideshow/136476634.cms",
+          "publishedAt": "2026-12-05T09:34:37+00:00"
         }
       ],
-      "firstSeen": "2026-12-04T18:19:52+00:00",
+      "firstSeen": "2026-12-05T09:34:37+00:00",
       "status": "New",
-      "lastChecked": "2026-12-05T10:45:58.852890+00:00",
-      "sourceQuality": "tier-1",
-      "trustedSourceCount": 1,
-      "primarySourceCount": 0,
-      "verificationScope": "source-backed",
-      "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
-    },
-    {
-      "id": "a3f03c6a678d9c",
-      "cat": "World",
-      "icon": "🌍",
-      "categories": [
-        "World"
-      ],
-      "title": "What we know about deadly accident at Russian nuclear centre",
-      "publishedAt": "2026-12-04T14:19:25+00:00",
-      "importanceScore": 11.5,
-      "sourceCount": 1,
-      "source": "feeds.bbci.co.uk",
-      "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
-      "summary": "Sign In Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live Documentaries Five employees have been killed in an accident at a nuclear research centre in central Russia, local officials say. The centre - part of Russia's state nuclear corporation Rosatom - is located south-east of Moscow.",
-      "why": "This matters because it could expand treatment options or demonstrate a clinically meaningful new medical technology.",
-      "confidence": "low",
-      "verified": false,
-      "editor": "Source-backed fallback",
-      "sources": [
-        {
-          "name": "feeds.bbci.co.uk",
-          "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-04T14:19:25+00:00"
-        }
-      ],
-      "firstSeen": "2026-12-04T14:19:25+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-05T10:45:58.852890+00:00",
-      "sourceQuality": "tier-1",
-      "trustedSourceCount": 1,
-      "primarySourceCount": 0,
-      "verificationScope": "source-backed",
-      "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
-    },
-    {
-      "id": "cfc02e97cb29e6",
-      "cat": "AI",
-      "icon": "✦",
-      "categories": [
-        "AI"
-      ],
-      "title": "The biggest obstacle to runaway AI is paying for compute",
-      "publishedAt": "2026-12-04T13:00:00+00:00",
-      "importanceScore": 8.7,
-      "sourceCount": 1,
-      "source": "techcrunch.com",
-      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-      "summary": "For now, one surprisingly mundane obstacle may be keeping rogue agents from spreading unchecked: finding and paying for the computing power they need to survive. They published the report in 2023 , a time when ChatGPT still miscounted how many r’s the word strawberry had.",
-      "why": "This matters because it could change AI capabilities, costs, adoption, regulation or competitive positioning.",
-      "confidence": "low",
-      "verified": false,
-      "editor": "Source-backed fallback",
-      "sources": [
-        {
-          "name": "techcrunch.com",
-          "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-          "publishedAt": "2026-12-04T13:00:00+00:00"
-        }
-      ],
-      "firstSeen": "2026-12-04T13:00:00+00:00",
-      "status": "Updated",
-      "lastChecked": "2026-12-05T10:45:58.852890+00:00",
+      "lastChecked": "2026-12-05T19:17:04.715534+00:00",
       "sourceQuality": "tier-2",
       "trustedSourceCount": 0,
       "primarySourceCount": 0,
       "verificationScope": "source-backed",
-      "previousTitle": "The biggest obstacle to runaway AI is paying for compute",
-      "previousSummary": "For now, one surprisingly mundane obstacle may be keeping rogue agents from spreading unchecked: finding and paying for the computing power they need to survive. They published the report in 2023, a time when ChatGPT still miscounted how many r’s the word _strawberry_ had.",
-      "previousPublishedAt": "2026-12-04T13:00:00+00:00",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
+    },
+    {
+      "id": "ec35a3c6b4d03d",
+      "cat": "Indian Markets",
+      "icon": "IN",
+      "categories": [
+        "Indian Markets"
+      ],
+      "title": "Coal India and Infosys among 5 stocks with highest dividend yield. Check details",
+      "publishedAt": "2026-12-05T07:27:14+00:00",
+      "importanceScore": 11.3,
+      "sourceCount": 1,
+      "source": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/coal-india-and-infosys-among-5-stocks-with-highest-dividend-yield-check-details/slideshow/136474106.cms",
+      "summary": "Here are the top 5 stocks which have the highest dividend yield, as reported by ETWealth. (Data as of November 26, 2026) Coal India had a dividend yield of around 6.9%.",
+      "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
+      "confidence": "low",
+      "verified": false,
+      "editor": "Source-backed fallback",
+      "sources": [
+        {
+          "name": "economictimes.indiatimes.com",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/coal-india-and-infosys-among-5-stocks-with-highest-dividend-yield-check-details/slideshow/136474106.cms",
+          "publishedAt": "2026-12-05T07:27:14+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-05T07:27:14+00:00",
+      "status": "Updated",
+      "lastChecked": "2026-12-05T19:17:04.715534+00:00",
+      "sourceQuality": "tier-2",
+      "trustedSourceCount": 0,
+      "primarySourceCount": 0,
+      "verificationScope": "source-backed",
+      "previousTitle": "Coal India and Infosys among 5 stocks with highest dividend yield. Check details",
+      "previousSummary": "Here are the top 5 stocks which have the highest dividend yield, as reported by ETWealth. (Data as of November 26, 2026) Coal India had a dividend yield of around 6.9%.",
+      "previousPublishedAt": "2026-12-05T07:27:14+00:00",
       "previousSourceCount": 1,
-      "previousImportanceScore": 8.7,
+      "previousImportanceScore": 12.3,
+      "changed": false,
+      "change": "No material change since the previous brief.",
+      "lifecycle": "Continuing"
+    },
+    {
+      "id": "71b0a5f378d8a3",
+      "cat": "Indian Markets",
+      "icon": "IN",
+      "categories": [
+        "Indian Markets"
+      ],
+      "title": "Concurrent Gainers: 4 stocks gain for 5 days in a row",
+      "publishedAt": "2026-12-05T07:34:33+00:00",
+      "importanceScore": 11.1,
+      "sourceCount": 1,
+      "source": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-4-stocks-gain-for-5-days-in-a-row/slideshow/136474250.cms",
+      "summary": "Over the five trading sessions ending December 4, the Sensex surged 0.52%, or 429.57 points, to close at 83,796, marking gains in two of the five sessions. 4 stocks from the BSE 500 index advanced in all five consecutive sessions from November 30 to December 4, delivering cumulative returns ranging from 3% to 8%.",
+      "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
+      "confidence": "low",
+      "verified": false,
+      "editor": "Source-backed fallback",
+      "sources": [
+        {
+          "name": "economictimes.indiatimes.com",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-4-stocks-gain-for-5-days-in-a-row/slideshow/136474250.cms",
+          "publishedAt": "2026-12-05T07:34:33+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-05T07:34:33+00:00",
+      "status": "Updated",
+      "lastChecked": "2026-12-05T19:17:04.715534+00:00",
+      "sourceQuality": "tier-2",
+      "trustedSourceCount": 0,
+      "primarySourceCount": 0,
+      "verificationScope": "source-backed",
+      "previousTitle": "Concurrent Gainers: 4 stocks gain for 5 days in a row",
+      "previousSummary": "Over the five trading sessions ending December 4, the Sensex surged 0.52%, or 429.57 points, to close at 83,796, marking gains in two of the five sessions. 4 stocks from the BSE 500 index advanced in all five consecutive sessions from November 30 to December 4, delivering cumulative returns ranging from 3% to 8%.",
+      "previousPublishedAt": "2026-12-05T07:34:33+00:00",
+      "previousSourceCount": 1,
+      "previousImportanceScore": 12.1,
       "changed": false,
       "change": "No material change since the previous brief.",
       "lifecycle": "Continuing"
     }
   ],
-  "jarvisEditedCount": 3,
-  "finalRejectedCount": 1,
-  "previousUpdated": "2026-12-05T01:50:21.540125+00:00",
+  "jarvisEditedCount": 2,
+  "finalRejectedCount": 0,
+  "previousUpdated": "2026-12-05T10:45:58.852890+00:00",
   "changeSummary": {
-    "new": 5,
+    "new": 2,
     "updated": 1,
-    "continuing": 2
+    "continuing": 3
   },
   "sourceQualityModel": "primary / tier-1 / tier-2 / general",
   "verificationPolicy": "Verified requires tier-1/primary evidence or at least two distinct sources.",
   "history": {
-    "availableFrom": "2026-12-02T16:10:51.068514+00:00",
-    "updated": "2026-12-05T10:45:58.852890+00:00",
+    "availableFrom": "2026-12-03T18:13:38.648218+00:00",
+    "updated": "2026-12-05T19:17:04.715534+00:00",
     "snapshotCount": 6,
-    "eventCount": 62,
+    "eventCount": 61,
     "retentionHours": 72
   }
 }
