@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T01:14:32.726087+00:00",
+  "updated": "2026-12-06T09:28:35.014646+00:00",
   "engine": "Briefly Markets Intelligence v1",
   "policy": "Index direction comes from market data; causal drivers are stated only when collected sources explicitly connect them to the same-direction final move. Otherwise items are labeled context.",
   "markets": {
@@ -9,13 +9,7 @@
       "direction": "flat",
       "move": "S&P/TSX Composite -0.04%",
       "why": "No single verified causal driver for the final move was established in the collected sources; the items below are context rather than proven causes.",
-      "drivers": [
-        {
-          "label": "No explicit driver",
-          "detail": "Sources only reported the decline without linking it to any particular news or data.",
-          "kind": "context"
-        }
-      ],
+      "drivers": [],
       "sectors": [],
       "confidence": "low",
       "primaryIndex": {
@@ -32,47 +26,24 @@
         "source": "Yahoo Finance daily chart feed"
       },
       "secondaryIndex": null,
-      "sources": [
-        {
-          "name": "Investing.com India",
-          "title": "Canada shares lower at close of trade; S&P/TSX Composite down 0.04% - Investing.com India",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNY0NoVzZZano3bHJDbnlqdm9GMUM3QjFrWkoyeUFpeHBXZ0cyUWZiSWlPWTgtWjRld0Z1NS04aldFQTlLdHR3d1diOVVSVzZXMnNYcFZLLVJvSTU4UFBoZjdsTlFXb1Z5RFA3WU5PeUlSZWxhdzJsb0RkQ3RRQ3lNakU2SktZZzRRMXUxcXVIMEpaamp4YWVpR240b2JsVG1CZExSMXVxZ1NseG9MU0ZhNzhsN3ZJSmdjOFE?oc=5",
-          "publishedAt": "2026-12-05T03:04:46+00:00"
-        },
-        {
-          "name": "Baystreet.ca",
-          "title": "TSX Gains Ground to Start Tuesday - Baystreet.ca",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9NRldDSWI4bUxxdEluZTljdnhSdUFwQ1dfZXU1MlEzb3Vva1ppdUVWemExbm05Yk5uUG5ZbkNRR1QzWXgxNU1Oa2tZS3VsQjF6Q0w1MFA4UkRZUUU5SU1pZ2xqaU1XWWcxamVLdHZqMno5X3JOZGR1RNIBeEFVX3lxTE9NRldDSWI4bUxxdEluZTljdnhSdUFwQ1dfZXU1MlEzb3Vva1ppdUVWemExbm05Yk5uUG5ZbkNRR1QzWXgxNU1Oa2tZS3VsQjF6Q0w1MFA4UkRZUUU5SU1pZ2xqaU1XWWcxamVLdHZqMno5X3JOZGR1RA?oc=5",
-          "publishedAt": "2026-12-05T08:21:30+00:00"
-        }
-      ],
-      "evidenceCount": 2
+      "sources": [],
+      "evidenceCount": 0
     },
     "India": {
       "label": "India",
       "headline": "Nifty 50 rose 0.20%",
       "direction": "up",
       "move": "Nifty 50 +0.20%",
-      "why": "Same-day market coverage explicitly linked the final move to: RBI Rate Concerns, Crude Surge; RBI Policy, Sensex and Nifty End Week in Positive Territory; modest gains as profit-booking caps rally.",
+      "why": "Same-day market coverage explicitly linked the final move to: RBI Policy, Sensex and Nifty End Week in Positive Territory; marginal gains.",
       "drivers": [
-        {
-          "label": "RBI Rate Concerns, Crude Surge",
-          "detail": "The Indian Awaaz explicitly links the same-direction market move to this factor in its market headline.",
-          "kind": "driver"
-        },
         {
           "label": "RBI Policy, Sensex and Nifty End Week in Positive Territory",
           "detail": "Hindusthan Samachar English explicitly links the same-direction market move to this factor in its market headline.",
           "kind": "driver"
         },
         {
-          "label": "modest gains as profit-booking caps rally",
-          "detail": "ANI News explicitly links the same-direction market move to this factor in its market headline.",
-          "kind": "driver"
-        },
-        {
-          "label": "banking stocks rally, NIFTY Smallcap 100 outperforms; check top movers",
-          "detail": "Upstox explicitly links the same-direction market move to this factor in its market headline.",
+          "label": "marginal gains",
+          "detail": "Awaz The Voice explicitly links the same-direction market move to this factor in its market headline.",
           "kind": "driver"
         }
       ],
@@ -106,10 +77,22 @@
       },
       "sources": [
         {
-          "name": "The Indian Awaaz",
-          "title": "Dec 02: Sensex, Nifty Extend Losses for Second Day as RBI Rate Concerns, Crude Surge - The Indian Awaaz",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVl8wQU5idXlpMC1jR040WjQtWWZQLXhtUC1lU3BEU3BBRDVsaTBEeDhEeDI2SXVTaU9aYXlaZ2FibHNPQUFXY1J6VjFJZ0g3YTZ5bmhNZTk0VWxrQ01qYWp3TmRtR09rRE0tMnFvX3ItdV93RXlJM2Rfc1VHbTJvTXhTMnlzQThUemRydWtMb3ZjZWtvSk1uQ05fMFBuM2U2Z1M3WkRPMW84VmVoM0E?oc=5",
-          "publishedAt": "2026-12-05T22:30:48+00:00"
+          "name": "Livemint",
+          "title": "Stock market outlook: US Fed meeting to FII flows - 5 factors that will dictate Sensex, Nifty next week - Livemint",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNVk1JZ0ZFQUV0dlFlSVZ3N3lRME40TUlXc3NKY1dyTXlYd3Q1ZS1IX3JoYWZJZjZlaUdYNlJ2Wnp5SV8xWjBVSGk2Z084UmF5Vlp5SlYyc3JDcjJDSmx5RlFMX0lJYkdEUkxLSms5VllrZU9FWkNXMkdmbXF1SUZLdTBxT04tMXZBMmdBb2FVNkhtblRtdUg5eG1MXzNUWWZqUkJHNVJVRklKbVI5UXJSY1ZVNmhicnpFRm1ES20zaS1VWVFTZUdEbXFOUUFOcEVnNk5DU0JIR3VDZjZlOXR1MEptUFlJOHRZWG1WRTJYNUY1ZVpYRTd4WTQ5S242d9IBgwJBVV95cUxNQjdUX3NMaThXSHlyU0N4OWxBZkNwQkNnWDBBc1VKNDZNWTNrU3RtVTRwX3cxYjA4cUhMWXFSN0hZQ3hiQkE5d1EzYU54OHg4R290M2ZHME83MTRqalZMdW5RZVJtSWg5ODJCRnhRMjRGOTE5ZmVCMnlmQzdUMjMzd3BWVkUwVmF4M2dLX0w1LTdkZUtYc0pkUXJ1MEpGeFN2OGdlaVVxa3B1NmhEdm1PXzJodlhQZUloMDZpdDJjV19uaVlCUzZ3X3ZwYkhHVDkyN1VOcmRKU3ptWUVmMWc3Z05PcHkzUjBHbmpEeXpHM1JvOEc0cS16OXRFZTlkTHlFSXp3?oc=5",
+          "publishedAt": "2026-12-06T05:12:56+00:00"
+        },
+        {
+          "name": "theopenpress.in",
+          "title": "Stock Market Today, 6 December 2026: Sensex Rises 430 Points, Nifty Near 25,700; What to Watch on Monday? - theopenpress.in",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZzFVOUQwY002OHpTR00waXdHV01JUjVlZDJEc0VZZng3c1lDQ1g0TWMxel9qcTVNQ2dhX3J2NWpjbXNrSGVEaXJPVGhwY1k0QUNQUUJENHRYSDNGNnBCcFByLTdSdUxGbEJOUDRDLWJoMXpLcld3UEtGMldONlk5el9sZ1psUQ?oc=5",
+          "publishedAt": "2026-12-06T08:11:47+00:00"
+        },
+        {
+          "name": "theopenpress.in",
+          "title": "Stock Market Today, 5 December 2026: Sensex, Nifty Closed as Investors Assess Friday’s Market Recovery - theopenpress.in",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQY1BfSmRjNDR2cFdmR3BXTkxCZG5ub0c0eEQ3QjZpREcwWFl0SWQ4SEtxTFdlS1ZaNkNSaUlVazNheEdlMEF1RC1qQTd6bUlQY2RPazNfVzBTajBrM3RZMEtVNzhQdGZWejViZ0JtaE1Pb211TzVZbGJNMmRUdmFMV2p0VUI1bkIt?oc=5",
+          "publishedAt": "2026-12-05T16:02:00+00:00"
         },
         {
           "name": "Hindusthan Samachar English",
@@ -124,22 +107,10 @@
           "publishedAt": "2026-12-05T10:03:22+00:00"
         },
         {
-          "name": "ANI News",
-          "title": "Sensex, Nifty end volatile week with modest gains as profit-booking caps rally - ANI News",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNY2tPRy1jb3VRVlFmTzJnVHpaMG5FY1psbVZ5MjNmNjlPZ2t0bk1SSWZYLUhNYjdZY2RwRXJLTFVCQXp6R2d1R2I2S0ZQNC0yTVotZ3pYbmlqQVhaUjBKNTltOUYyZ3RtRnNaVUtFeTk3anU5MUktaWxaNklGa3otN215UTY5alFuOC1PRnFzNmJ4dy1GMzBta1UzOHc1MEVnOTUtMmN6bHF1VEZ6WFB6SkQ0TDhvYTBBREhnWjlTZTFjM2ZWY0JJ?oc=5",
-          "publishedAt": "2026-12-05T09:21:00+00:00"
-        },
-        {
-          "name": "Upstox",
-          "title": "Market weekly wrap: NIFTY50, SENSEX rebound as banking stocks rally, NIFTY Smallcap 100 outperforms; check top movers - Upstox",
-          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOLXRLVmtfc3E5LXVqelpYUTl0ZXFsbk9DZzRjRTdNT3gtRTl0OTQwNUNjUy1HMzNSM2xBbVY4NFVzUjFndXE0UmE1dVZRa2lVV0xEZHduX1BxbFljcGR3eHFXWUtwcWRDSFBtandLemU3aURKSFViQUVnWk4xSm04ak9EWEZPaWFhbTJEN2lpYktVNzZxVU5ZUGNYNXI0RTQtakhZNTBNU2VmMEJFRk0tcVlHYVRLdVVKamFwLUlfUENmZjExX2Z2ZFlWSEVabzRQdWpmZXQ2b1ZOR2ZpN3RTd3Y5SzN4WUwyU2FsWkVxM0laRThReXpwQ2pNYkJZZnVUbzE4?oc=5",
-          "publishedAt": "2026-12-05T05:31:40+00:00"
-        },
-        {
-          "name": "HDFC Sky",
-          "title": "Sensex, Nifty Weekly Gains as RBI Hikes Repo Rate - HDFC Sky",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaW5hMVNsM2d3SGVXdzAzbnpMMkRPV0dCQ0FVcHRyU0JxVTdoM05POEQxdTNpLTNSZVNyQmhHOFUyWk5DM2daX0kxQXJ0NGotOXJhbVc5ZF9VQzJ0RTFPbUJqd0N4SW00WnZnTWtoUF8tRVptSmhWOS01UzZ3UnlVM0ZsZ19UX3lCMjFwejRXbDBQcWRhVEZpNi1FTE1FYVVUSHBneEE5OGo?oc=5",
-          "publishedAt": "2026-12-05T03:45:24+00:00"
+          "name": "theopenpress.in",
+          "title": "Sensex Today, 6 December 2026: BSE Sensex Jumps 430 Points,… - theopenpress.in",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRmNiMEMzaWRITkxuUl93QTVxMjNnNmVfX01PNFFRQ0ZSTlRnQUJKVDlwRjZBNlVKMnFGQmFPUVRIUENrdkR6OWx2dkExYTFxN196OXIyQlhOSjhoTW1JTFR2Q3lYNUUwUlQweHV0ZFJMc0E5M0x4TENZRUpNQXp4aHBJck5melV0RndXZQ?oc=5",
+          "publishedAt": "2026-12-06T08:26:10+00:00"
         }
       ],
       "evidenceCount": 7
