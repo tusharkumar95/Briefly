@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T19:29:52.244298+00:00",
+  "updated": "2026-12-06T01:14:32.726087+00:00",
   "engine": "Briefly Markets Intelligence v1",
   "policy": "Index direction comes from market data; causal drivers are stated only when collected sources explicitly connect them to the same-direction final move. Otherwise items are labeled context.",
   "markets": {
@@ -11,23 +11,8 @@
       "why": "No single verified causal driver for the final move was established in the collected sources; the items below are context rather than proven causes.",
       "drivers": [
         {
-          "label": "Rate jitters",
-          "detail": "Rate‑related uncertainty was cited as the reason the TSX closed lower.",
-          "kind": "context"
-        },
-        {
-          "label": "Tech and Energy stock declines",
-          "detail": "Falling technology and energy shares dragged the index down.",
-          "kind": "context"
-        },
-        {
-          "label": "AI sentiment souring",
-          "detail": "Weaker AI sentiment in U.S. markets weighed on the TSX.",
-          "kind": "context"
-        },
-        {
-          "label": "Gold rally",
-          "detail": "Higher gold prices provided some support but did not offset the declines.",
+          "label": "No explicit driver",
+          "detail": "Sources only reported the decline without linking it to any particular news or data.",
           "kind": "context"
         }
       ],
@@ -49,69 +34,45 @@
       "secondaryIndex": null,
       "sources": [
         {
-          "name": "Reuters",
-          "title": "TSX notches second straight weekly gain as gold climbs - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeVlhaFZtYUpTbUtUSUIxUXJIX0VGTHlIY3dtaVNIbEFMak5mNkstSjkwYW40UklaREg0R19fME4zR0VMMHZSajVKR0JEcXJxUXdXcGFWVFJhZU5xa3o3UnozeUZvS0xiX2hISHNBZmRHUzFnNFpFcnQ3Ni1GVmVtUmh1RGdHQnBnamdoYUxIRkdrRE1DSUU3ZmlOcm15aU9hV0RYNUFIRnk?oc=5",
-          "publishedAt": "2026-12-04T21:47:05+00:00"
+          "name": "Investing.com India",
+          "title": "Canada shares lower at close of trade; S&P/TSX Composite down 0.04% - Investing.com India",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNY0NoVzZZano3bHJDbnlqdm9GMUM3QjFrWkoyeUFpeHBXZ0cyUWZiSWlPWTgtWjRld0Z1NS04aldFQTlLdHR3d1diOVVSVzZXMnNYcFZLLVJvSTU4UFBoZjdsTlFXb1Z5RFA3WU5PeUlSZWxhdzJsb0RkQ3RRQ3lNakU2SktZZzRRMXUxcXVIMEpaamp4YWVpR240b2JsVG1CZExSMXVxZ1NseG9MU0ZhNzhsN3ZJSmdjOFE?oc=5",
+          "publishedAt": "2026-12-05T03:04:46+00:00"
         },
         {
-          "name": "The Globe and Mail",
-          "title": "TSX Flat by Close - The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZnVSQnFEd3RqQjFxckRpbmF0U2tfYWtMMF9EYWlCdzVFS3lhZTBWbVZNV1VYWFVOLTY5M1BHZVk2MEVxVkd5VWN1Wi15TDZRTUpOMjZFcHAxZzZwWVBoa29Nd3dreC1kUk9xRS16Q2RGTjRfM2hITEkwOHpTaWw1eWllanFsNVNfMWNNOEtDc2hOclJuQlMzbS10WlM1ZHhtZHdr?oc=5",
-          "publishedAt": "2026-12-04T21:44:35+00:00"
-        },
-        {
-          "name": "Investing.com Canada",
-          "title": "TSX posts second straight weekly gain as gold rally offsets technology losses - Investing.com Canada",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVjl6U1JnX21FTU0wSlpfOVVFbmdielhidlVvOHpDbWx6TlFNRGVEcTdjZkY2NmRHV19ZRmlSMDd4TjR5Z19FS1dyVGpzUktaLV9wVUg5ZF9TY0t0UWVaUVFjdlk3Rjc0bDV1ODJvZkZNRVppYUp2VzRCbUQ5RmhFc1NwMnM5MEdGSC1lRmlNazVMNXU1SVRNQW1hZWtkVzNoRG1OWXhUVl9EdEhVREFn?oc=5",
-          "publishedAt": "2026-12-05T00:25:17+00:00"
-        },
-        {
-          "name": "Wisevoter",
-          "title": "TSX Slips as Tech and Energy Stocks Fall - Wisevoter",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQa1E4ODh0U183V1cxeXZxRlFVdUJ0YS1wUTY0dDN5TFVuVEdOX1dlTXBUN1BxUllJc1IwMHB2dnZGRGo2WGFVRmJCTFZKenZjQ2R2MnRMQkpIbGR0Sks5SDhlUks3WmVKUnRLb2xjNk9VWmJNcGpfdXU4NXhHSVNnS3lB?oc=5",
-          "publishedAt": "2026-12-04T23:14:00+00:00"
-        },
-        {
-          "name": "Toronto Star",
-          "title": "TSX edges lower in Friday trading, U.S. stocks also down as AI sentiment sours again - Toronto Star",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNU3JCRXJaWjhQVXg0SXhlWkFiU3RETDVlTV85MWxqaGJFa0t3aHdfV2p2SDdRWTc1NE1aU2NiRnJ4NkxZSzBrRTRHZzhBLXhCcXBlZjR0UDN6NmdIRW9QZmNXblF3N1dMWlpHeFZrNVNzQ2dQdDMtQnh6ck1SOVlEOVJzSk0tcGIxMWVFNUxySFEzZW14RExZd3JwVnJzWU1YSUVEdmVaYXd6b2hXaWVRXzV2NEFrdy1vU2RWTlJNS1pJNXBkbHY5ZzJyeUpvWUEtWTFLS0tabnVYYTg1QTlNNENHS0t2RXMy?oc=5",
-          "publishedAt": "2026-12-04T22:08:57+00:00"
-        },
-        {
-          "name": "AD HOC NEWS",
-          "title": "S&P/ TSX Composite Closes Lower at 35,458.83 on Rate Jitters - AD HOC NEWS",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNXZXN0VydmJMa0dyeDI0ZXBHLVVldmtOMnJUMVRSTGV4clkxZkVvOW1rak9ycjdqZDA5enZ2VUVtRFFuYnlNem5TTTkyUFZnSGdoQmg4cjEwVGFCSlB1UW9vNkNoV0JfdC1yazByOTlZZ2p6TXpVQ1ZLNERDazVEVTcwVnRpQy12bjd6Q2Fldnp1N1lTemE0SmtjMVdhaGNVYURXSXFhUUhxeTBlcGFKRUxibEZZZFF2cXNDS3Fn?oc=5",
-          "publishedAt": "2026-12-04T21:52:18+00:00"
+          "name": "Baystreet.ca",
+          "title": "TSX Gains Ground to Start Tuesday - Baystreet.ca",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9NRldDSWI4bUxxdEluZTljdnhSdUFwQ1dfZXU1MlEzb3Vva1ppdUVWemExbm05Yk5uUG5ZbkNRR1QzWXgxNU1Oa2tZS3VsQjF6Q0w1MFA4UkRZUUU5SU1pZ2xqaU1XWWcxamVLdHZqMno5X3JOZGR1RNIBeEFVX3lxTE9NRldDSWI4bUxxdEluZTljdnhSdUFwQ1dfZXU1MlEzb3Vva1ppdUVWemExbm05Yk5uUG5ZbkNRR1QzWXgxNU1Oa2tZS3VsQjF6Q0w1MFA4UkRZUUU5SU1pZ2xqaU1XWWcxamVLdHZqMno5X3JOZGR1RA?oc=5",
+          "publishedAt": "2026-12-05T08:21:30+00:00"
         }
       ],
-      "evidenceCount": 7
+      "evidenceCount": 2
     },
     "India": {
       "label": "India",
       "headline": "Nifty 50 rose 0.20%",
       "direction": "up",
       "move": "Nifty 50 +0.20%",
-      "why": "Same-day market coverage explicitly linked the final move to: RBI Policy, Sensex and Nifty End Week in Positive Territory; banking stocks rally, NIFTY Smallcap 100 outperforms; check top movers; RBI Hikes Repo Rate.",
+      "why": "Same-day market coverage explicitly linked the final move to: RBI Rate Concerns, Crude Surge; RBI Policy, Sensex and Nifty End Week in Positive Territory; modest gains as profit-booking caps rally.",
       "drivers": [
+        {
+          "label": "RBI Rate Concerns, Crude Surge",
+          "detail": "The Indian Awaaz explicitly links the same-direction market move to this factor in its market headline.",
+          "kind": "driver"
+        },
         {
           "label": "RBI Policy, Sensex and Nifty End Week in Positive Territory",
           "detail": "Hindusthan Samachar English explicitly links the same-direction market move to this factor in its market headline.",
           "kind": "driver"
         },
         {
+          "label": "modest gains as profit-booking caps rally",
+          "detail": "ANI News explicitly links the same-direction market move to this factor in its market headline.",
+          "kind": "driver"
+        },
+        {
           "label": "banking stocks rally, NIFTY Smallcap 100 outperforms; check top movers",
           "detail": "Upstox explicitly links the same-direction market move to this factor in its market headline.",
-          "kind": "driver"
-        },
-        {
-          "label": "RBI Hikes Repo Rate",
-          "detail": "HDFC Sky explicitly links the same-direction market move to this factor in its market headline.",
-          "kind": "driver"
-        },
-        {
-          "label": "bank, IT stocks gain; Sensex up 430 pts after RBI rate hike",
-          "detail": "Daily Excelsior explicitly links the same-direction market move to this factor in its market headline.",
           "kind": "driver"
         }
       ],
@@ -145,10 +106,28 @@
       },
       "sources": [
         {
+          "name": "The Indian Awaaz",
+          "title": "Dec 02: Sensex, Nifty Extend Losses for Second Day as RBI Rate Concerns, Crude Surge - The Indian Awaaz",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVl8wQU5idXlpMC1jR040WjQtWWZQLXhtUC1lU3BEU3BBRDVsaTBEeDhEeDI2SXVTaU9aYXlaZ2FibHNPQUFXY1J6VjFJZ0g3YTZ5bmhNZTk0VWxrQ01qYWp3TmRtR09rRE0tMnFvX3ItdV93RXlJM2Rfc1VHbTJvTXhTMnlzQThUemRydWtMb3ZjZWtvSk1uQ05fMFBuM2U2Z1M3WkRPMW84VmVoM0E?oc=5",
+          "publishedAt": "2026-12-05T22:30:48+00:00"
+        },
+        {
           "name": "Hindusthan Samachar English",
           "title": "Weekly Market Review: Banking and IT Stocks Rally After RBI Policy, Sensex and Nifty End Week in Positive Territory - Hindusthan Samachar English",
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcTExX3hJS0NVbXNJMGJsN0ZHVG9KOWJETWdFZjgwM01SLUZ2V2lnQkdsR2RYZW0zeGhjQ0g3a0E0UTRhYTZuS1RDVUlUZTZETENIWGdEVzdpTUE0b3hLc3FtNTAwd1NDVUl4LWYwb3pVT1V5elYxcVhPZU1mNEpRSWNLdjc5bDJYaThVZ1o5cw?oc=5",
           "publishedAt": "2026-12-05T11:24:53+00:00"
+        },
+        {
+          "name": "The Economic Times",
+          "title": "Dalal Street week ahead: Consolidation likely as Nifty approaches key resistance - The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPY3k5QnVDb2dzdF9mc19KbU0zeGlFTFRmTndUSDlsZHVxaGpCNFc0d05MQ1dKZkhLV0pZWkh5VVZtbWdlalJkYUlTaGF0M3ZXLU9Ld2xEYkpEVnhyR3daQnQ5aEQzUlV2UVl1RFp0ZUxWWFQ1MFZHYXNkZExqVF9JYWlaRFNmUmlWOVlLTGMtWHFfbGctZXhVNG9iWlQ3LXJqOG9YT0ppUG54am5VQzAxM2EwN3RpWXphV3A1cWRZWWRlRFF2ci1GZmFpMi1OdGRfc1FBamRQR3RXQkk4amZIbDVOVk80R2s40gHuAUFVX3lxTE1pYkhBR0ZEOVhOaTdSMThVQk9VaGZjNTBrN0NFbjdmYmRnSFNpVE1nR01jZkxJODV1OHpoQTZuc1c2NXB1eDFYNkR1WUoxeWVwdVhlWDNhOGdkVlFSSlNFeWhBTTRqUllwWGhVbTVXVl9qall4bTM0dXJzWnFZLWVpdGQySUE1UmpRbWhJNy1XNncyS3VQWDBwQy1JYlNhUlZHSHVRWTNoYmdPc0dUZExmaXA0OXhjVmwtUWJNc0g5eEZLR3htcFMwX3NuSDhTY2JYZVltNWJXNWdjVUFfMXJpRHFwSVRaTEoydndyVUE?oc=5",
+          "publishedAt": "2026-12-05T10:03:22+00:00"
+        },
+        {
+          "name": "ANI News",
+          "title": "Sensex, Nifty end volatile week with modest gains as profit-booking caps rally - ANI News",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNY2tPRy1jb3VRVlFmTzJnVHpaMG5FY1psbVZ5MjNmNjlPZ2t0bk1SSWZYLUhNYjdZY2RwRXJLTFVCQXp6R2d1R2I2S0ZQNC0yTVotZ3pYbmlqQVhaUjBKNTltOUYyZ3RtRnNaVUtFeTk3anU5MUktaWxaNklGa3otN215UTY5alFuOC1PRnFzNmJ4dy1GMzBta1UzOHc1MEVnOTUtMmN6bHF1VEZ6WFB6SkQ0TDhvYTBBREhnWjlTZTFjM2ZWY0JJ?oc=5",
+          "publishedAt": "2026-12-05T09:21:00+00:00"
         },
         {
           "name": "Upstox",
@@ -161,24 +140,6 @@
           "title": "Sensex, Nifty Weekly Gains as RBI Hikes Repo Rate - HDFC Sky",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaW5hMVNsM2d3SGVXdzAzbnpMMkRPV0dCQ0FVcHRyU0JxVTdoM05POEQxdTNpLTNSZVNyQmhHOFUyWk5DM2daX0kxQXJ0NGotOXJhbVc5ZF9VQzJ0RTFPbUJqd0N4SW00WnZnTWtoUF8tRVptSmhWOS01UzZ3UnlVM0ZsZ19UX3lCMjFwejRXbDBQcWRhVEZpNi1FTE1FYVVUSHBneEE5OGo?oc=5",
           "publishedAt": "2026-12-05T03:45:24+00:00"
-        },
-        {
-          "name": "Daily Excelsior",
-          "title": "Stock markets snap 3-day losing run as bank, IT stocks gain; Sensex up 430 pts after RBI rate hike - Daily Excelsior",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNek1XOVAwNHhaU0FKdl8xSVROcTBqdlUtSkJYd0stRGdmNERHRTZkWDFlTlV2eGpHRjhsZDRrY3F6X281dDloQ0hyYWxnemZrVzFmYzUzNDQ1YWJnN1lpY2otTTZEMXUtaTNzQkxQWXpSUUdOYXRQVEg1Y1k5XzltUmdTV1FBa01DWmxUVzNRMEJaaFlXVzBuSllmUnd1TmRSaVphS1NvMFZCWVA5NG9taTlMYUpwMTFUSzhQSVFQMWpIdmZ1QWxr0gHLAUFVX3lxTFBnVmQzZ3lyTnJVLWhYRWt5T18wM0Rjc2pzX2t4SEd2LTZmWlkyQkR6SmdDRXctMGtDbHdkTnNWaVh4QnVPQjdFX0VRUVY1VjlxbFFfRWtlT2VJMkp4MXJzb3dqa0lxbU5xSHRZcTJvWENkd2lRcjktN1VOUDBjZ0VHMWZ0cjBzenNYVEhMbW05VGkzVnBMRjJ0ZmNFLXVsamFXZ1VQSjBtdG0xYW5mc0NjUzhGSklmMmp4SlFpQlljYXcwRXN4czM5ZVA4?oc=5",
-          "publishedAt": "2026-12-04T22:51:50+00:00"
-        },
-        {
-          "name": "Awaz The Voice",
-          "title": "Sensex, Nifty end volatile week with marginal gains - Awaz The Voice",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONVRjQUZOdjNQLWduaXNLTU01QkV2SzVDeV9ybl9VNUczMi1iMnJnXzFHRmJMZXZXaVVJaWhjQkFpSUtDUUNQZXp3TVhzemZXQVV5ak9ONV9xVGxjZjkwY0JjQXRzTk1hY0tMYVRialhRZEhzLWRfVmhJTzlFU3hHUHNieUxxOVRJUVFEMFRlLU9lRzdFNWRhc256VTUtdDlKV3J5cTZR?oc=5",
-          "publishedAt": "2026-12-05T11:00:49+00:00"
-        },
-        {
-          "name": "jeevanutsahnews.in",
-          "title": "Sensex, Nifty Flip as RBI Policy Looms - jeevanutsahnews.in",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYVA4RC1jVkw1S0pQZXZwbEIxZURaSjgyQTRZbXF5UFJPbS0xbXJDdWpqTXlobFVDVlZRSHlraW5yRjE5cVlDRE5JajNUeXpncVMxNHgzbXJ1dVJZS245WHhlU19uWHdyNzFabVRGdThPckpJSVR1N1NYWTlnd2loR0d4QnRodw?oc=5",
-          "publishedAt": "2026-12-05T08:33:54+00:00"
         }
       ],
       "evidenceCount": 7
