@@ -1,18 +1,23 @@
 {
-  "updated": "2026-12-07T08:59:49.614593+00:00",
+  "updated": "2026-12-07T23:17:40.290043+00:00",
   "engine": "Briefly Markets Intelligence v1",
   "policy": "Index direction comes from market data; causal drivers are stated only when collected sources explicitly connect them to the same-direction final move. Otherwise items are labeled context.",
   "markets": {
     "Canada": {
       "label": "Canada",
-      "headline": "S&P/TSX Composite was little changed 0.04%",
-      "direction": "flat",
-      "move": "S&P/TSX Composite -0.04%",
+      "headline": "Canada stocks close lower as S&P/TSX Composite falls 0.45%",
+      "direction": "down",
+      "move": "S&P/TSX Composite -0.45%",
       "why": "No single verified causal driver for the final move was established in the collected sources; the items below are context rather than proven causes.",
       "drivers": [
         {
-          "label": "Bank dividend and target announcements",
-          "detail": "BMO lifted its dividend, TD raised targets after a strong year, and RBC reported a record year with a higher dividend. These are positive banking news but are not directly tied to the market's down move.",
+          "label": "Oil price movement",
+          "detail": "Futures earlier in the day rose as oil gains offset a gold dip, but the articles do not connect this to the final close.",
+          "kind": "context"
+        },
+        {
+          "label": "Generation Mining investment",
+          "detail": "Canada Infrastructure Bank completed a $250 million investment in the Marathon Mine; the articles do not tie this to the market move.",
           "kind": "context"
         }
       ],
@@ -21,64 +26,82 @@
       "primaryIndex": {
         "symbol": "^GSPTSE",
         "name": "S&P/TSX Composite",
-        "price": 35458.8,
-        "previousClose": 35471.6,
-        "change": -12.8,
-        "changePct": -0.04,
+        "price": 35298.12,
+        "previousClose": 35458.8,
+        "change": -160.68,
+        "changePct": -0.45,
         "currency": "CAD",
         "exchange": "TSI",
         "timezone": "America/Toronto",
-        "asOf": "2026-12-04T21:20:00+00:00",
+        "asOf": "2026-12-07T21:20:00+00:00",
         "source": "Yahoo Finance daily chart feed"
       },
       "secondaryIndex": null,
       "sources": [
         {
-          "name": "Kalkine Media",
-          "title": "BMO (TSX:BMO) Lifts Dividend as Canadian Banking Powers Year - Kalkine Media",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdWFsMFJRX3JvbTJPbUZXeWhaaEoxUFdrZVk1ZDRhRFNCUldQdldjOXh3RWpHZU8xYXlEeWtXd3NtdXJxSXJRTTRiMWR2cXNKajFOZWhyZGF1U19LUkk5M21PclZLek5wREdWallsZWE2YW5nU25SczdZMGZiaHVmVmFqRmFwQThrVFVUV2w0V24zbEtMdFUwT1lDbk5vTjgxS2hyQg?oc=5",
-          "publishedAt": "2026-12-06T21:21:00+00:00"
+          "name": "Investing.com",
+          "title": "Canada stocks lower at close of trade; S&P/TSX Composite down 0.45% - Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbzNhTGZxVndPRHhUS1BBY2U5ZU1CcklublJ0V0ZHcmZUeS1TV2ZLZkNLckliOGJpQkdqbU1FQ3NsdzNrbGxlUlhwSXJtR2M0djRMUHVPZXlNSVMxak5rRThVQUNQY25HUHcxLVJVMEt4aDkzSGcxYkVscUVtZ0lFWUh0UGI4WEl2RmttQkRqV3RDV3J3WFloMEowMW1YQUt6ODB4c2NPZ19KT19qMzlkVXJuV2FVSlRMSmM4?oc=5",
+          "publishedAt": "2026-12-07T21:39:39+00:00"
         },
         {
-          "name": "Kalkine Media",
-          "title": "TD Bank (TSX:TD) Raises Targets After Outstanding Year - Kalkine Media",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaS14RGNaZUZYblNDNGxRaUVXSmJQams2bDRmTUdFeW5DRjZEVmlxYkZWVXpybmZnX1FTRVR5dlUydDNxejM2dUJ6UkdfUXhyVXJTTGhPSzdQeFdTTkpYSVJCZ3FJOFplOHRWc2h0ek02YkN2M1hqTVlmcWM2LVoxOGxMczJ3SFFHX1V4a21yYXFDUEdhaUE3MEdJd2I?oc=5",
-          "publishedAt": "2026-12-06T21:21:00+00:00"
+          "name": "Investing.com UK",
+          "title": "Canada shares lower at close of trade; S&P/TSX Composite down 0.45% - Investing.com UK",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMHY1Wld6OVVrbHoyWG9hZ3lnOXp6YkJuVlJzNW9uZjJ1bzlTRFNCenBIejRXdjgzc2gzWXRiT3pWU2FEaGNWYnV3UWNoY1RBVVFsS1JUQnBYLTFtZy1WQVNYbHZOVGk0QkM1b0pLR0ZtTlotVFNROXJiSllDOElpUkZRTE92RXE0RGdMaUFTOWJWQTEyd3dkbXp0NWpYRndRbjljbFlPdF9heUpSbTNhVFZkN3RtUF96NXc?oc=5",
+          "publishedAt": "2026-12-07T21:30:00+00:00"
         },
         {
-          "name": "Kalkine Media",
-          "title": "RBC (TSX:RY) Closes Record Year With Higher Dividend - Kalkine Media",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUlZOX1F2Zzk3REVxU1VYWHNVS2Ztd2pBUERCNlVpSnREa0J2VjlSUExBS193ZlN4LTgtODhpaWVDQVF2a0FfUDcyejVSYmpjM2paYUI1VFFSRHhGQzFnZ3hUUFVIWXd6YXBBbU9Pamd2NFhZd2pJa3Q5eGdOaUlnNjdaZHFIQzFULU1lOE5lYUE0YW1MYXE2Z0l3?oc=5",
-          "publishedAt": "2026-12-06T21:20:00+00:00"
+          "name": "The Globe and Mail",
+          "title": "TSX Gains Subsides - The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPXzhrMTBPUkFqcF9tN0RrYkFtdk52eXVYWEV5Q2R6UGxwbzI2Tkc3OEJUVjNRNWlRTjBQMTNsRjUxbXQxRlVBajQyRGJOeHRxdU55Z3pWLVdzUmk3Z0o1SmhLWWxkMThvLWg1LV9QV0hxenlhakxqeTZ2VklmeEVtN3Z5cllFTGVPRGxLcEloUGZBaW1HRlNCU1Fjb29qRUdIdnFYUHVR?oc=5",
+          "publishedAt": "2026-12-07T16:55:32+00:00"
+        },
+        {
+          "name": "kalkine.ca",
+          "title": "Generation Mining Limited (TSX:GENM): Canada Infrastructure Bank Closes $250 Million Marathon Mine Investment - kalkine.ca",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZ3lqTGNNRUJuNFlFdjhJNU9PX0ZqM2Y3OERqb3ExZGczdzl4dk9SNXBnSE9mV2VPSTNfaFM1MkFJYlBNeXJUYTJVdkJyT1YzWUZXUF9NUzhfQ1VnMDFLMFBnTmI4RmtROTc2d05SeHAyaURGM05BOUIxMU1XOGZDaUFhNXJJU2Iwc0hrWjJWazRVZWMxc0tUb29RRjZoZWJBSmwtLVRpM21IQnJhWjA2WGg5OVkzaFRTTWI4elh3MnZOaUx6MkpMcW1JQVZYOUNt?oc=5",
+          "publishedAt": "2026-12-07T16:44:00+00:00"
+        },
+        {
+          "name": "Wisevoter",
+          "title": "S&P/TSX Futures Rise as Oil Offsets Gold Dip - Wisevoter",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPN3FuVmZOUzdfVEw4QkdtRTRsTnlnel9IOVZUb1pkN0E0d3RQb2c3M04xaXFWc2wxQzBvdnk2UlR2a0VBYzczVkh0el9vZnJtdTloZzBBYmZ1MHYyOTVBQjM3c2RNeHhfcVpsa0pIcGxaaHZSWjlURUZEVUREZzJEaQ?oc=5",
+          "publishedAt": "2026-12-07T13:52:00+00:00"
+        },
+        {
+          "name": "Kitco",
+          "title": "TSX futures climb as oil gains cushion impact of gold decline - Kitco",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaHpGS29nRXZ3ak9QSGpxaXpyWW9EOUhJU2ZiRVlwek8tbFAzdXBMNlV1Rzc4SHZrcGhWNDBLUEh3SEc1TFR4ZjR3TV9xSjBNd25PRmFyekxPSEpPRUIwYnZ4cmRWUmpEUkFlSW5tRXVMTzRHT180Z0FDQnBzdDhDcUtEMlZPWmFIeVM3d0hjemk1TGdYdnl0VEVfRjNYUS1UaVo1RkQtWWZOQQ?oc=5",
+          "publishedAt": "2026-12-07T13:31:24+00:00"
         }
       ],
-      "evidenceCount": 3
+      "evidenceCount": 7
     },
     "India": {
       "label": "India",
-      "headline": "Nifty 50 rose 0.17%",
+      "headline": "Nifty 50 rose 0.20%",
       "direction": "up",
-      "move": "Nifty 50 +0.17%",
-      "why": "Same-day market coverage explicitly linked the final move to: IT Sector Leads Gains; Realty Drags Market Amid Mixed Breadth; IT Sector Leads Gains Amid Mixed Market Breadth; IT Sector Leads Gains; Realty Drags Market.",
+      "move": "Nifty 50 +0.20%",
+      "why": "Same-day market coverage explicitly linked the final move to: GIFT Nifty signals gains; Sensex and Nifty Close Higher for Second Consecutive Session; Investors’ Wealth Rises by R; RBI hike lifts banks, Nifty gains.",
       "drivers": [
         {
-          "label": "IT Sector Leads Gains; Realty Drags Market Amid Mixed Breadth",
-          "detail": "MarketsMojo explicitly links the same-direction market move to this factor in its market headline.",
+          "label": "GIFT Nifty signals gains",
+          "detail": "The Economic Times explicitly links the same-direction market move to this factor in its market headline.",
           "kind": "driver"
         },
         {
-          "label": "IT Sector Leads Gains Amid Mixed Market Breadth",
-          "detail": "MarketsMojo explicitly links the same-direction market move to this factor in its market headline.",
+          "label": "Sensex and Nifty Close Higher for Second Consecutive Session; Investors’ Wealth Rises by R",
+          "detail": "Hindusthan Samachar English explicitly links the same-direction market move to this factor in its market headline.",
           "kind": "driver"
         },
         {
-          "label": "IT Sector Leads Gains; Realty Drags Market",
-          "detail": "MarketsMojo explicitly links the same-direction market move to this factor in its market headline.",
+          "label": "RBI hike lifts banks, Nifty gains",
+          "detail": "Multibagg AI explicitly links the same-direction market move to this factor in its market headline.",
           "kind": "driver"
         },
         {
-          "label": "IT stocks lead; Fed meet in focus",
-          "detail": "TradingView explicitly links the same-direction market move to this factor in its market headline.",
+          "label": "investors turn to Indian tech shares",
+          "detail": "India Today explicitly links the same-direction market move to this factor in its market headline.",
           "kind": "driver"
         }
       ],
@@ -87,65 +110,65 @@
       "primaryIndex": {
         "symbol": "^NSEI",
         "name": "Nifty 50",
-        "price": 25742.6,
-        "previousClose": 25698.9,
-        "change": 43.7,
-        "changePct": 0.17,
+        "price": 25698.9,
+        "previousClose": 25648.5,
+        "change": 50.4,
+        "changePct": 0.2,
         "currency": "INR",
         "exchange": "NSI",
         "timezone": "Asia/Kolkata",
-        "asOf": "2026-12-07T09:00:11+00:00",
+        "asOf": "2026-12-07T10:11:35+00:00",
         "source": "Yahoo Finance daily chart feed"
       },
       "secondaryIndex": {
         "symbol": "^BSESN",
         "name": "Sensex",
-        "price": 83949.57,
-        "previousClose": 83796.94,
-        "change": 152.63,
-        "changePct": 0.18,
+        "price": 83796.94,
+        "previousClose": 83367.37,
+        "change": 429.57,
+        "changePct": 0.52,
         "currency": "INR",
         "exchange": "BSE",
         "timezone": "Asia/Kolkata",
-        "asOf": "2026-12-07T08:45:10+00:00",
+        "asOf": "2026-12-07T10:12:24+00:00",
         "source": "Yahoo Finance daily chart feed"
       },
       "sources": [
         {
-          "name": "MarketsMojo",
-          "title": "Sensex Edges Higher as IT Sector Leads Gains; Realty Drags Market Amid Mixed Breadth - MarketsMojo",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTVJIWUt6dktIcERza0ZhX2hzYXNzWHVKX2NpbHhET1FwRHh3MnNicWRuQjUwYnpGWGdQVjY5cmFKLU1sWWkwTjlGWk5pUzBIcDloVW5FaTdPU1BBMXdsbHBTTTRyVU1ac0VDQTlWMXRQTFNkUWxtT2pDQjVMUTdKZG5RNjdZWTJJLVMyQlFuNl9uVklZMUlqWXN3Uk14WU5aem5xSjZobUJ6QnR3eEcwbHd0SGFiNUNGTG5kWm80Z1h2em5iU1BuZFFqcmtfa2ZzSWU2LW5tYXJLdw?oc=5",
-          "publishedAt": "2026-12-07T07:48:56+00:00"
+          "name": "The Economic Times",
+          "title": "D-Street poised for positive start as GIFT Nifty signals gains - The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQazhwLXZHaTN6X2lHNEJydXNpSElrenVvQ0VTMmUwWTVyWlRYYk5UWHIwYlhyQWkzMi1mWFVtQS1NblFaZGh6bzc3cHZ0V3BxYlptdWoxTFo0ZXp1V3pDWlZIV0RxM3VtSVJpd0cxZ09CLW94bllocDU0SHg3bWJLcDg0Y0UwRjU5Z3o4cThob1lOblBkMEF1OUpqZjdOVXdpaEl3V0Vua2V0bndINzRjcnduNmtZR0tDRDRCM0xBdzl2bVRxT2hF0gHMAUFVX3lxTFB3Q0w2alpnV2QyLWprUV9BZ0JJZnB5d0RYVmhwTkMxTzQ0am1TcFM5a05oLUNFaFpQZWNQTVBtSkJWS19Sb0lONGVwSlZ0U3ktaVdNUVc0MXFORHNPdm5PNUU0ZERaZUhLU3QtY3lWbmMxQ0hZcU05NmtOdXUyZ21Nbnpxb2NaVTZuQTNoMklOZDhpOTVuME9QTlVqYXJmU3l6cGNPVEV2RmFadzc0V3d2ZHhxMm52WTZ4eVVmMUJ2QjkyTUlHNDdONWJDTw?oc=5",
+          "publishedAt": "2026-12-07T00:30:00+00:00"
         },
         {
-          "name": "Dalal Street Investment Journal",
-          "title": "Sensex Gains 80 Points, Nifty 50 Rises 41 Points in Narrow-Range Trade - Dalal Street Investment Journal",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVmxac3pWTHhjWFZ1V3RyUU5qV0tiNTBOcXJOYmlxbWF0dDFEYjM3NndldkxKOFRRVVkxZkhGX3I5dHEtRjNMQzNNN2xqT1Y2em1XU3hWNDBEazlyWFZGdmtBWHlCOWxFRWpMcWtKc0lSNWd0MW54dF96a2paRHgwTUJobV84S29ITk1XZ2ExREs5d0thY2NIem1zcDZ6U1ZFT2lIVFlGNFFPSlF5UDlsdXhvQjFZcGdfNnc?oc=5",
-          "publishedAt": "2026-12-07T06:45:47+00:00"
+          "name": "Hindusthan Samachar English",
+          "title": "IT Stocks Lead Rally as Sensex and Nifty Close Higher for Second Consecutive Session; Investors’ Wealth Rises by Rs. 1.95 Lakh Crore - Hindusthan Samachar English",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbmppeWVYZDRxbGJ3czljNWFEdmh4TVNZX0FzSFc1LTRPbi1EcXVESXVkYklOeDNnWmtCcEpvNjRqT2ROeElIOXQ5UXprSGE2UG1ldmE0M3I2eGRkUUxWZTVDTFhYVXpjZC1sTnlNSFgtM01TNHF5TDJMMkNHbzZ5aVNVTTJPaEMtVkhjeW9R?oc=5",
+          "publishedAt": "2026-12-07T13:07:53+00:00"
         },
         {
-          "name": "MarketsMojo",
-          "title": "Sensex Edges Higher as IT Sector Leads Gains Amid Mixed Market Breadth - MarketsMojo",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQmkybUp3U3RRdWRYZzlwTG5HQXRYLTNwOWRvdnVCWlVEM2wxd1Z1b3g5dXJPN1VSVFE1VzJMMXBVN0R0LXE3bjR4RFhmbXdKRVdQUExLQUY0SG0xU01kZXdyaFd3UEs0al9LRk9DX1hxMjh6a0NrU3JEQnZ1amRJc3VSRC05ZXY4QV9XZEVJaVVybHJmSnE3SjBaTXZ4VEM5eUZFUUNfWjN2aFNPSWlaS0t6YVBWMHpFeklCa29YbkloZUI5dWJRdg?oc=5",
-          "publishedAt": "2026-12-07T05:33:30+00:00"
+          "name": "Multibagg AI",
+          "title": "Sensex rises 0.52% as RBI hike lifts banks, Nifty gains - Multibagg AI",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPX3gxY1BCNWk2aWtkZlp0Uk1BdmNkTUNDd25iOFBLYkQxczJYU3FIRHdIV1M2SjJRSzdpOUV3RUoycFVBOUM1cjUyQkU2UlJiSmlKbEVHQVlFRXRnbTdvYjhtZENTblZiSGFhNWxjby1IRFVIdlBWeXpOSW93ajllbFlIeXJ4RFl2emJqSkE5M3hwT2ZXNTEwSXdFZC1SU3Rm?oc=5",
+          "publishedAt": "2026-12-07T11:00:32+00:00"
         },
         {
-          "name": "The Week",
-          "title": "IT stocks lift Sensex and Nifty, but gains stay thin ahead of US Fed decision - The Week",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNa1hNWkNmeXUta3o4YXExUFhNUDVrR0ZNTE1lVUh6YTA2YmhlZHptcFNjaXUwcXNKSV9XZzF5OWtJZ3lpRUsyclI3Q3hEMTR0Zk9FSnU3bFlLeThPVUpHU0NqQWdabUtMeld3SWRqb3Y4UWllMXNqZ29uN1loRENDU3RFbWlVSmNKMEI5YndLaUZnZ9IBlwFBVV95cUxNTVp4OU14OHhmUTNaWjdlak5tQ2lFUnVfYkR5MFYtVUxnQmphQ3lwd0JOOWxHcHpDVC0wVjBDX0Z4cEU0RnJwcDE4c3czVEpEbjRUN3pJcjRqR3lheXMtcWdkNEFZOUFDQ0R5cjEyQVRhOV93M2JkT01RZXVLelhsRFgxMlRDMTBzbExNN2ZNemVvY2kyclJF?oc=5",
-          "publishedAt": "2026-12-07T05:22:00+00:00"
+          "name": "HDFC Sky",
+          "title": "India VIX Ends Higher as Bank Nifty Falls 0.25% - HDFC Sky",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYURyRjlNbWdLUmpJeEU5ZTliV0YzbE01Q29DVWEyVEluY1J0cVVfMjgwaU9IQ0Vld0d0SHFYMUYtNkxsNkxhYVVKbTNPbnNnc2RPMC1IOXhQTWhROTFUMFNrM2RiTmtUNTRRZTdrdUNzUmxWYkRXOHhHODJEZHVOTFR6UWhZdUhVRDAwaG5Xenp1RTFvU3JVLTJMc2JHV3NITVhqX1VMdEdfR3I0SXZvZTE5QTREeWgwMDR1U3pfbk4?oc=5",
+          "publishedAt": "2026-12-07T10:34:08+00:00"
         },
         {
-          "name": "MarketsMojo",
-          "title": "Sensex Edges Higher as IT Sector Leads Gains; Realty Drags Market - MarketsMojo",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdWNsRjR0Q3JsdE5YSmdHZTFsc09YZUM2dWlRMmQ4SXZUa1RrdHRpOVJfSGM0RU9yNHI2V0YwbXpMLXhmVy0zWVpFeThtSDZjd1R5S2ZXTTc0cDBhMTRUUjlPZVF3eWthNmRjZW9rQ3BSYTVGTlgybmV1MGpiUXhyLVZzMjZJdHRpcU9UMVlSLW93OHZoVkZ2bmFkUmdaRzU4NnNHRWJwbDdwbXNwTEFJUmlwZHZ1bXhiWjc0QXJBMGI?oc=5",
-          "publishedAt": "2026-12-07T04:33:19+00:00"
+          "name": "India Today",
+          "title": "IT stocks lead Sensex, Nifty higher as investors turn to Indian tech shares - India Today",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNV0R3ZXhvRVg5Z29SaVRhOHdMRTl2WHQxdkJva0JRb0EwbjA1V1U3bFdxSG02RWlFX1ljOWs3cXdCTFZCdlRDbXpIdG43Z3BGbnZXQmt1dzRXU3VSSElZTWZ3S2JDcl9TaE4tVERQeVA2Qm9Iem96X2pPWHpHajk5VklISFdYaUZXanMxZkpHNGM0aXMxY1cyanFSckQwME1zWGszS2luNk43WE5SZ2F4MHZmc25xemZBMkwyUkNoa0Y4eHh3aWfSAcsBQVVfeXFMT3hzdWtyUkM0M2R6SkxERUJoRG1ObkV5VE1FVG9HZk5iRHpKQ0JTcXgxWS14M0lSbXU3bTJ2eEJSY0RHbUNpVWFQcGtDLUNFeGxicTJXZkJpaU9qWWNDeXBqQkh2WTdqMnVCRzkwc2o4RjVUVjB5dnZKb0gyb29aSjJNSVZHekFkV3l6eDVBM2FxcWpPSjdsZjJrVWZ5VEhkaThuZWNnTkdrTkNvMDVYOVJRa19seFdyZFV2dDlNbkZmdEp2TGZZVHJFdmc?oc=5",
+          "publishedAt": "2026-12-07T10:29:47+00:00"
         },
         {
-          "name": "TradingView",
-          "title": "Sensex, Nifty open higher as IT stocks lead; Fed meet in focus - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWktzTVdHcTItX2NJenhPd2VlZFdxQVNLN3pHUGl2ejFDQUtQTTNQaXJQeDhUakRxSUprd2tHd3pjamp4US1vUFZLaktOdExXMS1QclNiZ0J3Z2hGd1lHOWZXUWk2UFFTdEtvRnlUeGl4bkI3eTNFNkJ6Zkd2ekdzOEJWWDN2blB4VHVhWFF2QlNCeXNQbU8wLW5GS1VaRWdGZldiZzdlNVdXNmFRMkxTWE1uTEc0SUho?oc=5",
-          "publishedAt": "2026-12-07T04:20:00+00:00"
+          "name": "scanx.trade",
+          "title": "Nifty Gains 222 Points as IT Leads; Auto Sector Slumps 3% - scanx.trade",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPUEdZNjBJcnZqV0I4NGRXb3ZYUmZjT1NmUnI4U2RnSnN4c3oteXFaTGlZT2lmWVVIZ1ZoRXJoT2hJYjJpcnV1U2xPX21MMEtvcTB4ZldRSTlla2ZNdjVwTllkc1ZMcVhYdHlwREROZ05kX1lVWU0wQzJtYVRIcnpEYjNkRlFMQzExWXFoanA5OXJCeWZ1dVIxUDc1ZkhoQmppWUFJYTcwM0l4VVl3MEJ3dmJxbExVSTNRVGNlWDdkVzVTM0JTWXF2ejlyWEpnU3ZmS0VzTFdpRlBuSU9PQmVzWUlwZkJvYUhnWk9mRjV2czhFWFhzQ1RNM2hZYjlVaVNn?oc=5",
+          "publishedAt": "2026-12-07T10:26:27+00:00"
         }
       ],
       "evidenceCount": 7
