@@ -1,18 +1,23 @@
 {
-  "updated": "2026-12-06T18:16:03.801186+00:00",
+  "updated": "2026-12-07T00:39:32.577380+00:00",
   "engine": "Briefly Markets Intelligence v1",
   "policy": "Index direction comes from market data; causal drivers are stated only when collected sources explicitly connect them to the same-direction final move. Otherwise items are labeled context.",
   "markets": {
     "Canada": {
       "label": "Canada",
-      "headline": "TSX down marginally as no clear catalyst emerges",
+      "headline": "S&P/TSX Composite was little changed 0.04%",
       "direction": "flat",
       "move": "S&P/TSX Composite -0.04%",
       "why": "No single verified causal driver for the final move was established in the collected sources; the items below are context rather than proven causes.",
       "drivers": [
         {
-          "label": "Energy sector activity",
-          "detail": "Energy‑sector activity was mentioned in the sources but not tied to the closing move, so it is treated as context rather than a driver.",
+          "label": "Election concerns",
+          "detail": "Worries about the upcoming election weighed on the market, contributing to the slight decline in the TSX.",
+          "kind": "context"
+        },
+        {
+          "label": "Energy sector rally",
+          "detail": "Earlier in the session, energy stocks helped the index recover, but this support was insufficient to offset the election‑related pressure.",
           "kind": "context"
         }
       ],
@@ -34,6 +39,30 @@
       "secondaryIndex": null,
       "sources": [
         {
+          "name": "Kalkine Media",
+          "title": "BMO (TSX:BMO) Lifts Dividend as Canadian Banking Powers Year - Kalkine Media",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdWFsMFJRX3JvbTJPbUZXeWhaaEoxUFdrZVk1ZDRhRFNCUldQdldjOXh3RWpHZU8xYXlEeWtXd3NtdXJxSXJRTTRiMWR2cXNKajFOZWhyZGF1U19LUkk5M21PclZLek5wREdWallsZWE2YW5nU25SczdZMGZiaHVmVmFqRmFwQThrVFVUV2w0V24zbEtMdFUwT1lDbk5vTjgxS2hyQg?oc=5",
+          "publishedAt": "2026-12-06T21:21:00+00:00"
+        },
+        {
+          "name": "Kalkine Media",
+          "title": "TD Bank (TSX:TD) Raises Targets After Outstanding Year - Kalkine Media",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaS14RGNaZUZYblNDNGxRaUVXSmJQams2bDRmTUdFeW5DRjZEVmlxYkZWVXpybmZnX1FTRVR5dlUydDNxejM2dUJ6UkdfUXhyVXJTTGhPSzdQeFdTTkpYSVJCZ3FJOFplOHRWc2h0ek02YkN2M1hqTVlmcWM2LVoxOGxMczJ3SFFHX1V4a21yYXFDUEdhaUE3MEdJd2I?oc=5",
+          "publishedAt": "2026-12-06T21:21:00+00:00"
+        },
+        {
+          "name": "Kalkine Media",
+          "title": "RBC (TSX:RY) Closes Record Year With Higher Dividend - Kalkine Media",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUlZOX1F2Zzk3REVxU1VYWHNVS2Ztd2pBUERCNlVpSnREa0J2VjlSUExBS193ZlN4LTgtODhpaWVDQVF2a0FfUDcyejVSYmpjM2paYUI1VFFSRHhGQzFnZ3hUUFVIWXd6YXBBbU9Pamd2NFhZd2pJa3Q5eGdOaUlnNjdaZHFIQzFULU1lOE5lYUE0YW1MYXE2Z0l3?oc=5",
+          "publishedAt": "2026-12-06T21:20:00+00:00"
+        },
+        {
+          "name": "Baystreet.ca",
+          "title": "TSX Negative as Election Worries Continue - Baystreet.ca",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5TR1h6LWQ4RTRGZmVwckNsSTNSSGY1b3hVUFk4ekRzVFVzaWlnX1RjRURDRHJ5UF95czkzYUl5ZWtMM051QmdFMDlFYk1xcU1PNFBWZGM0YzZnY2YtNkhIeGtfbTJ6RnVoeVk0RUk2dzg3TzBHVnU1adIBeEFVX3lxTE5TR1h6LWQ4RTRGZmVwckNsSTNSSGY1b3hVUFk4ekRzVFVzaWlnX1RjRURDRHJ5UF95czkzYUl5ZWtMM051QmdFMDlFYk1xcU1PNFBWZGM0YzZnY2YtNkhIeGtfbTJ6RnVoeVk0RUk2dzg3TzBHVnU1aQ?oc=5",
+          "publishedAt": "2026-12-06T05:15:46+00:00"
+        },
+        {
           "name": "Baystreet.ca",
           "title": "TSX Hangs onto Gains by Close - Baystreet.ca",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Bb0xJbWlSU1I3OWRGTlVlVmRZdFRUOWx3QmRLX1hwMFpoanhKS0Fwb0dFV0ZRQnVwd0FiNzB6YXg3X2ZPLTZ3ZmVtX0xTZklYTml2S0hvNEstUXNMaFJEVXY0N0h1RjBFSW15RVo5TkNNOXRmd0FqZ9IBeEFVX3lxTE1Bb0xJbWlSU1I3OWRGTlVlVmRZdFRUOWx3QmRLX1hwMFpoanhKS0Fwb0dFV0ZRQnVwd0FiNzB6YXg3X2ZPLTZ3ZmVtX0xTZklYTml2S0hvNEstUXNMaFJEVXY0N0h1RjBFSW15RVo5TkNNOXRmd0FqZw?oc=5",
@@ -46,19 +75,29 @@
           "publishedAt": "2026-12-06T05:55:06+00:00"
         }
       ],
-      "evidenceCount": 2
+      "evidenceCount": 6
     },
     "India": {
       "label": "India",
       "headline": "Nifty 50 rose 0.20%",
       "direction": "up",
       "move": "Nifty 50 +0.20%",
-      "why": "Same-day market coverage explicitly linked the final move to: IT shares rally; markets eye India-US trade deal talks.",
+      "why": "No single verified causal driver for the final move was established in the collected sources; the items below are context rather than proven causes.",
       "drivers": [
         {
-          "label": "IT shares rally; markets eye India-US trade deal talks",
-          "detail": "DD News explicitly links the same-direction market move to this factor in its market headline.",
-          "kind": "driver"
+          "label": "Sensex and Nifty pre-opening: Trading setup for the day",
+          "detail": "Relevant same-day market context from the collected source.",
+          "kind": "context"
+        },
+        {
+          "label": "Sensex Rallies Over 500 Points in Early Trade, Nifty Crosses 25,800 on Sustained FII Inflo",
+          "detail": "Relevant same-day market context from the collected source.",
+          "kind": "context"
+        },
+        {
+          "label": "How Fed rate hike will affect Indian stock market? Impact on Sensex, Nifty decoded here",
+          "detail": "Relevant same-day market context from the collected source.",
+          "kind": "context"
         }
       ],
       "sectors": [],
@@ -91,6 +130,12 @@
       },
       "sources": [
         {
+          "name": "The Economic Times",
+          "title": "Sensex and Nifty pre-opening: Trading setup for the day - The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQLUliMDZGaXF4bkpxbVVSUktWOXRDOXZwMERTWE1tdGt4ZlN5Tk81d3BFbjZJYmhPc1d6bk9qZkVoRjl0RGxCUTFlRlJPdGNENFFLREVlS2F1WkZPbjZ6MXBGbXFYSml4S1JJYUVLWmpKT3M4WHBaX2FXU1ZFcUJOYkxOYXNoVkw3V0ViaE9jVVZuN1RJMHFUM0V3NVhOR0k2TFp0dnZ1MzdtQWt6QjctOFVUUk1qUnk4cFg3MGdYQ3NTMXdJYmpfLTd0cmJ4WnRNd3Bn0gHMAUFVX3lxTFB3Q0w2alpnV2QyLWprUV9BZ0JJZnB5d0RYVmhwTkMxTzQ0am1TcFM5a05oLUNFaFpQZWNQTVBtSkJWS19Sb0lONGVwSlZ0U3ktaVdNUVc0MXFORHNPdm5PNUU0ZERaZUhLU3QtY3lWbmMxQ0hZcU05NmtOdXUyZ21Nbnpxb2NaVTZuQTNoMklOZDhpOTVuME9QTlVqYXJmU3l6cGNPVEV2RmFadzc0V3d2ZHhxMm52WTZ4eVVmMUJ2QjkyTUlHNDdONWJDTw?oc=5",
+          "publishedAt": "2026-12-07T00:30:00+00:00"
+        },
+        {
           "name": "DD India",
           "title": "Sensex Rallies Over 500 Points in Early Trade, Nifty Crosses 25,800 on Sustained FII Inflows - DD India",
           "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPY28xaGs3WHVUa0cwbzgwdDhGcWdPMHg3S0lYRDdneEt3ZHBlc0dES1VmUFVZUWhBNHRRWG9mMEh2WU1ES29RRUpualJKR2pnaTl4UWpmSHpvUTh5QmdnU0xBRndpeGN6ZU1OdUEzc3lkbXVBV2xrVnlhVU8yemNMYkJvV19EQVVqYmdLcGt2TDRhbzRuU21yeFI5bWlYVVdYWE1qVDh0ejBFOVJQNWVJR3pERVZEX0Z0UlU5NFJR?oc=5",
@@ -103,22 +148,16 @@
           "publishedAt": "2026-12-06T09:58:52+00:00"
         },
         {
-          "name": "NDTV Profit",
-          "title": "Trade Setup For Dec 7: Nifty Finds Hurdle At 25,800; Can Bulls Negate Bearish Signals? - NDTV Profit",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNWJCWjJCbmFCOHphX3ZqaWxac3dxVG1xcjhqTUZRN09mc09nYldxV2VxeU5fZXVOOF9iTDM5M0Vqekx0MDJUSGRZQXZIMHVrbGtKanNzRWk3dEJReS1nMUdmS0hlZjBzb2pnQkNSdW44TGFaNnQ0RGtYX0cyV3pPQVdMSlViQlZSQ0ZSX1B4MkhTYnFvZjROYWRsQmhOVjVWcEdEdmMwSkFiMnJMbkJOVnhjV2pOZjdObWJyLWg4WXQ5ckNYcFNLWFh2elBsSUFoNTNZZnBvUk4zd9IB4gFBVV95cUxOWEM3cUoxZDktSHNZbDUwdEJZcFhWakVZUmw4TDJsSmlJMWs4NHR3MjNMV0FPREUxZEFLc2doY1oxdnpZTEJyNUQ2MTVuWlZRNUM4Zml6aEMwdThORnd5LTFjMG45cWV2SUhMeVZRNzN6R3h5SmFZNzFzTm81MVd2Y1lKak5QRzlHNEtFMjJJcW00V1hzLWE4aHp6WmZ6OHJYRldpem1GZTNTQUFjQzY3NEhxaG0tQmV4YWRINlVxWDlNZkYzTWtwbGJGX0Y4alAyTWZTWF9fbVRQWkY3WE5zWlBR?oc=5",
-          "publishedAt": "2026-12-06T15:30:03+00:00"
-        },
-        {
           "name": "Livemint",
           "title": "Stock market outlook: US Fed meeting to FII flows - 5 factors that will dictate Sensex, Nifty next week - Livemint",
           "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNVk1JZ0ZFQUV0dlFlSVZ3N3lRME40TUlXc3NKY1dyTXlYd3Q1ZS1IX3JoYWZJZjZlaUdYNlJ2Wnp5SV8xWjBVSGk2Z084UmF5Vlp5SlYyc3JDcjJDSmx5RlFMX0lJYkdEUkxLSms5VllrZU9FWkNXMkdmbXF1SUZLdTBxT04tMXZBMmdBb2FVNkhtblRtdUg5eG1MXzNUWWZqUkJHNVJVRklKbVI5UXJSY1ZVNmhicnpFRm1ES20zaS1VWVFTZUdEbXFOUUFOcEVnNk5DU0JIR3VDZjZlOXR1MEptUFlJOHRZWG1WRTJYNUY1ZVpYRTd4WTQ5S242d9IBgwJBVV95cUxNQjdUX3NMaThXSHlyU0N4OWxBZkNwQkNnWDBBc1VKNDZNWTNrU3RtVTRwX3cxYjA4cUhMWXFSN0hZQ3hiQkE5d1EzYU54OHg4R290M2ZHME83MTRqalZMdW5RZVJtSWg5ODJCRnhRMjRGOTE5ZmVCMnlmQzdUMjMzd3BWVkUwVmF4M2dLX0w1LTdkZUtYc0pkUXJ1MEpGeFN2OGdlaVVxa3B1NmhEdm1PXzJodlhQZUloMDZpdDJjV19uaVlCUzZ3X3ZwYkhHVDkyN1VOcmRKU3ptWUVmMWc3Z05PcHkzUjBHbmpEeXpHM1JvOEc0cS16OXRFZTlkTHlFSXp3?oc=5",
           "publishedAt": "2026-12-06T05:12:56+00:00"
         },
         {
-          "name": "DD News",
-          "title": "Nifty, Sensex end higher as IT shares rally; markets eye India-US trade deal talks - DD News",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQakJlbEItb0tkUmlHaWRTYmJmNXlqNHlqRUxSaDhfUkFJVzJfZGRGZUw5YzhzVTFvczNLSWdXOHVsWEhfTWltX29ZNE40YnoyNlBVRDVfanh1OEdxLTluanh3V1lRc0pRMzdiaGJ1bXluOE9jR2ppeHp6aHI4NVdtbGhRa1dTTkZ0eW1rSHhkY0ZJdlFuMjI5UENuaXVmd3gyVjBYNVl2ajFSdw?oc=5",
-          "publishedAt": "2026-12-06T04:07:59+00:00"
+          "name": "NDTV Profit",
+          "title": "Trade Setup For Dec 7: Nifty Finds Hurdle At 25,800; Can Bulls Negate Bearish Signals? - NDTV Profit",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNWJCWjJCbmFCOHphX3ZqaWxac3dxVG1xcjhqTUZRN09mc09nYldxV2VxeU5fZXVOOF9iTDM5M0Vqekx0MDJUSGRZQXZIMHVrbGtKanNzRWk3dEJReS1nMUdmS0hlZjBzb2pnQkNSdW44TGFaNnQ0RGtYX0cyV3pPQVdMSlViQlZSQ0ZSX1B4MkhTYnFvZjROYWRsQmhOVjVWcEdEdmMwSkFiMnJMbkJOVnhjV2pOZjdObWJyLWg4WXQ5ckNYcFNLWFh2elBsSUFoNTNZZnBvUk4zd9IB4gFBVV95cUxOWEM3cUoxZDktSHNZbDUwdEJZcFhWakVZUmw4TDJsSmlJMWs4NHR3MjNMV0FPREUxZEFLc2doY1oxdnpZTEJyNUQ2MTVuWlZRNUM4Zml6aEMwdThORnd5LTFjMG45cWV2SUhMeVZRNzN6R3h5SmFZNzFzTm81MVd2Y1lKak5QRzlHNEtFMjJJcW00V1hzLWE4aHp6WmZ6OHJYRldpem1GZTNTQUFjQzY3NEhxaG0tQmV4YWRINlVxWDlNZkYzTWtwbGJGX0Y4alAyTWZTWF9fbVRQWkY3WE5zWlBR?oc=5",
+          "publishedAt": "2026-12-06T15:30:03+00:00"
         },
         {
           "name": "theopenpress.in",
