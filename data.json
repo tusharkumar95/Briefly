@@ -1,22 +1,135 @@
 {
-  "updated": "2026-12-07T00:17:36.781130+00:00",
+  "updated": "2026-12-07T09:52:23.094006+00:00",
   "engine": "Briefly Intelligence v2",
   "editor": "Jarvis verified when evidence supports it; source-backed fallback otherwise",
   "windowHours": 24,
   "coverage": {
-    "rawCandidates": 48,
-    "nonNoiseCandidates": 48,
-    "officialOrPrimaryCandidates": 6,
-    "enrichedCandidates": 48,
-    "readableCandidates": 31,
-    "eventClusters": 31,
-    "materialEvents": 13,
-    "selectedEvents": 9,
+    "rawCandidates": 76,
+    "nonNoiseCandidates": 76,
+    "officialOrPrimaryCandidates": 9,
+    "enrichedCandidates": 76,
+    "readableCandidates": 54,
+    "eventClusters": 53,
+    "materialEvents": 32,
+    "selectedEvents": 10,
     "seededStories": 8,
     "corroboratedStories": 0,
     "addedCorroboratingSources": 0
   },
   "stories": [
+    {
+      "id": "1712e78f22de66",
+      "cat": "Canada",
+      "icon": "🇨🇦",
+      "categories": [
+        "Canada"
+      ],
+      "title": "Major Canadian banks anticipate Bank of Canada rate hike to 2.75%",
+      "publishedAt": "2026-12-07T09:00:00+00:00",
+      "importanceScore": 15.8,
+      "sourceCount": 1,
+      "source": "cbc.ca",
+      "url": "https://www.cbc.ca/news/business/bank-of-canada-raising-interest-rates-9.6932058?cmp=rss",
+      "summary": "All six of Canada’s major banks have revised their forecasts, indicating they expect the Bank of Canada to raise its policy rate from the current 2.5 % to 2.75 % this week. The expectation follows a recent jobs report and stronger‑than‑expected GDP data, which have heightened concerns about persistent inflation. Bank officials have not yet confirmed a decision.",
+      "why": "Higher rates will increase borrowing costs for consumers and businesses, influencing spending and investment.",
+      "confidence": "medium",
+      "verified": true,
+      "editor": "Jarvis",
+      "sources": [
+        {
+          "name": "cbc.ca",
+          "url": "https://www.cbc.ca/news/business/bank-of-canada-raising-interest-rates-9.6932058?cmp=rss",
+          "publishedAt": "2026-12-07T09:00:00+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-07T09:00:00+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-07T09:52:23.094006+00:00",
+      "sourceQuality": "tier-1",
+      "trustedSourceCount": 1,
+      "primarySourceCount": 0,
+      "verificationScope": "strong-source-or-corroborated",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
+    },
+    {
+      "id": "058a7a4d89fed4",
+      "cat": "World",
+      "icon": "🌍",
+      "categories": [
+        "World"
+      ],
+      "title": "Thousands march on Brooklyn Bridge demanding justice for slain Chinese immigrant chef",
+      "publishedAt": "2026-12-07T09:27:38+00:00",
+      "importanceScore": 14.0,
+      "sourceCount": 1,
+      "source": "feeds.bbci.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+      "summary": "Thousands of protesters crossed the Brooklyn Bridge on Saturday calling for justice for Liang Jie Cai, a 42‑year‑old Chinese‑immigrant chef who was attacked on a subway train on 25 November and died nine days later in a Brooklyn hospital. Two teenagers and a 12‑year‑old have been arrested and face charges of attempted murder and assault. Local officials have urged that the case be investigated as a hate crime.",
+      "why": "The demonstration reflects public concern over anti‑Asian violence and pressures authorities to examine hate‑crime motives.",
+      "confidence": "high",
+      "verified": true,
+      "editor": "Jarvis",
+      "sources": [
+        {
+          "name": "feeds.bbci.co.uk",
+          "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-07T09:27:38+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-06T16:45:33+00:00",
+      "status": "Updated",
+      "lastChecked": "2026-12-07T09:52:23.094006+00:00",
+      "sourceQuality": "tier-1",
+      "trustedSourceCount": 1,
+      "primarySourceCount": 0,
+      "verificationScope": "strong-source-or-corroborated",
+      "previousTitle": "Thousands march on Brooklyn Bridge demanding justice for immigrant chef",
+      "previousSummary": "On Saturday, thousands of New Yorkers crossed the Brooklyn Bridge to protest the death of Liang Jie Cai, a 42‑year‑old Chinese immigrant chef who was beaten on a subway train on 25 November and died nine days later. Police have arrested three teenagers, aged 12, 15 and 17, who face charges of attempted murder and assault. City officials have called for the incident to be investigated as a possible hate crime.",
+      "previousPublishedAt": "2026-12-06T16:45:33+00:00",
+      "previousSourceCount": 1,
+      "previousImportanceScore": 13.4,
+      "changed": true,
+      "change": "Material facts or figures changed since the previous brief.",
+      "lifecycle": "Updated"
+    },
+    {
+      "id": "57dfda0eabb386",
+      "cat": "World",
+      "icon": "🌍",
+      "categories": [
+        "World"
+      ],
+      "title": "Pakistan accuses India's spy agency of masterminding copper mine attack",
+      "publishedAt": "2026-12-07T07:27:16+00:00",
+      "importanceScore": 13.5,
+      "sourceCount": 1,
+      "source": "feeds.bbci.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
+      "summary": "Pakistan's interior minister Mohsin Naqvi told a news conference on Sunday they had evidence that India's Research & Analysis Wing was behind the attack. On Saturday, attackers took about two dozen people hostageat the Reko Diq mining project in Pakistan's Balochistan region.",
+      "why": "This matters because it could affect economic conditions, trade, technology, public systems or international decisions.",
+      "confidence": "low",
+      "verified": false,
+      "editor": "Source-backed fallback",
+      "sources": [
+        {
+          "name": "feeds.bbci.co.uk",
+          "url": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-07T07:27:16+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-07T07:27:16+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-07T09:52:23.094006+00:00",
+      "sourceQuality": "tier-1",
+      "trustedSourceCount": 1,
+      "primarySourceCount": 0,
+      "verificationScope": "source-backed",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
+    },
     {
       "id": "f3ea15ccd6c054",
       "cat": "World",
@@ -24,17 +137,17 @@
       "categories": [
         "World"
       ],
-      "title": "WHO chief warns violence in eastern DR Congo threatens Ebola response",
+      "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
       "publishedAt": "2026-12-06T14:08:35+00:00",
-      "importanceScore": 14.3,
+      "importanceScore": 13.3,
       "sourceCount": 1,
       "source": "feeds.bbci.co.uk",
       "url": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
-      "summary": "The World Health Organization’s Director‑General, Dr Tedros Adhanom Ghebreyesus, said that relentless fighting in three eastern regions of the Democratic Republic of Congo is actively derailing the response to an unprecedented Ebola outbreak. More than 95 % of reported cases are in those conflict‑affected areas, and he warned that if the violence continues containing the outbreak could become nearly impossible.",
+      "summary": "Sign In Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live Documentaries An unprecedented outbreak of Ebola is at risk of spiralling out of control due to \"relentless fighting\" in the Democratic Republic of the Congo, the head of the World Health Organization (WHO) has warned. He warned that if the violence did not stop, containing the outbreak will become \"nearly impossible\".",
       "why": "This matters because it could expand treatment options or demonstrate a clinically meaningful new medical technology.",
-      "confidence": "high",
-      "verified": true,
-      "editor": "Jarvis",
+      "confidence": "low",
+      "verified": false,
+      "editor": "Source-backed fallback",
       "sources": [
         {
           "name": "feeds.bbci.co.uk",
@@ -44,60 +157,55 @@
       ],
       "firstSeen": "2026-12-06T14:08:35+00:00",
       "status": "Updated",
-      "lastChecked": "2026-12-07T00:17:36.781130+00:00",
+      "lastChecked": "2026-12-07T09:52:23.094006+00:00",
       "sourceQuality": "tier-1",
       "trustedSourceCount": 1,
       "primarySourceCount": 0,
-      "verificationScope": "strong-source-or-corroborated",
-      "previousTitle": "WHO chief warns violence in eastern DRC threatens Ebola outbreak control",
-      "previousSummary": "The World Health Organization Director‑General Dr Tedros Adhanom Ghebreyesus said that fighting in three eastern regions of the Democratic Republic of the Congo is actively derailing the response to an unprecedented Ebola outbreak, where more than 95 % of cases have been reported. He warned that continued armed conflict, attacks on civilians and health workers could make containment “nearly impossible” and risk the epidemic spiralling out of control.",
+      "verificationScope": "source-backed",
+      "previousTitle": "WHO chief warns violence in eastern DR Congo threatens Ebola response",
+      "previousSummary": "The World Health Organization’s Director‑General, Dr Tedros Adhanom Ghebreyesus, said that relentless fighting in three eastern regions of the Democratic Republic of Congo is actively derailing the response to an unprecedented Ebola outbreak. More than 95 % of reported cases are in those conflict‑affected areas, and he warned that if the violence continues containing the outbreak could become nearly impossible.",
       "previousPublishedAt": "2026-12-06T14:08:35+00:00",
       "previousSourceCount": 1,
-      "previousImportanceScore": 15.3,
-      "changed": false,
-      "change": "No material change since the previous brief.",
-      "lifecycle": "Continuing"
+      "previousImportanceScore": 14.3,
+      "changed": true,
+      "change": "Material details changed since the previous brief.",
+      "lifecycle": "Updated"
     },
     {
-      "id": "058a7a4d89fed4",
-      "cat": "World",
-      "icon": "🌍",
+      "id": "f620edcdee6bc3",
+      "cat": "Indian Markets",
+      "icon": "IN",
       "categories": [
-        "World"
+        "Indian Markets"
       ],
-      "title": "Thousands march on Brooklyn Bridge demanding justice for immigrant chef",
-      "publishedAt": "2026-12-06T16:45:33+00:00",
-      "importanceScore": 13.4,
+      "title": "Tech picks: Tata Motors, Cohance among 5 stocks to buy for up to 20% returns in short term",
+      "publishedAt": "2026-12-07T06:23:47+00:00",
+      "importanceScore": 12.3,
       "sourceCount": 1,
-      "source": "feeds.bbci.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
-      "summary": "On Saturday, thousands of New Yorkers crossed the Brooklyn Bridge to protest the death of Liang Jie Cai, a 42‑year‑old Chinese immigrant chef who was beaten on a subway train on 25 November and died nine days later. Police have arrested three teenagers, aged 12, 15 and 17, who face charges of attempted murder and assault. City officials have called for the incident to be investigated as a possible hate crime.",
-      "why": "The protest highlights community concern over violence against immigrants and urges authorities to consider a hate‑crime motive.",
-      "confidence": "high",
-      "verified": true,
-      "editor": "Jarvis",
+      "source": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-tata-motors-cohance-among-5-stocks-to-buy-for-up-to-20-returns-in-short-term/slideshow/136517642.cms",
+      "summary": "In the current week, the RBI's Monetary Policy Committee meeting from December 2–4 will be the key domestic event, with the policy announcement scheduled for Friday, December 4. Here are 5 stocks to buy for up to 20% returns in short term BDL has staged a robust recovery from the oversold zone of 990-1000, successfully reclaiming its 20 and 50 DEMA.",
+      "why": "RBI action or currency-market developments can affect rupee volatility, hedging costs and foreign-exchange conditions for businesses and investors.",
+      "confidence": "low",
+      "verified": false,
+      "editor": "Source-backed fallback",
       "sources": [
         {
-          "name": "feeds.bbci.co.uk",
-          "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-06T16:45:33+00:00"
+          "name": "economictimes.indiatimes.com",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-tata-motors-cohance-among-5-stocks-to-buy-for-up-to-20-returns-in-short-term/slideshow/136517642.cms",
+          "publishedAt": "2026-12-07T06:23:47+00:00"
         }
       ],
-      "firstSeen": "2026-12-06T16:45:33+00:00",
-      "status": "Updated",
-      "lastChecked": "2026-12-07T00:17:36.781130+00:00",
-      "sourceQuality": "tier-1",
-      "trustedSourceCount": 1,
+      "firstSeen": "2026-12-07T06:23:47+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-07T09:52:23.094006+00:00",
+      "sourceQuality": "tier-2",
+      "trustedSourceCount": 0,
       "primarySourceCount": 0,
-      "verificationScope": "strong-source-or-corroborated",
-      "previousTitle": "Thousands march on Brooklyn Bridge demanding justice for slain immigrant chef",
-      "previousSummary": "Thousands of protesters crossed New York City’s Brooklyn Bridge on Saturday calling for justice for Liang Jie Cai, a 42‑year‑old Chinese‑immigrant chef who was violently attacked on the subway on 25 November and died nine days later. Three teenagers, aged 12, 15 and 17, have been arrested on charges including attempted murder and assault. Local officials, including Assembly member‑elect Chris McCreight, urged the case be investigated as a hate crime.",
-      "previousPublishedAt": "2026-12-06T16:45:33+00:00",
-      "previousSourceCount": 1,
-      "previousImportanceScore": 14.4,
-      "changed": false,
-      "change": "No material change since the previous brief.",
-      "lifecycle": "Continuing"
+      "verificationScope": "source-backed",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
     },
     {
       "id": "e28a41583cd919",
@@ -108,7 +216,7 @@
       ],
       "title": "Canadian mining company Barrick suspends operations at Pakistan project after deadly attack",
       "publishedAt": "2026-12-06T13:27:07+00:00",
-      "importanceScore": 13.2,
+      "importanceScore": 12.2,
       "sourceCount": 1,
       "source": "cbc.ca",
       "url": "https://www.cbc.ca/news/world/barrick-suspends-operations-at-pakistan-mining-project-9.7449976?cmp=rss",
@@ -125,181 +233,37 @@
         }
       ],
       "firstSeen": "2026-12-06T13:27:07+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-07T00:17:36.781130+00:00",
+      "status": "Updated",
+      "lastChecked": "2026-12-07T09:52:23.094006+00:00",
       "sourceQuality": "tier-1",
       "trustedSourceCount": 1,
       "primarySourceCount": 0,
       "verificationScope": "source-backed",
-      "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
-    },
-    {
-      "id": "fa732e0e3e094b",
-      "cat": "India",
-      "icon": "🇮🇳",
-      "categories": [
-        "India"
-      ],
-      "title": "India to soon finalize first tranche of US trade pact, says minister",
-      "publishedAt": "2026-12-06T12:46:49+00:00",
-      "importanceScore": 11.6,
-      "sourceCount": 2,
-      "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/will-soon-finalise-good-first-tranche-of-india-us-bilateral-trade-pact-piyush-goyal/articleshow/136499880.cms",
-      "summary": "Trade minister Piyush Goyal said India will soon finalize the first tranche of the bilateral trade agreement with the United States, as reported by the Economic Times. The article contains only this statement and does not provide details on the pact’s contents or timeline.",
-      "why": "The announcement signals progress in India‑US economic relations that could influence future trade volumes.",
-      "confidence": "medium",
-      "verified": false,
-      "editor": "Jarvis",
-      "sources": [
-        {
-          "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/will-soon-finalise-good-first-tranche-of-india-us-bilateral-trade-pact-piyush-goyal/articleshow/136499880.cms",
-          "publishedAt": "2026-12-06T12:19:07+00:00"
-        }
-      ],
-      "firstSeen": "2026-12-06T12:46:49+00:00",
-      "status": "Updated",
-      "lastChecked": "2026-12-07T00:17:36.781130+00:00",
-      "sourceQuality": "tier-2",
-      "trustedSourceCount": 0,
-      "primarySourceCount": 0,
-      "verificationScope": "single-source-reviewed",
-      "previousTitle": "India and US close to finalising first tranche of bilateral trade pact, says minister",
-      "previousSummary": "Commerce and Industry Minister Piyush Goyal said India and the United States are in talks to finalise the first tranche of their bilateral trade agreement, reflecting strong economic ties. He also said India is negotiating a free‑trade agreement with Canada and that Prime Minister Narendra Modi will travel to Canada soon for further discussions on these deals.",
-      "previousPublishedAt": "2026-12-06T12:46:49+00:00",
-      "previousSourceCount": 2,
-      "previousImportanceScore": 11.6,
-      "changed": true,
-      "change": "Material details changed since the previous brief.",
-      "lifecycle": "Updated"
-    },
-    {
-      "id": "5610aa2826df81",
-      "cat": "India",
-      "icon": "🇮🇳",
-      "categories": [
-        "India"
-      ],
-      "title": "Tariff worries fail to dull US market's pull for Indian exporters",
-      "publishedAt": "2026-12-06T18:43:18+00:00",
-      "importanceScore": 11.0,
-      "sourceCount": 1,
-      "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/tariff-worries-fail-to-dull-us-markets-pull-for-indian-exporters/articleshow/136507154.cms",
-      "summary": "Indian exporters are increasingly focusing on the American market due to its potential for large volume orders. New Delhi: For Indian exporters, the American market has an irresistible pull: the prospect of landing a single order running into hundreds of thousands of pieces.",
-      "why": "Trade developments can affect currencies, business costs, market access and the external balance of the economies involved.",
-      "confidence": "low",
-      "verified": false,
-      "editor": "Source-backed fallback",
-      "sources": [
-        {
-          "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/tariff-worries-fail-to-dull-us-markets-pull-for-indian-exporters/articleshow/136507154.cms",
-          "publishedAt": "2026-12-06T18:43:18+00:00"
-        }
-      ],
-      "firstSeen": "2026-12-06T18:43:18+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-07T00:17:36.781130+00:00",
-      "sourceQuality": "tier-2",
-      "trustedSourceCount": 0,
-      "primarySourceCount": 0,
-      "verificationScope": "source-backed",
-      "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
-    },
-    {
-      "id": "a53a8e2932874e",
-      "cat": "Indian Markets",
-      "icon": "IN",
-      "categories": [
-        "Indian Markets"
-      ],
-      "title": "SpiceJet Q4 FY26 net loss widens to Rs 705 crore; announces fundraise",
-      "publishedAt": "2026-12-06T07:51:41+00:00",
-      "importanceScore": 10.1,
-      "sourceCount": 1,
-      "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/earnings/spicejet-posts-rs-1843-crore-net-loss-in-fy26-revenue-falls-12-yoy/articleshow/136495774.cms",
-      "summary": "SpiceJet posted a net loss of Rs 705 crore for the fourth quarter of FY 2026, a widening from the prior period. The earnings release highlighted the loss and a plan to raise fresh capital. Managing Director Ajay Singh said the fundraise is intended to put the airline on a “stable footing.”",
-      "why": "The loss and planned capital raise signal ongoing financial pressure and could affect shareholder value.",
-      "confidence": "medium",
-      "verified": false,
-      "editor": "Jarvis",
-      "sources": [
-        {
-          "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/earnings/spicejet-posts-rs-1843-crore-net-loss-in-fy26-revenue-falls-12-yoy/articleshow/136495774.cms",
-          "publishedAt": "2026-12-06T07:51:41+00:00"
-        }
-      ],
-      "firstSeen": "2026-12-06T07:51:41+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-07T00:17:36.781130+00:00",
-      "sourceQuality": "tier-2",
-      "trustedSourceCount": 0,
-      "primarySourceCount": 0,
-      "verificationScope": "single-source-reviewed",
-      "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
-    },
-    {
-      "id": "eab50b67c3f247",
-      "cat": "Indian Markets",
-      "icon": "IN",
-      "categories": [
-        "Indian Markets"
-      ],
-      "title": "Empower India among four penny stocks that fell up to 71% in six months",
-      "publishedAt": "2026-12-06T04:27:33+00:00",
-      "importanceScore": 9.1,
-      "sourceCount": 1,
-      "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/empower-india-among-4-penny-stocks-that-crashed-up-to-71-in-six-months/slideshow/136493244.cms",
-      "summary": "Economic Times reported that Empower India was one of four Indian penny‑stock shares that experienced a price decline of up to 71 % over the previous six‑month period. The drop was observed across the group of low‑priced equities, indicating significant volatility in that segment of the market.",
-      "why": "It highlights the heightened risk for investors in penny‑stock and small‑cap equities.",
-      "confidence": "medium",
-      "verified": false,
-      "editor": "Jarvis",
-      "sources": [
-        {
-          "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/empower-india-among-4-penny-stocks-that-crashed-up-to-71-in-six-months/slideshow/136493244.cms",
-          "publishedAt": "2026-12-06T04:27:33+00:00"
-        }
-      ],
-      "firstSeen": "2026-12-06T04:27:33+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-07T00:17:36.781130+00:00",
-      "sourceQuality": "tier-2",
-      "trustedSourceCount": 0,
-      "primarySourceCount": 0,
-      "verificationScope": "single-source-reviewed",
-      "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
+      "previousTitle": "Canadian mining company Barrick suspends operations at Pakistan project after deadly attack",
+      "previousSummary": "Canadian mining company Barrick suspended all operations at its Reko Diq copper and gold project in southwestern Pakistan after a group of militants killed eight hostages, including an Australian and two South Africans, as authorities Sunday mulled how to further beef up security in the region and elsewhere in the country. Militants kill 8 in attack at Canadian company Barrick's Pakistan gold mine: officials ‌‌Militants exploded a car packed with 2,000 kilograms (4,500 pounds) of explosives near the copper-gold mine project in Saturday's attack, before taking over two dozen hostages, officials said on Sunday.",
+      "previousPublishedAt": "2026-12-06T13:27:07+00:00",
+      "previousSourceCount": 1,
+      "previousImportanceScore": 13.2,
+      "changed": false,
+      "change": "No material change since the previous brief.",
+      "lifecycle": "Continuing"
     }
   ],
-  "jarvisEditedCount": 5,
-  "finalRejectedCount": 1,
-  "previousUpdated": "2026-12-06T17:55:13.352886+00:00",
+  "jarvisEditedCount": 2,
+  "finalRejectedCount": 2,
+  "previousUpdated": "2026-12-07T00:17:36.781130+00:00",
   "changeSummary": {
-    "new": 4,
-    "updated": 1,
-    "continuing": 2
+    "new": 3,
+    "updated": 2,
+    "continuing": 1
   },
   "sourceQualityModel": "primary / tier-1 / tier-2 / general",
   "verificationPolicy": "Verified requires tier-1/primary evidence or at least two distinct sources.",
   "history": {
-    "availableFrom": "2026-12-04T09:43:12.704112+00:00",
-    "updated": "2026-12-07T00:17:36.781130+00:00",
+    "availableFrom": "2026-12-04T19:08:04.994407+00:00",
+    "updated": "2026-12-07T09:52:23.094006+00:00",
     "snapshotCount": 9,
-    "eventCount": 66,
+    "eventCount": 65,
     "retentionHours": 72
   }
 }
