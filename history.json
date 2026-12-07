@@ -3,178 +3,6 @@
   "eventRetentionDays": 7,
   "snapshots": [
     {
-      "at": "2026-12-04T19:08:04.994407+00:00",
-      "changeSummary": {
-        "new": 5,
-        "updated": 1,
-        "continuing": 3
-      },
-      "stories": [
-        {
-          "id": "879ebf82e81425",
-          "cat": "Canada",
-          "title": "Canada unemployment falls to 6.4% as November adds 24,000 jobs",
-          "summary": "Statistics Canada reported that the Canadian economy added 24,000 jobs in November, ending a three‑month streak of job losses from August through October. The increase in employment and a decline in job seekers lowered the national unemployment rate to 6.4 percent, matching August’s level and improving from 6.7 percent in October.",
-          "why": "The drop in unemployment supports expectations of a Bank of Canada interest‑rate hike at its upcoming policy meeting.",
-          "publishedAt": "2026-12-04T13:38:36+00:00",
-          "firstSeen": "2026-12-04T13:38:36+00:00",
-          "importanceScore": 17.4,
-          "sourceCount": 2,
-          "sourceQuality": "tier-1",
-          "verified": true,
-          "confidence": "high",
-          "lifecycle": "New",
-          "changed": true,
-          "change": "New high-signal event entered the brief.",
-          "url": "https://www.cbc.ca/news/business/canada-jobs-unemployment-november-9.7447796?cmp=rss"
-        },
-        {
-          "id": "b816a4b511d12a",
-          "cat": "Indian Markets",
-          "title": "Nasdaq to pay $8 mln to settle US SEC charges over microcap IPOs",
-          "summary": "Nasdaq allegedly mishandled over 50 applications for initial public offerings from companies with high risk of volatility. Part 1 of 3 ‘I'm going quiet’: What Warren Buffett left behind in 48 letters, and the line he chose to end with Log out of your current logged-in account and log in again using your ET Prime credentials to enjoy all member benefits.",
-          "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
-          "publishedAt": "2026-12-04T15:58:06+00:00",
-          "firstSeen": "2026-12-04T15:58:06+00:00",
-          "importanceScore": 14.3,
-          "sourceCount": 2,
-          "sourceQuality": "tier-2",
-          "verified": false,
-          "confidence": "low",
-          "lifecycle": "New",
-          "changed": true,
-          "change": "New high-signal event entered the brief.",
-          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/nasdaq-to-pay-8-mln-to-settle-us-sec-charges-over-microcap-ipos/articleshow/136459554.cms"
-        },
-        {
-          "id": "01b67b8d5691d0",
-          "cat": "World",
-          "title": "Five killed in explosion at Russia's Sarov nuclear research centre",
-          "summary": "An explosion at the All‑Russian Scientific Research Institute of Experimental Physics (VNIIEF) in Sarov, Nizhny Novgorod region, killed five people on Thursday evening. Officials said a “powder charge” self‑detonated in a section of the facility that manufactures regular ammunition. They added that there was no threat to people or the environment and that the incident’s consequences had been cleaned up.",
-          "why": "The event highlights safety and security risks at a key Russian nuclear weapons research site.",
-          "publishedAt": "2026-12-04T18:19:52+00:00",
-          "firstSeen": "2026-12-04T09:21:24+00:00",
-          "importanceScore": 13.7,
-          "sourceCount": 1,
-          "sourceQuality": "tier-1",
-          "verified": true,
-          "confidence": "high",
-          "lifecycle": "Updated",
-          "changed": true,
-          "change": "Material details changed since the previous brief.",
-          "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "f31f38f868b229",
-          "cat": "Indian Markets",
-          "title": "RBI hikes rates, opens corporate debt market to FPIs: 7 big takeaways from MPC",
-          "summary": "The RBI raised the repo rate by 50 basis points to 6%, raised its growth forecast for FY27 and revised its inflation outlook. The RBI raised its FY27 CPI inflation forecast to 5.3% from 5.2%, while its Q1FY28 estimate went up to 5.8% from 5.6%.",
-          "why": "RBI action or currency-market developments can affect rupee volatility, hedging costs and foreign-exchange conditions for businesses and investors.",
-          "publishedAt": "2026-12-04T11:52:24+00:00",
-          "firstSeen": "2026-12-04T11:52:24+00:00",
-          "importanceScore": 12.9,
-          "sourceCount": 1,
-          "sourceQuality": "tier-2",
-          "verified": false,
-          "confidence": "low",
-          "lifecycle": "New",
-          "changed": true,
-          "change": "New high-signal event entered the brief.",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/rbi-hikes-rates-opens-corporate-debt-market-to-fpis-7-big-takeaways-from-mpc/slideshow/136452982.cms"
-        },
-        {
-          "id": "70e354a8e36740",
-          "cat": "Indian Markets",
-          "title": "Puravankara eyes Rs 650cr revenue from new housing project in Bengaluru",
-          "summary": "Puravankara Ltd plans to launch a new luxury residential project named Purva Horizon in Bengaluru soon. The project is expected to generate an estimated revenue of Rs 650 crore upon completion.",
-          "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
-          "publishedAt": "2026-12-04T13:01:22+00:00",
-          "firstSeen": "2026-12-04T13:01:22+00:00",
-          "importanceScore": 12.6,
-          "sourceCount": 1,
-          "sourceQuality": "tier-2",
-          "verified": false,
-          "confidence": "low",
-          "lifecycle": "New",
-          "changed": true,
-          "change": "New high-signal event entered the brief.",
-          "url": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/puravankara-eyes-rs-650cr-revenue-from-new-housing-project-in-bengaluru/articleshow/136454974.cms"
-        },
-        {
-          "id": "122e0f062c2de0",
-          "cat": "India",
-          "title": "India targets $1 trillion exports in FY27, eyes 16% growth against 3% global trade expansion: Piyush Goyal at Global Technology Summit",
-          "summary": "India has set an ambitious target of achieving USD 1 trillion in exports this financial year. The country expects a growth rate of 16%, significantly higher than the global trade growth rate.",
-          "why": "Trade developments can affect currencies, business costs, market access and the external balance of the economies involved.",
-          "publishedAt": "2026-12-04T07:11:48+00:00",
-          "firstSeen": "2026-12-04T07:11:48+00:00",
-          "importanceScore": 11.8,
-          "sourceCount": 2,
-          "sourceQuality": "tier-2",
-          "verified": false,
-          "confidence": "medium",
-          "lifecycle": "Continuing",
-          "changed": false,
-          "change": "No material change since the previous brief.",
-          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-targets-1-trillion-exports-in-fy27-eyes-16-growth-against-3-global-trade-expansion-piyush-goyal-at-global-technology-summit/articleshow/136437084.cms"
-        },
-        {
-          "id": "e8c87a8940eb7e",
-          "cat": "World",
-          "title": "New York City to ban fast e-bikes after fatal crashes",
-          "summary": "Sign In Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live Documentaries The New York City Council has voted to restrict high-speed e-bikes following a series of fatal crashes this summer. Nineteen people have died in incidents involving e-bikes so far this year, according to New York police, and the council says these new measures will increase safety.",
-          "why": "This matters because it could expand treatment options or demonstrate a clinically meaningful new medical technology.",
-          "publishedAt": "2026-12-04T00:19:25+00:00",
-          "firstSeen": "2026-12-04T00:19:25+00:00",
-          "importanceScore": 11.5,
-          "sourceCount": 1,
-          "sourceQuality": "tier-1",
-          "verified": false,
-          "confidence": "low",
-          "lifecycle": "Continuing",
-          "changed": false,
-          "change": "No material change since the previous brief.",
-          "url": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "213a4cec256dbb",
-          "cat": "AI",
-          "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-          "summary": "Nvidia CEO Jensen Huang was questioned aggressively by the Senate Banking Committee on Thursday over how his company’s powerful chips wound up in China in violation of export bans. In line with his previous statements, Huang repeatedly claimed that when Nvidia was selling billions of dollars’ worth of chips to Megaspeed — the Singaporean neocloud where Huang’s affair partner and suspected Chinese spy Alice Huang was an executive — he did not believe it was diverting chips to China.",
-          "why": "Trade developments can affect currencies, business costs, market access and the external balance of the economies involved.",
-          "publishedAt": "2026-12-03T19:52:11+00:00",
-          "firstSeen": "2026-12-03T19:52:11+00:00",
-          "importanceScore": 11.5,
-          "sourceCount": 1,
-          "sourceQuality": "tier-2",
-          "verified": false,
-          "confidence": "low",
-          "lifecycle": "Continuing",
-          "changed": false,
-          "change": "No material change since the previous brief.",
-          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/"
-        },
-        {
-          "id": "98225738f91fd4",
-          "cat": "India",
-          "title": "India, US trade pact: Piyush Goyal says tariff rates matter less than securing better market access",
-          "summary": "The Indian Commerce and Industry Minister Piyush Goyal stated that India and the US are nearing a trade agreement. Additionally, India has finalized a free trade agreement with the EU, which is expected to be signed soon.",
-          "why": "Trade developments can affect currencies, business costs, market access and the external balance of the economies involved.",
-          "publishedAt": "2026-12-03T19:16:48+00:00",
-          "firstSeen": "2026-12-03T19:16:48+00:00",
-          "importanceScore": 11.0,
-          "sourceCount": 1,
-          "sourceQuality": "tier-2",
-          "verified": false,
-          "confidence": "low",
-          "lifecycle": "New",
-          "changed": true,
-          "change": "New high-signal event entered the brief.",
-          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-pact-piyush-goyal-says-tariff-rates-matter-less-than-securing-better-market-access/articleshow/136432992.cms"
-        }
-      ]
-    },
-    {
       "at": "2026-12-05T01:50:21.540125+00:00",
       "changeSummary": {
         "new": 7,
@@ -1171,6 +999,106 @@
           "url": "https://www.cbc.ca/news/world/barrick-suspends-operations-at-pakistan-mining-project-9.7449976?cmp=rss"
         }
       ]
+    },
+    {
+      "at": "2026-12-07T23:50:33.684220+00:00",
+      "changeSummary": {
+        "new": 4,
+        "updated": 1,
+        "continuing": 0
+      },
+      "stories": [
+        {
+          "id": "1712e78f22de66",
+          "cat": "Canada",
+          "title": "Major Canadian banks forecast BoC rate hike to 2.75%",
+          "summary": "All six of Canada’s major banks have revised their forecasts, indicating that the Bank of Canada is likely to raise its policy rate from the current 2.5 % to 2.75 % within the week. The expectation follows the latest jobs and GDP data, which keep inflation concerns high. The banks note that a further increase could add pressure to an already weak economy.",
+          "why": "Inflation data can shift expectations for central-bank interest rates, bond yields, borrowing costs and household purchasing power.",
+          "publishedAt": "2026-12-07T09:00:00+00:00",
+          "firstSeen": "2026-12-07T09:00:00+00:00",
+          "importanceScore": 13.8,
+          "sourceCount": 1,
+          "sourceQuality": "tier-1",
+          "verified": true,
+          "confidence": "medium",
+          "lifecycle": "Updated",
+          "changed": true,
+          "change": "Its significance score fell as the evidence changed.",
+          "url": "https://www.cbc.ca/news/business/bank-of-canada-raising-interest-rates-9.6932058?cmp=rss"
+        },
+        {
+          "id": "1c4b45f32b14d5",
+          "cat": "AI",
+          "title": "Tesla and SpaceX end merger talks over valuation dispute",
+          "summary": "Tesla said on Monday that talks to merge with Elon Musk’s other company, SpaceX, have fallen through due to disagreements over valuations. In a regulatory filing, Tesla announced it is dissolving the special committee created in October to explore the combination and has terminated the engagements of the committee’s advisors. The filing noted that both special committees were unable to reach an agreement on the terms, including valuation.",
+          "why": "The termination eliminates a possible consolidation of Musk’s automotive and aerospace businesses, which could impact investors and plans for integrating AI and robotics across the companies.",
+          "publishedAt": "2026-12-07T14:09:15+00:00",
+          "firstSeen": "2026-12-07T14:09:15+00:00",
+          "importanceScore": 10.5,
+          "sourceCount": 1,
+          "sourceQuality": "tier-2",
+          "verified": false,
+          "confidence": "medium",
+          "lifecycle": "New",
+          "changed": true,
+          "change": "New high-signal event entered the brief.",
+          "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
+        },
+        {
+          "id": "a88009eacf8c6a",
+          "cat": "India",
+          "title": "RBI's jumbo hike makes economists lift their India peak rate forecasts",
+          "summary": "The RBI’s surprise 50-basis-point repo rate hike to 6% has prompted economists to raise their terminal rate forecasts to 6.50%, signalling a potentially prolonged monetary tightening cycle. Part 1 of 3 ‘I'm going quiet’: What Warren Buffett left behind in 48 letters, and the line he chose to end with Log out of your current logged-in account and log in again using your ET Prime credentials to enjoy all member benefits.",
+          "why": "RBI action or currency-market developments can affect rupee volatility, hedging costs and foreign-exchange conditions for businesses and investors.",
+          "publishedAt": "2026-12-07T04:53:04+00:00",
+          "firstSeen": "2026-12-07T04:53:04+00:00",
+          "importanceScore": 10.0,
+          "sourceCount": 1,
+          "sourceQuality": "tier-2",
+          "verified": false,
+          "confidence": "low",
+          "lifecycle": "New",
+          "changed": true,
+          "change": "New high-signal event entered the brief.",
+          "url": "https://economictimes.indiatimes.com/news/economy/policy/rbis-jumbo-hike-makes-economists-lift-their-india-peak-rate-forecasts/articleshow/136515113.cms"
+        },
+        {
+          "id": "75da76505e192c",
+          "cat": "India",
+          "title": "India and Canada to discuss wide‑range economic partnership during Modi’s Canada visit",
+          "summary": "Indian Prime Minister Narendra Modi is scheduled to travel to Canada for high‑level talks aimed at solidifying a comprehensive economic partnership that would cover energy, trade and defence cooperation. The negotiations include a target to raise bilateral trade to about USD 70 billion per year by 2030, and they will also address recent diplomatic frictions between the two countries. Both governments see the agreement as a key step toward deeper strategic collaboration.",
+          "why": "The outcome could significantly expand bilateral commerce and reshape the strategic relationship between India and Canada.",
+          "publishedAt": "2026-12-07T08:20:41+00:00",
+          "firstSeen": "2026-12-07T08:20:41+00:00",
+          "importanceScore": 9.5,
+          "sourceCount": 1,
+          "sourceQuality": "tier-2",
+          "verified": false,
+          "confidence": "medium",
+          "lifecycle": "New",
+          "changed": true,
+          "change": "New high-signal event entered the brief.",
+          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-set-to-finalise-ambitious-trade-deal-during-modi-carney-talks-this-week/articleshow/136520033.cms"
+        },
+        {
+          "id": "1c3aad76261893",
+          "cat": "India",
+          "title": "HSBC economist says RBI unlikely to raise rates in February",
+          "summary": "HSBC chief India economist Pranjul Bhandari stated that the Reserve Bank of India is unlikely to increase its policy rate in February. He added that the central bank may continue a prolonged pause in tightening. The comment was reported by the Economic Times without additional data or context.",
+          "why": "RBI action or currency-market developments can affect rupee volatility, hedging costs and foreign-exchange conditions for businesses and investors.",
+          "publishedAt": "2026-12-07T08:32:14+00:00",
+          "firstSeen": "2026-12-07T08:32:14+00:00",
+          "importanceScore": 9.1,
+          "sourceCount": 1,
+          "sourceQuality": "tier-2",
+          "verified": false,
+          "confidence": "low",
+          "lifecycle": "New",
+          "changed": true,
+          "change": "New high-signal event entered the brief.",
+          "url": "https://economictimes.indiatimes.com/news/economy/indicators/rbi-unlikely-to-hike-rates-in-february-may-maintain-prolonged-pause-hsbc-chief-india-economist-pranjul-bhandari/articleshow/136520072.cms"
+        }
+      ]
     }
   ],
   "events": {
@@ -1237,56 +1165,6 @@
       "latestSummary": "More than 100 aftershocks have so far been recorded after a powerful earthquake struck near Los Angeles over the weekend. Households and businesses across LA, the second largest city in the US, were damaged when the 5.0-magnitude earthquake on Saturday morning.",
       "why": "This matters because it could affect economic conditions, trade, technology, public systems or international decisions.",
       "url": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss"
-    },
-    "81356ffeefe6b6": {
-      "id": "81356ffeefe6b6",
-      "firstSeen": "2026-11-30T09:52:09+00:00",
-      "snapshots": [
-        {
-          "at": "2026-11-30T11:40:51.397878+00:00",
-          "title": "Magnitude 7.4 earthquake near Alaska’s Aleutian Islands triggers brief tsunami warning",
-          "summary": "A magnitude 7.4 earthquake struck in the Bering Sea near Alaska’s Aleutian Islands at about 18:00 local time (03:00 GMT) on Sunday, with its epicentre 183 miles east‑south‑east of Attu Island and a shallow depth of six miles, according to the USGS. The quake prompted a tsunami warning that was later lifted, and the US Tsunami Warning System said there was no threat to the Pacific coasts of the United States or Canada. The nearest islands are uninhabited, though several thousand people live on the wider Aleutian chain.",
-          "importanceScore": 16.0,
-          "sourceCount": 1,
-          "sourceQuality": "tier-1",
-          "verified": true,
-          "confidence": "high",
-          "lifecycle": "New",
-          "changed": true,
-          "change": "New high-signal event entered the brief."
-        }
-      ],
-      "lastSeen": "2026-11-30T11:40:51.397878+00:00",
-      "cat": "World",
-      "latestTitle": "Magnitude 7.4 earthquake near Alaska’s Aleutian Islands triggers brief tsunami warning",
-      "latestSummary": "A magnitude 7.4 earthquake struck in the Bering Sea near Alaska’s Aleutian Islands at about 18:00 local time (03:00 GMT) on Sunday, with its epicentre 183 miles east‑south‑east of Attu Island and a shallow depth of six miles, according to the USGS. The quake prompted a tsunami warning that was later lifted, and the US Tsunami Warning System said there was no threat to the Pacific coasts of the United States or Canada. The nearest islands are uninhabited, though several thousand people live on the wider Aleutian chain.",
-      "why": "It highlights the seismic risk in remote Pacific regions and the role of rapid tsunami warning systems.",
-      "url": "https://www.bbc.co.uk/news/articles/cq39g7dxl293o?at_medium=RSS&at_campaign=rss"
-    },
-    "6051493319a3fc": {
-      "id": "6051493319a3fc",
-      "firstSeen": "2026-11-30T04:36:56+00:00",
-      "snapshots": [
-        {
-          "at": "2026-11-30T11:40:51.397878+00:00",
-          "title": "HDFC Bank Share Price Live Updates: HDFC Bank Bonus Updates",
-          "summary": "Stay in the know with the latest information about HDFC Bank, including: Last traded price 874.3, Market capitalization: 1341495.06, Volume: 42364201, Price-to-earnings ratio 16.83, Earnings per share 51.95. Explore the latest information on Grasim Inds, including: Last traded price 3239.0, Market capitalization: 215744.04, Volume: 1608779, Price-to-earnings ratio 44.93, Earnings per share 72.09.",
-          "importanceScore": 15.0,
-          "sourceCount": 1,
-          "sourceQuality": "tier-2",
-          "verified": false,
-          "confidence": "low",
-          "lifecycle": "New",
-          "changed": true,
-          "change": "New high-signal event entered the brief."
-        }
-      ],
-      "lastSeen": "2026-11-30T11:40:51.397878+00:00",
-      "cat": "Indian Markets",
-      "latestTitle": "HDFC Bank Share Price Live Updates: HDFC Bank Bonus Updates",
-      "latestSummary": "Stay in the know with the latest information about HDFC Bank, including: Last traded price 874.3, Market capitalization: 1341495.06, Volume: 42364201, Price-to-earnings ratio 16.83, Earnings per share 51.95. Explore the latest information on Grasim Inds, including: Last traded price 3239.0, Market capitalization: 215744.04, Volume: 1608779, Price-to-earnings ratio 44.93, Earnings per share 72.09.",
-      "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/hdfc-bank-stock-price-today-live-30-nov-2026/liveblog/136282014.cms"
     },
     "c346238f9fada7": {
       "id": "c346238f9fada7",
@@ -3143,13 +3021,26 @@
           "lifecycle": "New",
           "changed": true,
           "change": "New high-signal event entered the brief."
+        },
+        {
+          "at": "2026-12-07T23:50:33.684220+00:00",
+          "title": "Major Canadian banks forecast BoC rate hike to 2.75%",
+          "summary": "All six of Canada’s major banks have revised their forecasts, indicating that the Bank of Canada is likely to raise its policy rate from the current 2.5 % to 2.75 % within the week. The expectation follows the latest jobs and GDP data, which keep inflation concerns high. The banks note that a further increase could add pressure to an already weak economy.",
+          "importanceScore": 13.8,
+          "sourceCount": 1,
+          "sourceQuality": "tier-1",
+          "verified": true,
+          "confidence": "medium",
+          "lifecycle": "Updated",
+          "changed": true,
+          "change": "Its significance score fell as the evidence changed."
         }
       ],
-      "lastSeen": "2026-12-07T09:52:23.094006+00:00",
+      "lastSeen": "2026-12-07T23:50:33.684220+00:00",
       "cat": "Canada",
-      "latestTitle": "Major Canadian banks anticipate Bank of Canada rate hike to 2.75%",
-      "latestSummary": "All six of Canada’s major banks have revised their forecasts, indicating they expect the Bank of Canada to raise its policy rate from the current 2.5 % to 2.75 % this week. The expectation follows a recent jobs report and stronger‑than‑expected GDP data, which have heightened concerns about persistent inflation. Bank officials have not yet confirmed a decision.",
-      "why": "Higher rates will increase borrowing costs for consumers and businesses, influencing spending and investment.",
+      "latestTitle": "Major Canadian banks forecast BoC rate hike to 2.75%",
+      "latestSummary": "All six of Canada’s major banks have revised their forecasts, indicating that the Bank of Canada is likely to raise its policy rate from the current 2.5 % to 2.75 % within the week. The expectation follows the latest jobs and GDP data, which keep inflation concerns high. The banks note that a further increase could add pressure to an already weak economy.",
+      "why": "Inflation data can shift expectations for central-bank interest rates, bond yields, borrowing costs and household purchasing power.",
       "url": "https://www.cbc.ca/news/business/bank-of-canada-raising-interest-rates-9.6932058?cmp=rss"
     },
     "57dfda0eabb386": {
@@ -3201,7 +3092,107 @@
       "latestSummary": "In the current week, the RBI's Monetary Policy Committee meeting from December 2–4 will be the key domestic event, with the policy announcement scheduled for Friday, December 4. Here are 5 stocks to buy for up to 20% returns in short term BDL has staged a robust recovery from the oversold zone of 990-1000, successfully reclaiming its 20 and 50 DEMA.",
       "why": "RBI action or currency-market developments can affect rupee volatility, hedging costs and foreign-exchange conditions for businesses and investors.",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-tata-motors-cohance-among-5-stocks-to-buy-for-up-to-20-returns-in-short-term/slideshow/136517642.cms"
+    },
+    "1c4b45f32b14d5": {
+      "id": "1c4b45f32b14d5",
+      "firstSeen": "2026-12-07T14:09:15+00:00",
+      "snapshots": [
+        {
+          "at": "2026-12-07T23:50:33.684220+00:00",
+          "title": "Tesla and SpaceX end merger talks over valuation dispute",
+          "summary": "Tesla said on Monday that talks to merge with Elon Musk’s other company, SpaceX, have fallen through due to disagreements over valuations. In a regulatory filing, Tesla announced it is dissolving the special committee created in October to explore the combination and has terminated the engagements of the committee’s advisors. The filing noted that both special committees were unable to reach an agreement on the terms, including valuation.",
+          "importanceScore": 10.5,
+          "sourceCount": 1,
+          "sourceQuality": "tier-2",
+          "verified": false,
+          "confidence": "medium",
+          "lifecycle": "New",
+          "changed": true,
+          "change": "New high-signal event entered the brief."
+        }
+      ],
+      "lastSeen": "2026-12-07T23:50:33.684220+00:00",
+      "cat": "AI",
+      "latestTitle": "Tesla and SpaceX end merger talks over valuation dispute",
+      "latestSummary": "Tesla said on Monday that talks to merge with Elon Musk’s other company, SpaceX, have fallen through due to disagreements over valuations. In a regulatory filing, Tesla announced it is dissolving the special committee created in October to explore the combination and has terminated the engagements of the committee’s advisors. The filing noted that both special committees were unable to reach an agreement on the terms, including valuation.",
+      "why": "The termination eliminates a possible consolidation of Musk’s automotive and aerospace businesses, which could impact investors and plans for integrating AI and robotics across the companies.",
+      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
+    },
+    "a88009eacf8c6a": {
+      "id": "a88009eacf8c6a",
+      "firstSeen": "2026-12-07T04:53:04+00:00",
+      "snapshots": [
+        {
+          "at": "2026-12-07T23:50:33.684220+00:00",
+          "title": "RBI's jumbo hike makes economists lift their India peak rate forecasts",
+          "summary": "The RBI’s surprise 50-basis-point repo rate hike to 6% has prompted economists to raise their terminal rate forecasts to 6.50%, signalling a potentially prolonged monetary tightening cycle. Part 1 of 3 ‘I'm going quiet’: What Warren Buffett left behind in 48 letters, and the line he chose to end with Log out of your current logged-in account and log in again using your ET Prime credentials to enjoy all member benefits.",
+          "importanceScore": 10.0,
+          "sourceCount": 1,
+          "sourceQuality": "tier-2",
+          "verified": false,
+          "confidence": "low",
+          "lifecycle": "New",
+          "changed": true,
+          "change": "New high-signal event entered the brief."
+        }
+      ],
+      "lastSeen": "2026-12-07T23:50:33.684220+00:00",
+      "cat": "India",
+      "latestTitle": "RBI's jumbo hike makes economists lift their India peak rate forecasts",
+      "latestSummary": "The RBI’s surprise 50-basis-point repo rate hike to 6% has prompted economists to raise their terminal rate forecasts to 6.50%, signalling a potentially prolonged monetary tightening cycle. Part 1 of 3 ‘I'm going quiet’: What Warren Buffett left behind in 48 letters, and the line he chose to end with Log out of your current logged-in account and log in again using your ET Prime credentials to enjoy all member benefits.",
+      "why": "RBI action or currency-market developments can affect rupee volatility, hedging costs and foreign-exchange conditions for businesses and investors.",
+      "url": "https://economictimes.indiatimes.com/news/economy/policy/rbis-jumbo-hike-makes-economists-lift-their-india-peak-rate-forecasts/articleshow/136515113.cms"
+    },
+    "75da76505e192c": {
+      "id": "75da76505e192c",
+      "firstSeen": "2026-12-07T08:20:41+00:00",
+      "snapshots": [
+        {
+          "at": "2026-12-07T23:50:33.684220+00:00",
+          "title": "India and Canada to discuss wide‑range economic partnership during Modi’s Canada visit",
+          "summary": "Indian Prime Minister Narendra Modi is scheduled to travel to Canada for high‑level talks aimed at solidifying a comprehensive economic partnership that would cover energy, trade and defence cooperation. The negotiations include a target to raise bilateral trade to about USD 70 billion per year by 2030, and they will also address recent diplomatic frictions between the two countries. Both governments see the agreement as a key step toward deeper strategic collaboration.",
+          "importanceScore": 9.5,
+          "sourceCount": 1,
+          "sourceQuality": "tier-2",
+          "verified": false,
+          "confidence": "medium",
+          "lifecycle": "New",
+          "changed": true,
+          "change": "New high-signal event entered the brief."
+        }
+      ],
+      "lastSeen": "2026-12-07T23:50:33.684220+00:00",
+      "cat": "India",
+      "latestTitle": "India and Canada to discuss wide‑range economic partnership during Modi’s Canada visit",
+      "latestSummary": "Indian Prime Minister Narendra Modi is scheduled to travel to Canada for high‑level talks aimed at solidifying a comprehensive economic partnership that would cover energy, trade and defence cooperation. The negotiations include a target to raise bilateral trade to about USD 70 billion per year by 2030, and they will also address recent diplomatic frictions between the two countries. Both governments see the agreement as a key step toward deeper strategic collaboration.",
+      "why": "The outcome could significantly expand bilateral commerce and reshape the strategic relationship between India and Canada.",
+      "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-set-to-finalise-ambitious-trade-deal-during-modi-carney-talks-this-week/articleshow/136520033.cms"
+    },
+    "1c3aad76261893": {
+      "id": "1c3aad76261893",
+      "firstSeen": "2026-12-07T08:32:14+00:00",
+      "snapshots": [
+        {
+          "at": "2026-12-07T23:50:33.684220+00:00",
+          "title": "HSBC economist says RBI unlikely to raise rates in February",
+          "summary": "HSBC chief India economist Pranjul Bhandari stated that the Reserve Bank of India is unlikely to increase its policy rate in February. He added that the central bank may continue a prolonged pause in tightening. The comment was reported by the Economic Times without additional data or context.",
+          "importanceScore": 9.1,
+          "sourceCount": 1,
+          "sourceQuality": "tier-2",
+          "verified": false,
+          "confidence": "low",
+          "lifecycle": "New",
+          "changed": true,
+          "change": "New high-signal event entered the brief."
+        }
+      ],
+      "lastSeen": "2026-12-07T23:50:33.684220+00:00",
+      "cat": "India",
+      "latestTitle": "HSBC economist says RBI unlikely to raise rates in February",
+      "latestSummary": "HSBC chief India economist Pranjul Bhandari stated that the Reserve Bank of India is unlikely to increase its policy rate in February. He added that the central bank may continue a prolonged pause in tightening. The comment was reported by the Economic Times without additional data or context.",
+      "why": "RBI action or currency-market developments can affect rupee volatility, hedging costs and foreign-exchange conditions for businesses and investors.",
+      "url": "https://economictimes.indiatimes.com/news/economy/indicators/rbi-unlikely-to-hike-rates-in-february-may-maintain-prolonged-pause-hsbc-chief-india-economist-pranjul-bhandari/articleshow/136520072.cms"
     }
   },
-  "updated": "2026-12-07T09:52:23.094006+00:00"
+  "updated": "2026-12-07T23:50:33.684220+00:00"
 }
