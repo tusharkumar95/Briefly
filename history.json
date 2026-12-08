@@ -3,314 +3,6 @@
   "eventRetentionDays": 7,
   "snapshots": [
     {
-      "at": "2026-12-05T01:50:21.540125+00:00",
-      "changeSummary": {
-        "new": 7,
-        "updated": 1,
-        "continuing": 0
-      },
-      "stories": [
-        {
-          "id": "879ebf82e81425",
-          "cat": "Canada",
-          "title": "Canadian unemployment rate falls to 6.4% as 24,000 jobs added in November",
-          "summary": "Statistics Canada reported that Canada added 24,000 jobs in November, ending a three‑month streak of job losses. The increase in employment and a decline in job seekers lowered the unemployment rate to 6.4%, down from 6.7% in October and back to August’s level. Economists said the data could lead the Bank of Canada to raise its policy rate at its next meeting.",
-          "why": "The labour‑market improvement may affect the Bank of Canada’s monetary‑policy decision.",
-          "publishedAt": "2026-12-04T13:38:36+00:00",
-          "firstSeen": "2026-12-04T13:38:36+00:00",
-          "importanceScore": 16.4,
-          "sourceCount": 2,
-          "sourceQuality": "tier-1",
-          "verified": true,
-          "confidence": "high",
-          "lifecycle": "Updated",
-          "changed": true,
-          "change": "Material facts or figures changed since the previous brief.",
-          "url": "https://www.cbc.ca/news/business/canada-jobs-unemployment-november-9.7447796?cmp=rss"
-        },
-        {
-          "id": "7f968466e8c5a6",
-          "cat": "AI",
-          "title": "TSMC announces additional $100 billion investment in Arizona chip campus",
-          "summary": "On Friday, Dec 4 2026, Taiwan Semiconductor Manufacturing Company (TSMC) said it will invest an additional $100 billion in its Arizona manufacturing complex, which already hosts five factories. The announcement was made during a groundbreaking ceremony for a new wafer fab, with Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan and Qualcomm CEO Cristiano Amon on stage; Nvidia CEO Jensen Huang was not present.",
-          "why": "The funding expands U.S. semiconductor manufacturing capacity, helping to strengthen domestic supply chains.",
-          "publishedAt": "2026-12-04T22:07:35+00:00",
-          "firstSeen": "2026-12-04T22:07:35+00:00",
-          "importanceScore": 13.0,
-          "sourceCount": 1,
-          "sourceQuality": "tier-2",
-          "verified": false,
-          "confidence": "medium",
-          "lifecycle": "New",
-          "changed": true,
-          "change": "New high-signal event entered the brief.",
-          "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
-        },
-        {
-          "id": "3b7849e7054546",
-          "cat": "Indian Markets",
-          "title": "Anthropic's post-IPO comeback: 7 things to know about the stock rally",
-          "summary": "The stock climbed as much as 9.3% to $122.18, taking its market capitalisation to approximately $1.63 trillion. The stock opened above $111 and touched an intraday high of $115.10 on its first trading day.",
-          "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
-          "publishedAt": "2026-12-04T05:27:34+00:00",
-          "firstSeen": "2026-12-04T05:27:34+00:00",
-          "importanceScore": 12.4,
-          "sourceCount": 1,
-          "sourceQuality": "tier-2",
-          "verified": false,
-          "confidence": "low",
-          "lifecycle": "New",
-          "changed": true,
-          "change": "New high-signal event entered the brief.",
-          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/anthropics-post-ipo-comeback-7-things-to-know-about-the-stock-rally/slideshow/136441902.cms"
-        },
-        {
-          "id": "c0ab689978eb50",
-          "cat": "Indian Markets",
-          "title": "Goldman Sachs, JPMorgan and other Wall Street banks see more upside in Jio Platforms after its bumper IPO",
-          "summary": "At least eight Wall Street banks have initiated buy ratings on Jio Platforms, citing its wireless market dominance, digital expansion and strong cash-flow prospects. Following its record-breaking $3.1 billion IPO, analysts see further upside, supported by earnings growth, improving profitability and potential tariff hikes, despite valuation and investor selling risks.",
-          "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
-          "publishedAt": "2026-12-04T05:45:31+00:00",
-          "firstSeen": "2026-12-04T05:45:31+00:00",
-          "importanceScore": 12.2,
-          "sourceCount": 1,
-          "sourceQuality": "tier-2",
-          "verified": false,
-          "confidence": "low",
-          "lifecycle": "New",
-          "changed": true,
-          "change": "New high-signal event entered the brief.",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/goldman-sachs-jpmorgan-and-other-wall-street-banks-see-more-upside-in-jio-platforms-after-its-bumper-ipo/articleshow/136442012.cms"
-        },
-        {
-          "id": "98f65e497c5bc5",
-          "cat": "India",
-          "title": "LIVE | Post Monetary Policy Press Conference by RBI Governor Shri Sanjay Malhotra",
-          "summary": "Watch Post Monetary Policy Press Conference by Shri Sanjay Malhotra, RBI Governor. Markets are awaiting a crucial decision as Governor Sanjay Malhotra announces the Monetary Policy Committee’s verdict.",
-          "why": "RBI action or currency-market developments can affect rupee volatility, hedging costs and foreign-exchange conditions for businesses and investors.",
-          "publishedAt": "2026-12-04T06:49:50+00:00",
-          "firstSeen": "2026-12-04T06:49:50+00:00",
-          "importanceScore": 9.7,
-          "sourceCount": 1,
-          "sourceQuality": "tier-2",
-          "verified": false,
-          "confidence": "low",
-          "lifecycle": "New",
-          "changed": true,
-          "change": "New high-signal event entered the brief.",
-          "url": "https://economictimes.indiatimes.com/news/economy/policy/live-post-monetary-policy-press-conference-by-rbi-governor-shri-sanjay-malhotra/videoshow/136443597.cms"
-        },
-        {
-          "id": "e4a9766339aa2a",
-          "cat": "India",
-          "title": "RBI raises repo rate to 6%: Farms, factories and a world full of risks",
-          "summary": "The Reserve Bank of India has raised the repo rate by 0.50 percentage points to 6%, as rising retail inflation and food prices add to economic concerns. India's economy grew by 7.9% in the July-September quarter, but El Niño risks, pressure on farm output and global uncertainty remain key challenges.",
-          "why": "RBI action or currency-market developments can affect rupee volatility, hedging costs and foreign-exchange conditions for businesses and investors.",
-          "publishedAt": "2026-12-04T07:48:03+00:00",
-          "firstSeen": "2026-12-04T07:48:03+00:00",
-          "importanceScore": 9.5,
-          "sourceCount": 1,
-          "sourceQuality": "tier-2",
-          "verified": false,
-          "confidence": "low",
-          "lifecycle": "New",
-          "changed": true,
-          "change": "New high-signal event entered the brief.",
-          "url": "https://economictimes.indiatimes.com/news/economy/policy/rbi-raises-repo-rate-to-6-farms-factories-and-a-world-full-of-risks/videoshow/136445264.cms"
-        },
-        {
-          "id": "ffa018debd1dd3",
-          "cat": "India",
-          "title": "RBI lifts repo rate by 50 basis points to 6%",
-          "summary": "The Reserve Bank of India raised its policy repo rate by 50 basis points to 6 percent, stepping up monetary tightening amid rising inflation pressures. The central bank said it will retain a calibrated tightening stance to contain price pressures in the coming months.",
-          "why": "RBI action or currency-market developments can affect rupee volatility, hedging costs and foreign-exchange conditions for businesses and investors.",
-          "publishedAt": "2026-12-04T04:51:03+00:00",
-          "firstSeen": "2026-12-04T04:51:03+00:00",
-          "importanceScore": 9.0,
-          "sourceCount": 1,
-          "sourceQuality": "tier-2",
-          "verified": false,
-          "confidence": "medium",
-          "lifecycle": "New",
-          "changed": true,
-          "change": "New high-signal event entered the brief.",
-          "url": "https://economictimes.indiatimes.com/news/economy/policy/rbi-raises-repo-rate-by-50-bps-to-6-retains-calibrated-tightening-stance-amid-global-uncertainties/videoshow/136440834.cms"
-        },
-        {
-          "id": "cfc02e97cb29e6",
-          "cat": "AI",
-          "title": "The biggest obstacle to runaway AI is paying for compute",
-          "summary": "For now, one surprisingly mundane obstacle may be keeping rogue agents from spreading unchecked: finding and paying for the computing power they need to survive. They published the report in 2023, a time when ChatGPT still miscounted how many r’s the word _strawberry_ had.",
-          "why": "This matters because it could change AI capabilities, costs, adoption, regulation or competitive positioning.",
-          "publishedAt": "2026-12-04T13:00:00+00:00",
-          "firstSeen": "2026-12-04T13:00:00+00:00",
-          "importanceScore": 8.7,
-          "sourceCount": 1,
-          "sourceQuality": "tier-2",
-          "verified": false,
-          "confidence": "low",
-          "lifecycle": "New",
-          "changed": true,
-          "change": "New high-signal event entered the brief.",
-          "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-05T10:45:58.852890+00:00",
-      "changeSummary": {
-        "new": 5,
-        "updated": 1,
-        "continuing": 2
-      },
-      "stories": [
-        {
-          "id": "879ebf82e81425",
-          "cat": "Canada",
-          "title": "Canadian unemployment rate drops to 6.4% as 24,000 jobs added in November",
-          "summary": "Statistics Canada reported that the economy added 24,000 jobs in November, ending a three‑month streak of job losses. The increase in employment and a decline in job seekers lowered the national unemployment rate to 6.4%, down from 6.7% in October and back to the August level. Economists noted the rebound could lead the Bank of Canada to raise its policy rate at its next meeting.",
-          "why": "The labour‑market improvement influences monetary‑policy decisions and consumer confidence.",
-          "publishedAt": "2026-12-04T13:38:36+00:00",
-          "firstSeen": "2026-12-04T13:38:36+00:00",
-          "importanceScore": 15.6,
-          "sourceCount": 1,
-          "sourceQuality": "tier-1",
-          "verified": true,
-          "confidence": "high",
-          "lifecycle": "Continuing",
-          "changed": false,
-          "change": "No material change since the previous brief.",
-          "url": "https://www.cbc.ca/news/business/canada-jobs-unemployment-november-9.7447796?cmp=rss"
-        },
-        {
-          "id": "212080d4214844",
-          "cat": "World",
-          "title": "Militant attack on Reko Diq mine in Pakistan kills five, wounds 14, and seizes dozens of hostages",
-          "summary": "Five people – four civilians and one security staff member – were killed and 14 injured during a militant assault on the Reko Diq copper‑gold project in Balochistan. About two dozen hostages were taken, including at least two Australians and two South Africans. Security forces killed three of the attackers and Barrick Mining said staff safety is its top priority and it is working with authorities.",
-          "why": "The incident endangers foreign workers and could disrupt a major mining operation in a geopolitically sensitive area.",
-          "publishedAt": "2026-12-05T08:10:36+00:00",
-          "firstSeen": "2026-12-05T08:10:36+00:00",
-          "importanceScore": 13.7,
-          "sourceCount": 1,
-          "sourceQuality": "tier-1",
-          "verified": true,
-          "confidence": "high",
-          "lifecycle": "New",
-          "changed": true,
-          "change": "New high-signal event entered the brief.",
-          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "ec35a3c6b4d03d",
-          "cat": "Indian Markets",
-          "title": "Coal India and Infosys among 5 stocks with highest dividend yield. Check details",
-          "summary": "Here are the top 5 stocks which have the highest dividend yield, as reported by ETWealth. (Data as of November 26, 2026) Coal India had a dividend yield of around 6.9%.",
-          "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
-          "publishedAt": "2026-12-05T07:27:14+00:00",
-          "firstSeen": "2026-12-05T07:27:14+00:00",
-          "importanceScore": 12.3,
-          "sourceCount": 1,
-          "sourceQuality": "tier-2",
-          "verified": false,
-          "confidence": "low",
-          "lifecycle": "New",
-          "changed": true,
-          "change": "New high-signal event entered the brief.",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/coal-india-and-infosys-among-5-stocks-with-highest-dividend-yield-check-details/slideshow/136474106.cms"
-        },
-        {
-          "id": "71b0a5f378d8a3",
-          "cat": "Indian Markets",
-          "title": "Concurrent Gainers: 4 stocks gain for 5 days in a row",
-          "summary": "Over the five trading sessions ending December 4, the Sensex surged 0.52%, or 429.57 points, to close at 83,796, marking gains in two of the five sessions. 4 stocks from the BSE 500 index advanced in all five consecutive sessions from November 30 to December 4, delivering cumulative returns ranging from 3% to 8%.",
-          "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
-          "publishedAt": "2026-12-05T07:34:33+00:00",
-          "firstSeen": "2026-12-05T07:34:33+00:00",
-          "importanceScore": 12.1,
-          "sourceCount": 1,
-          "sourceQuality": "tier-2",
-          "verified": false,
-          "confidence": "low",
-          "lifecycle": "New",
-          "changed": true,
-          "change": "New high-signal event entered the brief.",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-4-stocks-gain-for-5-days-in-a-row/slideshow/136474250.cms"
-        },
-        {
-          "id": "7f968466e8c5a6",
-          "cat": "AI",
-          "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-          "summary": "The company said Friday it will invest another $100 billion into its massive chip-making campus in Arizona, which is already home to five factories. chip manufacturing site, a decision that began with a $12 billion investment and has since grown to $265 billion , according to the company.",
-          "why": "This matters because it could change AI capabilities, costs, adoption, regulation or competitive positioning.",
-          "publishedAt": "2026-12-04T22:07:35+00:00",
-          "firstSeen": "2026-12-04T22:07:35+00:00",
-          "importanceScore": 11.7,
-          "sourceCount": 1,
-          "sourceQuality": "tier-2",
-          "verified": false,
-          "confidence": "low",
-          "lifecycle": "Updated",
-          "changed": true,
-          "change": "Material facts or figures changed since the previous brief.",
-          "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
-        },
-        {
-          "id": "e6c98c5ef19be6",
-          "cat": "World",
-          "title": "Five killed in explosion at Russian nuclear centre, officials say",
-          "summary": "Five people have been killed in an explosion at a nuclear research centre in the central Russian town of Sarov, local officials have said. The centre in the Nizhny Novgorod region, 370km (230 miles) south-east of Moscow, is used for Russian nuclear weapons research and development.",
-          "why": "This matters because it could affect economic conditions, trade, technology, public systems or international decisions.",
-          "publishedAt": "2026-12-04T18:19:52+00:00",
-          "firstSeen": "2026-12-04T18:19:52+00:00",
-          "importanceScore": 11.7,
-          "sourceCount": 1,
-          "sourceQuality": "tier-1",
-          "verified": false,
-          "confidence": "low",
-          "lifecycle": "New",
-          "changed": true,
-          "change": "New high-signal event entered the brief.",
-          "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "a3f03c6a678d9c",
-          "cat": "World",
-          "title": "What we know about deadly accident at Russian nuclear centre",
-          "summary": "Sign In Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live Documentaries Five employees have been killed in an accident at a nuclear research centre in central Russia, local officials say. The centre - part of Russia's state nuclear corporation Rosatom - is located south-east of Moscow.",
-          "why": "This matters because it could expand treatment options or demonstrate a clinically meaningful new medical technology.",
-          "publishedAt": "2026-12-04T14:19:25+00:00",
-          "firstSeen": "2026-12-04T14:19:25+00:00",
-          "importanceScore": 11.5,
-          "sourceCount": 1,
-          "sourceQuality": "tier-1",
-          "verified": false,
-          "confidence": "low",
-          "lifecycle": "New",
-          "changed": true,
-          "change": "New high-signal event entered the brief.",
-          "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "cfc02e97cb29e6",
-          "cat": "AI",
-          "title": "The biggest obstacle to runaway AI is paying for compute",
-          "summary": "For now, one surprisingly mundane obstacle may be keeping rogue agents from spreading unchecked: finding and paying for the computing power they need to survive. They published the report in 2023 , a time when ChatGPT still miscounted how many r’s the word strawberry had.",
-          "why": "This matters because it could change AI capabilities, costs, adoption, regulation or competitive positioning.",
-          "publishedAt": "2026-12-04T13:00:00+00:00",
-          "firstSeen": "2026-12-04T13:00:00+00:00",
-          "importanceScore": 8.7,
-          "sourceCount": 1,
-          "sourceQuality": "tier-2",
-          "verified": false,
-          "confidence": "low",
-          "lifecycle": "Continuing",
-          "changed": false,
-          "change": "No material change since the previous brief.",
-          "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/"
-        }
-      ]
-    },
-    {
       "at": "2026-12-05T19:17:04.715534+00:00",
       "changeSummary": {
         "new": 2,
@@ -1099,131 +791,149 @@
           "url": "https://economictimes.indiatimes.com/news/economy/indicators/rbi-unlikely-to-hike-rates-in-february-may-maintain-prolonged-pause-hsbc-chief-india-economist-pranjul-bhandari/articleshow/136520072.cms"
         }
       ]
-    }
-  ],
-  "events": {
-    "5c25798ad2c7ef": {
-      "id": "5c25798ad2c7ef",
-      "firstSeen": "2026-11-29T02:00:28+00:00",
-      "snapshots": [
+    },
+    {
+      "at": "2026-12-08T10:57:54.225062+00:00",
+      "changeSummary": {
+        "new": 8,
+        "updated": 1,
+        "continuing": 0
+      },
+      "stories": [
         {
-          "at": "2026-11-29T19:17:00.515600+00:00",
-          "title": "Magnitude 5.0 offshore quake shakes Los Angeles, sparks dozens of aftershocks",
-          "summary": "A magnitude 5.0 earthquake struck about six miles (10 km) off Manhattan Beach, California, at approximately 09:30 local time on Saturday, generating more than 40 aftershocks, USGS reported. The tremor shattered windows at Los Angeles International Airport, caused unplanned flaring at oil refineries, set off car alarms and knocked picture frames from walls. Los Angeles Fire Department said no significant injuries or structural damage were reported, though a Hermosa Beach wine shop reported about $45,000 in lost inventory.",
-          "importanceScore": 13.1,
+          "id": "1e336b414dfffb",
+          "cat": "Canada",
+          "title": "Mortgage brokers warn Canadians to consider more than low rates as BoC likely to raise policy",
+          "summary": "The Bank of Canada is expected to raise its overnight lending rate from 2.5 % on Wednesday, with further hikes possible in 2027. Mortgage brokers, including Vaughan‑based Anthony Venuto, counsel homeowners and prospective buyers to stress‑test budgets, review contract restrictions and select a mortgage that fits their comfort rather than chasing the lowest advertised rate. All six major Canadian banks have projected a rate increase as the central bank seeks to curb inflation.",
+          "why": "Focusing only on the lowest rate can lead to unsuitable loan terms and higher long‑term costs for borrowers.",
+          "publishedAt": "2026-12-08T09:00:00+00:00",
+          "firstSeen": "2026-12-08T09:00:00+00:00",
+          "importanceScore": 18.4,
           "sourceCount": 1,
           "sourceQuality": "tier-1",
           "verified": true,
           "confidence": "high",
           "lifecycle": "New",
           "changed": true,
-          "change": "New high-signal event entered the brief."
+          "change": "New high-signal event entered the brief.",
+          "url": "https://www.cbc.ca/news/business/bank-of-canada-mortgage-december-2027-9.7451885?cmp=rss"
         },
         {
-          "at": "2026-11-30T01:28:08.894726+00:00",
-          "title": "Magnitude 5.0 quake off Los Angeles coast triggers aftershocks and minor damage",
-          "summary": "A magnitude 5.0 earthquake struck about six miles (10 km) offshore near Manhattan Beach at roughly 09:30 local time on Saturday. The USGS recorded more than 40 aftershocks. The shaking shattered windows at Los Angeles International Airport, caused unplanned flaring at nearby oil refineries, set off car alarms, knocked picture frames from walls, and led a Hermosa Beach wine shop to lose around $45,000 of inventory. No significant injuries or structural damage were reported.",
-          "importanceScore": 13.1,
+          "id": "79cd8fcfe65e42",
+          "cat": "Indian Markets",
+          "title": "Cyberattacks disrupt global business; factory, logistics cos hit, IPO cancelled",
+          "summary": "On Monday, cyberattacks caused significant disruptions for businesses globally, affecting production and operational plans. Additionally, South Africa's logistics operator faced port operation suspensions as a result of cyberattacks over the weekend.",
+          "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
+          "publishedAt": "2026-12-07T18:31:57+00:00",
+          "firstSeen": "2026-12-07T18:31:57+00:00",
+          "importanceScore": 13.8,
           "sourceCount": 1,
-          "sourceQuality": "tier-1",
-          "verified": true,
-          "confidence": "high",
-          "lifecycle": "Continuing",
-          "changed": false,
-          "change": "No material change since the previous brief."
-        },
-        {
-          "at": "2026-11-30T11:40:51.397878+00:00",
-          "title": "100+ aftershocks follow 5.0‑magnitude quake off Los Angeles coast",
-          "summary": "A 5.0‑magnitude earthquake struck off the California coast on Saturday morning, shattering windows at Los Angeles International Airport and damaging households and businesses throughout the city. More than 100 aftershocks have been recorded in the days since the main shock, a relatively uncommon pattern for an event of this size. The aftershocks continue to pose additional risk to already weakened structures.",
-          "importanceScore": 13.9,
-          "sourceCount": 1,
-          "sourceQuality": "tier-1",
-          "verified": true,
-          "confidence": "high",
-          "lifecycle": "Updated",
+          "sourceQuality": "tier-2",
+          "verified": false,
+          "confidence": "low",
+          "lifecycle": "New",
           "changed": true,
-          "change": "Material details changed since the previous brief."
+          "change": "New high-signal event entered the brief.",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/cyberattacks-disrupt-global-business-factory-logistics-cos-hit-ipo-cancelled/articleshow/136545541.cms"
         },
         {
-          "at": "2026-12-01T02:13:26.277774+00:00",
-          "title": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
-          "summary": "More than 100 aftershocks have so far been recorded after a powerful earthquake struck near Los Angeles over the weekend. Households and businesses across LA, the second largest city in the US, were damaged when the 5.0-magnitude earthquake on Saturday morning.",
-          "importanceScore": 12.0,
+          "id": "437c0a0f0f97ea",
+          "cat": "India",
+          "title": "India, Canada to announce Comprehensive Economic Partnership targeting $70 billion trade by 2030",
+          "summary": "India and Canada are set to announce a Comprehensive Economic Partnership Agreement after Prime Minister Modi’s recent visit. The pact seeks to raise bilateral trade and investment to about USD 70 billion by 2030, with particular emphasis on energy security through cooperation on LNG and crude oil. Institutional links between the two governments have strengthened in recent months.",
+          "why": "The agreement could deepen economic ties and diversify energy supplies for both countries.",
+          "publishedAt": "2026-12-08T09:58:43+00:00",
+          "firstSeen": "2026-12-08T09:58:43+00:00",
+          "importanceScore": 13.5,
+          "sourceCount": 1,
+          "sourceQuality": "tier-2",
+          "verified": false,
+          "confidence": "medium",
+          "lifecycle": "New",
+          "changed": true,
+          "change": "New high-signal event entered the brief.",
+          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-mega-trade-deal-will-be-much-more-than-reducing-tariffs-expert/articleshow/136556091.cms"
+        },
+        {
+          "id": "374058eb12b3cc",
+          "cat": "India",
+          "title": "India retail inflation seen rising to 6.33% in November as food prices harden: UBI",
+          "summary": "India's retail inflation is estimated to have risen to 6.33% in November from 6.09% in October, driven by higher food prices, according to Union Bank of India. Union Bank of India expects India's retail inflation to rise to 6.33% in November and remain above 6% through the rest of FY27 as food prices stay elevated.",
+          "why": "Inflation data can shift expectations for central-bank interest rates, bond yields, borrowing costs and household purchasing power.",
+          "publishedAt": "2026-12-08T02:13:27+00:00",
+          "firstSeen": "2026-12-08T02:13:27+00:00",
+          "importanceScore": 13.2,
+          "sourceCount": 1,
+          "sourceQuality": "tier-2",
+          "verified": false,
+          "confidence": "low",
+          "lifecycle": "New",
+          "changed": true,
+          "change": "New high-signal event entered the brief.",
+          "url": "https://economictimes.indiatimes.com/news/economy/indicators/india-retail-inflation-seen-rising-to-6-33-in-november-as-food-prices-harden-ubi/articleshow/136545740.cms"
+        },
+        {
+          "id": "0a8c259cf47fea",
+          "cat": "Indian Markets",
+          "title": "Cupid, Kaynes Technology among 19 smallcap stocks to report rising profits for 4 straight quarters",
+          "summary": "In the Nifty Smallcap 250 universe, around 19 stocks have reported rising profits for four straight quarters. PAT – Sept ’26: Rs 481 crore | June ’26: Rs 253 crore | March ’26: Rs 229 crore | December ’25: Rs 213 crore, up from Rs 178 crore in the September ’25 quarter.",
+          "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
+          "publishedAt": "2026-12-08T07:09:36+00:00",
+          "firstSeen": "2026-12-08T07:09:36+00:00",
+          "importanceScore": 13.0,
+          "sourceCount": 1,
+          "sourceQuality": "tier-2",
+          "verified": false,
+          "confidence": "low",
+          "lifecycle": "New",
+          "changed": true,
+          "change": "New high-signal event entered the brief.",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/cupid-kaynes-technology-among-19-smallcap-stocks-to-report-rising-profits-for-4-straight-quarters/slideshow/136551921.cms"
+        },
+        {
+          "id": "054f2f9f3de9ea",
+          "cat": "World",
+          "title": "Retail giant Woolworths websites down after new suspected cyber-attack",
+          "summary": "Australian retail giant Woolworths has said that it has temporarily shut down online shopping and loyalty programme services after detecting a suspected cyber-attack. The main Woolworths website, as well as that of Big W and the firm's corporate site, appeared to be offline when the BBC tried to access them on Tuesday afternoon.",
+          "why": "This matters because it could affect economic conditions, trade, technology, public systems or international decisions.",
+          "publishedAt": "2026-12-08T06:52:29+00:00",
+          "firstSeen": "2026-12-08T06:52:29+00:00",
+          "importanceScore": 12.7,
           "sourceCount": 1,
           "sourceQuality": "tier-1",
           "verified": false,
           "confidence": "low",
-          "lifecycle": "Updated",
-          "changed": true,
-          "change": "Material details changed since the previous brief."
-        }
-      ],
-      "lastSeen": "2026-12-01T02:13:26.277774+00:00",
-      "cat": "World",
-      "latestTitle": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
-      "latestSummary": "More than 100 aftershocks have so far been recorded after a powerful earthquake struck near Los Angeles over the weekend. Households and businesses across LA, the second largest city in the US, were damaged when the 5.0-magnitude earthquake on Saturday morning.",
-      "why": "This matters because it could affect economic conditions, trade, technology, public systems or international decisions.",
-      "url": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss"
-    },
-    "c346238f9fada7": {
-      "id": "c346238f9fada7",
-      "firstSeen": "2026-11-30T14:35:35+00:00",
-      "snapshots": [
-        {
-          "at": "2026-12-01T02:13:26.277774+00:00",
-          "title": "Canada Q3 GDP grows 2.2% annualized, beating expectations",
-          "summary": "Real gross domestic product rose at an annualized 2.2 % in the third quarter, according to Statistics Canada. The stronger performance was driven by construction, real‑estate investment and robust consumer spending. The pace exceeded forecasts from economists and the Bank of Canada, reinforcing expectations that the central bank will raise its policy rate next month.",
-          "importanceScore": 17.8,
-          "sourceCount": 1,
-          "sourceQuality": "tier-1",
-          "verified": true,
-          "confidence": "high",
           "lifecycle": "New",
           "changed": true,
-          "change": "New high-signal event entered the brief."
-        }
-      ],
-      "lastSeen": "2026-12-01T02:13:26.277774+00:00",
-      "cat": "Canada",
-      "latestTitle": "Canada Q3 GDP grows 2.2% annualized, beating expectations",
-      "latestSummary": "Real gross domestic product rose at an annualized 2.2 % in the third quarter, according to Statistics Canada. The stronger performance was driven by construction, real‑estate investment and robust consumer spending. The pace exceeded forecasts from economists and the Bank of Canada, reinforcing expectations that the central bank will raise its policy rate next month.",
-      "why": "Faster growth could lead the Bank of Canada to increase rates, affecting borrowing costs across the economy.",
-      "url": "https://www.cbc.ca/news/business/canada-gdp-q3-2026-9.7441555?cmp=rss"
-    },
-    "105652ddcacc4f": {
-      "id": "105652ddcacc4f",
-      "firstSeen": "2026-11-30T12:45:13+00:00",
-      "snapshots": [
+          "change": "New high-signal event entered the brief.",
+          "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss"
+        },
         {
-          "at": "2026-12-01T02:13:26.277774+00:00",
-          "title": "Ghana central bank caps withdrawals after cyber‑attack",
-          "summary": "Ghana’s central bank has temporarily limited the amount customers can withdraw from banks and mobile‑money wallets following cyber‑attacks on financial service providers over the weekend. The bank and the cyber‑security authority are assessing the situation, have asked banks to extend opening hours, and have ordered the immediate use of smart fraud‑monitoring tools. The bank says no customer funds have been tampered with and all transactions are being closely monitored.",
-          "importanceScore": 12.9,
+          "id": "a12c75801695bc",
+          "cat": "World",
+          "title": "What do Australian teenagers think of the social media ban one year on?",
+          "summary": "It's been one year since Australia banned social media for children under the age of 16. The BBC spoke to teenagers in Sydney and Brisbane, to hear if they think the under-16s social media ban has worked, one year on from its implementation.",
+          "why": "This matters because it could affect economic conditions, trade, technology, public systems or international decisions.",
+          "publishedAt": "2026-12-07T11:51:28+00:00",
+          "firstSeen": "2026-12-07T11:51:28+00:00",
+          "importanceScore": 12.6,
           "sourceCount": 1,
           "sourceQuality": "tier-1",
-          "verified": true,
-          "confidence": "high",
+          "verified": false,
+          "confidence": "low",
           "lifecycle": "New",
           "changed": true,
-          "change": "New high-signal event entered the brief."
-        }
-      ],
-      "lastSeen": "2026-12-01T02:13:26.277774+00:00",
-      "cat": "World",
-      "latestTitle": "Ghana central bank caps withdrawals after cyber‑attack",
-      "latestSummary": "Ghana’s central bank has temporarily limited the amount customers can withdraw from banks and mobile‑money wallets following cyber‑attacks on financial service providers over the weekend. The bank and the cyber‑security authority are assessing the situation, have asked banks to extend opening hours, and have ordered the immediate use of smart fraud‑monitoring tools. The bank says no customer funds have been tampered with and all transactions are being closely monitored.",
-      "why": "The limits affect cash access for individuals and could strain the country’s financial stability.",
-      "url": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go?at_medium=RSS&at_campaign=rss"
-    },
-    "c3036e3060ee18": {
-      "id": "c3036e3060ee18",
-      "firstSeen": "2026-11-30T09:41:26+00:00",
-      "snapshots": [
+          "change": "New high-signal event entered the brief.",
+          "url": "https://www.bbc.co.uk/news/videos/cwy7r1y5k0vvo?at_medium=RSS&at_campaign=rss"
+        },
         {
-          "at": "2026-12-01T02:13:26.277774+00:00",
-          "title": "Lock‑in expiry to free ~199 million shares from 26 Indian firms in Dec 2026",
-          "summary": "The lock‑in periods for shares issued in initial public offerings of 26 Indian listed companies are set to expire in December 2026. When the restrictions lift, approximately 199 million shares will become tradable, increasing the free‑float of the affected stocks. The release of this supply could influence liquidity and price dynamics in the market.",
+          "id": "1be9fae120b2a4",
+          "cat": "Indian Markets",
+          "title": "Prism, Oyo’s parent, to launch Rs 3,350 crore IPO on Dec 11",
+          "summary": "Prism, the holding company of Oyo, will open a Rs 3,350 crore fresh‑issue IPO for subscription on December 11, with the issue closing on December 15 and anchor bids scheduled for December 10. The price band is Rs 12‑13 per share, giving a post‑issue valuation of up to Rs 22,957 crore, and the proceeds will be used mainly to repay borrowings.",
+          "why": "The IPO adds a large capital‑raising transaction to a week when 15 companies are seeking about Rs 10,650 crore, underscoring heightened activity in India’s primary market and relevance for hospitality‑sector investors.",
+          "publishedAt": "2026-12-07T12:47:06+00:00",
+          "firstSeen": "2026-12-07T12:47:06+00:00",
           "importanceScore": 12.4,
           "sourceCount": 1,
           "sourceQuality": "tier-2",
@@ -1231,116 +941,31 @@
           "confidence": "medium",
           "lifecycle": "New",
           "changed": true,
-          "change": "New high-signal event entered the brief."
-        }
-      ],
-      "lastSeen": "2026-12-01T02:13:26.277774+00:00",
-      "cat": "Indian Markets",
-      "latestTitle": "Lock‑in expiry to free ~199 million shares from 26 Indian firms in Dec 2026",
-      "latestSummary": "The lock‑in periods for shares issued in initial public offerings of 26 Indian listed companies are set to expire in December 2026. When the restrictions lift, approximately 199 million shares will become tradable, increasing the free‑float of the affected stocks. The release of this supply could influence liquidity and price dynamics in the market.",
-      "why": "Investors should anticipate a potential shift in trading volumes and price behavior for the stocks once the locked shares become available.",
-      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-lock-in-expiry-26-companies-to-see-nearly-199-million-shares-unlock-in-dec-2026/slideshow/136290310.cms"
-    },
-    "b1dcefdc02e01b": {
-      "id": "b1dcefdc02e01b",
-      "firstSeen": "2026-11-30T20:09:28+00:00",
-      "snapshots": [
+          "change": "New high-signal event entered the brief.",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/oyos-rs-3350-crore-ipo-set-to-hit-d-street-this-week-check-all-key-details/slideshow/136530276.cms"
+        },
         {
-          "at": "2026-12-01T02:13:26.277774+00:00",
-          "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
-          "summary": "OpenAI’s newest model was able to plumb historical archives to identify the unknown artist behind a sketchbook depicting colonial Canada in just 20 minutes. But for one sketchbook that depicted the sights seen by an artist along the Great Lakes in 1808, the model struck pay dirt in just 20 minutes.",
-          "importanceScore": 12.2,
-          "sourceCount": 1,
-          "sourceQuality": "tier-2",
-          "verified": false,
-          "confidence": "low",
-          "lifecycle": "New",
-          "changed": true,
-          "change": "New high-signal event entered the brief."
-        }
-      ],
-      "lastSeen": "2026-12-01T02:13:26.277774+00:00",
-      "cat": "AI",
-      "latestTitle": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
-      "latestSummary": "OpenAI’s newest model was able to plumb historical archives to identify the unknown artist behind a sketchbook depicting colonial Canada in just 20 minutes. But for one sketchbook that depicted the sights seen by an artist along the Great Lakes in 1808, the model struck pay dirt in just 20 minutes.",
-      "why": "This matters because it could change AI capabilities, costs, adoption, regulation or competitive positioning.",
-      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/"
-    },
-    "fc45f35895b4f4": {
-      "id": "fc45f35895b4f4",
-      "firstSeen": "2026-11-30T12:09:09+00:00",
-      "snapshots": [
-        {
-          "at": "2026-12-01T02:13:26.277774+00:00",
-          "title": "Russian tourist killed in South Africa hippo attack",
-          "summary": "St Lucia estuary is home to one of South Africa's largest hippo populations (file photo) A Russian tourist has died after she was attacked by a hippopotamus in South Africa's KwaZulu-Natal (KZN) province, officials said. The St Lucia estuary where the attack happened, and surrounding wetlands, are home to one of the largest hippo populations in South Africa but there have been very few attacks on humans in the area, Musa Mntambo added.",
-          "importanceScore": 11.7,
-          "sourceCount": 1,
-          "sourceQuality": "tier-1",
-          "verified": false,
-          "confidence": "low",
-          "lifecycle": "New",
-          "changed": true,
-          "change": "New high-signal event entered the brief."
-        }
-      ],
-      "lastSeen": "2026-12-01T02:13:26.277774+00:00",
-      "cat": "World",
-      "latestTitle": "Russian tourist killed in South Africa hippo attack",
-      "latestSummary": "St Lucia estuary is home to one of South Africa's largest hippo populations (file photo) A Russian tourist has died after she was attacked by a hippopotamus in South Africa's KwaZulu-Natal (KZN) province, officials said. The St Lucia estuary where the attack happened, and surrounding wetlands, are home to one of the largest hippo populations in South Africa but there have been very few attacks on humans in the area, Musa Mntambo added.",
-      "why": "This matters because it could affect economic conditions, trade, technology, public systems or international decisions.",
-      "url": "https://www.bbc.co.uk/news/articles/c6qj5wedydrzo?at_medium=RSS&at_campaign=rss"
-    },
-    "1f15b6de133fd8": {
-      "id": "1f15b6de133fd8",
-      "firstSeen": "2026-11-30T16:15:45+00:00",
-      "snapshots": [
-        {
-          "at": "2026-12-01T02:13:26.277774+00:00",
-          "title": "Nvidia adds C‑suite security roles and requires Fleet Intelligence for non‑U.S. cloud customers",
-          "summary": "Nvidia announced new C‑suite positions focused on security and governance, including a chief compliance officer and a chief security officer. Effective immediately, all non‑U.S. “neocloud” customers must run Nvidia’s open‑source Fleet Intelligence software, which tracks GPU activity and provides real‑time integrity data for regulatory review without sending data directly to Nvidia. The requirement is intended to make GPU usage data more accessible to U.S. export‑control agencies.",
-          "importanceScore": 10.9,
+          "id": "1c4b45f32b14d5",
+          "cat": "AI",
+          "title": "Tesla and SpaceX end merger talks over valuation dispute",
+          "summary": "Tesla disclosed that negotiations to merge with SpaceX have been terminated because the companies could not agree on valuation terms. In a regulatory filing, Tesla announced the dissolution of the special committee formed in October to explore the combination and the termination of its advisors. The merger speculation had grown after xAI merged with SpaceX in February and the combined entity went public in June.",
+          "why": "The termination eliminates the possibility of consolidating Musk’s major enterprises, altering investor expectations for AI, robotics and space‑related synergies.",
+          "publishedAt": "2026-12-07T14:09:15+00:00",
+          "firstSeen": "2026-12-07T14:09:15+00:00",
+          "importanceScore": 9.5,
           "sourceCount": 1,
           "sourceQuality": "tier-2",
           "verified": false,
           "confidence": "medium",
-          "lifecycle": "New",
+          "lifecycle": "Updated",
           "changed": true,
-          "change": "New high-signal event entered the brief."
+          "change": "Material details changed since the previous brief.",
+          "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
         }
-      ],
-      "lastSeen": "2026-12-01T02:13:26.277774+00:00",
-      "cat": "AI",
-      "latestTitle": "Nvidia adds C‑suite security roles and requires Fleet Intelligence for non‑U.S. cloud customers",
-      "latestSummary": "Nvidia announced new C‑suite positions focused on security and governance, including a chief compliance officer and a chief security officer. Effective immediately, all non‑U.S. “neocloud” customers must run Nvidia’s open‑source Fleet Intelligence software, which tracks GPU activity and provides real‑time integrity data for regulatory review without sending data directly to Nvidia. The requirement is intended to make GPU usage data more accessible to U.S. export‑control agencies.",
-      "why": "It creates new compliance obligations for international customers and gives regulators clearer visibility into GPU deployment.",
-      "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/"
-    },
-    "53ad9e9c59addd": {
-      "id": "53ad9e9c59addd",
-      "firstSeen": "2026-11-30T04:10:32+00:00",
-      "snapshots": [
-        {
-          "at": "2026-12-01T02:13:26.277774+00:00",
-          "title": "SBI Research warns 50 bps RBI rate hike could spark bond volatility and shift foreign flows",
-          "summary": "The Economic Times reported that SBI Research cautioned a possible 50‑basis‑point increase in the RBI’s policy rate at the December meeting could lead to heightened volatility in India’s bond market and alter the pattern of foreign investment flows. The comment reflects concerns that a tighter monetary stance may prompt market turbulence and affect capital inflows.",
-          "importanceScore": 10.5,
-          "sourceCount": 1,
-          "sourceQuality": "tier-2",
-          "verified": false,
-          "confidence": "low",
-          "lifecycle": "New",
-          "changed": true,
-          "change": "New high-signal event entered the brief."
-        }
-      ],
-      "lastSeen": "2026-12-01T02:13:26.277774+00:00",
-      "cat": "India",
-      "latestTitle": "SBI Research warns 50 bps RBI rate hike could spark bond volatility and shift foreign flows",
-      "latestSummary": "The Economic Times reported that SBI Research cautioned a possible 50‑basis‑point increase in the RBI’s policy rate at the December meeting could lead to heightened volatility in India’s bond market and alter the pattern of foreign investment flows. The comment reflects concerns that a tighter monetary stance may prompt market turbulence and affect capital inflows.",
-      "why": "RBI action or currency-market developments can affect rupee volatility, hedging costs and foreign-exchange conditions for businesses and investors.",
-      "url": "https://economictimes.indiatimes.com/news/economy/policy/rbi-policy-meeting-50-bps-december-rate-hike-could-trigger-bond-volatility-shift-foreign-flows-sbi-research-says/articleshow/136280998.cms"
-    },
+      ]
+    }
+  ],
+  "events": {
     "34d0708f765c75": {
       "id": "34d0708f765c75",
       "firstSeen": "2026-12-02T12:16:55+00:00",
@@ -3109,13 +2734,26 @@
           "lifecycle": "New",
           "changed": true,
           "change": "New high-signal event entered the brief."
+        },
+        {
+          "at": "2026-12-08T10:57:54.225062+00:00",
+          "title": "Tesla and SpaceX end merger talks over valuation dispute",
+          "summary": "Tesla disclosed that negotiations to merge with SpaceX have been terminated because the companies could not agree on valuation terms. In a regulatory filing, Tesla announced the dissolution of the special committee formed in October to explore the combination and the termination of its advisors. The merger speculation had grown after xAI merged with SpaceX in February and the combined entity went public in June.",
+          "importanceScore": 9.5,
+          "sourceCount": 1,
+          "sourceQuality": "tier-2",
+          "verified": false,
+          "confidence": "medium",
+          "lifecycle": "Updated",
+          "changed": true,
+          "change": "Material details changed since the previous brief."
         }
       ],
-      "lastSeen": "2026-12-07T23:50:33.684220+00:00",
+      "lastSeen": "2026-12-08T10:57:54.225062+00:00",
       "cat": "AI",
       "latestTitle": "Tesla and SpaceX end merger talks over valuation dispute",
-      "latestSummary": "Tesla said on Monday that talks to merge with Elon Musk’s other company, SpaceX, have fallen through due to disagreements over valuations. In a regulatory filing, Tesla announced it is dissolving the special committee created in October to explore the combination and has terminated the engagements of the committee’s advisors. The filing noted that both special committees were unable to reach an agreement on the terms, including valuation.",
-      "why": "The termination eliminates a possible consolidation of Musk’s automotive and aerospace businesses, which could impact investors and plans for integrating AI and robotics across the companies.",
+      "latestSummary": "Tesla disclosed that negotiations to merge with SpaceX have been terminated because the companies could not agree on valuation terms. In a regulatory filing, Tesla announced the dissolution of the special committee formed in October to explore the combination and the termination of its advisors. The merger speculation had grown after xAI merged with SpaceX in February and the combined entity went public in June.",
+      "why": "The termination eliminates the possibility of consolidating Musk’s major enterprises, altering investor expectations for AI, robotics and space‑related synergies.",
       "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
     },
     "a88009eacf8c6a": {
@@ -3192,7 +2830,207 @@
       "latestSummary": "HSBC chief India economist Pranjul Bhandari stated that the Reserve Bank of India is unlikely to increase its policy rate in February. He added that the central bank may continue a prolonged pause in tightening. The comment was reported by the Economic Times without additional data or context.",
       "why": "RBI action or currency-market developments can affect rupee volatility, hedging costs and foreign-exchange conditions for businesses and investors.",
       "url": "https://economictimes.indiatimes.com/news/economy/indicators/rbi-unlikely-to-hike-rates-in-february-may-maintain-prolonged-pause-hsbc-chief-india-economist-pranjul-bhandari/articleshow/136520072.cms"
+    },
+    "1e336b414dfffb": {
+      "id": "1e336b414dfffb",
+      "firstSeen": "2026-12-08T09:00:00+00:00",
+      "snapshots": [
+        {
+          "at": "2026-12-08T10:57:54.225062+00:00",
+          "title": "Mortgage brokers warn Canadians to consider more than low rates as BoC likely to raise policy",
+          "summary": "The Bank of Canada is expected to raise its overnight lending rate from 2.5 % on Wednesday, with further hikes possible in 2027. Mortgage brokers, including Vaughan‑based Anthony Venuto, counsel homeowners and prospective buyers to stress‑test budgets, review contract restrictions and select a mortgage that fits their comfort rather than chasing the lowest advertised rate. All six major Canadian banks have projected a rate increase as the central bank seeks to curb inflation.",
+          "importanceScore": 18.4,
+          "sourceCount": 1,
+          "sourceQuality": "tier-1",
+          "verified": true,
+          "confidence": "high",
+          "lifecycle": "New",
+          "changed": true,
+          "change": "New high-signal event entered the brief."
+        }
+      ],
+      "lastSeen": "2026-12-08T10:57:54.225062+00:00",
+      "cat": "Canada",
+      "latestTitle": "Mortgage brokers warn Canadians to consider more than low rates as BoC likely to raise policy",
+      "latestSummary": "The Bank of Canada is expected to raise its overnight lending rate from 2.5 % on Wednesday, with further hikes possible in 2027. Mortgage brokers, including Vaughan‑based Anthony Venuto, counsel homeowners and prospective buyers to stress‑test budgets, review contract restrictions and select a mortgage that fits their comfort rather than chasing the lowest advertised rate. All six major Canadian banks have projected a rate increase as the central bank seeks to curb inflation.",
+      "why": "Focusing only on the lowest rate can lead to unsuitable loan terms and higher long‑term costs for borrowers.",
+      "url": "https://www.cbc.ca/news/business/bank-of-canada-mortgage-december-2027-9.7451885?cmp=rss"
+    },
+    "79cd8fcfe65e42": {
+      "id": "79cd8fcfe65e42",
+      "firstSeen": "2026-12-07T18:31:57+00:00",
+      "snapshots": [
+        {
+          "at": "2026-12-08T10:57:54.225062+00:00",
+          "title": "Cyberattacks disrupt global business; factory, logistics cos hit, IPO cancelled",
+          "summary": "On Monday, cyberattacks caused significant disruptions for businesses globally, affecting production and operational plans. Additionally, South Africa's logistics operator faced port operation suspensions as a result of cyberattacks over the weekend.",
+          "importanceScore": 13.8,
+          "sourceCount": 1,
+          "sourceQuality": "tier-2",
+          "verified": false,
+          "confidence": "low",
+          "lifecycle": "New",
+          "changed": true,
+          "change": "New high-signal event entered the brief."
+        }
+      ],
+      "lastSeen": "2026-12-08T10:57:54.225062+00:00",
+      "cat": "Indian Markets",
+      "latestTitle": "Cyberattacks disrupt global business; factory, logistics cos hit, IPO cancelled",
+      "latestSummary": "On Monday, cyberattacks caused significant disruptions for businesses globally, affecting production and operational plans. Additionally, South Africa's logistics operator faced port operation suspensions as a result of cyberattacks over the weekend.",
+      "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/cyberattacks-disrupt-global-business-factory-logistics-cos-hit-ipo-cancelled/articleshow/136545541.cms"
+    },
+    "437c0a0f0f97ea": {
+      "id": "437c0a0f0f97ea",
+      "firstSeen": "2026-12-08T09:58:43+00:00",
+      "snapshots": [
+        {
+          "at": "2026-12-08T10:57:54.225062+00:00",
+          "title": "India, Canada to announce Comprehensive Economic Partnership targeting $70 billion trade by 2030",
+          "summary": "India and Canada are set to announce a Comprehensive Economic Partnership Agreement after Prime Minister Modi’s recent visit. The pact seeks to raise bilateral trade and investment to about USD 70 billion by 2030, with particular emphasis on energy security through cooperation on LNG and crude oil. Institutional links between the two governments have strengthened in recent months.",
+          "importanceScore": 13.5,
+          "sourceCount": 1,
+          "sourceQuality": "tier-2",
+          "verified": false,
+          "confidence": "medium",
+          "lifecycle": "New",
+          "changed": true,
+          "change": "New high-signal event entered the brief."
+        }
+      ],
+      "lastSeen": "2026-12-08T10:57:54.225062+00:00",
+      "cat": "India",
+      "latestTitle": "India, Canada to announce Comprehensive Economic Partnership targeting $70 billion trade by 2030",
+      "latestSummary": "India and Canada are set to announce a Comprehensive Economic Partnership Agreement after Prime Minister Modi’s recent visit. The pact seeks to raise bilateral trade and investment to about USD 70 billion by 2030, with particular emphasis on energy security through cooperation on LNG and crude oil. Institutional links between the two governments have strengthened in recent months.",
+      "why": "The agreement could deepen economic ties and diversify energy supplies for both countries.",
+      "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-mega-trade-deal-will-be-much-more-than-reducing-tariffs-expert/articleshow/136556091.cms"
+    },
+    "374058eb12b3cc": {
+      "id": "374058eb12b3cc",
+      "firstSeen": "2026-12-08T02:13:27+00:00",
+      "snapshots": [
+        {
+          "at": "2026-12-08T10:57:54.225062+00:00",
+          "title": "India retail inflation seen rising to 6.33% in November as food prices harden: UBI",
+          "summary": "India's retail inflation is estimated to have risen to 6.33% in November from 6.09% in October, driven by higher food prices, according to Union Bank of India. Union Bank of India expects India's retail inflation to rise to 6.33% in November and remain above 6% through the rest of FY27 as food prices stay elevated.",
+          "importanceScore": 13.2,
+          "sourceCount": 1,
+          "sourceQuality": "tier-2",
+          "verified": false,
+          "confidence": "low",
+          "lifecycle": "New",
+          "changed": true,
+          "change": "New high-signal event entered the brief."
+        }
+      ],
+      "lastSeen": "2026-12-08T10:57:54.225062+00:00",
+      "cat": "India",
+      "latestTitle": "India retail inflation seen rising to 6.33% in November as food prices harden: UBI",
+      "latestSummary": "India's retail inflation is estimated to have risen to 6.33% in November from 6.09% in October, driven by higher food prices, according to Union Bank of India. Union Bank of India expects India's retail inflation to rise to 6.33% in November and remain above 6% through the rest of FY27 as food prices stay elevated.",
+      "why": "Inflation data can shift expectations for central-bank interest rates, bond yields, borrowing costs and household purchasing power.",
+      "url": "https://economictimes.indiatimes.com/news/economy/indicators/india-retail-inflation-seen-rising-to-6-33-in-november-as-food-prices-harden-ubi/articleshow/136545740.cms"
+    },
+    "0a8c259cf47fea": {
+      "id": "0a8c259cf47fea",
+      "firstSeen": "2026-12-08T07:09:36+00:00",
+      "snapshots": [
+        {
+          "at": "2026-12-08T10:57:54.225062+00:00",
+          "title": "Cupid, Kaynes Technology among 19 smallcap stocks to report rising profits for 4 straight quarters",
+          "summary": "In the Nifty Smallcap 250 universe, around 19 stocks have reported rising profits for four straight quarters. PAT – Sept ’26: Rs 481 crore | June ’26: Rs 253 crore | March ’26: Rs 229 crore | December ’25: Rs 213 crore, up from Rs 178 crore in the September ’25 quarter.",
+          "importanceScore": 13.0,
+          "sourceCount": 1,
+          "sourceQuality": "tier-2",
+          "verified": false,
+          "confidence": "low",
+          "lifecycle": "New",
+          "changed": true,
+          "change": "New high-signal event entered the brief."
+        }
+      ],
+      "lastSeen": "2026-12-08T10:57:54.225062+00:00",
+      "cat": "Indian Markets",
+      "latestTitle": "Cupid, Kaynes Technology among 19 smallcap stocks to report rising profits for 4 straight quarters",
+      "latestSummary": "In the Nifty Smallcap 250 universe, around 19 stocks have reported rising profits for four straight quarters. PAT – Sept ’26: Rs 481 crore | June ’26: Rs 253 crore | March ’26: Rs 229 crore | December ’25: Rs 213 crore, up from Rs 178 crore in the September ’25 quarter.",
+      "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/cupid-kaynes-technology-among-19-smallcap-stocks-to-report-rising-profits-for-4-straight-quarters/slideshow/136551921.cms"
+    },
+    "054f2f9f3de9ea": {
+      "id": "054f2f9f3de9ea",
+      "firstSeen": "2026-12-08T06:52:29+00:00",
+      "snapshots": [
+        {
+          "at": "2026-12-08T10:57:54.225062+00:00",
+          "title": "Retail giant Woolworths websites down after new suspected cyber-attack",
+          "summary": "Australian retail giant Woolworths has said that it has temporarily shut down online shopping and loyalty programme services after detecting a suspected cyber-attack. The main Woolworths website, as well as that of Big W and the firm's corporate site, appeared to be offline when the BBC tried to access them on Tuesday afternoon.",
+          "importanceScore": 12.7,
+          "sourceCount": 1,
+          "sourceQuality": "tier-1",
+          "verified": false,
+          "confidence": "low",
+          "lifecycle": "New",
+          "changed": true,
+          "change": "New high-signal event entered the brief."
+        }
+      ],
+      "lastSeen": "2026-12-08T10:57:54.225062+00:00",
+      "cat": "World",
+      "latestTitle": "Retail giant Woolworths websites down after new suspected cyber-attack",
+      "latestSummary": "Australian retail giant Woolworths has said that it has temporarily shut down online shopping and loyalty programme services after detecting a suspected cyber-attack. The main Woolworths website, as well as that of Big W and the firm's corporate site, appeared to be offline when the BBC tried to access them on Tuesday afternoon.",
+      "why": "This matters because it could affect economic conditions, trade, technology, public systems or international decisions.",
+      "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss"
+    },
+    "a12c75801695bc": {
+      "id": "a12c75801695bc",
+      "firstSeen": "2026-12-07T11:51:28+00:00",
+      "snapshots": [
+        {
+          "at": "2026-12-08T10:57:54.225062+00:00",
+          "title": "What do Australian teenagers think of the social media ban one year on?",
+          "summary": "It's been one year since Australia banned social media for children under the age of 16. The BBC spoke to teenagers in Sydney and Brisbane, to hear if they think the under-16s social media ban has worked, one year on from its implementation.",
+          "importanceScore": 12.6,
+          "sourceCount": 1,
+          "sourceQuality": "tier-1",
+          "verified": false,
+          "confidence": "low",
+          "lifecycle": "New",
+          "changed": true,
+          "change": "New high-signal event entered the brief."
+        }
+      ],
+      "lastSeen": "2026-12-08T10:57:54.225062+00:00",
+      "cat": "World",
+      "latestTitle": "What do Australian teenagers think of the social media ban one year on?",
+      "latestSummary": "It's been one year since Australia banned social media for children under the age of 16. The BBC spoke to teenagers in Sydney and Brisbane, to hear if they think the under-16s social media ban has worked, one year on from its implementation.",
+      "why": "This matters because it could affect economic conditions, trade, technology, public systems or international decisions.",
+      "url": "https://www.bbc.co.uk/news/videos/cwy7r1y5k0vvo?at_medium=RSS&at_campaign=rss"
+    },
+    "1be9fae120b2a4": {
+      "id": "1be9fae120b2a4",
+      "firstSeen": "2026-12-07T12:47:06+00:00",
+      "snapshots": [
+        {
+          "at": "2026-12-08T10:57:54.225062+00:00",
+          "title": "Prism, Oyo’s parent, to launch Rs 3,350 crore IPO on Dec 11",
+          "summary": "Prism, the holding company of Oyo, will open a Rs 3,350 crore fresh‑issue IPO for subscription on December 11, with the issue closing on December 15 and anchor bids scheduled for December 10. The price band is Rs 12‑13 per share, giving a post‑issue valuation of up to Rs 22,957 crore, and the proceeds will be used mainly to repay borrowings.",
+          "importanceScore": 12.4,
+          "sourceCount": 1,
+          "sourceQuality": "tier-2",
+          "verified": false,
+          "confidence": "medium",
+          "lifecycle": "New",
+          "changed": true,
+          "change": "New high-signal event entered the brief."
+        }
+      ],
+      "lastSeen": "2026-12-08T10:57:54.225062+00:00",
+      "cat": "Indian Markets",
+      "latestTitle": "Prism, Oyo’s parent, to launch Rs 3,350 crore IPO on Dec 11",
+      "latestSummary": "Prism, the holding company of Oyo, will open a Rs 3,350 crore fresh‑issue IPO for subscription on December 11, with the issue closing on December 15 and anchor bids scheduled for December 10. The price band is Rs 12‑13 per share, giving a post‑issue valuation of up to Rs 22,957 crore, and the proceeds will be used mainly to repay borrowings.",
+      "why": "The IPO adds a large capital‑raising transaction to a week when 15 companies are seeking about Rs 10,650 crore, underscoring heightened activity in India’s primary market and relevance for hospitality‑sector investors.",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/oyos-rs-3350-crore-ipo-set-to-hit-d-street-this-week-check-all-key-details/slideshow/136530276.cms"
     }
   },
-  "updated": "2026-12-07T23:50:33.684220+00:00"
+  "updated": "2026-12-08T10:57:54.225062+00:00"
 }

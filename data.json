@@ -1,62 +1,309 @@
 {
-  "updated": "2026-12-07T23:50:33.684220+00:00",
+  "updated": "2026-12-08T10:57:54.225062+00:00",
   "engine": "Briefly Intelligence v2",
   "editor": "Jarvis verified when evidence supports it; source-backed fallback otherwise",
   "windowHours": 24,
   "coverage": {
     "rawCandidates": 80,
-    "nonNoiseCandidates": 79,
-    "officialOrPrimaryCandidates": 14,
+    "nonNoiseCandidates": 80,
+    "officialOrPrimaryCandidates": 17,
     "enrichedCandidates": 79,
-    "readableCandidates": 55,
-    "eventClusters": 55,
+    "readableCandidates": 53,
+    "eventClusters": 53,
     "materialEvents": 30,
-    "selectedEvents": 10,
-    "seededStories": 6,
+    "selectedEvents": 9,
+    "seededStories": 9,
     "corroboratedStories": 0,
     "addedCorroboratingSources": 0
   },
   "stories": [
     {
-      "id": "1712e78f22de66",
+      "id": "1e336b414dfffb",
       "cat": "Canada",
       "icon": "🇨🇦",
       "categories": [
         "Canada"
       ],
-      "title": "Major Canadian banks forecast BoC rate hike to 2.75%",
-      "publishedAt": "2026-12-07T09:00:00+00:00",
-      "importanceScore": 13.8,
+      "title": "Mortgage brokers warn Canadians to consider more than low rates as BoC likely to raise policy",
+      "publishedAt": "2026-12-08T09:00:00+00:00",
+      "importanceScore": 18.4,
       "sourceCount": 1,
       "source": "cbc.ca",
-      "url": "https://www.cbc.ca/news/business/bank-of-canada-raising-interest-rates-9.6932058?cmp=rss",
-      "summary": "All six of Canada’s major banks have revised their forecasts, indicating that the Bank of Canada is likely to raise its policy rate from the current 2.5 % to 2.75 % within the week. The expectation follows the latest jobs and GDP data, which keep inflation concerns high. The banks note that a further increase could add pressure to an already weak economy.",
-      "why": "Inflation data can shift expectations for central-bank interest rates, bond yields, borrowing costs and household purchasing power.",
-      "confidence": "medium",
+      "url": "https://www.cbc.ca/news/business/bank-of-canada-mortgage-december-2027-9.7451885?cmp=rss",
+      "summary": "The Bank of Canada is expected to raise its overnight lending rate from 2.5 % on Wednesday, with further hikes possible in 2027. Mortgage brokers, including Vaughan‑based Anthony Venuto, counsel homeowners and prospective buyers to stress‑test budgets, review contract restrictions and select a mortgage that fits their comfort rather than chasing the lowest advertised rate. All six major Canadian banks have projected a rate increase as the central bank seeks to curb inflation.",
+      "why": "Focusing only on the lowest rate can lead to unsuitable loan terms and higher long‑term costs for borrowers.",
+      "confidence": "high",
       "verified": true,
       "editor": "Jarvis",
       "sources": [
         {
           "name": "cbc.ca",
-          "url": "https://www.cbc.ca/news/business/bank-of-canada-raising-interest-rates-9.6932058?cmp=rss",
-          "publishedAt": "2026-12-07T09:00:00+00:00"
+          "url": "https://www.cbc.ca/news/business/bank-of-canada-mortgage-december-2027-9.7451885?cmp=rss",
+          "publishedAt": "2026-12-08T09:00:00+00:00"
         }
       ],
-      "firstSeen": "2026-12-07T09:00:00+00:00",
-      "status": "Updated",
-      "lastChecked": "2026-12-07T23:50:33.684220+00:00",
+      "firstSeen": "2026-12-08T09:00:00+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-08T10:57:54.225062+00:00",
       "sourceQuality": "tier-1",
       "trustedSourceCount": 1,
       "primarySourceCount": 0,
       "verificationScope": "strong-source-or-corroborated",
-      "previousTitle": "Major Canadian banks anticipate Bank of Canada rate hike to 2.75%",
-      "previousSummary": "All six of Canada’s major banks have revised their forecasts, indicating they expect the Bank of Canada to raise its policy rate from the current 2.5 % to 2.75 % this week. The expectation follows a recent jobs report and stronger‑than‑expected GDP data, which have heightened concerns about persistent inflation. Bank officials have not yet confirmed a decision.",
-      "previousPublishedAt": "2026-12-07T09:00:00+00:00",
-      "previousSourceCount": 1,
-      "previousImportanceScore": 15.8,
       "changed": true,
-      "change": "Its significance score fell as the evidence changed.",
-      "lifecycle": "Updated"
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
+    },
+    {
+      "id": "79cd8fcfe65e42",
+      "cat": "Indian Markets",
+      "icon": "IN",
+      "categories": [
+        "Indian Markets"
+      ],
+      "title": "Cyberattacks disrupt global business; factory, logistics cos hit, IPO cancelled",
+      "publishedAt": "2026-12-07T18:31:57+00:00",
+      "importanceScore": 13.8,
+      "sourceCount": 1,
+      "source": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/cyberattacks-disrupt-global-business-factory-logistics-cos-hit-ipo-cancelled/articleshow/136545541.cms",
+      "summary": "On Monday, cyberattacks caused significant disruptions for businesses globally, affecting production and operational plans. Additionally, South Africa's logistics operator faced port operation suspensions as a result of cyberattacks over the weekend.",
+      "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
+      "confidence": "low",
+      "verified": false,
+      "editor": "Source-backed fallback",
+      "sources": [
+        {
+          "name": "economictimes.indiatimes.com",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/cyberattacks-disrupt-global-business-factory-logistics-cos-hit-ipo-cancelled/articleshow/136545541.cms",
+          "publishedAt": "2026-12-07T18:31:57+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-07T18:31:57+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-08T10:57:54.225062+00:00",
+      "sourceQuality": "tier-2",
+      "trustedSourceCount": 0,
+      "primarySourceCount": 0,
+      "verificationScope": "source-backed",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
+    },
+    {
+      "id": "437c0a0f0f97ea",
+      "cat": "India",
+      "icon": "🇮🇳",
+      "categories": [
+        "India"
+      ],
+      "title": "India, Canada to announce Comprehensive Economic Partnership targeting $70 billion trade by 2030",
+      "publishedAt": "2026-12-08T09:58:43+00:00",
+      "importanceScore": 13.5,
+      "sourceCount": 1,
+      "source": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-mega-trade-deal-will-be-much-more-than-reducing-tariffs-expert/articleshow/136556091.cms",
+      "summary": "India and Canada are set to announce a Comprehensive Economic Partnership Agreement after Prime Minister Modi’s recent visit. The pact seeks to raise bilateral trade and investment to about USD 70 billion by 2030, with particular emphasis on energy security through cooperation on LNG and crude oil. Institutional links between the two governments have strengthened in recent months.",
+      "why": "The agreement could deepen economic ties and diversify energy supplies for both countries.",
+      "confidence": "medium",
+      "verified": false,
+      "editor": "Jarvis",
+      "sources": [
+        {
+          "name": "economictimes.indiatimes.com",
+          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-mega-trade-deal-will-be-much-more-than-reducing-tariffs-expert/articleshow/136556091.cms",
+          "publishedAt": "2026-12-08T09:58:43+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-08T09:58:43+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-08T10:57:54.225062+00:00",
+      "sourceQuality": "tier-2",
+      "trustedSourceCount": 0,
+      "primarySourceCount": 0,
+      "verificationScope": "single-source-reviewed",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
+    },
+    {
+      "id": "374058eb12b3cc",
+      "cat": "India",
+      "icon": "🇮🇳",
+      "categories": [
+        "India"
+      ],
+      "title": "India retail inflation seen rising to 6.33% in November as food prices harden: UBI",
+      "publishedAt": "2026-12-08T02:13:27+00:00",
+      "importanceScore": 13.2,
+      "sourceCount": 1,
+      "source": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/news/economy/indicators/india-retail-inflation-seen-rising-to-6-33-in-november-as-food-prices-harden-ubi/articleshow/136545740.cms",
+      "summary": "India's retail inflation is estimated to have risen to 6.33% in November from 6.09% in October, driven by higher food prices, according to Union Bank of India. Union Bank of India expects India's retail inflation to rise to 6.33% in November and remain above 6% through the rest of FY27 as food prices stay elevated.",
+      "why": "Inflation data can shift expectations for central-bank interest rates, bond yields, borrowing costs and household purchasing power.",
+      "confidence": "low",
+      "verified": false,
+      "editor": "Source-backed fallback",
+      "sources": [
+        {
+          "name": "economictimes.indiatimes.com",
+          "url": "https://economictimes.indiatimes.com/news/economy/indicators/india-retail-inflation-seen-rising-to-6-33-in-november-as-food-prices-harden-ubi/articleshow/136545740.cms",
+          "publishedAt": "2026-12-08T02:13:27+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-08T02:13:27+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-08T10:57:54.225062+00:00",
+      "sourceQuality": "tier-2",
+      "trustedSourceCount": 0,
+      "primarySourceCount": 0,
+      "verificationScope": "source-backed",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
+    },
+    {
+      "id": "0a8c259cf47fea",
+      "cat": "Indian Markets",
+      "icon": "IN",
+      "categories": [
+        "Indian Markets"
+      ],
+      "title": "Cupid, Kaynes Technology among 19 smallcap stocks to report rising profits for 4 straight quarters",
+      "publishedAt": "2026-12-08T07:09:36+00:00",
+      "importanceScore": 13.0,
+      "sourceCount": 1,
+      "source": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/cupid-kaynes-technology-among-19-smallcap-stocks-to-report-rising-profits-for-4-straight-quarters/slideshow/136551921.cms",
+      "summary": "In the Nifty Smallcap 250 universe, around 19 stocks have reported rising profits for four straight quarters. PAT – Sept ’26: Rs 481 crore | June ’26: Rs 253 crore | March ’26: Rs 229 crore | December ’25: Rs 213 crore, up from Rs 178 crore in the September ’25 quarter.",
+      "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
+      "confidence": "low",
+      "verified": false,
+      "editor": "Source-backed fallback",
+      "sources": [
+        {
+          "name": "economictimes.indiatimes.com",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/cupid-kaynes-technology-among-19-smallcap-stocks-to-report-rising-profits-for-4-straight-quarters/slideshow/136551921.cms",
+          "publishedAt": "2026-12-08T07:09:36+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-08T07:09:36+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-08T10:57:54.225062+00:00",
+      "sourceQuality": "tier-2",
+      "trustedSourceCount": 0,
+      "primarySourceCount": 0,
+      "verificationScope": "source-backed",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
+    },
+    {
+      "id": "054f2f9f3de9ea",
+      "cat": "World",
+      "icon": "🌍",
+      "categories": [
+        "World"
+      ],
+      "title": "Retail giant Woolworths websites down after new suspected cyber-attack",
+      "publishedAt": "2026-12-08T06:52:29+00:00",
+      "importanceScore": 12.7,
+      "sourceCount": 1,
+      "source": "feeds.bbci.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+      "summary": "Australian retail giant Woolworths has said that it has temporarily shut down online shopping and loyalty programme services after detecting a suspected cyber-attack. The main Woolworths website, as well as that of Big W and the firm's corporate site, appeared to be offline when the BBC tried to access them on Tuesday afternoon.",
+      "why": "This matters because it could affect economic conditions, trade, technology, public systems or international decisions.",
+      "confidence": "low",
+      "verified": false,
+      "editor": "Source-backed fallback",
+      "sources": [
+        {
+          "name": "feeds.bbci.co.uk",
+          "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-08T06:52:29+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-08T06:52:29+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-08T10:57:54.225062+00:00",
+      "sourceQuality": "tier-1",
+      "trustedSourceCount": 1,
+      "primarySourceCount": 0,
+      "verificationScope": "source-backed",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
+    },
+    {
+      "id": "a12c75801695bc",
+      "cat": "World",
+      "icon": "🌍",
+      "categories": [
+        "World"
+      ],
+      "title": "What do Australian teenagers think of the social media ban one year on?",
+      "publishedAt": "2026-12-07T11:51:28+00:00",
+      "importanceScore": 12.6,
+      "sourceCount": 1,
+      "source": "feeds.bbci.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/cwy7r1y5k0vvo?at_medium=RSS&at_campaign=rss",
+      "summary": "It's been one year since Australia banned social media for children under the age of 16. The BBC spoke to teenagers in Sydney and Brisbane, to hear if they think the under-16s social media ban has worked, one year on from its implementation.",
+      "why": "This matters because it could affect economic conditions, trade, technology, public systems or international decisions.",
+      "confidence": "low",
+      "verified": false,
+      "editor": "Source-backed fallback",
+      "sources": [
+        {
+          "name": "feeds.bbci.co.uk",
+          "url": "https://www.bbc.co.uk/news/videos/cwy7r1y5k0vvo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-07T11:51:28+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-07T11:51:28+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-08T10:57:54.225062+00:00",
+      "sourceQuality": "tier-1",
+      "trustedSourceCount": 1,
+      "primarySourceCount": 0,
+      "verificationScope": "source-backed",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
+    },
+    {
+      "id": "1be9fae120b2a4",
+      "cat": "Indian Markets",
+      "icon": "IN",
+      "categories": [
+        "Indian Markets"
+      ],
+      "title": "Prism, Oyo’s parent, to launch Rs 3,350 crore IPO on Dec 11",
+      "publishedAt": "2026-12-07T12:47:06+00:00",
+      "importanceScore": 12.4,
+      "sourceCount": 1,
+      "source": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/oyos-rs-3350-crore-ipo-set-to-hit-d-street-this-week-check-all-key-details/slideshow/136530276.cms",
+      "summary": "Prism, the holding company of Oyo, will open a Rs 3,350 crore fresh‑issue IPO for subscription on December 11, with the issue closing on December 15 and anchor bids scheduled for December 10. The price band is Rs 12‑13 per share, giving a post‑issue valuation of up to Rs 22,957 crore, and the proceeds will be used mainly to repay borrowings.",
+      "why": "The IPO adds a large capital‑raising transaction to a week when 15 companies are seeking about Rs 10,650 crore, underscoring heightened activity in India’s primary market and relevance for hospitality‑sector investors.",
+      "confidence": "medium",
+      "verified": false,
+      "editor": "Jarvis",
+      "sources": [
+        {
+          "name": "economictimes.indiatimes.com",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/oyos-rs-3350-crore-ipo-set-to-hit-d-street-this-week-check-all-key-details/slideshow/136530276.cms",
+          "publishedAt": "2026-12-07T12:47:06+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-07T12:47:06+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-08T10:57:54.225062+00:00",
+      "sourceQuality": "tier-2",
+      "trustedSourceCount": 0,
+      "primarySourceCount": 0,
+      "verificationScope": "single-source-reviewed",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
     },
     {
       "id": "1c4b45f32b14d5",
@@ -67,12 +314,12 @@
       ],
       "title": "Tesla and SpaceX end merger talks over valuation dispute",
       "publishedAt": "2026-12-07T14:09:15+00:00",
-      "importanceScore": 10.5,
+      "importanceScore": 9.5,
       "sourceCount": 1,
       "source": "techcrunch.com",
       "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
-      "summary": "Tesla said on Monday that talks to merge with Elon Musk’s other company, SpaceX, have fallen through due to disagreements over valuations. In a regulatory filing, Tesla announced it is dissolving the special committee created in October to explore the combination and has terminated the engagements of the committee’s advisors. The filing noted that both special committees were unable to reach an agreement on the terms, including valuation.",
-      "why": "The termination eliminates a possible consolidation of Musk’s automotive and aerospace businesses, which could impact investors and plans for integrating AI and robotics across the companies.",
+      "summary": "Tesla disclosed that negotiations to merge with SpaceX have been terminated because the companies could not agree on valuation terms. In a regulatory filing, Tesla announced the dissolution of the special committee formed in October to explore the combination and the termination of its advisors. The merger speculation had grown after xAI merged with SpaceX in February and the combined entity went public in June.",
+      "why": "The termination eliminates the possibility of consolidating Musk’s major enterprises, altering investor expectations for AI, robotics and space‑related synergies.",
       "confidence": "medium",
       "verified": false,
       "editor": "Jarvis",
@@ -84,139 +331,36 @@
         }
       ],
       "firstSeen": "2026-12-07T14:09:15+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-07T23:50:33.684220+00:00",
+      "status": "Updated",
+      "lastChecked": "2026-12-08T10:57:54.225062+00:00",
       "sourceQuality": "tier-2",
       "trustedSourceCount": 0,
       "primarySourceCount": 0,
       "verificationScope": "single-source-reviewed",
+      "previousTitle": "Tesla and SpaceX end merger talks over valuation dispute",
+      "previousSummary": "Tesla said on Monday that talks to merge with Elon Musk’s other company, SpaceX, have fallen through due to disagreements over valuations. In a regulatory filing, Tesla announced it is dissolving the special committee created in October to explore the combination and has terminated the engagements of the committee’s advisors. The filing noted that both special committees were unable to reach an agreement on the terms, including valuation.",
+      "previousPublishedAt": "2026-12-07T14:09:15+00:00",
+      "previousSourceCount": 1,
+      "previousImportanceScore": 10.5,
       "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
-    },
-    {
-      "id": "a88009eacf8c6a",
-      "cat": "India",
-      "icon": "🇮🇳",
-      "categories": [
-        "India"
-      ],
-      "title": "RBI's jumbo hike makes economists lift their India peak rate forecasts",
-      "publishedAt": "2026-12-07T04:53:04+00:00",
-      "importanceScore": 10.0,
-      "sourceCount": 1,
-      "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/news/economy/policy/rbis-jumbo-hike-makes-economists-lift-their-india-peak-rate-forecasts/articleshow/136515113.cms",
-      "summary": "The RBI’s surprise 50-basis-point repo rate hike to 6% has prompted economists to raise their terminal rate forecasts to 6.50%, signalling a potentially prolonged monetary tightening cycle. Part 1 of 3 ‘I'm going quiet’: What Warren Buffett left behind in 48 letters, and the line he chose to end with Log out of your current logged-in account and log in again using your ET Prime credentials to enjoy all member benefits.",
-      "why": "RBI action or currency-market developments can affect rupee volatility, hedging costs and foreign-exchange conditions for businesses and investors.",
-      "confidence": "low",
-      "verified": false,
-      "editor": "Source-backed fallback",
-      "sources": [
-        {
-          "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/news/economy/policy/rbis-jumbo-hike-makes-economists-lift-their-india-peak-rate-forecasts/articleshow/136515113.cms",
-          "publishedAt": "2026-12-07T04:53:04+00:00"
-        }
-      ],
-      "firstSeen": "2026-12-07T04:53:04+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-07T23:50:33.684220+00:00",
-      "sourceQuality": "tier-2",
-      "trustedSourceCount": 0,
-      "primarySourceCount": 0,
-      "verificationScope": "source-backed",
-      "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
-    },
-    {
-      "id": "75da76505e192c",
-      "cat": "India",
-      "icon": "🇮🇳",
-      "categories": [
-        "India"
-      ],
-      "title": "India and Canada to discuss wide‑range economic partnership during Modi’s Canada visit",
-      "publishedAt": "2026-12-07T08:20:41+00:00",
-      "importanceScore": 9.5,
-      "sourceCount": 1,
-      "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-set-to-finalise-ambitious-trade-deal-during-modi-carney-talks-this-week/articleshow/136520033.cms",
-      "summary": "Indian Prime Minister Narendra Modi is scheduled to travel to Canada for high‑level talks aimed at solidifying a comprehensive economic partnership that would cover energy, trade and defence cooperation. The negotiations include a target to raise bilateral trade to about USD 70 billion per year by 2030, and they will also address recent diplomatic frictions between the two countries. Both governments see the agreement as a key step toward deeper strategic collaboration.",
-      "why": "The outcome could significantly expand bilateral commerce and reshape the strategic relationship between India and Canada.",
-      "confidence": "medium",
-      "verified": false,
-      "editor": "Jarvis",
-      "sources": [
-        {
-          "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-set-to-finalise-ambitious-trade-deal-during-modi-carney-talks-this-week/articleshow/136520033.cms",
-          "publishedAt": "2026-12-07T08:20:41+00:00"
-        }
-      ],
-      "firstSeen": "2026-12-07T08:20:41+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-07T23:50:33.684220+00:00",
-      "sourceQuality": "tier-2",
-      "trustedSourceCount": 0,
-      "primarySourceCount": 0,
-      "verificationScope": "single-source-reviewed",
-      "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
-    },
-    {
-      "id": "1c3aad76261893",
-      "cat": "India",
-      "icon": "🇮🇳",
-      "categories": [
-        "India"
-      ],
-      "title": "HSBC economist says RBI unlikely to raise rates in February",
-      "publishedAt": "2026-12-07T08:32:14+00:00",
-      "importanceScore": 9.1,
-      "sourceCount": 1,
-      "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/news/economy/indicators/rbi-unlikely-to-hike-rates-in-february-may-maintain-prolonged-pause-hsbc-chief-india-economist-pranjul-bhandari/articleshow/136520072.cms",
-      "summary": "HSBC chief India economist Pranjul Bhandari stated that the Reserve Bank of India is unlikely to increase its policy rate in February. He added that the central bank may continue a prolonged pause in tightening. The comment was reported by the Economic Times without additional data or context.",
-      "why": "RBI action or currency-market developments can affect rupee volatility, hedging costs and foreign-exchange conditions for businesses and investors.",
-      "confidence": "low",
-      "verified": false,
-      "editor": "Jarvis",
-      "sources": [
-        {
-          "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/news/economy/indicators/rbi-unlikely-to-hike-rates-in-february-may-maintain-prolonged-pause-hsbc-chief-india-economist-pranjul-bhandari/articleshow/136520072.cms",
-          "publishedAt": "2026-12-07T08:32:14+00:00"
-        }
-      ],
-      "firstSeen": "2026-12-07T08:32:14+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-07T23:50:33.684220+00:00",
-      "sourceQuality": "tier-2",
-      "trustedSourceCount": 0,
-      "primarySourceCount": 0,
-      "verificationScope": "single-source-reviewed",
-      "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
+      "change": "Material details changed since the previous brief.",
+      "lifecycle": "Updated"
     }
   ],
-  "jarvisEditedCount": 5,
-  "finalRejectedCount": 1,
-  "previousUpdated": "2026-12-07T09:52:23.094006+00:00",
+  "jarvisEditedCount": 4,
+  "finalRejectedCount": 0,
+  "previousUpdated": "2026-12-07T23:50:33.684220+00:00",
   "changeSummary": {
-    "new": 4,
+    "new": 8,
     "updated": 1,
     "continuing": 0
   },
   "sourceQualityModel": "primary / tier-1 / tier-2 / general",
   "verificationPolicy": "Verified requires tier-1/primary evidence or at least two distinct sources.",
   "history": {
-    "availableFrom": "2026-12-05T01:50:21.540125+00:00",
-    "updated": "2026-12-07T23:50:33.684220+00:00",
-    "snapshotCount": 9,
+    "availableFrom": "2026-12-05T19:17:04.715534+00:00",
+    "updated": "2026-12-08T10:57:54.225062+00:00",
+    "snapshotCount": 8,
     "eventCount": 67,
     "retentionHours": 72
   }
