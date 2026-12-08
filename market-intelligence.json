@@ -1,34 +1,29 @@
 {
-  "updated": "2026-12-07T23:17:40.290043+00:00",
+  "updated": "2026-12-08T08:35:45.060649+00:00",
   "engine": "Briefly Markets Intelligence v1",
   "policy": "Index direction comes from market data; causal drivers are stated only when collected sources explicitly connect them to the same-direction final move. Otherwise items are labeled context.",
   "markets": {
     "Canada": {
       "label": "Canada",
-      "headline": "Canada stocks close lower as S&P/TSX Composite falls 0.45%",
+      "headline": "TSX Composite falls 0.45% to 35,298",
       "direction": "down",
       "move": "S&P/TSX Composite -0.45%",
-      "why": "No single verified causal driver for the final move was established in the collected sources; the items below are context rather than proven causes.",
+      "why": "The index closed lower as overall market pressure weighed on Canadian stocks, according to the evening wrap report.",
       "drivers": [
         {
-          "label": "Oil price movement",
-          "detail": "Futures earlier in the day rose as oil gains offset a gold dip, but the articles do not connect this to the final close.",
-          "kind": "context"
-        },
-        {
-          "label": "Generation Mining investment",
-          "detail": "Canada Infrastructure Bank completed a $250 million investment in the Marathon Mine; the articles do not tie this to the market move.",
-          "kind": "context"
+          "label": "Market Pressure",
+          "detail": "Kalkine Media explicitly links the same-direction market move to this factor in its market headline.",
+          "kind": "driver"
         }
       ],
       "sectors": [],
-      "confidence": "low",
+      "confidence": "medium",
       "primaryIndex": {
         "symbol": "^GSPTSE",
         "name": "S&P/TSX Composite",
-        "price": 35298.12,
+        "price": 35298.1,
         "previousClose": 35458.8,
-        "change": -160.68,
+        "change": -160.7,
         "changePct": -0.45,
         "currency": "CAD",
         "exchange": "TSI",
@@ -42,13 +37,19 @@
           "name": "Investing.com",
           "title": "Canada stocks lower at close of trade; S&P/TSX Composite down 0.45% - Investing.com",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbzNhTGZxVndPRHhUS1BBY2U5ZU1CcklublJ0V0ZHcmZUeS1TV2ZLZkNLckliOGJpQkdqbU1FQ3NsdzNrbGxlUlhwSXJtR2M0djRMUHVPZXlNSVMxak5rRThVQUNQY25HUHcxLVJVMEt4aDkzSGcxYkVscUVtZ0lFWUh0UGI4WEl2RmttQkRqV3RDV3J3WFloMEowMW1YQUt6ODB4c2NPZ19KT19qMzlkVXJuV2FVSlRMSmM4?oc=5",
-          "publishedAt": "2026-12-07T21:39:39+00:00"
+          "publishedAt": "2026-12-07T21:56:48+00:00"
         },
         {
           "name": "Investing.com UK",
           "title": "Canada shares lower at close of trade; S&P/TSX Composite down 0.45% - Investing.com UK",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMHY1Wld6OVVrbHoyWG9hZ3lnOXp6YkJuVlJzNW9uZjJ1bzlTRFNCenBIejRXdjgzc2gzWXRiT3pWU2FEaGNWYnV3UWNoY1RBVVFsS1JUQnBYLTFtZy1WQVNYbHZOVGk0QkM1b0pLR0ZtTlotVFNROXJiSllDOElpUkZRTE92RXE0RGdMaUFTOWJWQTEyd3dkbXp0NWpYRndRbjljbFlPdF9heUpSbTNhVFZkN3RtUF96NXc?oc=5",
           "publishedAt": "2026-12-07T21:30:00+00:00"
+        },
+        {
+          "name": "Kalkine Media",
+          "title": "TSX Evening Wrap: Canadian Stocks End Lower Amid Market Pressure - Kalkine Media",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORE9nMHR6WG5KNmZWbHpmREdxVmF5S2R2ZnlLYzlPdzMxNUM3SFJNbmo0UHNlLUVLdjZsY2tFUTIzc3IwRnBBTVZEbFE3TzlOZXZTdnZkVDRYWTRuTzhfV1RWSGlZWHA5RWZiOU02UExTWTc0Ym1jV29oTF9pdmhwNHZwSDZDQjlBWVpFS3Z1UzlsRzJqSlBDb3VrcmdyTHJyNFg2cnlwTzFyemh5RGc?oc=5",
+          "publishedAt": "2026-12-07T21:24:00+00:00"
         },
         {
           "name": "The Globe and Mail",
@@ -67,111 +68,88 @@
           "title": "S&P/TSX Futures Rise as Oil Offsets Gold Dip - Wisevoter",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPN3FuVmZOUzdfVEw4QkdtRTRsTnlnel9IOVZUb1pkN0E0d3RQb2c3M04xaXFWc2wxQzBvdnk2UlR2a0VBYzczVkh0el9vZnJtdTloZzBBYmZ1MHYyOTVBQjM3c2RNeHhfcVpsa0pIcGxaaHZSWjlURUZEVUREZzJEaQ?oc=5",
           "publishedAt": "2026-12-07T13:52:00+00:00"
-        },
-        {
-          "name": "Kitco",
-          "title": "TSX futures climb as oil gains cushion impact of gold decline - Kitco",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaHpGS29nRXZ3ak9QSGpxaXpyWW9EOUhJU2ZiRVlwek8tbFAzdXBMNlV1Rzc4SHZrcGhWNDBLUEh3SEc1TFR4ZjR3TV9xSjBNd25PRmFyekxPSEpPRUIwYnZ4cmRWUmpEUkFlSW5tRXVMTzRHT180Z0FDQnBzdDhDcUtEMlZPWmFIeVM3d0hjemk1TGdYdnl0VEVfRjNYUS1UaVo1RkQtWWZOQQ?oc=5",
-          "publishedAt": "2026-12-07T13:31:24+00:00"
         }
       ],
       "evidenceCount": 7
     },
     "India": {
       "label": "India",
-      "headline": "Nifty 50 rose 0.20%",
+      "headline": "Nifty 50 rose 0.23%",
       "direction": "up",
-      "move": "Nifty 50 +0.20%",
-      "why": "Same-day market coverage explicitly linked the final move to: GIFT Nifty signals gains; Sensex and Nifty Close Higher for Second Consecutive Session; Investors’ Wealth Rises by R; RBI hike lifts banks, Nifty gains.",
+      "move": "Nifty 50 +0.23%",
+      "why": "No single verified causal driver for the final move was established in the collected sources; the items below are context rather than proven causes.",
       "drivers": [
         {
-          "label": "GIFT Nifty signals gains",
-          "detail": "The Economic Times explicitly links the same-direction market move to this factor in its market headline.",
-          "kind": "driver"
+          "label": "Trade Setup for Today: Wall Street Pullback Weighs on Sentiment as GIFT Nifty Holds Flat a",
+          "detail": "Relevant same-day market context from the collected source.",
+          "kind": "context"
         },
         {
-          "label": "Sensex and Nifty Close Higher for Second Consecutive Session; Investors’ Wealth Rises by R",
-          "detail": "Hindusthan Samachar English explicitly links the same-direction market move to this factor in its market headline.",
-          "kind": "driver"
+          "label": "​Nomura, Goldman Sachs, JPMorgan set Nifty targets for 2027. How much upside do they see?",
+          "detail": "Relevant same-day market context from the collected source.",
+          "kind": "context"
         },
         {
-          "label": "RBI hike lifts banks, Nifty gains",
-          "detail": "Multibagg AI explicitly links the same-direction market move to this factor in its market headline.",
-          "kind": "driver"
-        },
-        {
-          "label": "investors turn to Indian tech shares",
-          "detail": "India Today explicitly links the same-direction market move to this factor in its market headline.",
-          "kind": "driver"
+          "label": "Why is market rising today? Sensex soars 700 points, Nifty above 26,100. 4 key factors dri",
+          "detail": "Relevant same-day market context from the collected source.",
+          "kind": "context"
         }
       ],
       "sectors": [],
-      "confidence": "medium",
+      "confidence": "low",
       "primaryIndex": {
         "symbol": "^NSEI",
         "name": "Nifty 50",
-        "price": 25698.9,
-        "previousClose": 25648.5,
-        "change": 50.4,
-        "changePct": 0.2,
+        "price": 25979.6,
+        "previousClose": 25921.2,
+        "change": 58.4,
+        "changePct": 0.23,
         "currency": "INR",
         "exchange": "NSI",
         "timezone": "Asia/Kolkata",
-        "asOf": "2026-12-07T10:11:35+00:00",
+        "asOf": "2026-12-08T08:35:57+00:00",
         "source": "Yahoo Finance daily chart feed"
       },
       "secondaryIndex": {
         "symbol": "^BSESN",
         "name": "Sensex",
-        "price": 83796.94,
-        "previousClose": 83367.37,
-        "change": 429.57,
-        "changePct": 0.52,
+        "price": 84751.48,
+        "previousClose": 84478.13,
+        "change": 273.34,
+        "changePct": 0.32,
         "currency": "INR",
         "exchange": "BSE",
         "timezone": "Asia/Kolkata",
-        "asOf": "2026-12-07T10:12:24+00:00",
+        "asOf": "2026-12-08T08:20:56+00:00",
         "source": "Yahoo Finance daily chart feed"
       },
       "sources": [
         {
-          "name": "The Economic Times",
-          "title": "D-Street poised for positive start as GIFT Nifty signals gains - The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQazhwLXZHaTN6X2lHNEJydXNpSElrenVvQ0VTMmUwWTVyWlRYYk5UWHIwYlhyQWkzMi1mWFVtQS1NblFaZGh6bzc3cHZ0V3BxYlptdWoxTFo0ZXp1V3pDWlZIV0RxM3VtSVJpd0cxZ09CLW94bllocDU0SHg3bWJLcDg0Y0UwRjU5Z3o4cThob1lOblBkMEF1OUpqZjdOVXdpaEl3V0Vua2V0bndINzRjcnduNmtZR0tDRDRCM0xBdzl2bVRxT2hF0gHMAUFVX3lxTFB3Q0w2alpnV2QyLWprUV9BZ0JJZnB5d0RYVmhwTkMxTzQ0am1TcFM5a05oLUNFaFpQZWNQTVBtSkJWS19Sb0lONGVwSlZ0U3ktaVdNUVc0MXFORHNPdm5PNUU0ZERaZUhLU3QtY3lWbmMxQ0hZcU05NmtOdXUyZ21Nbnpxb2NaVTZuQTNoMklOZDhpOTVuME9QTlVqYXJmU3l6cGNPVEV2RmFadzc0V3d2ZHhxMm52WTZ4eVVmMUJ2QjkyTUlHNDdONWJDTw?oc=5",
-          "publishedAt": "2026-12-07T00:30:00+00:00"
-        },
-        {
-          "name": "Hindusthan Samachar English",
-          "title": "IT Stocks Lead Rally as Sensex and Nifty Close Higher for Second Consecutive Session; Investors’ Wealth Rises by Rs. 1.95 Lakh Crore - Hindusthan Samachar English",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbmppeWVYZDRxbGJ3czljNWFEdmh4TVNZX0FzSFc1LTRPbi1EcXVESXVkYklOeDNnWmtCcEpvNjRqT2ROeElIOXQ5UXprSGE2UG1ldmE0M3I2eGRkUUxWZTVDTFhYVXpjZC1sTnlNSFgtM01TNHF5TDJMMkNHbzZ5aVNVTTJPaEMtVkhjeW9R?oc=5",
-          "publishedAt": "2026-12-07T13:07:53+00:00"
-        },
-        {
-          "name": "Multibagg AI",
-          "title": "Sensex rises 0.52% as RBI hike lifts banks, Nifty gains - Multibagg AI",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPX3gxY1BCNWk2aWtkZlp0Uk1BdmNkTUNDd25iOFBLYkQxczJYU3FIRHdIV1M2SjJRSzdpOUV3RUoycFVBOUM1cjUyQkU2UlJiSmlKbEVHQVlFRXRnbTdvYjhtZENTblZiSGFhNWxjby1IRFVIdlBWeXpOSW93ajllbFlIeXJ4RFl2emJqSkE5M3hwT2ZXNTEwSXdFZC1SU3Rm?oc=5",
-          "publishedAt": "2026-12-07T11:00:32+00:00"
-        },
-        {
-          "name": "HDFC Sky",
-          "title": "India VIX Ends Higher as Bank Nifty Falls 0.25% - HDFC Sky",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYURyRjlNbWdLUmpJeEU5ZTliV0YzbE01Q29DVWEyVEluY1J0cVVfMjgwaU9IQ0Vld0d0SHFYMUYtNkxsNkxhYVVKbTNPbnNnc2RPMC1IOXhQTWhROTFUMFNrM2RiTmtUNTRRZTdrdUNzUmxWYkRXOHhHODJEZHVOTFR6UWhZdUhVRDAwaG5Xenp1RTFvU3JVLTJMc2JHV3NITVhqX1VMdEdfR3I0SXZvZTE5QTREeWgwMDR1U3pfbk4?oc=5",
-          "publishedAt": "2026-12-07T10:34:08+00:00"
-        },
-        {
-          "name": "India Today",
-          "title": "IT stocks lead Sensex, Nifty higher as investors turn to Indian tech shares - India Today",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNV0R3ZXhvRVg5Z29SaVRhOHdMRTl2WHQxdkJva0JRb0EwbjA1V1U3bFdxSG02RWlFX1ljOWs3cXdCTFZCdlRDbXpIdG43Z3BGbnZXQmt1dzRXU3VSSElZTWZ3S2JDcl9TaE4tVERQeVA2Qm9Iem96X2pPWHpHajk5VklISFdYaUZXanMxZkpHNGM0aXMxY1cyanFSckQwME1zWGszS2luNk43WE5SZ2F4MHZmc25xemZBMkwyUkNoa0Y4eHh3aWfSAcsBQVVfeXFMT3hzdWtyUkM0M2R6SkxERUJoRG1ObkV5VE1FVG9HZk5iRHpKQ0JTcXgxWS14M0lSbXU3bTJ2eEJSY0RHbUNpVWFQcGtDLUNFeGxicTJXZkJpaU9qWWNDeXBqQkh2WTdqMnVCRzkwc2o4RjVUVjB5dnZKb0gyb29aSjJNSVZHekFkV3l6eDVBM2FxcWpPSjdsZjJrVWZ5VEhkaThuZWNnTkdrTkNvMDVYOVJRa19seFdyZFV2dDlNbkZmdEp2TGZZVHJFdmc?oc=5",
-          "publishedAt": "2026-12-07T10:29:47+00:00"
-        },
-        {
           "name": "scanx.trade",
-          "title": "Nifty Gains 222 Points as IT Leads; Auto Sector Slumps 3% - scanx.trade",
-          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPUEdZNjBJcnZqV0I4NGRXb3ZYUmZjT1NmUnI4U2RnSnN4c3oteXFaTGlZT2lmWVVIZ1ZoRXJoT2hJYjJpcnV1U2xPX21MMEtvcTB4ZldRSTlla2ZNdjVwTllkc1ZMcVhYdHlwREROZ05kX1lVWU0wQzJtYVRIcnpEYjNkRlFMQzExWXFoanA5OXJCeWZ1dVIxUDc1ZkhoQmppWUFJYTcwM0l4VVl3MEJ3dmJxbExVSTNRVGNlWDdkVzVTM0JTWXF2ejlyWEpnU3ZmS0VzTFdpRlBuSU9PQmVzWUlwZkJvYUhnWk9mRjV2czhFWFhzQ1RNM2hZYjlVaVNn?oc=5",
-          "publishedAt": "2026-12-07T10:26:27+00:00"
+          "title": "Trade Setup for Today: Wall Street Pullback Weighs on Sentiment as GIFT Nifty Holds Flat as of December 8, 2026 - scanx.trade",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPRUk3RVItZ1JGVmlMVktkZENFT3RIZjhoNHBBUUpEd2QxdlY2UDRpa1dKbkNvekNqV1NJcy1STzlmMkJXTjN5YXBrSmxOY01KS0VvTTNoRTk1RU5ndmZNTFFtbEZTcDAzd1hDbzhaQkxLNk9oTjgxVG16M0dtUXlPbzhfQ25OQTBtTEJfeUlmSDYxVjl4SFlCR2JTUFBqbFFLSjg3LWVLRUVOdi1TMHVPWTNUYldJdUJhS29PRGdhRjNYdjBZdENCSXQ4c1FZMHlpNG5kNW8xaGItMF9lZWd5alVlNmNmakFTbWtCQTJhS2RVZHV1T3E1ZGsxM2tZMk95?oc=5",
+          "publishedAt": "2026-12-08T02:34:14+00:00"
+        },
+        {
+          "name": "The Economic Times",
+          "title": "​Nomura, Goldman Sachs, JPMorgan set Nifty targets for 2027. How much upside do they see? - The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPZjM1NFFtREt0dmZhakdpM3JTZGVpNU1TVHBYR1ZaVzdwQmN4QUwwVnVWRENuQ3VxbWt0YXBWWTZCZklOcUtIYTJKLTBOUURyTkROZEVMblY0cTd3bURvNjJuUzMwLXZBM3pQeHlIZzZZV1lGYVpKXy0wZzFLY2dmbmx6alU3c0dCNlNHa3F5bTVWYkdsQklOd2ZLbnM5QlNXMV81cnJDVllxVHJDTk9BcTFReWFCN29pZWxaZWE2bkQ0QTNfYUprYnN3MS0tb2dTdEdrd3RYcmN2TFJZWEJnV2xoV0FsbFJ5U2d5aWdSZmFiakNlYmRGME9fWVViQQ?oc=5",
+          "publishedAt": "2026-12-08T05:36:09+00:00"
+        },
+        {
+          "name": "The Economic Times",
+          "title": "Why is market rising today? Sensex soars 700 points, Nifty above 26,100. 4 key factors driving Rs 3 lakh c - The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQTGNDMWVGV0NKTlYyc3pYR3AxeTJXc2g2UVI0OTZSWE9qajlXRjVCZUMxREdfQTNGZnVleTFMMnV0eU9MQkdSNHhlWGFTQWY2Q053VHZ6cFN6V2Nmb3RDM0RNRlNZX3VaV0pINGEwWC16ZUVwQnp5d2szczZUTS1pclJnN2x1YmJFcE9MSE9qeXBmUjNURXQzV2NwdnEzVl8xd2tQemxndjV3S0tGR1NwZ2xzUGI0QVJBazN4Zk5WaTdRclRoUkp6dUZ4TkxwUGZZVy14VkhWTjFTdUhrUnRFWUxfLU5vbTdBXzIycTZGV2hPVk5hZHJWLW9wRXRWNC1mazU3ZTQ3azFHVXZ2UzFVSW5LN0tVbGlHRkZnc1ZKUUfSAaYCQVVfeXFMTUtHVjF2eGF2Y3JadHkwd0hmYnNvckU0RVdPX0Fxd080RGFvcWNsLVZmaHFqRVVhd1lwZXQ2ZnRNMkc4bElwUjdndmhCMWowYi03UFFzdlpXMHFpem1reUpOeXN0YUJ4X1NnX25McjVyWE91bllEWFgyVGRWbHpCRDJVRHJtM3BLZm16Ym9tRVZDU1Rya2lBbGdvWHRqdE04aGRUSWVqSjh1cUVVRmVkcjVDTEpQTm5zUDdmb3cwUjM3OWpBNGtFY2FZMU9oNWZ1YU1XQU91d0pLRUJoeUU2alFkR01LZ1ZxSFBaWC0tMWduRncybmZVT2lzSjhSUXU5eHo0QW5yLTE2V2NKampsWGtBMlZDUVI5THdidC03TFJHemxGSXZ3?oc=5",
+          "publishedAt": "2026-12-08T05:12:27+00:00"
+        },
+        {
+          "name": "Digg",
+          "title": "Sensex falls over 1,700 points from intraday high, The Economic Times reports - Digg",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xaWEySGI0SUJVUHJEUURuQkV0azIzSElyUUo4eFp4RW1ELWRqS2hnVEZPbFptUlotUHEtbXIyOERHSlplZWRaQjZKWUg1NTR2c1E?oc=5",
+          "publishedAt": "2026-12-07T21:46:29+00:00"
         }
       ],
-      "evidenceCount": 7
+      "evidenceCount": 4
     }
   }
 }
