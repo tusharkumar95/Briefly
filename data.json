@@ -1,78 +1,37 @@
 {
-  "updated": "2026-12-09T07:41:57.806847+00:00",
+  "updated": "2026-12-09T23:28:56.132870+00:00",
   "engine": "Briefly Intelligence v2",
   "editor": "Jarvis verified when evidence supports it; source-backed fallback otherwise",
   "windowHours": 24,
   "coverage": {
     "rawCandidates": 80,
-    "nonNoiseCandidates": 79,
-    "officialOrPrimaryCandidates": 16,
-    "enrichedCandidates": 78,
-    "readableCandidates": 58,
-    "eventClusters": 57,
-    "materialEvents": 33,
+    "nonNoiseCandidates": 80,
+    "officialOrPrimaryCandidates": 21,
+    "enrichedCandidates": 79,
+    "readableCandidates": 48,
+    "eventClusters": 48,
+    "materialEvents": 26,
     "selectedEvents": 10,
-    "seededStories": 10,
-    "corroboratedStories": 0,
-    "addedCorroboratingSources": 0
+    "seededStories": 8,
+    "corroboratedStories": 1,
+    "addedCorroboratingSources": 1
   },
   "stories": [
     {
-      "id": "1e336b414dfffb",
-      "cat": "Canada",
-      "icon": "🇨🇦",
-      "categories": [
-        "Canada"
-      ],
-      "title": "Mortgage brokers urge Canadians to consider more than low rates ahead of expected BoC hike",
-      "publishedAt": "2026-12-08T09:00:00+00:00",
-      "importanceScore": 16.4,
-      "sourceCount": 1,
-      "source": "cbc.ca",
-      "url": "https://www.cbc.ca/news/business/bank-of-canada-mortgage-december-2027-9.7451885?cmp=rss",
-      "summary": "The Bank of Canada is expected to raise its overnight lending rate from 2.5 % on Wednesday, with additional hikes possible in 2027. Mortgage brokers, including Vaughan‑based Anthony Venuto, advise borrowers to stress‑test budgets, review contract terms and choose mortgage products that suit their comfort level rather than focusing solely on the lowest advertised rate. All six major Canadian banks have projected a rate increase.",
-      "why": "Understanding total mortgage costs and terms helps borrowers avoid financial strain if rates rise.",
-      "confidence": "high",
-      "verified": true,
-      "editor": "Jarvis",
-      "sources": [
-        {
-          "name": "cbc.ca",
-          "url": "https://www.cbc.ca/news/business/bank-of-canada-mortgage-december-2027-9.7451885?cmp=rss",
-          "publishedAt": "2026-12-08T09:00:00+00:00"
-        }
-      ],
-      "firstSeen": "2026-12-08T09:00:00+00:00",
-      "status": "Updated",
-      "lastChecked": "2026-12-09T07:41:57.806847+00:00",
-      "sourceQuality": "tier-1",
-      "trustedSourceCount": 1,
-      "primarySourceCount": 0,
-      "verificationScope": "strong-source-or-corroborated",
-      "previousTitle": "Mortgage brokers advise Canadians to look beyond lowest rates as BoC expected to raise rates",
-      "previousSummary": "The Bank of Canada is scheduled to announce its final rate decision for 2026 on Wednesday and is widely expected to increase borrowing costs, with further hikes possible in 2027. Mortgage brokers urged borrowers to stress‑test their budgets, review mortgage contract terms and choose a product that fits their comfort level rather than simply chasing the lowest advertised rate. Vaughan‑based broker Anthony Venuto warned that focusing only on rate pennies can lead to larger financial pitfalls.",
-      "previousPublishedAt": "2026-12-08T09:00:00+00:00",
-      "previousSourceCount": 1,
-      "previousImportanceScore": 16.3,
-      "changed": true,
-      "change": "Material facts or figures changed since the previous brief.",
-      "lifecycle": "Updated"
-    },
-    {
-      "id": "308fbcad25c56c",
+      "id": "3599b62984ff89",
       "cat": "World",
       "icon": "🌍",
       "categories": [
         "World"
       ],
-      "title": "Iran declares nationwide public holiday to curb flu spread and conserve gas",
-      "publishedAt": "2026-12-09T05:21:32+00:00",
-      "importanceScore": 15.7,
-      "sourceCount": 1,
+      "title": "Iran announces one‑day shutdown to conserve gas and curb flu",
+      "publishedAt": "2026-12-09T12:49:43+00:00",
+      "importanceScore": 15.5,
+      "sourceCount": 2,
       "source": "feeds.bbci.co.uk",
       "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
-      "summary": "Iran’s government announced a Wednesday public holiday, ordering a country‑wide shutdown to limit the recent surge in influenza cases and to reduce natural‑gas consumption amid acute fuel shortages. Spokeswoman Fatemeh Mohajerani said the measure is needed because gas supplies are strained by sanctions and the ongoing war with the United States and Israel, especially in the north where winter outages have occurred before.",
-      "why": "The shutdown directly affects transport, schooling and energy use, highlighting the intersecting health and energy crises facing the country.",
+      "summary": "The Iranian government declared a nationwide one‑day public holiday on Wednesday, urging citizens to stay home to conserve natural gas amid severe shortages and to limit the spread of influenza, which has surged in recent weeks. Spokeswoman Fatemeh Mohajerani cited fuel conservation and disease control, while President Masoud Pezeshkian warned that winter could bring deeper outages if consumption is not reduced.",
+      "why": "This matters because it could expand treatment options or demonstrate a clinically meaningful new medical technology.",
       "confidence": "high",
       "verified": true,
       "editor": "Jarvis",
@@ -80,12 +39,19 @@
         {
           "name": "feeds.bbci.co.uk",
           "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-09T05:21:32+00:00"
+          "publishedAt": "2026-12-09T12:49:43+00:00"
+        },
+        {
+          "name": "The Whistler Newspaper",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONV83RGxNYUxOanYxdjhjRnZrTURaMGowNlNQWnI2MFZQaDB1NXBKUWR0SW1BeWJ4QUlEalRHSExyR1doTWd1amVwbkU3QlpQM1NJblI2S19CTjVlRWZFMWNFVXF2dDhyZE1FdXlsT04zVl9EamhIU3IwNkJ1UzQ5VXRCd0gwd3VQSVVzS1hMOTFvRHRNbldj?oc=5",
+          "publishedAt": "2026-12-09T15:07:48+00:00"
         }
       ],
-      "firstSeen": "2026-12-09T05:21:32+00:00",
+      "firstSeen": "2026-12-09T12:49:43+00:00",
       "status": "New",
-      "lastChecked": "2026-12-09T07:41:57.806847+00:00",
+      "lastChecked": "2026-12-09T23:28:56.132870+00:00",
+      "corroborated": true,
+      "corroboratingSourcesAdded": 1,
       "sourceQuality": "tier-1",
       "trustedSourceCount": 1,
       "primarySourceCount": 0,
@@ -95,35 +61,143 @@
       "lifecycle": "New"
     },
     {
-      "id": "7ba8338d1aeb21",
+      "id": "8ebebe7d5b3709",
       "cat": "World",
       "icon": "🌍",
       "categories": [
         "World"
       ],
-      "title": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
-      "publishedAt": "2026-12-09T05:54:58+00:00",
-      "importanceScore": 14.2,
+      "title": "Federal Reserve lifts rates to 4‑4.25% and hints at further hikes",
+      "publishedAt": "2026-12-09T21:02:37+00:00",
+      "importanceScore": 13.6,
       "sourceCount": 1,
       "source": "feeds.bbci.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss",
-      "summary": "But on 2 November Russian forces dropped multiple bombs directly on the site, killing at least 72 people. We now know that nurses, street cleaners and a librarian were among those killed.",
-      "why": "This matters because it could affect economic conditions, trade, technology, public systems or international decisions.",
+      "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+      "summary": "The U.S. Federal Reserve raised its target interest‑rate range to 4 %–4.25 % and indicated that additional hikes are likely. The decision was made despite President Donald Trump urging the Fed to lower rates. Fed Chair Kevin Warsh said inflation remains above target, the economy is strong, consumer spending is resilient and the labor market is near full employment.",
+      "why": "Inflation data can shift expectations for central-bank interest rates, bond yields, borrowing costs and household purchasing power.",
+      "confidence": "medium",
+      "verified": true,
+      "editor": "Jarvis",
+      "sources": [
+        {
+          "name": "feeds.bbci.co.uk",
+          "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-09T21:02:37+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-09T21:02:37+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-09T23:28:56.132870+00:00",
+      "sourceQuality": "tier-1",
+      "trustedSourceCount": 1,
+      "primarySourceCount": 0,
+      "verificationScope": "strong-source-or-corroborated",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
+    },
+    {
+      "id": "31d6dda615bade",
+      "cat": "World",
+      "icon": "🌍",
+      "categories": [
+        "World"
+      ],
+      "title": "TikTok first company to be fined under Australia's social media ban",
+      "publishedAt": "2026-12-09T11:01:36+00:00",
+      "importanceScore": 12.4,
+      "sourceCount": 1,
+      "source": "feeds.bbci.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
+      "summary": "TikTok has become the first company to be fined for alleged offences linked to Australia's social media ban for under-16s. The Chinese-owned firm was issued a fine of A$364,000 (£184,122; $239,814), which Prime Minister Anthony Albanese said was the first time a new Australian law has been used to hold a tech giant to account for \"failing to act\".",
+      "why": "A penalty of this scale can increase regulatory scrutiny and compliance costs for a major global financial institution.",
       "confidence": "low",
       "verified": false,
       "editor": "Source-backed fallback",
       "sources": [
         {
           "name": "feeds.bbci.co.uk",
-          "url": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-09T05:54:58+00:00"
+          "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-09T11:01:36+00:00"
         }
       ],
-      "firstSeen": "2026-12-09T05:54:58+00:00",
+      "firstSeen": "2026-12-09T11:01:36+00:00",
       "status": "New",
-      "lastChecked": "2026-12-09T07:41:57.806847+00:00",
+      "lastChecked": "2026-12-09T23:28:56.132870+00:00",
       "sourceQuality": "tier-1",
       "trustedSourceCount": 1,
+      "primarySourceCount": 0,
+      "verificationScope": "source-backed",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
+    },
+    {
+      "id": "fea38ded978d99",
+      "cat": "Indian Markets",
+      "icon": "IN",
+      "categories": [
+        "Indian Markets"
+      ],
+      "title": "Oyo’s five-year IPO journey: From Rs 8,430 crore issue in 2021 to Rs 3,350 crore",
+      "publishedAt": "2026-12-09T09:45:13+00:00",
+      "importanceScore": 12.1,
+      "sourceCount": 1,
+      "source": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/oyos-five-year-ipo-journey-from-rs-8430-crore-issue-in-2021-to-rs-3350-crore/slideshow/136588388.cms",
+      "summary": "After multiple filings, withdrawals and changes in valuation, the hospitality giant is finally set to launch its Rs 3,350 crore IPO on December 11. Oyo first set its sights on Dalal Street in 2021, filing draft papers for an Rs 8,430 crore IPO.",
+      "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
+      "confidence": "low",
+      "verified": false,
+      "editor": "Source-backed fallback",
+      "sources": [
+        {
+          "name": "economictimes.indiatimes.com",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/oyos-five-year-ipo-journey-from-rs-8430-crore-issue-in-2021-to-rs-3350-crore/slideshow/136588388.cms",
+          "publishedAt": "2026-12-09T09:45:13+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-09T09:45:13+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-09T23:28:56.132870+00:00",
+      "sourceQuality": "tier-2",
+      "trustedSourceCount": 0,
+      "primarySourceCount": 0,
+      "verificationScope": "source-backed",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
+    },
+    {
+      "id": "ee157553a6e381",
+      "cat": "Canada",
+      "icon": "🇨🇦",
+      "categories": [
+        "Canada"
+      ],
+      "title": "Canada-U.S. trade deal unlikely until early 2027, Rubio suggests",
+      "publishedAt": "2026-12-09T21:39:13+00:00",
+      "importanceScore": 12.0,
+      "sourceCount": 1,
+      "source": "globalnews.ca",
+      "url": "https://globalnews.ca/news/12186237/canada-us-trade-deal-not-yet-marco-rubio/",
+      "summary": "GlobalNews home Watch World Canada Local Politics Money Health Entertainment Lifestyle Perspectives Sports Shopping Commentary Contests Podcasts U.S. Rich's Mommy December 9, 2026 at 5:27 pm Elbows up and hallow slogans for everyone",
+      "why": "This matters because it could expand treatment options or demonstrate a clinically meaningful new medical technology.",
+      "confidence": "low",
+      "verified": false,
+      "editor": "Source-backed fallback",
+      "sources": [
+        {
+          "name": "globalnews.ca",
+          "url": "https://globalnews.ca/news/12186237/canada-us-trade-deal-not-yet-marco-rubio/",
+          "publishedAt": "2026-12-09T21:39:13+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-09T21:39:13+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-09T23:28:56.132870+00:00",
+      "sourceQuality": "tier-2",
+      "trustedSourceCount": 0,
       "primarySourceCount": 0,
       "verificationScope": "source-backed",
       "changed": true,
@@ -139,7 +213,7 @@
       ],
       "title": "India's inflation likely rose in November on elevated food prices: Reuters poll",
       "publishedAt": "2026-12-09T06:11:52+00:00",
-      "importanceScore": 13.4,
+      "importanceScore": 11.4,
       "sourceCount": 1,
       "source": "economictimes.indiatimes.com",
       "url": "https://economictimes.indiatimes.com/news/economy/indicators/indias-inflation-likely-rose-in-november-on-elevated-food-prices-reuters-poll/articleshow/136582358.cms",
@@ -156,148 +230,35 @@
         }
       ],
       "firstSeen": "2026-12-09T06:11:52+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-09T07:41:57.806847+00:00",
-      "sourceQuality": "tier-2",
-      "trustedSourceCount": 0,
-      "primarySourceCount": 0,
-      "verificationScope": "source-backed",
-      "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
-    },
-    {
-      "id": "76755c329bb9c0",
-      "cat": "Indian Markets",
-      "icon": "IN",
-      "categories": [
-        "Indian Markets"
-      ],
-      "title": "Can Synopsys sustain its rally after strong FY27 guidance?",
-      "publishedAt": "2026-12-09T06:59:50+00:00",
-      "importanceScore": 13.0,
-      "sourceCount": 1,
-      "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/can-synopsys-sustain-its-rally-after-strong-fy27-guidance/slideshow/136583809.cms",
-      "summary": "Shares of Synopsys surged nearly 7% in after-hours trading on Tuesday after the chip-design software maker reported better-than-expected fiscal fourth-quarter results and issued a stronger-than-anticipated outlook for fiscal 2027. (Sources: Investor's Business Daily, Investing.com) Synopsys reported fourth-quarter revenue of $2.612 billion, up approximately 16% from $2.255 billion in the year-ago quarter.",
-      "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
-      "confidence": "low",
-      "verified": false,
-      "editor": "Source-backed fallback",
-      "sources": [
-        {
-          "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/can-synopsys-sustain-its-rally-after-strong-fy27-guidance/slideshow/136583809.cms",
-          "publishedAt": "2026-12-09T06:59:50+00:00"
-        }
-      ],
-      "firstSeen": "2026-12-09T06:59:50+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-09T07:41:57.806847+00:00",
-      "sourceQuality": "tier-2",
-      "trustedSourceCount": 0,
-      "primarySourceCount": 0,
-      "verificationScope": "source-backed",
-      "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
-    },
-    {
-      "id": "7fc163ad084e09",
-      "cat": "World",
-      "icon": "🌍",
-      "categories": [
-        "World"
-      ],
-      "title": "Far right takes power in German state for first time since World War Two",
-      "publishedAt": "2026-12-08T16:56:50+00:00",
-      "importanceScore": 11.9,
-      "sourceCount": 1,
-      "source": "feeds.bbci.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-      "summary": "Lawmakers in Germany's eastern state of Saxony-Anhalt have voted for an AfD leader to become state premier, the first time the far right has won control of a regional government since World War Two. Mainstream politicians had sought to prevent an AfD victory, warning that the party was extremist, and as voting took place more than 1,500 anti-AfD protesters turned out in the state capital Magdeburg.",
-      "why": "This matters because it could affect economic conditions, trade, technology, public systems or international decisions.",
-      "confidence": "low",
-      "verified": false,
-      "editor": "Source-backed fallback",
-      "sources": [
-        {
-          "name": "feeds.bbci.co.uk",
-          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-08T16:56:50+00:00"
-        }
-      ],
-      "firstSeen": "2026-12-08T16:56:50+00:00",
       "status": "Updated",
-      "lastChecked": "2026-12-09T07:41:57.806847+00:00",
-      "sourceQuality": "tier-1",
-      "trustedSourceCount": 1,
-      "primarySourceCount": 0,
-      "verificationScope": "source-backed",
-      "previousTitle": "Far right takes power in German state for first time since World War Two",
-      "previousSummary": "Lawmakers in Germany's eastern state of Saxony-Anhalt have voted for an AfD leader to become state premier, the first time the far right has won control of a regional government since World War Two. Mainstream politicians had sought to prevent an AfD victory, warning that the party was extremist, and as voting took place more than 1,500 anti-AfD protesters turned out in the state capital Magdeburg.",
-      "previousPublishedAt": "2026-12-08T16:56:50+00:00",
-      "previousSourceCount": 1,
-      "previousImportanceScore": 12.9,
-      "changed": false,
-      "change": "No material change since the previous brief.",
-      "lifecycle": "Continuing"
-    },
-    {
-      "id": "437c0a0f0f97ea",
-      "cat": "India",
-      "icon": "🇮🇳",
-      "categories": [
-        "India"
-      ],
-      "title": "India, Canada mega trade deal will be much more than reducing tariffs: Expert",
-      "publishedAt": "2026-12-08T09:58:43+00:00",
-      "importanceScore": 11.5,
-      "sourceCount": 1,
-      "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-mega-trade-deal-will-be-much-more-than-reducing-tariffs-expert/articleshow/136556091.cms",
-      "summary": "India and Canada are set to announce a significant trade agreement following Prime Minister Modi's visit this week. The Comprehensive Economic Partnership Agreement aims to enhance bilateral trade and investment, targeting USD 70 billion by 2030.",
-      "why": "Trade developments can affect currencies, business costs, market access and the external balance of the economies involved.",
-      "confidence": "low",
-      "verified": false,
-      "editor": "Source-backed fallback",
-      "sources": [
-        {
-          "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-mega-trade-deal-will-be-much-more-than-reducing-tariffs-expert/articleshow/136556091.cms",
-          "publishedAt": "2026-12-08T09:58:43+00:00"
-        }
-      ],
-      "firstSeen": "2026-12-08T09:58:43+00:00",
-      "status": "Updated",
-      "lastChecked": "2026-12-09T07:41:57.806847+00:00",
+      "lastChecked": "2026-12-09T23:28:56.132870+00:00",
       "sourceQuality": "tier-2",
       "trustedSourceCount": 0,
       "primarySourceCount": 0,
       "verificationScope": "source-backed",
-      "previousTitle": "India, Canada mega trade deal will be much more than reducing tariffs: Expert",
-      "previousSummary": "\"The broader significance of the Canada-India reset goes well beyond the bilateral relationship. Prime Minister Carney's emphasis on middle-power cooperation and strategic autonomy creates important opportunities for closer engagement with India, which has long pursued its own independent and pragmatic foreign policy,\" Nadjibulla told PTI in an interview.",
-      "previousPublishedAt": "2026-12-08T09:58:43+00:00",
+      "previousTitle": "India's inflation likely rose in November on elevated food prices: Reuters poll",
+      "previousSummary": "India's consumer inflation is projected to increase beyond the RBI's target as food prices remain high. Economists predict that inflation will rise to 6.30% in November from 6.09% in October.",
+      "previousPublishedAt": "2026-12-09T06:11:52+00:00",
       "previousSourceCount": 1,
-      "previousImportanceScore": 11.0,
+      "previousImportanceScore": 13.4,
       "changed": true,
-      "change": "Material details changed since the previous brief.",
+      "change": "Its significance score fell as the evidence changed.",
       "lifecycle": "Updated"
     },
     {
-      "id": "212a71e84bd73c",
+      "id": "ee06938193296f",
       "cat": "AI",
       "icon": "✦",
       "categories": [
         "AI"
       ],
-      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
-      "publishedAt": "2026-12-08T23:54:44+00:00",
-      "importanceScore": 11.4,
+      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+      "publishedAt": "2026-12-09T17:50:19+00:00",
+      "importanceScore": 10.8,
       "sourceCount": 1,
       "source": "techcrunch.com",
-      "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
-      "summary": "The abrupt end of the Tesla-SpaceX merger talks exposed the limits of Elon Musk’s efforts to bring his sprawling and often overlapping business empire under one roof. SpaceX’s IPO disclosure in June put Musk’s post-listing voting power at about 82% , thanks to the Class B shares he owns, which carry 10 votes each.",
+      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+      "summary": "(Messenger had 1.3 billion monthly users in 2017, but the company no longer breaks out the app’s individual users in its quarterly earnings reports.) Meta says that more than 10 million users currently use Muse, with the most popular activity so far being shopping — something Meta hopes to eventually monetize. Muse is facing competition from a growing number of startups that also offer personal AI agents, with Instinct, valued at $ 1 0 billion as of its last funding round, being one of the more popular entries into this space.",
       "why": "This matters because it could change AI capabilities, costs, adoption, regulation or competitive positioning.",
       "confidence": "low",
       "verified": false,
@@ -305,13 +266,13 @@
       "sources": [
         {
           "name": "techcrunch.com",
-          "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
-          "publishedAt": "2026-12-08T23:54:44+00:00"
+          "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+          "publishedAt": "2026-12-09T17:50:19+00:00"
         }
       ],
-      "firstSeen": "2026-12-08T23:54:44+00:00",
+      "firstSeen": "2026-12-09T17:50:19+00:00",
       "status": "New",
-      "lastChecked": "2026-12-09T07:41:57.806847+00:00",
+      "lastChecked": "2026-12-09T23:28:56.132870+00:00",
       "sourceQuality": "tier-2",
       "trustedSourceCount": 0,
       "primarySourceCount": 0,
@@ -323,19 +284,19 @@
   ],
   "jarvisEditedCount": 2,
   "finalRejectedCount": 0,
-  "previousUpdated": "2026-12-08T22:25:48.264687+00:00",
+  "previousUpdated": "2026-12-09T07:41:57.806847+00:00",
   "changeSummary": {
-    "new": 5,
-    "updated": 2,
-    "continuing": 1
+    "new": 6,
+    "updated": 1,
+    "continuing": 0
   },
   "sourceQualityModel": "primary / tier-1 / tier-2 / general",
   "verificationPolicy": "Verified requires tier-1/primary evidence or at least two distinct sources.",
   "history": {
-    "availableFrom": "2026-12-06T08:54:35.684850+00:00",
-    "updated": "2026-12-09T07:41:57.806847+00:00",
-    "snapshotCount": 8,
-    "eventCount": 77,
+    "availableFrom": "2026-12-07T00:17:36.781130+00:00",
+    "updated": "2026-12-09T23:28:56.132870+00:00",
+    "snapshotCount": 7,
+    "eventCount": 75,
     "retentionHours": 72
   }
 }
