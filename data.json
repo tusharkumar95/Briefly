@@ -1,57 +1,50 @@
 {
-  "updated": "2026-12-09T23:28:56.132870+00:00",
+  "updated": "2026-12-10T14:31:01.660116+00:00",
   "engine": "Briefly Intelligence v2",
   "editor": "Jarvis verified when evidence supports it; source-backed fallback otherwise",
   "windowHours": 24,
   "coverage": {
     "rawCandidates": 80,
-    "nonNoiseCandidates": 80,
-    "officialOrPrimaryCandidates": 21,
+    "nonNoiseCandidates": 79,
+    "officialOrPrimaryCandidates": 17,
     "enrichedCandidates": 79,
-    "readableCandidates": 48,
-    "eventClusters": 48,
+    "readableCandidates": 54,
+    "eventClusters": 53,
     "materialEvents": 26,
-    "selectedEvents": 10,
-    "seededStories": 8,
-    "corroboratedStories": 1,
-    "addedCorroboratingSources": 1
+    "selectedEvents": 9,
+    "seededStories": 9,
+    "corroboratedStories": 0,
+    "addedCorroboratingSources": 0
   },
   "stories": [
     {
-      "id": "3599b62984ff89",
-      "cat": "World",
-      "icon": "🌍",
+      "id": "7eb408cc3040fe",
+      "cat": "Canada",
+      "icon": "🇨🇦",
       "categories": [
-        "World"
+        "Canada"
       ],
-      "title": "Iran announces one‑day shutdown to conserve gas and curb flu",
-      "publishedAt": "2026-12-09T12:49:43+00:00",
-      "importanceScore": 15.5,
-      "sourceCount": 2,
-      "source": "feeds.bbci.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
-      "summary": "The Iranian government declared a nationwide one‑day public holiday on Wednesday, urging citizens to stay home to conserve natural gas amid severe shortages and to limit the spread of influenza, which has surged in recent weeks. Spokeswoman Fatemeh Mohajerani cited fuel conservation and disease control, while President Masoud Pezeshkian warned that winter could bring deeper outages if consumption is not reduced.",
-      "why": "This matters because it could expand treatment options or demonstrate a clinically meaningful new medical technology.",
+      "title": "Bank of Canada raises rates twice, banks split on 2027 outlook",
+      "publishedAt": "2026-12-10T09:00:00+00:00",
+      "importanceScore": 15.4,
+      "sourceCount": 1,
+      "source": "cbc.ca",
+      "url": "https://www.cbc.ca/news/business/bank-of-canada-rates-2027-9.7455121?cmp=rss",
+      "summary": "The Bank of Canada increased its policy rate by 25 basis points, marking the second rapid hike and raising borrowing costs on variable‑rate mortgages, lines of credit and some student and auto loans. Governor Tiff Macklem said the 2027 rate path will hinge on oil prices and the Canada‑U.S. trade relationship, and he withdrew his earlier warning that further hikes were certain. RBC projects about 50 basis points of additional hikes in early 2027, while TD expects rates to hold.",
+      "why": "The divergent forecasts affect borrowers’ future loan costs and investors’ expectations for monetary policy.",
       "confidence": "high",
       "verified": true,
       "editor": "Jarvis",
       "sources": [
         {
-          "name": "feeds.bbci.co.uk",
-          "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-09T12:49:43+00:00"
-        },
-        {
-          "name": "The Whistler Newspaper",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONV83RGxNYUxOanYxdjhjRnZrTURaMGowNlNQWnI2MFZQaDB1NXBKUWR0SW1BeWJ4QUlEalRHSExyR1doTWd1amVwbkU3QlpQM1NJblI2S19CTjVlRWZFMWNFVXF2dDhyZE1FdXlsT04zVl9EamhIU3IwNkJ1UzQ5VXRCd0gwd3VQSVVzS1hMOTFvRHRNbldj?oc=5",
-          "publishedAt": "2026-12-09T15:07:48+00:00"
+          "name": "cbc.ca",
+          "url": "https://www.cbc.ca/news/business/bank-of-canada-rates-2027-9.7455121?cmp=rss",
+          "publishedAt": "2026-12-10T09:00:00+00:00"
         }
       ],
-      "firstSeen": "2026-12-09T12:49:43+00:00",
+      "firstSeen": "2026-12-10T09:00:00+00:00",
       "status": "New",
-      "lastChecked": "2026-12-09T23:28:56.132870+00:00",
-      "corroborated": true,
-      "corroboratingSourcesAdded": 1,
+      "lastChecked": "2026-12-10T14:31:01.660116+00:00",
       "sourceQuality": "tier-1",
       "trustedSourceCount": 1,
       "primarySourceCount": 0,
@@ -61,33 +54,33 @@
       "lifecycle": "New"
     },
     {
-      "id": "8ebebe7d5b3709",
+      "id": "1e4339a576a62d",
       "cat": "World",
       "icon": "🌍",
       "categories": [
         "World"
       ],
-      "title": "Federal Reserve lifts rates to 4‑4.25% and hints at further hikes",
-      "publishedAt": "2026-12-09T21:02:37+00:00",
-      "importanceScore": 13.6,
+      "title": "NYC Mayor apologises for delayed response to subway attack, community leaders say",
+      "publishedAt": "2026-12-10T14:21:23+00:00",
+      "importanceScore": 14.0,
       "sourceCount": 1,
       "source": "feeds.bbci.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
-      "summary": "The U.S. Federal Reserve raised its target interest‑rate range to 4 %–4.25 % and indicated that additional hikes are likely. The decision was made despite President Donald Trump urging the Fed to lower rates. Fed Chair Kevin Warsh said inflation remains above target, the economy is strong, consumer spending is resilient and the labor market is near full employment.",
-      "why": "Inflation data can shift expectations for central-bank interest rates, bond yields, borrowing costs and household purchasing power.",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
+      "summary": "New York City Mayor Zohran Mamdani met privately with Asian‑American community leaders on Wednesday and apologized for the lateness of his initial response to the fatal subway attack on 25 November. The attack, carried out by three youths—including a 12‑year‑old—left 42‑year‑old Chinese chef Liang Jie Cai, known as Jacky, dead days later. Community representative Jo‑Ann Yoo said the mayor expressed regret for the pain caused.",
+      "why": "The apology acknowledges the community’s hurt over the delayed handling of the incident.",
       "confidence": "medium",
       "verified": true,
       "editor": "Jarvis",
       "sources": [
         {
           "name": "feeds.bbci.co.uk",
-          "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-09T21:02:37+00:00"
+          "url": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-10T14:21:23+00:00"
         }
       ],
-      "firstSeen": "2026-12-09T21:02:37+00:00",
+      "firstSeen": "2026-12-10T14:21:23+00:00",
       "status": "New",
-      "lastChecked": "2026-12-09T23:28:56.132870+00:00",
+      "lastChecked": "2026-12-10T14:31:01.660116+00:00",
       "sourceQuality": "tier-1",
       "trustedSourceCount": 1,
       "primarySourceCount": 0,
@@ -103,14 +96,14 @@
       "categories": [
         "World"
       ],
-      "title": "TikTok first company to be fined under Australia's social media ban",
-      "publishedAt": "2026-12-09T11:01:36+00:00",
-      "importanceScore": 12.4,
+      "title": "More kids on Instagram and TikTok than before Australia's social media ban, survey shows",
+      "publishedAt": "2026-12-10T03:04:24+00:00",
+      "importanceScore": 13.8,
       "sourceCount": 1,
       "source": "feeds.bbci.co.uk",
       "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
-      "summary": "TikTok has become the first company to be fined for alleged offences linked to Australia's social media ban for under-16s. The Chinese-owned firm was issued a fine of A$364,000 (£184,122; $239,814), which Prime Minister Anthony Albanese said was the first time a new Australian law has been used to hold a tech giant to account for \"failing to act\".",
-      "why": "A penalty of this scale can increase regulatory scrutiny and compliance costs for a major global financial institution.",
+      "summary": "More Australian kids were using platforms like Instagram and TikTok six months after Australia's social media ban for children began than before it, according to a report by the country's online safety watchdog. The report, compiled by eSafety from a survey of more than 1,400 kids under 16, found that \"many aspects of children's digital lives remained broadly unchanged\".",
+      "why": "This matters because it could affect economic conditions, trade, technology, public systems or international decisions.",
       "confidence": "low",
       "verified": false,
       "editor": "Source-backed fallback",
@@ -118,12 +111,89 @@
         {
           "name": "feeds.bbci.co.uk",
           "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-09T11:01:36+00:00"
+          "publishedAt": "2026-12-10T03:04:24+00:00"
         }
       ],
       "firstSeen": "2026-12-09T11:01:36+00:00",
+      "status": "Updated",
+      "lastChecked": "2026-12-10T14:31:01.660116+00:00",
+      "sourceQuality": "tier-1",
+      "trustedSourceCount": 1,
+      "primarySourceCount": 0,
+      "verificationScope": "source-backed",
+      "previousTitle": "TikTok first company to be fined under Australia's social media ban",
+      "previousSummary": "TikTok has become the first company to be fined for alleged offences linked to Australia's social media ban for under-16s. The Chinese-owned firm was issued a fine of A$364,000 (£184,122; $239,814), which Prime Minister Anthony Albanese said was the first time a new Australian law has been used to hold a tech giant to account for \"failing to act\".",
+      "previousPublishedAt": "2026-12-09T11:01:36+00:00",
+      "previousSourceCount": 1,
+      "previousImportanceScore": 12.4,
+      "changed": true,
+      "change": "Material details changed since the previous brief.",
+      "lifecycle": "Updated"
+    },
+    {
+      "id": "d9aca6ee54ab39",
+      "cat": "Indian Markets",
+      "icon": "IN",
+      "categories": [
+        "Indian Markets"
+      ],
+      "title": "Ashiana Housing signs joint development agreement with Bengaluru landowners",
+      "publishedAt": "2026-12-10T12:28:36+00:00",
+      "importanceScore": 12.7,
+      "sourceCount": 1,
+      "source": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/ashiana-housing-inks-pact-to-build-senior-living-homes-with-rs-1k-cr-revenue-potential-in-bengaluru/articleshow/136623813.cms",
+      "summary": "Ashiana Housing signed a joint development agreement with landowners in Bengaluru. Under the agreement, the company will share the developed area with the landowners. The announcement was reported by the Economic Times.",
+      "why": "The deal gives Ashiana Housing a stake in new development projects in a major Indian city.",
+      "confidence": "medium",
+      "verified": false,
+      "editor": "Jarvis",
+      "sources": [
+        {
+          "name": "economictimes.indiatimes.com",
+          "url": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/ashiana-housing-inks-pact-to-build-senior-living-homes-with-rs-1k-cr-revenue-potential-in-bengaluru/articleshow/136623813.cms",
+          "publishedAt": "2026-12-10T12:28:36+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-10T12:28:36+00:00",
       "status": "New",
-      "lastChecked": "2026-12-09T23:28:56.132870+00:00",
+      "lastChecked": "2026-12-10T14:31:01.660116+00:00",
+      "sourceQuality": "tier-2",
+      "trustedSourceCount": 0,
+      "primarySourceCount": 0,
+      "verificationScope": "single-source-reviewed",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
+    },
+    {
+      "id": "7c084040dbfe89",
+      "cat": "World",
+      "icon": "🌍",
+      "categories": [
+        "World"
+      ],
+      "title": "Colombian president says his helicopter was targeted in drone attack that killed woman",
+      "publishedAt": "2026-12-10T06:07:39+00:00",
+      "importanceScore": 12.5,
+      "sourceCount": 1,
+      "source": "feeds.bbci.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
+      "summary": "Colombia's President Abelardo de la Espriella has said his helicopter was targeted in a drone attack near the border with Ecuador. De La Erpriella added that the drone did not hit his helicopter but instead fell a few blocks from the helipad, hitting a house in the city of Pasto where it killed a woman and injured another person.",
+      "why": "This matters because it could affect economic conditions, trade, technology, public systems or international decisions.",
+      "confidence": "low",
+      "verified": false,
+      "editor": "Source-backed fallback",
+      "sources": [
+        {
+          "name": "feeds.bbci.co.uk",
+          "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-10T06:07:39+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-10T06:07:39+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-10T14:31:01.660116+00:00",
       "sourceQuality": "tier-1",
       "trustedSourceCount": 1,
       "primarySourceCount": 0,
@@ -133,19 +203,19 @@
       "lifecycle": "New"
     },
     {
-      "id": "fea38ded978d99",
+      "id": "661c7df1b4e0ce",
       "cat": "Indian Markets",
       "icon": "IN",
       "categories": [
         "Indian Markets"
       ],
-      "title": "Oyo’s five-year IPO journey: From Rs 8,430 crore issue in 2021 to Rs 3,350 crore",
-      "publishedAt": "2026-12-09T09:45:13+00:00",
-      "importanceScore": 12.1,
+      "title": "Inox Wind among 6 stocks hitting 52-week low; slipped up to 24% in a month",
+      "publishedAt": "2026-12-10T12:03:08+00:00",
+      "importanceScore": 12.3,
       "sourceCount": 1,
       "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/oyos-five-year-ipo-journey-from-rs-8430-crore-issue-in-2021-to-rs-3350-crore/slideshow/136588388.cms",
-      "summary": "After multiple filings, withdrawals and changes in valuation, the hospitality giant is finally set to launch its Rs 3,350 crore IPO on December 11. Oyo first set its sights on Dalal Street in 2021, filing draft papers for an Rs 8,430 crore IPO.",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/inox-wind-among-6-stocks-hitting-52-week-low-slipped-up-to-24-in-a-month/slideshow/136623282.cms",
+      "summary": "Amid the market decline, six stocks from the BSE 500 Index touched fresh 52-week lows, hitting their lowest price levels in the past year. A 52-week low refers to the lowest price at which a stock has traded over the past year and is commonly used as an indicator of its recent price performance.",
       "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
       "confidence": "low",
       "verified": false,
@@ -153,13 +223,13 @@
       "sources": [
         {
           "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/oyos-five-year-ipo-journey-from-rs-8430-crore-issue-in-2021-to-rs-3350-crore/slideshow/136588388.cms",
-          "publishedAt": "2026-12-09T09:45:13+00:00"
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/inox-wind-among-6-stocks-hitting-52-week-low-slipped-up-to-24-in-a-month/slideshow/136623282.cms",
+          "publishedAt": "2026-12-10T12:03:08+00:00"
         }
       ],
-      "firstSeen": "2026-12-09T09:45:13+00:00",
+      "firstSeen": "2026-12-10T12:03:08+00:00",
       "status": "New",
-      "lastChecked": "2026-12-09T23:28:56.132870+00:00",
+      "lastChecked": "2026-12-10T14:31:01.660116+00:00",
       "sourceQuality": "tier-2",
       "trustedSourceCount": 0,
       "primarySourceCount": 0,
@@ -169,33 +239,33 @@
       "lifecycle": "New"
     },
     {
-      "id": "ee157553a6e381",
+      "id": "5e4f9a2691df11",
       "cat": "Canada",
       "icon": "🇨🇦",
       "categories": [
         "Canada"
       ],
-      "title": "Canada-U.S. trade deal unlikely until early 2027, Rubio suggests",
-      "publishedAt": "2026-12-09T21:39:13+00:00",
-      "importanceScore": 12.0,
+      "title": "Toronto police to give update on home invasion that left musician dead",
+      "publishedAt": "2026-12-10T13:36:22+00:00",
+      "importanceScore": 12.1,
       "sourceCount": 1,
       "source": "globalnews.ca",
-      "url": "https://globalnews.ca/news/12186237/canada-us-trade-deal-not-yet-marco-rubio/",
-      "summary": "GlobalNews home Watch World Canada Local Politics Money Health Entertainment Lifestyle Perspectives Sports Shopping Commentary Contests Podcasts U.S. Rich's Mommy December 9, 2026 at 5:27 pm Elbows up and hallow slogans for everyone",
-      "why": "This matters because it could expand treatment options or demonstrate a clinically meaningful new medical technology.",
+      "url": "https://globalnews.ca/news/12187060/michael-eckert-home-invasion-police-update/",
+      "summary": "Toronto police will provide an update Thursday morning on the investigation into a violent home invasion that left musician Michael Eckert dead. Police said the briefing will also address home-invasion trends in Toronto and the service’s efforts to combat them.",
+      "why": "This matters because it could affect Canada’s economy, major industries, investment, jobs or household costs.",
       "confidence": "low",
       "verified": false,
       "editor": "Source-backed fallback",
       "sources": [
         {
           "name": "globalnews.ca",
-          "url": "https://globalnews.ca/news/12186237/canada-us-trade-deal-not-yet-marco-rubio/",
-          "publishedAt": "2026-12-09T21:39:13+00:00"
+          "url": "https://globalnews.ca/news/12187060/michael-eckert-home-invasion-police-update/",
+          "publishedAt": "2026-12-10T13:36:22+00:00"
         }
       ],
-      "firstSeen": "2026-12-09T21:39:13+00:00",
+      "firstSeen": "2026-12-10T13:36:22+00:00",
       "status": "New",
-      "lastChecked": "2026-12-09T23:28:56.132870+00:00",
+      "lastChecked": "2026-12-10T14:31:01.660116+00:00",
       "sourceQuality": "tier-2",
       "trustedSourceCount": 0,
       "primarySourceCount": 0,
@@ -205,98 +275,57 @@
       "lifecycle": "New"
     },
     {
-      "id": "e8f9a4a0406a6d",
+      "id": "ecf403101993eb",
       "cat": "India",
       "icon": "🇮🇳",
       "categories": [
         "India"
       ],
-      "title": "India's inflation likely rose in November on elevated food prices: Reuters poll",
-      "publishedAt": "2026-12-09T06:11:52+00:00",
-      "importanceScore": 11.4,
+      "title": "India, Canada Near Deal on Comprehensive Economic Partnership Ahead of Modi Visit",
+      "publishedAt": "2026-12-10T08:20:40+00:00",
+      "importanceScore": 10.3,
       "sourceCount": 1,
       "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/news/economy/indicators/indias-inflation-likely-rose-in-november-on-elevated-food-prices-reuters-poll/articleshow/136582358.cms",
-      "summary": "India's consumer inflation is projected to increase beyond the RBI's target as food prices remain high. Economists predict that inflation will rise to 6.30% in November from 6.09% in October.",
-      "why": "RBI action or currency-market developments can affect rupee volatility, hedging costs and foreign-exchange conditions for businesses and investors.",
-      "confidence": "low",
+      "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/canada-wants-a-us-alternative-is-india-the-answer-modi-visit-puts-trade-deal-in-focus/articleshow/136615718.cms",
+      "summary": "India and Canada are reported to be close to finalising a Comprehensive Economic Partnership Agreement that is expected to be signed during Prime Minister Narendra Modi’s upcoming visit to Canada. The two countries say the pact will deepen economic ties and help diversify trade away from the United States. Canada is positioning its critical resources for export, while India offers a large consumer market and a skilled workforce.",
+      "why": "The agreement could expand market access for both nations and lessen their dependence on the U.S. trade corridor.",
+      "confidence": "medium",
       "verified": false,
-      "editor": "Source-backed fallback",
+      "editor": "Jarvis",
       "sources": [
         {
           "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/news/economy/indicators/indias-inflation-likely-rose-in-november-on-elevated-food-prices-reuters-poll/articleshow/136582358.cms",
-          "publishedAt": "2026-12-09T06:11:52+00:00"
+          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/canada-wants-a-us-alternative-is-india-the-answer-modi-visit-puts-trade-deal-in-focus/articleshow/136615718.cms",
+          "publishedAt": "2026-12-10T08:20:40+00:00"
         }
       ],
-      "firstSeen": "2026-12-09T06:11:52+00:00",
-      "status": "Updated",
-      "lastChecked": "2026-12-09T23:28:56.132870+00:00",
-      "sourceQuality": "tier-2",
-      "trustedSourceCount": 0,
-      "primarySourceCount": 0,
-      "verificationScope": "source-backed",
-      "previousTitle": "India's inflation likely rose in November on elevated food prices: Reuters poll",
-      "previousSummary": "India's consumer inflation is projected to increase beyond the RBI's target as food prices remain high. Economists predict that inflation will rise to 6.30% in November from 6.09% in October.",
-      "previousPublishedAt": "2026-12-09T06:11:52+00:00",
-      "previousSourceCount": 1,
-      "previousImportanceScore": 13.4,
-      "changed": true,
-      "change": "Its significance score fell as the evidence changed.",
-      "lifecycle": "Updated"
-    },
-    {
-      "id": "ee06938193296f",
-      "cat": "AI",
-      "icon": "✦",
-      "categories": [
-        "AI"
-      ],
-      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-      "publishedAt": "2026-12-09T17:50:19+00:00",
-      "importanceScore": 10.8,
-      "sourceCount": 1,
-      "source": "techcrunch.com",
-      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-      "summary": "(Messenger had 1.3 billion monthly users in 2017, but the company no longer breaks out the app’s individual users in its quarterly earnings reports.) Meta says that more than 10 million users currently use Muse, with the most popular activity so far being shopping — something Meta hopes to eventually monetize. Muse is facing competition from a growing number of startups that also offer personal AI agents, with Instinct, valued at $ 1 0 billion as of its last funding round, being one of the more popular entries into this space.",
-      "why": "This matters because it could change AI capabilities, costs, adoption, regulation or competitive positioning.",
-      "confidence": "low",
-      "verified": false,
-      "editor": "Source-backed fallback",
-      "sources": [
-        {
-          "name": "techcrunch.com",
-          "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-          "publishedAt": "2026-12-09T17:50:19+00:00"
-        }
-      ],
-      "firstSeen": "2026-12-09T17:50:19+00:00",
+      "firstSeen": "2026-12-10T08:20:40+00:00",
       "status": "New",
-      "lastChecked": "2026-12-09T23:28:56.132870+00:00",
+      "lastChecked": "2026-12-10T14:31:01.660116+00:00",
       "sourceQuality": "tier-2",
       "trustedSourceCount": 0,
       "primarySourceCount": 0,
-      "verificationScope": "source-backed",
+      "verificationScope": "single-source-reviewed",
       "changed": true,
       "change": "New high-signal event entered the brief.",
       "lifecycle": "New"
     }
   ],
-  "jarvisEditedCount": 2,
+  "jarvisEditedCount": 4,
   "finalRejectedCount": 0,
-  "previousUpdated": "2026-12-09T07:41:57.806847+00:00",
+  "previousUpdated": "2026-12-09T23:28:56.132870+00:00",
   "changeSummary": {
-    "new": 6,
+    "new": 7,
     "updated": 1,
     "continuing": 0
   },
   "sourceQualityModel": "primary / tier-1 / tier-2 / general",
   "verificationPolicy": "Verified requires tier-1/primary evidence or at least two distinct sources.",
   "history": {
-    "availableFrom": "2026-12-07T00:17:36.781130+00:00",
-    "updated": "2026-12-09T23:28:56.132870+00:00",
-    "snapshotCount": 7,
-    "eventCount": 75,
+    "availableFrom": "2026-12-07T23:50:33.684220+00:00",
+    "updated": "2026-12-10T14:31:01.660116+00:00",
+    "snapshotCount": 6,
+    "eventCount": 82,
     "retentionHours": 72
   }
 }
