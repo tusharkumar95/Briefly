@@ -1,226 +1,180 @@
 {
-  "updated": "2026-12-11T07:38:05.663494+00:00",
+  "updated": "2026-12-12T01:32:58.816133+00:00",
   "engine": "Briefly Intelligence v2",
   "editor": "Jarvis verified when evidence supports it; source-backed fallback otherwise",
   "windowHours": 24,
   "coverage": {
     "rawCandidates": 80,
     "nonNoiseCandidates": 80,
-    "officialOrPrimaryCandidates": 20,
-    "enrichedCandidates": 78,
-    "readableCandidates": 49,
-    "eventClusters": 48,
-    "materialEvents": 23,
-    "selectedEvents": 10,
-    "seededStories": 6,
+    "officialOrPrimaryCandidates": 28,
+    "enrichedCandidates": 80,
+    "readableCandidates": 46,
+    "eventClusters": 46,
+    "materialEvents": 25,
+    "selectedEvents": 7,
+    "seededStories": 5,
     "corroboratedStories": 0,
     "addedCorroboratingSources": 0
   },
   "stories": [
     {
-      "id": "7eb408cc3040fe",
-      "cat": "Canada",
-      "icon": "🇨🇦",
+      "id": "26d9db66207359",
+      "cat": "Indian Markets",
+      "icon": "IN",
       "categories": [
-        "Canada"
+        "Indian Markets"
       ],
-      "title": "Bank of Canada hikes rates twice; economists split on 2027 outlook",
-      "publishedAt": "2026-12-10T09:00:00+00:00",
-      "importanceScore": 14.4,
+      "title": "Indian residential prices rise 7‑8% in 2026, premium housing and commercial assets drive growth",
+      "publishedAt": "2026-12-11T07:23:43+00:00",
+      "importanceScore": 13.9,
       "sourceCount": 1,
-      "source": "cbc.ca",
-      "url": "https://www.cbc.ca/news/business/bank-of-canada-rates-2027-9.7455121?cmp=rss",
-      "summary": "The Bank of Canada raised borrowing costs in two rapid moves, including a 25‑basis‑point increase, lifting rates on variable‑rate mortgages, lines of credit and certain student and auto loans. Governor Tiff Macklem said the 2027 policy path will hinge on oil prices and the Canada‑U.S. trade dispute, dropping his earlier warning about further hikes. RBC forecasts about 50 basis points of hikes in early 2027, while TD expects rates to hold.",
-      "why": "Future rate changes will directly affect the cost of loans for Canadian households and businesses.",
+      "source": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/real-estate-emerges-as-a-relatively-stable-investment-in-volatile-2026-premium-housing-offices-and-warehousing-drive-growth-anarock/articleshow/136646532.cms",
+      "summary": "In 2026 Indian residential property prices in the seven major cities rose about 7‑8% year‑on‑year, according to ANAROCK Research. The appreciation was led by demand for premium‑segment housing, Grade A office space and warehousing assets, while gold and equity markets experienced sharp volatility and corrections. Fixed‑deposit rates remained in the 6‑7% range, offering a relatively stable alternative.",
+      "why": "Shows real estate remained a comparatively stable investment amid broader market turbulence.",
+      "confidence": "medium",
+      "verified": false,
+      "editor": "Jarvis",
+      "sources": [
+        {
+          "name": "economictimes.indiatimes.com",
+          "url": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/real-estate-emerges-as-a-relatively-stable-investment-in-volatile-2026-premium-housing-offices-and-warehousing-drive-growth-anarock/articleshow/136646532.cms",
+          "publishedAt": "2026-12-11T07:23:43+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-11T07:23:43+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-12T01:32:58.816133+00:00",
+      "sourceQuality": "tier-2",
+      "trustedSourceCount": 0,
+      "primarySourceCount": 0,
+      "verificationScope": "single-source-reviewed",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
+    },
+    {
+      "id": "f5f4accac9ba55",
+      "cat": "World",
+      "icon": "🌍",
+      "categories": [
+        "World"
+      ],
+      "title": "Senior Ukrainian officers killed in Kyiv explosion",
+      "publishedAt": "2026-12-11T16:43:48+00:00",
+      "importanceScore": 12.7,
+      "sourceCount": 1,
+      "source": "feeds.bbci.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+      "summary": "An explosion on Velyka Zhytomyrska Street in central Kyiv killed four people, including Brig Gen Serhiy Sirchenko, deputy commander of the North Operational Command, Lt Col Bogdan Kalyniuk and Maj Viktor Romaniuk. Military sources described the blast as an apparent targeted bombing that damaged nearby buildings and occurred during a Russian missile attack.",
+      "why": "The loss of senior officers could affect Ukraine’s military leadership.",
       "confidence": "high",
       "verified": true,
       "editor": "Jarvis",
       "sources": [
         {
-          "name": "cbc.ca",
-          "url": "https://www.cbc.ca/news/business/bank-of-canada-rates-2027-9.7455121?cmp=rss",
-          "publishedAt": "2026-12-10T09:00:00+00:00"
+          "name": "feeds.bbci.co.uk",
+          "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-11T16:43:48+00:00"
         }
       ],
-      "firstSeen": "2026-12-10T09:00:00+00:00",
-      "status": "Updated",
-      "lastChecked": "2026-12-11T07:38:05.663494+00:00",
+      "firstSeen": "2026-12-11T16:43:48+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-12T01:32:58.816133+00:00",
       "sourceQuality": "tier-1",
       "trustedSourceCount": 1,
       "primarySourceCount": 0,
       "verificationScope": "strong-source-or-corroborated",
-      "previousTitle": "Bank of Canada raises rates twice, banks split on 2027 outlook",
-      "previousSummary": "The Bank of Canada increased its policy rate by 25 basis points, marking the second rapid hike and raising borrowing costs on variable‑rate mortgages, lines of credit and some student and auto loans. Governor Tiff Macklem said the 2027 rate path will hinge on oil prices and the Canada‑U.S. trade relationship, and he withdrew his earlier warning that further hikes were certain. RBC projects about 50 basis points of additional hikes in early 2027, while TD expects rates to hold.",
-      "previousPublishedAt": "2026-12-10T09:00:00+00:00",
-      "previousSourceCount": 1,
-      "previousImportanceScore": 15.4,
-      "changed": false,
-      "change": "No material change since the previous brief.",
-      "lifecycle": "Continuing"
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
     },
     {
-      "id": "fee05fc435fcbc",
+      "id": "fe360741d85e04",
+      "cat": "World",
+      "icon": "🌍",
+      "categories": [
+        "World"
+      ],
+      "title": "US ban on most hemp gummies, drinks and vapes takes effect",
+      "publishedAt": "2026-12-11T16:54:17+00:00",
+      "importanceScore": 12.5,
+      "sourceCount": 1,
+      "source": "feeds.bbci.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&at_campaign=rss",
+      "summary": "A new United States ban on hemp‑derived products, including most store‑bought gummies, beverages and vaping items, went into effect on Friday. The move targets an industry worth billions of dollars that has expanded rapidly over the past decade, and officials say it will disrupt that market.",
+      "why": "The ban removes a major source of consumer hemp products, affecting a multi‑billion‑dollar sector.",
+      "confidence": "high",
+      "verified": true,
+      "editor": "Jarvis",
+      "sources": [
+        {
+          "name": "feeds.bbci.co.uk",
+          "url": "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-11T16:54:17+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-11T16:54:17+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-12T01:32:58.816133+00:00",
+      "sourceQuality": "tier-1",
+      "trustedSourceCount": 1,
+      "primarySourceCount": 0,
+      "verificationScope": "strong-source-or-corroborated",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
+    },
+    {
+      "id": "3ae7ce6ef9cf93",
       "cat": "Indian Markets",
       "icon": "IN",
       "categories": [
         "Indian Markets"
       ],
-      "title": "InDrive targets U.S. IPO in the coming year",
-      "publishedAt": "2026-12-11T04:52:39+00:00",
-      "importanceScore": 13.0,
+      "title": "DeepSeek IPO: AI pioneer eyes $250 billion valuation, likely to file papers by Feb 2027",
+      "publishedAt": "2026-12-11T10:48:20+00:00",
+      "importanceScore": 12.4,
       "sourceCount": 1,
       "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/ride-hailing-company-indrive-eyes-ipo-in-early-2027/articleshow/136642930.cms",
-      "summary": "InDrive, a ride‑hailing platform founded in Siberia and now based in California, said it is planning a potential initial public offering in the United States within the next year. The company operates in emerging markets and reports close to 460 million downloads across more than 45 countries. The move is intended to broaden its service footprint.",
-      "why": "An IPO would give investors access to a fast‑growing mobility firm and provide capital for further expansion.",
-      "confidence": "medium",
-      "verified": false,
-      "editor": "Jarvis",
-      "sources": [
-        {
-          "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/ride-hailing-company-indrive-eyes-ipo-in-early-2027/articleshow/136642930.cms",
-          "publishedAt": "2026-12-11T04:52:39+00:00"
-        }
-      ],
-      "firstSeen": "2026-12-11T04:52:39+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-11T07:38:05.663494+00:00",
-      "sourceQuality": "tier-2",
-      "trustedSourceCount": 0,
-      "primarySourceCount": 0,
-      "verificationScope": "single-source-reviewed",
-      "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
-    },
-    {
-      "id": "009503fec313e5",
-      "cat": "Indian Markets",
-      "icon": "IN",
-      "categories": [
-        "Indian Markets"
-      ],
-      "title": "Caterpillar shares tumble 7.8% amid AI data‑center financing worries",
-      "publishedAt": "2026-12-11T06:50:00+00:00",
-      "importanceScore": 11.8,
-      "sourceCount": 1,
-      "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/caterpillar-shares-crash-how-ai-funding-fears-hit-the-dow-heavyweight/slideshow/136646194.cms",
-      "summary": "On December 10, Caterpillar’s shares fell 7.8%, making the heavy‑equipment maker the worst performer in the Dow Jones Industrial Average. The sell‑off was tied to investor concerns about financing delays for a major AI data‑center project in West Virginia, illustrating that AI‑infrastructure spending worries are affecting companies beyond the tech sector.",
-      "why": "It indicates that financing risks for AI projects can impact non‑tech heavyweight stocks and broader market sentiment.",
-      "confidence": "medium",
-      "verified": false,
-      "editor": "Jarvis",
-      "sources": [
-        {
-          "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/caterpillar-shares-crash-how-ai-funding-fears-hit-the-dow-heavyweight/slideshow/136646194.cms",
-          "publishedAt": "2026-12-11T06:50:00+00:00"
-        }
-      ],
-      "firstSeen": "2026-12-11T06:50:00+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-11T07:38:05.663494+00:00",
-      "sourceQuality": "tier-2",
-      "trustedSourceCount": 0,
-      "primarySourceCount": 0,
-      "verificationScope": "single-source-reviewed",
-      "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
-    },
-    {
-      "id": "816695a815eadc",
-      "cat": "AI",
-      "icon": "✦",
-      "categories": [
-        "AI"
-      ],
-      "title": "Nvidia to retain ownership of AI systems and require end‑user disclosure for cloud deployments",
-      "publishedAt": "2026-12-10T21:20:03+00:00",
-      "importanceScore": 10.9,
-      "sourceCount": 1,
-      "source": "techcrunch.com",
-      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-      "summary": "In a closed‑door briefing with the House Intelligence Committee, Jensen Huang announced that Nvidia will adopt an “end‑to‑end compliance” model, supplying complete AI computer systems rather than individual parts and retaining ownership of the systems while they are in use. Cloud providers must disclose all end users to Nvidia and obtain U.S. Department of Commerce licensing when required; Nvidia will also conduct physical inspections and require non‑U.S. cloud customers to run its open‑source Fleet intelligence monitoring software.",
-      "why": "The changes are aimed at better protecting U.S. national security by giving Nvidia visibility into where its AI infrastructure is deployed and how it is used.",
-      "confidence": "medium",
-      "verified": false,
-      "editor": "Jarvis",
-      "sources": [
-        {
-          "name": "techcrunch.com",
-          "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-          "publishedAt": "2026-12-10T21:20:03+00:00"
-        }
-      ],
-      "firstSeen": "2026-12-10T21:20:03+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-11T07:38:05.663494+00:00",
-      "sourceQuality": "tier-2",
-      "trustedSourceCount": 0,
-      "primarySourceCount": 0,
-      "verificationScope": "single-source-reviewed",
-      "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
-    },
-    {
-      "id": "ecf403101993eb",
-      "cat": "India",
-      "icon": "🇮🇳",
-      "categories": [
-        "India"
-      ],
-      "title": "Canada wants a US alternative. Is India the answer? Modi visit puts trade deal in focus",
-      "publishedAt": "2026-12-10T08:20:40+00:00",
-      "importanceScore": 9.3,
-      "sourceCount": 1,
-      "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/canada-wants-a-us-alternative-is-india-the-answer-modi-visit-puts-trade-deal-in-focus/articleshow/136615718.cms",
-      "summary": "India and Canada are close to finalizing a Comprehensive Economic Partnership Agreement during Prime Minister Narendra Modi's upcoming visit. Canada is offering critical resources, while India provides a large consumer market and skilled workforce.",
-      "why": "Trade developments can affect currencies, business costs, market access and the external balance of the economies involved.",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/deepseek-ipo-ai-pioneer-eyes-250-billion-valuation-likely-to-file-papers-by-feb-2027/slideshow/136652338.cms",
+      "summary": "Chinese AI trailblazer DeepSeek is eyeing a valuation of $250 billion through its initial public offering, according to a report by Reuters. A valuation of $250 billion would mark a nearly threefold jump from October, when DeepSeek raised about 100 billion yuan ($15 billion) in its latest fundraising round.",
+      "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
       "confidence": "low",
       "verified": false,
       "editor": "Source-backed fallback",
       "sources": [
         {
           "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/canada-wants-a-us-alternative-is-india-the-answer-modi-visit-puts-trade-deal-in-focus/articleshow/136615718.cms",
-          "publishedAt": "2026-12-10T08:20:40+00:00"
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/deepseek-ipo-ai-pioneer-eyes-250-billion-valuation-likely-to-file-papers-by-feb-2027/slideshow/136652338.cms",
+          "publishedAt": "2026-12-11T10:48:20+00:00"
         }
       ],
-      "firstSeen": "2026-12-10T08:20:40+00:00",
-      "status": "Updated",
-      "lastChecked": "2026-12-11T07:38:05.663494+00:00",
+      "firstSeen": "2026-12-11T10:48:20+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-12T01:32:58.816133+00:00",
       "sourceQuality": "tier-2",
       "trustedSourceCount": 0,
       "primarySourceCount": 0,
       "verificationScope": "source-backed",
-      "previousTitle": "India, Canada Near Deal on Comprehensive Economic Partnership Ahead of Modi Visit",
-      "previousSummary": "India and Canada are reported to be close to finalising a Comprehensive Economic Partnership Agreement that is expected to be signed during Prime Minister Narendra Modi’s upcoming visit to Canada. The two countries say the pact will deepen economic ties and help diversify trade away from the United States. Canada is positioning its critical resources for export, while India offers a large consumer market and a skilled workforce.",
-      "previousPublishedAt": "2026-12-10T08:20:40+00:00",
-      "previousSourceCount": 1,
-      "previousImportanceScore": 10.3,
-      "changed": false,
-      "change": "No material change since the previous brief.",
-      "lifecycle": "Continuing"
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
     },
     {
-      "id": "a53154150f1e61",
+      "id": "43cfeb334b550a",
       "cat": "AI",
       "icon": "✦",
       "categories": [
         "AI"
       ],
-      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-      "publishedAt": "2026-12-10T14:58:02+00:00",
-      "importanceScore": 9.2,
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "publishedAt": "2026-12-11T20:57:05+00:00",
+      "importanceScore": 8.8,
       "sourceCount": 1,
       "source": "techcrunch.com",
-      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-      "summary": "Nscale is putting its 8-gigawatt data center in West Virginia on ice as it struggles to secure financing for the facility. This year, the company has reportedly committed over $40 billion in equity investments in other AI companies, and it has offered to prop up prices for its GPUs on the resale market if a data center owner goes belly-up.",
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "summary": "SpaceX plans to build a six-story wall around the Southaven, Mississippi, power plant that feeds its Colossus data centers. Fox13 Memphis reported that the 64-foot wall is expected to be operational by the end of January, according to Southaven mayor Darren Musselwhite.",
       "why": "This matters because it could change AI capabilities, costs, adoption, regulation or competitive positioning.",
       "confidence": "low",
       "verified": false,
@@ -228,13 +182,13 @@
       "sources": [
         {
           "name": "techcrunch.com",
-          "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-          "publishedAt": "2026-12-10T14:58:02+00:00"
+          "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+          "publishedAt": "2026-12-11T20:57:05+00:00"
         }
       ],
-      "firstSeen": "2026-12-10T14:58:02+00:00",
+      "firstSeen": "2026-12-11T20:57:05+00:00",
       "status": "New",
-      "lastChecked": "2026-12-11T07:38:05.663494+00:00",
+      "lastChecked": "2026-12-12T01:32:58.816133+00:00",
       "sourceQuality": "tier-2",
       "trustedSourceCount": 0,
       "primarySourceCount": 0,
@@ -244,21 +198,21 @@
       "lifecycle": "New"
     }
   ],
-  "jarvisEditedCount": 4,
+  "jarvisEditedCount": 3,
   "finalRejectedCount": 0,
-  "previousUpdated": "2026-12-10T14:31:01.660116+00:00",
+  "previousUpdated": "2026-12-11T07:38:05.663494+00:00",
   "changeSummary": {
-    "new": 4,
+    "new": 5,
     "updated": 0,
-    "continuing": 2
+    "continuing": 0
   },
   "sourceQualityModel": "primary / tier-1 / tier-2 / general",
   "verificationPolicy": "Verified requires tier-1/primary evidence or at least two distinct sources.",
   "history": {
-    "availableFrom": "2026-12-08T10:57:54.225062+00:00",
-    "updated": "2026-12-11T07:38:05.663494+00:00",
-    "snapshotCount": 6,
-    "eventCount": 79,
+    "availableFrom": "2026-12-09T07:41:57.806847+00:00",
+    "updated": "2026-12-12T01:32:58.816133+00:00",
+    "snapshotCount": 5,
+    "eventCount": 75,
     "retentionHours": 72
   }
 }
