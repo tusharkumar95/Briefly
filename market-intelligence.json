@@ -1,21 +1,15 @@
 {
-  "updated": "2026-12-13T04:55:18.770242+00:00",
+  "updated": "2026-12-13T20:22:17.657284+00:00",
   "engine": "Briefly Markets Intelligence v1",
   "policy": "Index direction comes from market data; causal drivers are stated only when collected sources explicitly connect them to the same-direction final move. Otherwise items are labeled context.",
   "markets": {
     "Canada": {
       "label": "Canada",
-      "headline": "Canada shares lower at close of trade; S&P/TSX Composite down 0.38%",
+      "headline": "S&P/TSX Composite fell 0.38%",
       "direction": "down",
       "move": "S&P/TSX Composite -0.38%",
       "why": "No single verified causal driver for the final move was established in the collected sources; the items below are context rather than proven causes.",
-      "drivers": [
-        {
-          "label": "Canada shares lower at close of trade; S&P/TSX Composite down 0.38%",
-          "detail": "Relevant same-day market context from the collected source.",
-          "kind": "context"
-        }
-      ],
+      "drivers": [],
       "sectors": [],
       "confidence": "low",
       "primaryIndex": {
@@ -32,27 +26,30 @@
         "source": "Yahoo Finance daily chart feed"
       },
       "secondaryIndex": null,
-      "sources": [
-        {
-          "name": "Investing.com India",
-          "title": "Canada shares lower at close of trade; S&P/TSX Composite down 0.38% - Investing.com India",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdG1hOFgtY01GdmNNZmlKaUx2T2pqT1VMSnA2Q0dLT05mRENyTkI4MWNOS3d6SkxWZFRrREhhbEk2LV9mVnQxeDdVSDl5Slpnemk3azZ5WlVnbFZ1eWN3c0FzQjdJM1lhdG1yeFZ4a2hOX2xiSVZObV9YZGNXZGJ6N0tON01sMnN1dlhQWURIQmJEYVpDcjlGWm5jMlBPZFNMcm1pR1Fac2pXRUJUNXZUMWJnUE14THdUNXc?oc=5",
-          "publishedAt": "2026-12-12T07:39:23+00:00"
-        }
-      ],
-      "evidenceCount": 1
+      "sources": [],
+      "evidenceCount": 0
     },
     "India": {
       "label": "India",
       "headline": "Nifty 50 rose 0.79%",
       "direction": "up",
       "move": "Nifty 50 +0.79%",
-      "why": "Same-day market coverage explicitly linked the final move to: early losses as falling crude prices boost sentiment.",
+      "why": "No single verified causal driver for the final move was established in the collected sources; the items below are context rather than proven causes.",
       "drivers": [
         {
-          "label": "early losses as falling crude prices boost sentiment",
-          "detail": "Dailyhunt explicitly links the same-direction market move to this factor in its market headline.",
-          "kind": "driver"
+          "label": "Nifty 50 hovers at 26,000: Can the benchmark reclaim its record high next week? Key resist",
+          "detail": "Relevant same-day market context from the collected source.",
+          "kind": "context"
+        },
+        {
+          "label": "Nifty 50 vs Nikkei 225: Can Indian stock market replicate Japan's 12-year winning streak a",
+          "detail": "Relevant same-day market context from the collected source.",
+          "kind": "context"
+        },
+        {
+          "label": "BSE SENSEX Falls 672.68 Points to 83,839.77 as Fed Hike Triggers IT and Reliance Selloff",
+          "detail": "Relevant same-day market context from the collected source.",
+          "kind": "context"
         }
       ],
       "sectors": [],
@@ -85,40 +82,40 @@
       },
       "sources": [
         {
-          "name": "The Economic Times",
-          "title": "Can Sensex, Nifty close 2026 on a strong note? 4 big factors that can steer D-Street this week - The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQc3NReWw2WWFSQXpqSGlZVnAtZlZsbE1RSkpTRHpXS2ZEX015ZFZNRlhKS1hwWWM4R0ctMC10M0VtMGZFUjAtTk9VQ1FhNXBIV2NpZjJCTEpCck5vMXF6bXZ3QTFIelB6TkxrdnYzSFQtdVhJeGxkanA4SGhaWVRoYW5DT0hWSVRzTEJnR21sTmN6M3V3aG5GQllaaWtVWUJxaERFbkY4QjRnVUZ4ZTJmRjV4QWp5Y0VKZklMckd3OFg2blJ3dkxqSWxpZVdSc0R1eXlzaFFDYUMxZ3k0RkRLY1gwSTd5bDhwRDUtdlFvaks3RS1nNGcyaG5n?oc=5",
-          "publishedAt": "2026-12-13T04:21:36+00:00"
+          "name": "Livemint",
+          "title": "Nifty 50 hovers at 26,000: Can the benchmark reclaim its record high next week? Key resistance and support levels - Livemint",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOY1pVakFSeC1pQjM5c1dOLUc2czVnNnF2Y0FURzFfdGdMc3U1aXhjWklpWUs5N2lBaW12VmNoMW1yblJOSG9PZkliRy1XV1ktMEpOYmlPSlI2SFJ2SzNLN1NWWEQwQ1VKNmxkQ0JQdGZvakkwVHBmVTZJeXZYelA4cXRrTk5HYVlQX2d2Z1ZmQ0h4TmxUVUN0YzlBRTF1U1czOVhjNk05YWJ0UXF6V19VUTJoX3N0cGdVQ0g3NW1IdDJXeTRqb1VzeXBMd21CWG1hVXFJR0VJRmlfMWJobm9rVlpqTTRTUldTX05kWHoxMHdvdF9HbjFpdTNWX29OWXdWeF8tcm15YXFZOXl1eEHSAZMCQVVfeXFMT3hXYmdiLVJSLXVHWVJwMUw1V3gxc0RLY2tHMEpiNGlDX1JJeldxUXdxYkZqdzRDQzMtdEFMbS1tZ2wwamdBWlFmbWxhcHR2aGVPYkg2UXhFVXcxZkRUSmtmdGlMTWFLMzVIdXlNRTFZM0pENUlQUW42ckozeXBWMFl5UGhGWkhpdTdNZm0wdWtRWnRXVjZXNXQ3V2hINkw0Yy1OLUJMWElmaXNTYzZsODlPRms2bngwSG95T1M0b2xKeEtBZGpVQ0RRcE9BZms3S2xjVlQ3cjFDLW9ZYVNUbEtZemJWU0VnSmlTQzA4Rjl5UmN0eVgxaUlpRWwwVWZvUXF4UTJUVzRDQjV2bEt1ZmlsV2c?oc=5",
+          "publishedAt": "2026-12-13T13:36:08+00:00"
+        },
+        {
+          "name": "Livemint",
+          "title": "Nifty 50 vs Nikkei 225: Can Indian stock market replicate Japan's 12-year winning streak and deliver sustained gains? - Livemint",
+          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQZDc0TGdrci1yZ3AzWHJDODBUQW9JN3psWE5FUFBQZEx1NWJ2b2xFSncwV2dJeEViTk8zeTdjWVZ2em5mcE5IU2tUZ2NUWXlPYllaVDVjNmhEcERnTTNWaDE4NTVnRVZkamtFa0Nja0NnLVBRN0pQT0dqMDkxV0I4aGpwUzR3UW1HZ1Q3dzlfRXJaZkI5Y0thQ1hsU3BEb3JISl9UXzE2RVd4NC1fOVNRYkVuTVBKTG9HTmRpellrLThlWmxhalhZZm9VUi1XUERjaU9OQWRORGhhdXdGREE1YUZqZmdtdGViWFF1eFIwLU04RjVqOUtscTdrcEhjZS1kMlUtM2Z6bHU3Qml1bWNYZVp30gGXAkFVX3lxTE9yUUhVbFlUZE50TGQ5RnFWWm12OTYtTW5qWV84Z0R4bGpsWGZBTFVLR3hYbmhfLTBibllBM3FpU0Z2RTJqeXRsUHdVMjF6YlUxNWNhUHV2QkxBYXV1SkFTYTFiNXBnMV9rQ2Nqa1AwaEwwTUZIa1hUMzBIMTM1aGlTSE1KUVQxZVU3aFdBRGNMbmU3aTdiTHVoZnE4NzZXMlVqQTZkYkhvOWRhZzhrSDMtUWhWa3RjQXdhdVBTZEprbmlQNGZTTTNfRGVlWjBVMkMwU0I3THpjT1U0X1lVci1lU19qR053elBCM1BaY0NwZkVKNlJ6NE40OFNFMW5WYUpLUkhoWW1PQUpUUWU0ZUZCaHJYZWZvVQ?oc=5",
+          "publishedAt": "2026-12-13T12:02:35+00:00"
+        },
+        {
+          "name": "BBN Times",
+          "title": "BSE SENSEX Falls 672.68 Points to 83,839.77 as Fed Hike Triggers IT and Reliance Selloff - BBN Times",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbW9ldk01bjB1bDJVWkRoQ09LSHNzeVhZcEpJcmdadjJPRTZkTTlacC1hcmEtNE43UkdzbHkyb1hmWTN3SkpObE5jLXBLczd0ZU5LVVV6d1Q5Z2NzOGhGWGYxQkNGaVo2dVY1WFF0aFdZWXpEOHM0d2M2ZlQtVEszREl2RGRSd3otN1RUM0FMNjVORk9WWlplUmF6c2lOeHR4eE9iYm1JYkVmdXNHYVBPUUtudWpJRUZfQXBUNkJITTdYVFBRcGo4?oc=5",
+          "publishedAt": "2026-12-13T09:41:44+00:00"
         },
         {
           "name": "theopenpress.in",
-          "title": "Sensex Today: BSE Index Jumps 765 Points, Nifty Closes Above 25,900; Inflation Data in Focus Next Week - theopenpress.in",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONVgwaGJoVGdoMVlMakdJSFhzYnp6YVVkVXpqUnlDTk5tMXl3ckJXWXZqa1QyN1ZGcFIzOWRrbC1zR1lpbFRkZUtVZ2tQX1hKaVhKZTIwYzJnQURWSm1qaGdOUEhQYjFLcGQ4V2R3dHNxcGpXLUxYS3BJbUtGU3dDeGIzMm9XeWwzaXdUamdR?oc=5",
-          "publishedAt": "2026-12-12T20:59:00+00:00"
+          "title": "Stock Market Next Week: Inflation, Crude Oil and India-Canada Trade Deal to Shape Sensex and Nifty - theopenpress.in",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQjN2RmVwaTBhLVRkTzVWYVdsNVVlZERxanMtTHRWNXFWOE1pVmQyeVBLTEktb0pac0lJblZBQmFnbEwyNVBvdUM5V2ctUU95U3NRU1RjLWc2VDMzYXZlTVNUTFc5RlRJUGdPRFNhR3BQNzU5MVY2UEowcnZEd2c3emtkN3pjNWRaSl9qcElYU0NaUzRQeEhr?oc=5",
+          "publishedAt": "2026-12-13T16:57:00+00:00"
         },
         {
-          "name": "DD News",
-          "title": "Sensex falls nearly 700 points as rising crude prices, FPI outflows weigh on markets - DD News",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbEtOTjNfeVNNUkstQU14WDgxZWxtaGlfRG1Ka2c3Sy0zM3lyRGVSS0tZN1VzQXplbHVFa2RkU3BtNHVDUG9wc0o5Wk1aWlBpaTViYXgxY042YXFoV0RmcGlYWlQwcUJKZkFHUWtGcHRVZGxaN2M2d0lmX2haVUFBVFhHVGlwemF6V21Ub1dKRFVKeVNmUWpOVmlsd1VlQlFFclQ1SF9vbk5kRWhpdEE?oc=5",
-          "publishedAt": "2026-12-12T18:37:55+00:00"
+          "name": "ET BFSI",
+          "title": "Stock markets tumble in early trade; Sensex tanks 700 points - ET BFSI",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQMDBpODQ4bzYzcldNaWRRYW1EbFdRVUk3Qy15OVJ3eThMdWZ4enpGS0hHMFR3bjB0N0t1U0M3RFRsSzBWcHM1V0ExN256QW0zSkVjc3BfZTJWaGRqV3NtZWtjdS1ndlRlX1FENllfQnh2b0VoMjAtU2Q1MkpXMUJBRllqakNQS0JjLUE3eEdQRDlJampLUTZYTlhSS0RobEhHNnluWmZTTFVub0VRN1hvbzZuc3AxUFBibng2Skd6cHpCdzZnQnF4eTZGMzlzUFF5WFBVdkhhX2NIMTRkOFZ0RFdwV0NrbVVfNlFDZVlVdk9VQdIBvAFBVV95cUxNX1h6aEd1ZllvNmxlVFBuVFY4VUlReE4wSGtGOERWc08ySlJMZGllcEtWUkpCWHI5QWFiNnBUMnNFanI2TWctNUNCZllvOGRZQ3pYZjBFNlcwam5fdlQyUmJaczF5NHNzLWFKRlBXR293OWZHcU4zUmkxZkN6Qm1GdDdXaG1JbVFPbzlUaWlBV0lOUi1wQzNHbGtGOVdLM0JXWFk5MEV5ZVg5WkowV1VINHk2YTd1cnMxNWo3Nw?oc=5",
+          "publishedAt": "2026-12-13T16:26:06+00:00"
         },
         {
-          "name": "Dailyhunt",
-          "title": "Sensex gains 765 points after early losses as falling crude prices boost sentiment - Dailyhunt",
-          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQT0JEa1E2M21MckpWZGVsS0VVTE8tR2RzUFlDV0llVS03R2NDNEZfM0J6RVNvT1Ywa2N6S1VMc1R0elYwOU9VR1NtVE5NZkVwSUJIMTJsSEdySFcwZVpzdEhqcmlzbUZBVDRmX2FxWGgzbndRM0RuaUdXQzdrZUFhQzlEMkw1X1B4b1cwNEhHeHFwZUw2cWcxakRMakFuZDFNaHV5RFBFUmdYNC1XWHctYTdPYkNqNWtPVnZpMEEzejdGd1YyYnVwZlBwU1M5VlBBOWp2UV9CTDVwMXdFTVlLVFpsa29makUtODl6Vnd6YUZ3eG9VaWdKSzFKWG5tNU1oNHc?oc=5",
-          "publishedAt": "2026-12-12T07:25:50+00:00"
-        },
-        {
-          "name": "NewsDrum",
-          "title": "Why did Sensex rise despite US rate hikes and foreign selling? - NewsDrum",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQ3VVT0xzZmpTTzkyQjZtS00tV3lpLU5UdGNlOUMyTVBYSVlqd25xaWRSRmFLMDVTWVFidGlyc0phd2xxM2UxY0dORVdybk9lam43QXdqbm9OU0dpNVFnLXQzVGFKdmtmYUZReUt1eDh3OXBJNWFzdXhNN0xFRVhVOG94aGZodVNZLVc2aFY5cWZxTmU0ZWpIY3VRVFdrQnNRZVEwclRsLTFWaDEwSFIwaWROSHpFTEJsakI2ckRreUh4Z9IBwgFBVV95cUxQQ3VVT0xzZmpTTzkyQjZtS00tV3lpLU5UdGNlOUMyTVBYSVlqd25xaWRSRmFLMDVTWVFidGlyc0phd2xxM2UxY0dORVdybk9lam43QXdqbm9OU0dpNVFnLXQzVGFKdmtmYUZReUt1eDh3OXBJNWFzdXhNN0xFRVhVOG94aGZodVNZLVc2aFY5cWZxTmU0ZWpIY3VRVFdrQnNRZVEwclRsLTFWaDEwSFIwaWROSHpFTEJsakI2ckRreUh4Zw?oc=5",
-          "publishedAt": "2026-12-12T05:50:46+00:00"
-        },
-        {
-          "name": "Moneycontrol.com",
-          "title": "Sensex Rebounds 1,200 Pts From Day's Low, Nifty Reclaims 25,900: What Drove The R - Moneycontrol.com",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5EdUlaR3hsWmM0NzRsdTdYd1VvWVYzakIwV01LRU9SU01mUXBQR3hLbkoxdU9jRE5IX3dzZENhT3A2SW02d0pN?oc=5",
-          "publishedAt": "2026-12-13T00:40:25+00:00"
+          "name": "The Economic Times",
+          "title": "FII sell Rs 1,500 crore worth of Indian shares last week. Will falling oil prices offer a year-end repriev - The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNbW1xbjVOeWFtem0tVEFFOWlJbHVlYXA3cndORVBibU4zUUVqTEQ0OWFoaFNOYkpSa29UQkc4bzlVTEVLc1VQS1JkdTRlRkFTeGtBQmlocm83amlUbG5EOGVCREIwU05YYzlERmFFU05QVE5sUENlT1lKS0hjbGV3SkZvY0VBWG5KeDNfVE44YlRtOVZlamJpdHlOdnlZRlN1RS00YnFEa0tidGUzdlBnMzhfZzkyVzcyRUNMTTlfVVVabWRpSHZzT2ZnSDJDbDFyMmFyNjRTYi1NdDRNNVg3RjFRUk4zcHlnckRGSDlUSEVGUXFramZDOHhwN0N6UlRFS1pXS05kMXRsenPSAZACQVVfeXFMTUM2RnpFQ2FSOWFEaFJxRE5ONUF0SXVXcUIwNDZOVHhpYkhmYjNYc3RWQWtyRjBfM1hISEZMdk81TVcwMzV2bk1sbUdRMjZjaV9WMXlCQl9YbXB4aXhkSmg5SUpVOUtwUVRIVVZYX0loYUk4X29VUVlhVG42cHgzb1JUNmo5S0VHVy1TNUdJdjFQYnNSc2MyYmRaSlRCdHh3S2MtUE9JZk45OHduWEg2ZzM5Mzk3STU2T2V6Si1FdXk0dURPS2tySDN4WkZsY1VqeDJHNV9Pd0E1ZmNIa0Z5RTZ1eGJjZUtvem4yQkpucWRnM0ZBdFdMbzVmS0lOblJRUFdYZVFoRVdaWjVkcG14Wm8?oc=5",
+          "publishedAt": "2026-12-13T05:29:34+00:00"
         }
       ],
       "evidenceCount": 7
