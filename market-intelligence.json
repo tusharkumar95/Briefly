@@ -1,35 +1,23 @@
 {
-  "updated": "2026-12-12T11:58:56.111755+00:00",
+  "updated": "2026-12-13T04:55:18.770242+00:00",
   "engine": "Briefly Markets Intelligence v1",
   "policy": "Index direction comes from market data; causal drivers are stated only when collected sources explicitly connect them to the same-direction final move. Otherwise items are labeled context.",
   "markets": {
     "Canada": {
       "label": "Canada",
-      "headline": "TSX falls to two‑week low on oil selloff and hawkish Fed outlook",
+      "headline": "Canada shares lower at close of trade; S&P/TSX Composite down 0.38%",
       "direction": "down",
       "move": "S&P/TSX Composite -0.38%",
-      "why": "The market was pulled lower by a selloff in oil prices and by a hawkish outlook for the U.S. Federal Reserve, both of which were explicitly linked to the decline in the Reuters report and reinforced by the BNN Bloomberg report on falling oil prices.",
+      "why": "No single verified causal driver for the final move was established in the collected sources; the items below are context rather than proven causes.",
       "drivers": [
         {
-          "label": "markets stabilize overall",
-          "detail": "Yahoo! Finance Canada explicitly links the same-direction market move to this factor in its market headline.",
-          "kind": "driver"
-        },
-        {
-          "label": "Falling oil prices",
-          "detail": "Oil selloff and declining crude prices were cited as the primary reason the TSX edged lower.",
-          "kind": "driver"
-        },
-        {
-          "label": "Hawkish Fed outlook",
-          "detail": "Expectations of tighter monetary policy from the Federal Reserve contributed to the market weakness.",
-          "kind": "driver"
+          "label": "Canada shares lower at close of trade; S&P/TSX Composite down 0.38%",
+          "detail": "Relevant same-day market context from the collected source.",
+          "kind": "context"
         }
       ],
-      "sectors": [
-        "Energy"
-      ],
-      "confidence": "high",
+      "sectors": [],
+      "confidence": "low",
       "primaryIndex": {
         "symbol": "^GSPTSE",
         "name": "S&P/TSX Composite",
@@ -40,80 +28,35 @@
         "currency": "CAD",
         "exchange": "TSI",
         "timezone": "America/Toronto",
-        "asOf": "2026-12-11T21:20:01+00:00",
+        "asOf": "2026-12-11T21:20:00+00:00",
         "source": "Yahoo Finance daily chart feed"
       },
       "secondaryIndex": null,
       "sources": [
         {
-          "name": "Reuters",
-          "title": "TSX ends at two-week low on oil selloff, hawkish Fed outlook - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPY295bWlwYkRtaFlndUljWkl2V2lPbURTYVBOV3E2QnM4TGhySmxmdTE3a1RTNF9vcmZjQUVnTmlNSFoxTF9ic3d6Rm1pbWMtekR1VFBiSU5PdzFoVWZjdi03TmhlOE5FVlBNRGpYelFQTzRKOTAxN1o1aVR2SWxEM19HZi1vaUlXd1pxRFNPUVRIS2dGa19zM3RxUmVQYk5HLUI0UHNMNnFRaDFHNkx3Yw?oc=5",
-          "publishedAt": "2026-12-11T22:04:43+00:00"
-        },
-        {
-          "name": "BNN Bloomberg",
-          "title": "S&P/TSX composite edges lower on falling oil prices while markets stabalize - BNN Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZVQ3SS15ajB6SDZXNmVOZmVKOXNTaENzY0JqUi1qRVQ3TkJ3RGt0V0ZQVGNJRzl2TXlFZTdrZElmTXM5U2d2bmxVai1HYTBmWV82RXNYMXRUOW9OdUt1c1o4eE5FNmllOEV3S0FOODBlTzQxR3dhT3FsakRMZ1FqTHg0dm5fa0FET05oUjliRF9sdDMtRjAyd2NJOTVGTkVuOTZNQ09EVWp3ejU2cVhabE5CY1M?oc=5",
-          "publishedAt": "2026-12-11T21:26:36+00:00"
-        },
-        {
           "name": "Investing.com India",
           "title": "Canada shares lower at close of trade; S&P/TSX Composite down 0.38% - Investing.com India",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdG1hOFgtY01GdmNNZmlKaUx2T2pqT1VMSnA2Q0dLT05mRENyTkI4MWNOS3d6SkxWZFRrREhhbEk2LV9mVnQxeDdVSDl5Slpnemk3azZ5WlVnbFZ1eWN3c0FzQjdJM1lhdG1yeFZ4a2hOX2xiSVZObV9YZGNXZGJ6N0tON01sMnN1dlhQWURIQmJEYVpDcjlGWm5jMlBPZFNMcm1pR1Fac2pXRUJUNXZUMWJnUE14THdUNXc?oc=5",
           "publishedAt": "2026-12-12T07:39:23+00:00"
-        },
-        {
-          "name": "Investing.com",
-          "title": "Canada stocks lower at close of trade; S&P/TSX Composite down 0.38% - Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOXdvc2J1bzhhamU5bjZwUTVYQzMtY1MwZzZSSmprTGM0V3lEVTNQZUgzekFkSlVJRjVJRExLdnpSLWlhcGs0b0haQVFHb29KeGhWMVk4UE02WFdlekdHckNOdFpHSUt0OG1uNm0xdE1ZNXdEV3g1aVFJZ3NTWGhIV2pkN0VHRVUtdFZtcHdzR3RYRFVlNW1LQUV2dHZRdnJvY0FwbTdFQzBsRTdqVVUwdzVqX3dqQmNRd2Ew?oc=5",
-          "publishedAt": "2026-12-12T03:27:56+00:00"
-        },
-        {
-          "name": "Yahoo! Finance Canada",
-          "title": "TSX moves lower on falling oil prices as markets stabilize overall - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZDFtSnRVLWoxTHllQXZxUDg2UW50S3FnVzV2cWJ3cXVDbHhDRnFnTnlfOWluODQxLTJZcHdoWVM5NTk2dHZPLVRGSFR6V093Y2RCUkR0c2Jwck9RVTAycWp4ZDdvWV9oa254UUlOSldiVXR2emNIaTZaLU51dDQxTw?oc=5",
-          "publishedAt": "2026-12-11T21:49:02+00:00"
-        },
-        {
-          "name": "Investment Executive",
-          "title": "S&P/TSX composite edges lower on falling oil prices while markets stabilize - Investment Executive",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUmlmdmZaZmZVX2dHQzVhMWk2YkpJcHZKb3VDY2lMYVRUQ2Y5VVg2MzM1Y0xDUzhoNVdNTjJZYlpsUV8tTVgwNXFvWnZ5eVIyc192UGZIc2tQMW1vc1RvaV9zNVlCYlN3NlR1R3cwSVNEaEdsWi0ydXluMlRlbktJWFk4SFZPZlRQTG11X25DWVdJaEw2M0dya1BpUGkxa3ZWQ2dURTE3MldXcmFNdTBMQWg2RWZ1bnNtUm9ZUGxVMnhJdVlCUU1GZUU4clZjbEVmYmdR?oc=5",
-          "publishedAt": "2026-12-11T20:15:00+00:00"
         }
       ],
-      "evidenceCount": 7
+      "evidenceCount": 1
     },
     "India": {
       "label": "India",
       "headline": "Nifty 50 rose 0.79%",
       "direction": "up",
       "move": "Nifty 50 +0.79%",
-      "why": "Same-day market coverage explicitly linked the final move to: Crude Crashes 5%; Crude Slumps; Nikkei Tumbles, Wall Street Mixed as of December 12, 2026; Auto Stocks Lead Rally; Realty Slumps.",
+      "why": "Same-day market coverage explicitly linked the final move to: early losses as falling crude prices boost sentiment.",
       "drivers": [
         {
-          "label": "Crude Crashes 5%",
-          "detail": "HDFC Sky explicitly links the same-direction market move to this factor in its market headline.",
-          "kind": "driver"
-        },
-        {
-          "label": "Crude Slumps; Nikkei Tumbles, Wall Street Mixed as of December 12, 2026",
-          "detail": "scanx.trade explicitly links the same-direction market move to this factor in its market headline.",
-          "kind": "driver"
-        },
-        {
-          "label": "Auto Stocks Lead Rally; Realty Slumps",
-          "detail": "scanx.trade explicitly links the same-direction market move to this factor in its market headline.",
-          "kind": "driver"
-        },
-        {
-          "label": "Auto Stocks Lead Sensex Rally",
-          "detail": "scanx.trade explicitly links the same-direction market move to this factor in its market headline.",
+          "label": "early losses as falling crude prices boost sentiment",
+          "detail": "Dailyhunt explicitly links the same-direction market move to this factor in its market headline.",
           "kind": "driver"
         }
       ],
       "sectors": [],
-      "confidence": "medium",
+      "confidence": "low",
       "primaryIndex": {
         "symbol": "^NSEI",
         "name": "Nifty 50",
@@ -142,40 +85,40 @@
       },
       "sources": [
         {
-          "name": "HDFC Sky",
-          "title": "Sensex, Nifty Gain for 2nd Week as Crude Crashes 5% - HDFC Sky",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWGxkSERCc0IyS1VoVWtQNFRpWGsxbHZNdGYtSHQ2Y0M3N2hqVUxnaXhYeDRjSnMyN041NnZ4UEFoa1pyOFZDZFFReU5HMkU1bkRpSVc0c3dqVVRiVl94dFItczRfYWQxc3NVRVkyUzRIcnVWcXY4QlhKU0dYVkh1OWx6Zm1TWDN0RHZuRGFXN2N2RTdhWGV6Z0FHUjBhMlRjZXdSRTRGVUF1WFFhVDlMcG5xd1lPWU1KUTBnMFRVRWZSendhSEIxV2RDMllNTjlNZDZrd0w3ZERjMmRDeW1hYw?oc=5",
-          "publishedAt": "2026-12-12T03:00:56+00:00"
+          "name": "The Economic Times",
+          "title": "Can Sensex, Nifty close 2026 on a strong note? 4 big factors that can steer D-Street this week - The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQc3NReWw2WWFSQXpqSGlZVnAtZlZsbE1RSkpTRHpXS2ZEX015ZFZNRlhKS1hwWWM4R0ctMC10M0VtMGZFUjAtTk9VQ1FhNXBIV2NpZjJCTEpCck5vMXF6bXZ3QTFIelB6TkxrdnYzSFQtdVhJeGxkanA4SGhaWVRoYW5DT0hWSVRzTEJnR21sTmN6M3V3aG5GQllaaWtVWUJxaERFbkY4QjRnVUZ4ZTJmRjV4QWp5Y0VKZklMckd3OFg2blJ3dkxqSWxpZVdSc0R1eXlzaFFDYUMxZ3k0RkRLY1gwSTd5bDhwRDUtdlFvaks3RS1nNGcyaG5n?oc=5",
+          "publishedAt": "2026-12-13T04:21:36+00:00"
         },
         {
-          "name": "scanx.trade",
-          "title": "Trade Setup for Today: Nifty Holds Gains as Crude Slumps; Nikkei Tumbles, Wall Street Mixed as of December 12, 2026 - scanx.trade",
-          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQUEU0Q3IwdDdld0FaSnlmN3U1Y3ZWUjFPcVE3ckViRC1OMXlQTzhZVHNvRXRKOWkyNTdOZHNWV3hYSVAzZTNhcC1xRjQtYTFpV1VmZmpRWHZ0OE5KbHhZY2RRVFE5ZlhwR1o5UU9MaVBUSVAtbk54T1FUeWtzcnFma2dNemI2UV9Zb3lVVHJFdmozdThQbDJ3S01tMFE3Z3NueVNtNmw5MkRRTVliQnFERElZTWtsY3JpeTN4bGUwLV9La2s1M2prVEVkYmV0RDMxRHZ2TGN4bVNBcjJ0RmNwRW16TkZSZlluSVJkcVp1UUU2clBrTGUzR1BlVlQ2NHZ5?oc=5",
-          "publishedAt": "2026-12-11T20:40:44+00:00"
-        },
-        {
-          "name": "scanx.trade",
-          "title": "Market Wrap: Nifty Gains 202 Points as Auto Stocks Lead Rally; Realty Slumps - scanx.trade",
-          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNMXEydVZWQXg5dkMxLVNqRlptN1kxcHNOZkFBUTVlNDhfcjRBSE04UGRUelktWXgyZDZQbTc2STk0QWZJNUhsUzZhZHZyMFdvdFduTXdNcWFCWUdoTF9wbXhGd3ZpX3d5WHJQeE1YRW1TSlVyWnpiVWEyc0xWd3V6Y0lFcVNTQzZsT2FncGtEX1hrWDFDbWhqX0k1WUh3bkV0NEltRHRNd2tPUmF0TkhZcVRvWGcyUDFIUFhJQ1YzTm5CSk9MTjZPRjk0QXdoc29wLTNqTVBhRHR4SGJ3NWpRcGxnNmNzaE9pRHVqY1BUVGtTZlhPdVZ0bmdtNFZ1anda?oc=5",
-          "publishedAt": "2026-12-11T20:40:43+00:00"
-        },
-        {
-          "name": "scanx.trade",
-          "title": "Market Wrap: Nifty Gains 202 Points as Auto Stocks Lead Sensex Rally - scanx.trade",
-          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOSXY5OTlBZHNUYTRCZGJrWGNCbHJnLVI4Mm9aSlpkZ0RSQnM3M0E0LUZ1Snh4THg5ZXoxQ3RNTlN1RDM4SnE5bkZreWxyVkd5YTZiSlFVRFZyQXpGVnBFejAzTU42UDhJemRNWG1iQ0NpcG5yM0JSRGtPa3oxWFUwMDM0MHF1N0czQ2RPQnhpZVNxbDNhbGN3SkVRUVJZam5jc1kzWUtpcm1wUGVxNV9sQTJ6cEl1SlQ5QjVpd1lsSmZYZUFid3U0dEJqb2gwaVZaNWQzeUtQZWY3YzFTNUdCQVEyVVlzakZGa01GN29yWjQ3dzV6VVZWT0N0ejVUaFdO?oc=5",
-          "publishedAt": "2026-12-11T20:14:43+00:00"
+          "name": "theopenpress.in",
+          "title": "Sensex Today: BSE Index Jumps 765 Points, Nifty Closes Above 25,900; Inflation Data in Focus Next Week - theopenpress.in",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONVgwaGJoVGdoMVlMakdJSFhzYnp6YVVkVXpqUnlDTk5tMXl3ckJXWXZqa1QyN1ZGcFIzOWRrbC1zR1lpbFRkZUtVZ2tQX1hKaVhKZTIwYzJnQURWSm1qaGdOUEhQYjFLcGQ4V2R3dHNxcGpXLUxYS3BJbUtGU3dDeGIzMm9XeWwzaXdUamdR?oc=5",
+          "publishedAt": "2026-12-12T20:59:00+00:00"
         },
         {
           "name": "DD News",
-          "title": "Sensex falls, snaps 2-day rally as RBI policy stance, high crude prices dent sentiment - DD News",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRVVzOWRUTExHTmJOUFhzX0tmWDdhWm8ycVpaZ0FrR1FIMElpOHhua2gxWHdJWnpDRHRhVWowY0lUdk1BakVGMVlBZHpqR3BtamRiS1FXWUptWW5sdVp1MGFWQzFFanBhTUJVdWxicVRQN1ZZV3hKa2VLNHNvTExKMklwaTN3TWVjdWRHQ3hjRzVUSEhvSzk2UjI5LVRHX0JFOEs3d1Ewb2MwOWt2UHIw?oc=5",
-          "publishedAt": "2026-12-11T18:28:15+00:00"
+          "title": "Sensex falls nearly 700 points as rising crude prices, FPI outflows weigh on markets - DD News",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbEtOTjNfeVNNUkstQU14WDgxZWxtaGlfRG1Ka2c3Sy0zM3lyRGVSS0tZN1VzQXplbHVFa2RkU3BtNHVDUG9wc0o5Wk1aWlBpaTViYXgxY042YXFoV0RmcGlYWlQwcUJKZkFHUWtGcHRVZGxaN2M2d0lmX2haVUFBVFhHVGlwemF6V21Ub1dKRFVKeVNmUWpOVmlsd1VlQlFFclQ1SF9vbk5kRWhpdEE?oc=5",
+          "publishedAt": "2026-12-12T18:37:55+00:00"
         },
         {
-          "name": "MarketsMojo",
-          "title": "Sensex Climbs 645 Points as Financials Lead; Mid and Small Caps Lag - MarketsMojo",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMDU0dlBOYkZzaExPY2dDUkZvMm9pYndJWVZrRS14SFhqQ1lKeklzcFd5S2U0dFQwdFhqQ19UZkNIbFVBYjcwM1lzd1FBUXBlNFh6WFRIbUF5ak1PaTdad2JWdjVGcF9YNmg5M2lEMDY1QmNUSDIxbVJzbHVpbl96TzdTQ3FRYVZLMWRxbHBCWDZRdE84YWYtdlE1MVdLVC1OMFVRZ1puZTV1VlRRb3l4OUlJSl9KQW5SOUUyTHFzS3JPWnM?oc=5",
-          "publishedAt": "2026-12-11T14:27:34+00:00"
+          "name": "Dailyhunt",
+          "title": "Sensex gains 765 points after early losses as falling crude prices boost sentiment - Dailyhunt",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQT0JEa1E2M21MckpWZGVsS0VVTE8tR2RzUFlDV0llVS03R2NDNEZfM0J6RVNvT1Ywa2N6S1VMc1R0elYwOU9VR1NtVE5NZkVwSUJIMTJsSEdySFcwZVpzdEhqcmlzbUZBVDRmX2FxWGgzbndRM0RuaUdXQzdrZUFhQzlEMkw1X1B4b1cwNEhHeHFwZUw2cWcxakRMakFuZDFNaHV5RFBFUmdYNC1XWHctYTdPYkNqNWtPVnZpMEEzejdGd1YyYnVwZlBwU1M5VlBBOWp2UV9CTDVwMXdFTVlLVFpsa29makUtODl6Vnd6YUZ3eG9VaWdKSzFKWG5tNU1oNHc?oc=5",
+          "publishedAt": "2026-12-12T07:25:50+00:00"
+        },
+        {
+          "name": "NewsDrum",
+          "title": "Why did Sensex rise despite US rate hikes and foreign selling? - NewsDrum",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQ3VVT0xzZmpTTzkyQjZtS00tV3lpLU5UdGNlOUMyTVBYSVlqd25xaWRSRmFLMDVTWVFidGlyc0phd2xxM2UxY0dORVdybk9lam43QXdqbm9OU0dpNVFnLXQzVGFKdmtmYUZReUt1eDh3OXBJNWFzdXhNN0xFRVhVOG94aGZodVNZLVc2aFY5cWZxTmU0ZWpIY3VRVFdrQnNRZVEwclRsLTFWaDEwSFIwaWROSHpFTEJsakI2ckRreUh4Z9IBwgFBVV95cUxQQ3VVT0xzZmpTTzkyQjZtS00tV3lpLU5UdGNlOUMyTVBYSVlqd25xaWRSRmFLMDVTWVFidGlyc0phd2xxM2UxY0dORVdybk9lam43QXdqbm9OU0dpNVFnLXQzVGFKdmtmYUZReUt1eDh3OXBJNWFzdXhNN0xFRVhVOG94aGZodVNZLVc2aFY5cWZxTmU0ZWpIY3VRVFdrQnNRZVEwclRsLTFWaDEwSFIwaWROSHpFTEJsakI2ckRreUh4Zw?oc=5",
+          "publishedAt": "2026-12-12T05:50:46+00:00"
+        },
+        {
+          "name": "Moneycontrol.com",
+          "title": "Sensex Rebounds 1,200 Pts From Day's Low, Nifty Reclaims 25,900: What Drove The R - Moneycontrol.com",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5EdUlaR3hsWmM0NzRsdTdYd1VvWVYzakIwV01LRU9SU01mUXBQR3hLbkoxdU9jRE5IX3dzZENhT3A2SW02d0pN?oc=5",
+          "publishedAt": "2026-12-13T00:40:25+00:00"
         }
       ],
       "evidenceCount": 7
