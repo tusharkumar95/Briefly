@@ -3,124 +3,6 @@
   "eventRetentionDays": 7,
   "snapshots": [
     {
-      "at": "2026-12-11T07:38:05.663494+00:00",
-      "changeSummary": {
-        "new": 4,
-        "updated": 0,
-        "continuing": 2
-      },
-      "stories": [
-        {
-          "id": "7eb408cc3040fe",
-          "cat": "Canada",
-          "title": "Bank of Canada hikes rates twice; economists split on 2027 outlook",
-          "summary": "The Bank of Canada raised borrowing costs in two rapid moves, including a 25‑basis‑point increase, lifting rates on variable‑rate mortgages, lines of credit and certain student and auto loans. Governor Tiff Macklem said the 2027 policy path will hinge on oil prices and the Canada‑U.S. trade dispute, dropping his earlier warning about further hikes. RBC forecasts about 50 basis points of hikes in early 2027, while TD expects rates to hold.",
-          "why": "Future rate changes will directly affect the cost of loans for Canadian households and businesses.",
-          "publishedAt": "2026-12-10T09:00:00+00:00",
-          "firstSeen": "2026-12-10T09:00:00+00:00",
-          "importanceScore": 14.4,
-          "sourceCount": 1,
-          "sourceQuality": "tier-1",
-          "verified": true,
-          "confidence": "high",
-          "lifecycle": "Continuing",
-          "changed": false,
-          "change": "No material change since the previous brief.",
-          "url": "https://www.cbc.ca/news/business/bank-of-canada-rates-2027-9.7455121?cmp=rss"
-        },
-        {
-          "id": "fee05fc435fcbc",
-          "cat": "Indian Markets",
-          "title": "InDrive targets U.S. IPO in the coming year",
-          "summary": "InDrive, a ride‑hailing platform founded in Siberia and now based in California, said it is planning a potential initial public offering in the United States within the next year. The company operates in emerging markets and reports close to 460 million downloads across more than 45 countries. The move is intended to broaden its service footprint.",
-          "why": "An IPO would give investors access to a fast‑growing mobility firm and provide capital for further expansion.",
-          "publishedAt": "2026-12-11T04:52:39+00:00",
-          "firstSeen": "2026-12-11T04:52:39+00:00",
-          "importanceScore": 13.0,
-          "sourceCount": 1,
-          "sourceQuality": "tier-2",
-          "verified": false,
-          "confidence": "medium",
-          "lifecycle": "New",
-          "changed": true,
-          "change": "New high-signal event entered the brief.",
-          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/ride-hailing-company-indrive-eyes-ipo-in-early-2027/articleshow/136642930.cms"
-        },
-        {
-          "id": "009503fec313e5",
-          "cat": "Indian Markets",
-          "title": "Caterpillar shares tumble 7.8% amid AI data‑center financing worries",
-          "summary": "On December 10, Caterpillar’s shares fell 7.8%, making the heavy‑equipment maker the worst performer in the Dow Jones Industrial Average. The sell‑off was tied to investor concerns about financing delays for a major AI data‑center project in West Virginia, illustrating that AI‑infrastructure spending worries are affecting companies beyond the tech sector.",
-          "why": "It indicates that financing risks for AI projects can impact non‑tech heavyweight stocks and broader market sentiment.",
-          "publishedAt": "2026-12-11T06:50:00+00:00",
-          "firstSeen": "2026-12-11T06:50:00+00:00",
-          "importanceScore": 11.8,
-          "sourceCount": 1,
-          "sourceQuality": "tier-2",
-          "verified": false,
-          "confidence": "medium",
-          "lifecycle": "New",
-          "changed": true,
-          "change": "New high-signal event entered the brief.",
-          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/caterpillar-shares-crash-how-ai-funding-fears-hit-the-dow-heavyweight/slideshow/136646194.cms"
-        },
-        {
-          "id": "816695a815eadc",
-          "cat": "AI",
-          "title": "Nvidia to retain ownership of AI systems and require end‑user disclosure for cloud deployments",
-          "summary": "In a closed‑door briefing with the House Intelligence Committee, Jensen Huang announced that Nvidia will adopt an “end‑to‑end compliance” model, supplying complete AI computer systems rather than individual parts and retaining ownership of the systems while they are in use. Cloud providers must disclose all end users to Nvidia and obtain U.S. Department of Commerce licensing when required; Nvidia will also conduct physical inspections and require non‑U.S. cloud customers to run its open‑source Fleet intelligence monitoring software.",
-          "why": "The changes are aimed at better protecting U.S. national security by giving Nvidia visibility into where its AI infrastructure is deployed and how it is used.",
-          "publishedAt": "2026-12-10T21:20:03+00:00",
-          "firstSeen": "2026-12-10T21:20:03+00:00",
-          "importanceScore": 10.9,
-          "sourceCount": 1,
-          "sourceQuality": "tier-2",
-          "verified": false,
-          "confidence": "medium",
-          "lifecycle": "New",
-          "changed": true,
-          "change": "New high-signal event entered the brief.",
-          "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
-        },
-        {
-          "id": "ecf403101993eb",
-          "cat": "India",
-          "title": "Canada wants a US alternative. Is India the answer? Modi visit puts trade deal in focus",
-          "summary": "India and Canada are close to finalizing a Comprehensive Economic Partnership Agreement during Prime Minister Narendra Modi's upcoming visit. Canada is offering critical resources, while India provides a large consumer market and skilled workforce.",
-          "why": "Trade developments can affect currencies, business costs, market access and the external balance of the economies involved.",
-          "publishedAt": "2026-12-10T08:20:40+00:00",
-          "firstSeen": "2026-12-10T08:20:40+00:00",
-          "importanceScore": 9.3,
-          "sourceCount": 1,
-          "sourceQuality": "tier-2",
-          "verified": false,
-          "confidence": "low",
-          "lifecycle": "Continuing",
-          "changed": false,
-          "change": "No material change since the previous brief.",
-          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/canada-wants-a-us-alternative-is-india-the-answer-modi-visit-puts-trade-deal-in-focus/articleshow/136615718.cms"
-        },
-        {
-          "id": "a53154150f1e61",
-          "cat": "AI",
-          "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-          "summary": "Nscale is putting its 8-gigawatt data center in West Virginia on ice as it struggles to secure financing for the facility. This year, the company has reportedly committed over $40 billion in equity investments in other AI companies, and it has offered to prop up prices for its GPUs on the resale market if a data center owner goes belly-up.",
-          "why": "This matters because it could change AI capabilities, costs, adoption, regulation or competitive positioning.",
-          "publishedAt": "2026-12-10T14:58:02+00:00",
-          "firstSeen": "2026-12-10T14:58:02+00:00",
-          "importanceScore": 9.2,
-          "sourceCount": 1,
-          "sourceQuality": "tier-2",
-          "verified": false,
-          "confidence": "low",
-          "lifecycle": "New",
-          "changed": true,
-          "change": "New high-signal event entered the brief.",
-          "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
-        }
-      ]
-    },
-    {
       "at": "2026-12-12T01:32:58.816133+00:00",
       "changeSummary": {
         "new": 5,
@@ -519,262 +401,91 @@
           "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/modi-calls-india-canada-trade-pact-a-historic-milestone-eyes-50-billion-trade-by-2030/videoshow/136692575.cms"
         }
       ]
+    },
+    {
+      "at": "2026-12-14T10:46:55.196003+00:00",
+      "changeSummary": {
+        "new": 3,
+        "updated": 1,
+        "continuing": 0
+      },
+      "stories": [
+        {
+          "id": "5c2da658c591f1",
+          "cat": "World",
+          "title": "Magnitude 5.8 quake kills 61 in Gansu, injures over 100",
+          "summary": "At least 61 people have died and more than 100 have been injured after a magnitude 5.8 earthquake struck Gansu province’s Huining county in Baiyin city at 05:13 local time Monday (21:13 GMT Sunday). The quake was 10 km deep, damaged thousands of buildings, caused some structures to collapse and left dozens trapped. Rescue work is hampered by snowy weather and icy roads, and two additional deaths were reported in the neighbouring autonomous region of Ningxia.",
+          "why": "The event shows the difficulty of conducting rescue operations in remote, winter‑affected areas.",
+          "publishedAt": "2026-12-14T09:43:56+00:00",
+          "firstSeen": "2026-12-14T09:43:56+00:00",
+          "importanceScore": 14.8,
+          "sourceCount": 1,
+          "sourceQuality": "tier-1",
+          "verified": true,
+          "confidence": "high",
+          "lifecycle": "New",
+          "changed": true,
+          "change": "New high-signal event entered the brief.",
+          "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "cd9720044bfd33",
+          "cat": "World",
+          "title": "Nigeria ranks second deadliest conflict nation in 2026",
+          "summary": "A conflict‑monitor report found that Nigeria was the world’s second‑deadliest country for armed conflict in 2026, after Ukraine, with a conflict‑related death occurring roughly every 34 minutes. More than 15,400 people were killed in the twelve months to 30 November, averaging about 42 deaths per day. The increase is attributed to expanding jihadist activity, armed banditry and intercommunal clashes, particularly in Borno state.",
+          "why": "The high mortality hampers development, humanitarian assistance and regional stability.",
+          "publishedAt": "2026-12-14T10:00:36+00:00",
+          "firstSeen": "2026-12-14T10:00:36+00:00",
+          "importanceScore": 14.6,
+          "sourceCount": 1,
+          "sourceQuality": "tier-1",
+          "verified": true,
+          "confidence": "medium",
+          "lifecycle": "New",
+          "changed": true,
+          "change": "New high-signal event entered the brief.",
+          "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "7ab3e88499fae2",
+          "cat": "World",
+          "title": "Scores killed as earthquake strikes mountainous Chinese region",
+          "summary": "Sign In Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live Documentaries Scores of people have been killed and more than 100 injured in a magnitude 5.8 earthquake which struck Gansu province in China's north-west, state media reports. The quake hit Huining county in Baiyin city at 05:13 local time (21:13 GMT) Monday.",
+          "why": "This matters because it could expand treatment options or demonstrate a clinically meaningful new medical technology.",
+          "publishedAt": "2026-12-14T09:19:52+00:00",
+          "firstSeen": "2026-12-14T09:19:52+00:00",
+          "importanceScore": 14.6,
+          "sourceCount": 1,
+          "sourceQuality": "tier-1",
+          "verified": false,
+          "confidence": "low",
+          "lifecycle": "New",
+          "changed": true,
+          "change": "New high-signal event entered the brief.",
+          "url": "https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "f680803b2e45af",
+          "cat": "AI",
+          "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+          "summary": "Then there will be three next generation devices in the fall: the iPhone 20 Pro, iPhone 20 Pro Max, and iPhone Duo 2 (though the names could change). Apple could also launch its very first smart glasses, likely at the Worldwide Developers Conference in 2027, though we’ll see whether the company can adequately address privacy concerns .",
+          "why": "This matters because it could change AI capabilities, costs, adoption, regulation or competitive positioning.",
+          "publishedAt": "2026-12-13T21:51:05+00:00",
+          "firstSeen": "2026-12-13T21:51:05+00:00",
+          "importanceScore": 8.8,
+          "sourceCount": 1,
+          "sourceQuality": "tier-2",
+          "verified": false,
+          "confidence": "low",
+          "lifecycle": "Updated",
+          "changed": true,
+          "change": "Its significance score fell as the evidence changed.",
+          "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"
+        }
+      ]
     }
   ],
   "events": {
-    "f3ea15ccd6c054": {
-      "id": "f3ea15ccd6c054",
-      "firstSeen": "2026-12-06T14:08:35+00:00",
-      "snapshots": [
-        {
-          "at": "2026-12-06T17:55:13.352886+00:00",
-          "title": "WHO chief warns violence in eastern DRC threatens Ebola outbreak control",
-          "summary": "The World Health Organization Director‑General Dr Tedros Adhanom Ghebreyesus said that fighting in three eastern regions of the Democratic Republic of the Congo is actively derailing the response to an unprecedented Ebola outbreak, where more than 95 % of cases have been reported. He warned that continued armed conflict, attacks on civilians and health workers could make containment “nearly impossible” and risk the epidemic spiralling out of control.",
-          "importanceScore": 15.3,
-          "sourceCount": 1,
-          "sourceQuality": "tier-1",
-          "verified": true,
-          "confidence": "high",
-          "lifecycle": "New",
-          "changed": true,
-          "change": "New high-signal event entered the brief."
-        },
-        {
-          "at": "2026-12-07T00:17:36.781130+00:00",
-          "title": "WHO chief warns violence in eastern DR Congo threatens Ebola response",
-          "summary": "The World Health Organization’s Director‑General, Dr Tedros Adhanom Ghebreyesus, said that relentless fighting in three eastern regions of the Democratic Republic of Congo is actively derailing the response to an unprecedented Ebola outbreak. More than 95 % of reported cases are in those conflict‑affected areas, and he warned that if the violence continues containing the outbreak could become nearly impossible.",
-          "importanceScore": 14.3,
-          "sourceCount": 1,
-          "sourceQuality": "tier-1",
-          "verified": true,
-          "confidence": "high",
-          "lifecycle": "Continuing",
-          "changed": false,
-          "change": "No material change since the previous brief."
-        },
-        {
-          "at": "2026-12-07T09:52:23.094006+00:00",
-          "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
-          "summary": "Sign In Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live Documentaries An unprecedented outbreak of Ebola is at risk of spiralling out of control due to \"relentless fighting\" in the Democratic Republic of the Congo, the head of the World Health Organization (WHO) has warned. He warned that if the violence did not stop, containing the outbreak will become \"nearly impossible\".",
-          "importanceScore": 13.3,
-          "sourceCount": 1,
-          "sourceQuality": "tier-1",
-          "verified": false,
-          "confidence": "low",
-          "lifecycle": "Updated",
-          "changed": true,
-          "change": "Material details changed since the previous brief."
-        }
-      ],
-      "lastSeen": "2026-12-07T09:52:23.094006+00:00",
-      "cat": "World",
-      "latestTitle": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
-      "latestSummary": "Sign In Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live Documentaries An unprecedented outbreak of Ebola is at risk of spiralling out of control due to \"relentless fighting\" in the Democratic Republic of the Congo, the head of the World Health Organization (WHO) has warned. He warned that if the violence did not stop, containing the outbreak will become \"nearly impossible\".",
-      "why": "This matters because it could expand treatment options or demonstrate a clinically meaningful new medical technology.",
-      "url": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss"
-    },
-    "058a7a4d89fed4": {
-      "id": "058a7a4d89fed4",
-      "firstSeen": "2026-12-06T16:45:33+00:00",
-      "snapshots": [
-        {
-          "at": "2026-12-06T17:55:13.352886+00:00",
-          "title": "Thousands march on Brooklyn Bridge demanding justice for slain immigrant chef",
-          "summary": "Thousands of protesters crossed New York City’s Brooklyn Bridge on Saturday calling for justice for Liang Jie Cai, a 42‑year‑old Chinese‑immigrant chef who was violently attacked on the subway on 25 November and died nine days later. Three teenagers, aged 12, 15 and 17, have been arrested on charges including attempted murder and assault. Local officials, including Assembly member‑elect Chris McCreight, urged the case be investigated as a hate crime.",
-          "importanceScore": 14.4,
-          "sourceCount": 1,
-          "sourceQuality": "tier-1",
-          "verified": true,
-          "confidence": "high",
-          "lifecycle": "New",
-          "changed": true,
-          "change": "New high-signal event entered the brief."
-        },
-        {
-          "at": "2026-12-07T00:17:36.781130+00:00",
-          "title": "Thousands march on Brooklyn Bridge demanding justice for immigrant chef",
-          "summary": "On Saturday, thousands of New Yorkers crossed the Brooklyn Bridge to protest the death of Liang Jie Cai, a 42‑year‑old Chinese immigrant chef who was beaten on a subway train on 25 November and died nine days later. Police have arrested three teenagers, aged 12, 15 and 17, who face charges of attempted murder and assault. City officials have called for the incident to be investigated as a possible hate crime.",
-          "importanceScore": 13.4,
-          "sourceCount": 1,
-          "sourceQuality": "tier-1",
-          "verified": true,
-          "confidence": "high",
-          "lifecycle": "Continuing",
-          "changed": false,
-          "change": "No material change since the previous brief."
-        },
-        {
-          "at": "2026-12-07T09:52:23.094006+00:00",
-          "title": "Thousands march on Brooklyn Bridge demanding justice for slain Chinese immigrant chef",
-          "summary": "Thousands of protesters crossed the Brooklyn Bridge on Saturday calling for justice for Liang Jie Cai, a 42‑year‑old Chinese‑immigrant chef who was attacked on a subway train on 25 November and died nine days later in a Brooklyn hospital. Two teenagers and a 12‑year‑old have been arrested and face charges of attempted murder and assault. Local officials have urged that the case be investigated as a hate crime.",
-          "importanceScore": 14.0,
-          "sourceCount": 1,
-          "sourceQuality": "tier-1",
-          "verified": true,
-          "confidence": "high",
-          "lifecycle": "Updated",
-          "changed": true,
-          "change": "Material facts or figures changed since the previous brief."
-        }
-      ],
-      "lastSeen": "2026-12-07T09:52:23.094006+00:00",
-      "cat": "World",
-      "latestTitle": "Thousands march on Brooklyn Bridge demanding justice for slain Chinese immigrant chef",
-      "latestSummary": "Thousands of protesters crossed the Brooklyn Bridge on Saturday calling for justice for Liang Jie Cai, a 42‑year‑old Chinese‑immigrant chef who was attacked on a subway train on 25 November and died nine days later in a Brooklyn hospital. Two teenagers and a 12‑year‑old have been arrested and face charges of attempted murder and assault. Local officials have urged that the case be investigated as a hate crime.",
-      "why": "The demonstration reflects public concern over anti‑Asian violence and pressures authorities to examine hate‑crime motives.",
-      "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss"
-    },
-    "fa732e0e3e094b": {
-      "id": "fa732e0e3e094b",
-      "firstSeen": "2026-12-06T12:46:49+00:00",
-      "snapshots": [
-        {
-          "at": "2026-12-06T17:55:13.352886+00:00",
-          "title": "India and US close to finalising first tranche of bilateral trade pact, says minister",
-          "summary": "Commerce and Industry Minister Piyush Goyal said India and the United States are in talks to finalise the first tranche of their bilateral trade agreement, reflecting strong economic ties. He also said India is negotiating a free‑trade agreement with Canada and that Prime Minister Narendra Modi will travel to Canada soon for further discussions on these deals.",
-          "importanceScore": 11.6,
-          "sourceCount": 2,
-          "sourceQuality": "tier-2",
-          "verified": false,
-          "confidence": "medium",
-          "lifecycle": "New",
-          "changed": true,
-          "change": "New high-signal event entered the brief."
-        },
-        {
-          "at": "2026-12-07T00:17:36.781130+00:00",
-          "title": "India to soon finalize first tranche of US trade pact, says minister",
-          "summary": "Trade minister Piyush Goyal said India will soon finalize the first tranche of the bilateral trade agreement with the United States, as reported by the Economic Times. The article contains only this statement and does not provide details on the pact’s contents or timeline.",
-          "importanceScore": 11.6,
-          "sourceCount": 2,
-          "sourceQuality": "tier-2",
-          "verified": false,
-          "confidence": "medium",
-          "lifecycle": "Updated",
-          "changed": true,
-          "change": "Material details changed since the previous brief."
-        }
-      ],
-      "lastSeen": "2026-12-07T00:17:36.781130+00:00",
-      "cat": "India",
-      "latestTitle": "India to soon finalize first tranche of US trade pact, says minister",
-      "latestSummary": "Trade minister Piyush Goyal said India will soon finalize the first tranche of the bilateral trade agreement with the United States, as reported by the Economic Times. The article contains only this statement and does not provide details on the pact’s contents or timeline.",
-      "why": "The announcement signals progress in India‑US economic relations that could influence future trade volumes.",
-      "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/will-soon-finalise-good-first-tranche-of-india-us-bilateral-trade-pact-piyush-goyal/articleshow/136499880.cms"
-    },
-    "e28a41583cd919": {
-      "id": "e28a41583cd919",
-      "firstSeen": "2026-12-06T13:27:07+00:00",
-      "snapshots": [
-        {
-          "at": "2026-12-07T00:17:36.781130+00:00",
-          "title": "Canadian mining company Barrick suspends operations at Pakistan project after deadly attack",
-          "summary": "Canadian mining company Barrick suspended all operations at its Reko Diq copper and gold project in southwestern Pakistan after a group of militants killed eight hostages, including an Australian and two South Africans, as authorities Sunday mulled how to further beef up security in the region and elsewhere in the country. Militants kill 8 in attack at Canadian company Barrick's Pakistan gold mine: officials ‌‌Militants exploded a car packed with 2,000 kilograms (4,500 pounds) of explosives near the copper-gold mine project in Saturday's attack, before taking over two dozen hostages, officials said on Sunday.",
-          "importanceScore": 13.2,
-          "sourceCount": 1,
-          "sourceQuality": "tier-1",
-          "verified": false,
-          "confidence": "low",
-          "lifecycle": "New",
-          "changed": true,
-          "change": "New high-signal event entered the brief."
-        },
-        {
-          "at": "2026-12-07T09:52:23.094006+00:00",
-          "title": "Canadian mining company Barrick suspends operations at Pakistan project after deadly attack",
-          "summary": "Canadian mining company Barrick suspended all operations at its Reko Diq copper and gold project in southwestern Pakistan after a group of militants killed eight hostages, including an Australian and two South Africans, as authorities Sunday mulled how to further beef up security in the region and elsewhere in the country. Militants kill 8 in attack at Canadian company Barrick's Pakistan gold mine: officials ‌‌Militants exploded a car packed with 2,000 kilograms (4,500 pounds) of explosives near the copper-gold mine project in Saturday's attack, before taking over two dozen hostages, officials said on Sunday.",
-          "importanceScore": 12.2,
-          "sourceCount": 1,
-          "sourceQuality": "tier-1",
-          "verified": false,
-          "confidence": "low",
-          "lifecycle": "Continuing",
-          "changed": false,
-          "change": "No material change since the previous brief."
-        }
-      ],
-      "lastSeen": "2026-12-07T09:52:23.094006+00:00",
-      "cat": "Canada",
-      "latestTitle": "Canadian mining company Barrick suspends operations at Pakistan project after deadly attack",
-      "latestSummary": "Canadian mining company Barrick suspended all operations at its Reko Diq copper and gold project in southwestern Pakistan after a group of militants killed eight hostages, including an Australian and two South Africans, as authorities Sunday mulled how to further beef up security in the region and elsewhere in the country. Militants kill 8 in attack at Canadian company Barrick's Pakistan gold mine: officials ‌‌Militants exploded a car packed with 2,000 kilograms (4,500 pounds) of explosives near the copper-gold mine project in Saturday's attack, before taking over two dozen hostages, officials said on Sunday.",
-      "why": "This matters because it could affect Canada’s economy, major industries, investment, jobs or household costs.",
-      "url": "https://www.cbc.ca/news/world/barrick-suspends-operations-at-pakistan-mining-project-9.7449976?cmp=rss"
-    },
-    "5610aa2826df81": {
-      "id": "5610aa2826df81",
-      "firstSeen": "2026-12-06T18:43:18+00:00",
-      "snapshots": [
-        {
-          "at": "2026-12-07T00:17:36.781130+00:00",
-          "title": "Tariff worries fail to dull US market's pull for Indian exporters",
-          "summary": "Indian exporters are increasingly focusing on the American market due to its potential for large volume orders. New Delhi: For Indian exporters, the American market has an irresistible pull: the prospect of landing a single order running into hundreds of thousands of pieces.",
-          "importanceScore": 11.0,
-          "sourceCount": 1,
-          "sourceQuality": "tier-2",
-          "verified": false,
-          "confidence": "low",
-          "lifecycle": "New",
-          "changed": true,
-          "change": "New high-signal event entered the brief."
-        }
-      ],
-      "lastSeen": "2026-12-07T00:17:36.781130+00:00",
-      "cat": "India",
-      "latestTitle": "Tariff worries fail to dull US market's pull for Indian exporters",
-      "latestSummary": "Indian exporters are increasingly focusing on the American market due to its potential for large volume orders. New Delhi: For Indian exporters, the American market has an irresistible pull: the prospect of landing a single order running into hundreds of thousands of pieces.",
-      "why": "Trade developments can affect currencies, business costs, market access and the external balance of the economies involved.",
-      "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/tariff-worries-fail-to-dull-us-markets-pull-for-indian-exporters/articleshow/136507154.cms"
-    },
-    "a53a8e2932874e": {
-      "id": "a53a8e2932874e",
-      "firstSeen": "2026-12-06T07:51:41+00:00",
-      "snapshots": [
-        {
-          "at": "2026-12-07T00:17:36.781130+00:00",
-          "title": "SpiceJet Q4 FY26 net loss widens to Rs 705 crore; announces fundraise",
-          "summary": "SpiceJet posted a net loss of Rs 705 crore for the fourth quarter of FY 2026, a widening from the prior period. The earnings release highlighted the loss and a plan to raise fresh capital. Managing Director Ajay Singh said the fundraise is intended to put the airline on a “stable footing.”",
-          "importanceScore": 10.1,
-          "sourceCount": 1,
-          "sourceQuality": "tier-2",
-          "verified": false,
-          "confidence": "medium",
-          "lifecycle": "New",
-          "changed": true,
-          "change": "New high-signal event entered the brief."
-        }
-      ],
-      "lastSeen": "2026-12-07T00:17:36.781130+00:00",
-      "cat": "Indian Markets",
-      "latestTitle": "SpiceJet Q4 FY26 net loss widens to Rs 705 crore; announces fundraise",
-      "latestSummary": "SpiceJet posted a net loss of Rs 705 crore for the fourth quarter of FY 2026, a widening from the prior period. The earnings release highlighted the loss and a plan to raise fresh capital. Managing Director Ajay Singh said the fundraise is intended to put the airline on a “stable footing.”",
-      "why": "The loss and planned capital raise signal ongoing financial pressure and could affect shareholder value.",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/earnings/spicejet-posts-rs-1843-crore-net-loss-in-fy26-revenue-falls-12-yoy/articleshow/136495774.cms"
-    },
-    "eab50b67c3f247": {
-      "id": "eab50b67c3f247",
-      "firstSeen": "2026-12-06T04:27:33+00:00",
-      "snapshots": [
-        {
-          "at": "2026-12-07T00:17:36.781130+00:00",
-          "title": "Empower India among four penny stocks that fell up to 71% in six months",
-          "summary": "Economic Times reported that Empower India was one of four Indian penny‑stock shares that experienced a price decline of up to 71 % over the previous six‑month period. The drop was observed across the group of low‑priced equities, indicating significant volatility in that segment of the market.",
-          "importanceScore": 9.1,
-          "sourceCount": 1,
-          "sourceQuality": "tier-2",
-          "verified": false,
-          "confidence": "medium",
-          "lifecycle": "New",
-          "changed": true,
-          "change": "New high-signal event entered the brief."
-        }
-      ],
-      "lastSeen": "2026-12-07T00:17:36.781130+00:00",
-      "cat": "Indian Markets",
-      "latestTitle": "Empower India among four penny stocks that fell up to 71% in six months",
-      "latestSummary": "Economic Times reported that Empower India was one of four Indian penny‑stock shares that experienced a price decline of up to 71 % over the previous six‑month period. The drop was observed across the group of low‑priced equities, indicating significant volatility in that segment of the market.",
-      "why": "It highlights the heightened risk for investors in penny‑stock and small‑cap equities.",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/empower-india-among-4-penny-stocks-that-crashed-up-to-71-in-six-months/slideshow/136493244.cms"
-    },
     "1712e78f22de66": {
       "id": "1712e78f22de66",
       "firstSeen": "2026-12-07T09:00:00+00:00",
@@ -812,56 +523,6 @@
       "latestSummary": "All six of Canada’s major banks have revised their forecasts, indicating that the Bank of Canada is likely to raise its policy rate from the current 2.5 % to 2.75 % within the week. The expectation follows the latest jobs and GDP data, which keep inflation concerns high. The banks note that a further increase could add pressure to an already weak economy.",
       "why": "Inflation data can shift expectations for central-bank interest rates, bond yields, borrowing costs and household purchasing power.",
       "url": "https://www.cbc.ca/news/business/bank-of-canada-raising-interest-rates-9.6932058?cmp=rss"
-    },
-    "57dfda0eabb386": {
-      "id": "57dfda0eabb386",
-      "firstSeen": "2026-12-07T07:27:16+00:00",
-      "snapshots": [
-        {
-          "at": "2026-12-07T09:52:23.094006+00:00",
-          "title": "Pakistan accuses India's spy agency of masterminding copper mine attack",
-          "summary": "Pakistan's interior minister Mohsin Naqvi told a news conference on Sunday they had evidence that India's Research & Analysis Wing was behind the attack. On Saturday, attackers took about two dozen people hostageat the Reko Diq mining project in Pakistan's Balochistan region.",
-          "importanceScore": 13.5,
-          "sourceCount": 1,
-          "sourceQuality": "tier-1",
-          "verified": false,
-          "confidence": "low",
-          "lifecycle": "New",
-          "changed": true,
-          "change": "New high-signal event entered the brief."
-        }
-      ],
-      "lastSeen": "2026-12-07T09:52:23.094006+00:00",
-      "cat": "World",
-      "latestTitle": "Pakistan accuses India's spy agency of masterminding copper mine attack",
-      "latestSummary": "Pakistan's interior minister Mohsin Naqvi told a news conference on Sunday they had evidence that India's Research & Analysis Wing was behind the attack. On Saturday, attackers took about two dozen people hostageat the Reko Diq mining project in Pakistan's Balochistan region.",
-      "why": "This matters because it could affect economic conditions, trade, technology, public systems or international decisions.",
-      "url": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss"
-    },
-    "f620edcdee6bc3": {
-      "id": "f620edcdee6bc3",
-      "firstSeen": "2026-12-07T06:23:47+00:00",
-      "snapshots": [
-        {
-          "at": "2026-12-07T09:52:23.094006+00:00",
-          "title": "Tech picks: Tata Motors, Cohance among 5 stocks to buy for up to 20% returns in short term",
-          "summary": "In the current week, the RBI's Monetary Policy Committee meeting from December 2–4 will be the key domestic event, with the policy announcement scheduled for Friday, December 4. Here are 5 stocks to buy for up to 20% returns in short term BDL has staged a robust recovery from the oversold zone of 990-1000, successfully reclaiming its 20 and 50 DEMA.",
-          "importanceScore": 12.3,
-          "sourceCount": 1,
-          "sourceQuality": "tier-2",
-          "verified": false,
-          "confidence": "low",
-          "lifecycle": "New",
-          "changed": true,
-          "change": "New high-signal event entered the brief."
-        }
-      ],
-      "lastSeen": "2026-12-07T09:52:23.094006+00:00",
-      "cat": "Indian Markets",
-      "latestTitle": "Tech picks: Tata Motors, Cohance among 5 stocks to buy for up to 20% returns in short term",
-      "latestSummary": "In the current week, the RBI's Monetary Policy Committee meeting from December 2–4 will be the key domestic event, with the policy announcement scheduled for Friday, December 4. Here are 5 stocks to buy for up to 20% returns in short term BDL has staged a robust recovery from the oversold zone of 990-1000, successfully reclaiming its 20 and 50 DEMA.",
-      "why": "RBI action or currency-market developments can affect rupee volatility, hedging costs and foreign-exchange conditions for businesses and investors.",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-tata-motors-cohance-among-5-stocks-to-buy-for-up-to-20-returns-in-short-term/slideshow/136517642.cms"
     },
     "1c4b45f32b14d5": {
       "id": "1c4b45f32b14d5",
@@ -2399,12 +2060,25 @@
           "lifecycle": "New",
           "changed": true,
           "change": "New high-signal event entered the brief."
+        },
+        {
+          "at": "2026-12-14T10:46:55.196003+00:00",
+          "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+          "summary": "Then there will be three next generation devices in the fall: the iPhone 20 Pro, iPhone 20 Pro Max, and iPhone Duo 2 (though the names could change). Apple could also launch its very first smart glasses, likely at the Worldwide Developers Conference in 2027, though we’ll see whether the company can adequately address privacy concerns .",
+          "importanceScore": 8.8,
+          "sourceCount": 1,
+          "sourceQuality": "tier-2",
+          "verified": false,
+          "confidence": "low",
+          "lifecycle": "Updated",
+          "changed": true,
+          "change": "Its significance score fell as the evidence changed."
         }
       ],
-      "lastSeen": "2026-12-13T22:53:11.953641+00:00",
+      "lastSeen": "2026-12-14T10:46:55.196003+00:00",
       "cat": "AI",
       "latestTitle": "In 2027, Apple could launch smart glasses and so many iPhones",
-      "latestSummary": "Then there will be three next generation devices in the fall: the iPhone 20 Pro, iPhone 20 Pro Max, and iPhone Duo 2 (though the names could change). Apple could also launch its very first smart glasses, likely at the Worldwide Developers Conference in 2027, though we’ll see whether the company can adequately address privacy concerns.",
+      "latestSummary": "Then there will be three next generation devices in the fall: the iPhone 20 Pro, iPhone 20 Pro Max, and iPhone Duo 2 (though the names could change). Apple could also launch its very first smart glasses, likely at the Worldwide Developers Conference in 2027, though we’ll see whether the company can adequately address privacy concerns .",
       "why": "This matters because it could change AI capabilities, costs, adoption, regulation or competitive positioning.",
       "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"
     },
@@ -2432,7 +2106,82 @@
       "latestSummary": "GE Vernova T&D topped the list of fastest wealth creators between 2021 and 2026, delivering a five-year total return CAGR of 99%. Hitachi Energy ranked third among the fastest wealth creators, delivering a five-year total return CAGR of 78%.",
       "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/up-to-99-cagr-in-5-years-here-are-the-markets-10-fastest-wealth-creators-from-2021-2026/slideshow/136695733.cms"
+    },
+    "5c2da658c591f1": {
+      "id": "5c2da658c591f1",
+      "firstSeen": "2026-12-14T09:43:56+00:00",
+      "snapshots": [
+        {
+          "at": "2026-12-14T10:46:55.196003+00:00",
+          "title": "Magnitude 5.8 quake kills 61 in Gansu, injures over 100",
+          "summary": "At least 61 people have died and more than 100 have been injured after a magnitude 5.8 earthquake struck Gansu province’s Huining county in Baiyin city at 05:13 local time Monday (21:13 GMT Sunday). The quake was 10 km deep, damaged thousands of buildings, caused some structures to collapse and left dozens trapped. Rescue work is hampered by snowy weather and icy roads, and two additional deaths were reported in the neighbouring autonomous region of Ningxia.",
+          "importanceScore": 14.8,
+          "sourceCount": 1,
+          "sourceQuality": "tier-1",
+          "verified": true,
+          "confidence": "high",
+          "lifecycle": "New",
+          "changed": true,
+          "change": "New high-signal event entered the brief."
+        }
+      ],
+      "lastSeen": "2026-12-14T10:46:55.196003+00:00",
+      "cat": "World",
+      "latestTitle": "Magnitude 5.8 quake kills 61 in Gansu, injures over 100",
+      "latestSummary": "At least 61 people have died and more than 100 have been injured after a magnitude 5.8 earthquake struck Gansu province’s Huining county in Baiyin city at 05:13 local time Monday (21:13 GMT Sunday). The quake was 10 km deep, damaged thousands of buildings, caused some structures to collapse and left dozens trapped. Rescue work is hampered by snowy weather and icy roads, and two additional deaths were reported in the neighbouring autonomous region of Ningxia.",
+      "why": "The event shows the difficulty of conducting rescue operations in remote, winter‑affected areas.",
+      "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss"
+    },
+    "cd9720044bfd33": {
+      "id": "cd9720044bfd33",
+      "firstSeen": "2026-12-14T10:00:36+00:00",
+      "snapshots": [
+        {
+          "at": "2026-12-14T10:46:55.196003+00:00",
+          "title": "Nigeria ranks second deadliest conflict nation in 2026",
+          "summary": "A conflict‑monitor report found that Nigeria was the world’s second‑deadliest country for armed conflict in 2026, after Ukraine, with a conflict‑related death occurring roughly every 34 minutes. More than 15,400 people were killed in the twelve months to 30 November, averaging about 42 deaths per day. The increase is attributed to expanding jihadist activity, armed banditry and intercommunal clashes, particularly in Borno state.",
+          "importanceScore": 14.6,
+          "sourceCount": 1,
+          "sourceQuality": "tier-1",
+          "verified": true,
+          "confidence": "medium",
+          "lifecycle": "New",
+          "changed": true,
+          "change": "New high-signal event entered the brief."
+        }
+      ],
+      "lastSeen": "2026-12-14T10:46:55.196003+00:00",
+      "cat": "World",
+      "latestTitle": "Nigeria ranks second deadliest conflict nation in 2026",
+      "latestSummary": "A conflict‑monitor report found that Nigeria was the world’s second‑deadliest country for armed conflict in 2026, after Ukraine, with a conflict‑related death occurring roughly every 34 minutes. More than 15,400 people were killed in the twelve months to 30 November, averaging about 42 deaths per day. The increase is attributed to expanding jihadist activity, armed banditry and intercommunal clashes, particularly in Borno state.",
+      "why": "The high mortality hampers development, humanitarian assistance and regional stability.",
+      "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss"
+    },
+    "7ab3e88499fae2": {
+      "id": "7ab3e88499fae2",
+      "firstSeen": "2026-12-14T09:19:52+00:00",
+      "snapshots": [
+        {
+          "at": "2026-12-14T10:46:55.196003+00:00",
+          "title": "Scores killed as earthquake strikes mountainous Chinese region",
+          "summary": "Sign In Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live Documentaries Scores of people have been killed and more than 100 injured in a magnitude 5.8 earthquake which struck Gansu province in China's north-west, state media reports. The quake hit Huining county in Baiyin city at 05:13 local time (21:13 GMT) Monday.",
+          "importanceScore": 14.6,
+          "sourceCount": 1,
+          "sourceQuality": "tier-1",
+          "verified": false,
+          "confidence": "low",
+          "lifecycle": "New",
+          "changed": true,
+          "change": "New high-signal event entered the brief."
+        }
+      ],
+      "lastSeen": "2026-12-14T10:46:55.196003+00:00",
+      "cat": "World",
+      "latestTitle": "Scores killed as earthquake strikes mountainous Chinese region",
+      "latestSummary": "Sign In Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live Documentaries Scores of people have been killed and more than 100 injured in a magnitude 5.8 earthquake which struck Gansu province in China's north-west, state media reports. The quake hit Huining county in Baiyin city at 05:13 local time (21:13 GMT) Monday.",
+      "why": "This matters because it could expand treatment options or demonstrate a clinically meaningful new medical technology.",
+      "url": "https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss"
     }
   },
-  "updated": "2026-12-13T22:53:11.953641+00:00"
+  "updated": "2026-12-14T10:46:55.196003+00:00"
 }
