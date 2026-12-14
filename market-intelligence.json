@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T20:22:17.657284+00:00",
+  "updated": "2026-12-14T09:10:29.558363+00:00",
   "engine": "Briefly Markets Intelligence v1",
   "policy": "Index direction comes from market data; causal drivers are stated only when collected sources explicitly connect them to the same-direction final move. Otherwise items are labeled context.",
   "markets": {
@@ -31,23 +31,23 @@
     },
     "India": {
       "label": "India",
-      "headline": "Nifty 50 rose 0.79%",
-      "direction": "up",
-      "move": "Nifty 50 +0.79%",
+      "headline": "Nifty 50 fell 0.23%",
+      "direction": "down",
+      "move": "Nifty 50 -0.23%",
       "why": "No single verified causal driver for the final move was established in the collected sources; the items below are context rather than proven causes.",
       "drivers": [
         {
-          "label": "Nifty 50 hovers at 26,000: Can the benchmark reclaim its record high next week? Key resist",
+          "label": "D-Street poised for positive start as GIFT Nifty signals gains",
           "detail": "Relevant same-day market context from the collected source.",
           "kind": "context"
         },
         {
-          "label": "Nifty 50 vs Nikkei 225: Can Indian stock market replicate Japan's 12-year winning streak a",
+          "label": "Sensex Falls 460 Points, Nifty 50 Slips Below 25,850; PSU Bank Stocks Under Pressure",
           "detail": "Relevant same-day market context from the collected source.",
           "kind": "context"
         },
         {
-          "label": "BSE SENSEX Falls 672.68 Points to 83,839.77 as Fed Hike Triggers IT and Reliance Selloff",
+          "label": "India VIX Rises as Sensex, Nifty Lose Opening Gains",
           "detail": "Relevant same-day market context from the collected source.",
           "kind": "context"
         }
@@ -57,65 +57,65 @@
       "primaryIndex": {
         "symbol": "^NSEI",
         "name": "Nifty 50",
-        "price": 25921.8,
-        "previousClose": 25719.45,
-        "change": 202.35,
-        "changePct": 0.79,
+        "price": 25861.0,
+        "previousClose": 25921.8,
+        "change": -60.8,
+        "changePct": -0.23,
         "currency": "INR",
         "exchange": "NSI",
         "timezone": "Asia/Kolkata",
-        "asOf": "2026-12-11T10:11:01+00:00",
+        "asOf": "2026-12-14T09:10:29+00:00",
         "source": "Yahoo Finance daily chart feed"
       },
       "secondaryIndex": {
         "symbol": "^BSESN",
         "name": "Sensex",
-        "price": 84605.19,
-        "previousClose": 83839.77,
-        "change": 765.41,
-        "changePct": 0.91,
+        "price": 84282.99,
+        "previousClose": 84605.19,
+        "change": -322.2,
+        "changePct": -0.38,
         "currency": "INR",
         "exchange": "BSE",
         "timezone": "Asia/Kolkata",
-        "asOf": "2026-12-11T10:12:25+00:00",
+        "asOf": "2026-12-14T08:55:28+00:00",
         "source": "Yahoo Finance daily chart feed"
       },
       "sources": [
         {
-          "name": "Livemint",
-          "title": "Nifty 50 hovers at 26,000: Can the benchmark reclaim its record high next week? Key resistance and support levels - Livemint",
-          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOY1pVakFSeC1pQjM5c1dOLUc2czVnNnF2Y0FURzFfdGdMc3U1aXhjWklpWUs5N2lBaW12VmNoMW1yblJOSG9PZkliRy1XV1ktMEpOYmlPSlI2SFJ2SzNLN1NWWEQwQ1VKNmxkQ0JQdGZvakkwVHBmVTZJeXZYelA4cXRrTk5HYVlQX2d2Z1ZmQ0h4TmxUVUN0YzlBRTF1U1czOVhjNk05YWJ0UXF6V19VUTJoX3N0cGdVQ0g3NW1IdDJXeTRqb1VzeXBMd21CWG1hVXFJR0VJRmlfMWJobm9rVlpqTTRTUldTX05kWHoxMHdvdF9HbjFpdTNWX29OWXdWeF8tcm15YXFZOXl1eEHSAZMCQVVfeXFMT3hXYmdiLVJSLXVHWVJwMUw1V3gxc0RLY2tHMEpiNGlDX1JJeldxUXdxYkZqdzRDQzMtdEFMbS1tZ2wwamdBWlFmbWxhcHR2aGVPYkg2UXhFVXcxZkRUSmtmdGlMTWFLMzVIdXlNRTFZM0pENUlQUW42ckozeXBWMFl5UGhGWkhpdTdNZm0wdWtRWnRXVjZXNXQ3V2hINkw0Yy1OLUJMWElmaXNTYzZsODlPRms2bngwSG95T1M0b2xKeEtBZGpVQ0RRcE9BZms3S2xjVlQ3cjFDLW9ZYVNUbEtZemJWU0VnSmlTQzA4Rjl5UmN0eVgxaUlpRWwwVWZvUXF4UTJUVzRDQjV2bEt1ZmlsV2c?oc=5",
-          "publishedAt": "2026-12-13T13:36:08+00:00"
-        },
-        {
-          "name": "Livemint",
-          "title": "Nifty 50 vs Nikkei 225: Can Indian stock market replicate Japan's 12-year winning streak and deliver sustained gains? - Livemint",
-          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQZDc0TGdrci1yZ3AzWHJDODBUQW9JN3psWE5FUFBQZEx1NWJ2b2xFSncwV2dJeEViTk8zeTdjWVZ2em5mcE5IU2tUZ2NUWXlPYllaVDVjNmhEcERnTTNWaDE4NTVnRVZkamtFa0Nja0NnLVBRN0pQT0dqMDkxV0I4aGpwUzR3UW1HZ1Q3dzlfRXJaZkI5Y0thQ1hsU3BEb3JISl9UXzE2RVd4NC1fOVNRYkVuTVBKTG9HTmRpellrLThlWmxhalhZZm9VUi1XUERjaU9OQWRORGhhdXdGREE1YUZqZmdtdGViWFF1eFIwLU04RjVqOUtscTdrcEhjZS1kMlUtM2Z6bHU3Qml1bWNYZVp30gGXAkFVX3lxTE9yUUhVbFlUZE50TGQ5RnFWWm12OTYtTW5qWV84Z0R4bGpsWGZBTFVLR3hYbmhfLTBibllBM3FpU0Z2RTJqeXRsUHdVMjF6YlUxNWNhUHV2QkxBYXV1SkFTYTFiNXBnMV9rQ2Nqa1AwaEwwTUZIa1hUMzBIMTM1aGlTSE1KUVQxZVU3aFdBRGNMbmU3aTdiTHVoZnE4NzZXMlVqQTZkYkhvOWRhZzhrSDMtUWhWa3RjQXdhdVBTZEprbmlQNGZTTTNfRGVlWjBVMkMwU0I3THpjT1U0X1lVci1lU19qR053elBCM1BaY0NwZkVKNlJ6NE40OFNFMW5WYUpLUkhoWW1PQUpUUWU0ZUZCaHJYZWZvVQ?oc=5",
-          "publishedAt": "2026-12-13T12:02:35+00:00"
-        },
-        {
-          "name": "BBN Times",
-          "title": "BSE SENSEX Falls 672.68 Points to 83,839.77 as Fed Hike Triggers IT and Reliance Selloff - BBN Times",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbW9ldk01bjB1bDJVWkRoQ09LSHNzeVhZcEpJcmdadjJPRTZkTTlacC1hcmEtNE43UkdzbHkyb1hmWTN3SkpObE5jLXBLczd0ZU5LVVV6d1Q5Z2NzOGhGWGYxQkNGaVo2dVY1WFF0aFdZWXpEOHM0d2M2ZlQtVEszREl2RGRSd3otN1RUM0FMNjVORk9WWlplUmF6c2lOeHR4eE9iYm1JYkVmdXNHYVBPUUtudWpJRUZfQXBUNkJITTdYVFBRcGo4?oc=5",
-          "publishedAt": "2026-12-13T09:41:44+00:00"
-        },
-        {
-          "name": "theopenpress.in",
-          "title": "Stock Market Next Week: Inflation, Crude Oil and India-Canada Trade Deal to Shape Sensex and Nifty - theopenpress.in",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQjN2RmVwaTBhLVRkTzVWYVdsNVVlZERxanMtTHRWNXFWOE1pVmQyeVBLTEktb0pac0lJblZBQmFnbEwyNVBvdUM5V2ctUU95U3NRU1RjLWc2VDMzYXZlTVNUTFc5RlRJUGdPRFNhR3BQNzU5MVY2UEowcnZEd2c3emtkN3pjNWRaSl9qcElYU0NaUzRQeEhr?oc=5",
-          "publishedAt": "2026-12-13T16:57:00+00:00"
-        },
-        {
-          "name": "ET BFSI",
-          "title": "Stock markets tumble in early trade; Sensex tanks 700 points - ET BFSI",
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQMDBpODQ4bzYzcldNaWRRYW1EbFdRVUk3Qy15OVJ3eThMdWZ4enpGS0hHMFR3bjB0N0t1U0M3RFRsSzBWcHM1V0ExN256QW0zSkVjc3BfZTJWaGRqV3NtZWtjdS1ndlRlX1FENllfQnh2b0VoMjAtU2Q1MkpXMUJBRllqakNQS0JjLUE3eEdQRDlJampLUTZYTlhSS0RobEhHNnluWmZTTFVub0VRN1hvbzZuc3AxUFBibng2Skd6cHpCdzZnQnF4eTZGMzlzUFF5WFBVdkhhX2NIMTRkOFZ0RFdwV0NrbVVfNlFDZVlVdk9VQdIBvAFBVV95cUxNX1h6aEd1ZllvNmxlVFBuVFY4VUlReE4wSGtGOERWc08ySlJMZGllcEtWUkpCWHI5QWFiNnBUMnNFanI2TWctNUNCZllvOGRZQ3pYZjBFNlcwam5fdlQyUmJaczF5NHNzLWFKRlBXR293OWZHcU4zUmkxZkN6Qm1GdDdXaG1JbVFPbzlUaWlBV0lOUi1wQzNHbGtGOVdLM0JXWFk5MEV5ZVg5WkowV1VINHk2YTd1cnMxNWo3Nw?oc=5",
-          "publishedAt": "2026-12-13T16:26:06+00:00"
-        },
-        {
           "name": "The Economic Times",
-          "title": "FII sell Rs 1,500 crore worth of Indian shares last week. Will falling oil prices offer a year-end repriev - The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNbW1xbjVOeWFtem0tVEFFOWlJbHVlYXA3cndORVBibU4zUUVqTEQ0OWFoaFNOYkpSa29UQkc4bzlVTEVLc1VQS1JkdTRlRkFTeGtBQmlocm83amlUbG5EOGVCREIwU05YYzlERmFFU05QVE5sUENlT1lKS0hjbGV3SkZvY0VBWG5KeDNfVE44YlRtOVZlamJpdHlOdnlZRlN1RS00YnFEa0tidGUzdlBnMzhfZzkyVzcyRUNMTTlfVVVabWRpSHZzT2ZnSDJDbDFyMmFyNjRTYi1NdDRNNVg3RjFRUk4zcHlnckRGSDlUSEVGUXFramZDOHhwN0N6UlRFS1pXS05kMXRsenPSAZACQVVfeXFMTUM2RnpFQ2FSOWFEaFJxRE5ONUF0SXVXcUIwNDZOVHhpYkhmYjNYc3RWQWtyRjBfM1hISEZMdk81TVcwMzV2bk1sbUdRMjZjaV9WMXlCQl9YbXB4aXhkSmg5SUpVOUtwUVRIVVZYX0loYUk4X29VUVlhVG42cHgzb1JUNmo5S0VHVy1TNUdJdjFQYnNSc2MyYmRaSlRCdHh3S2MtUE9JZk45OHduWEg2ZzM5Mzk3STU2T2V6Si1FdXk0dURPS2tySDN4WkZsY1VqeDJHNV9Pd0E1ZmNIa0Z5RTZ1eGJjZUtvem4yQkpucWRnM0ZBdFdMbzVmS0lOblJRUFdYZVFoRVdaWjVkcG14Wm8?oc=5",
-          "publishedAt": "2026-12-13T05:29:34+00:00"
+          "title": "D-Street poised for positive start as GIFT Nifty signals gains - The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNa051QXV1QnB1TkdwZno2YW5LSlFnVWtmQ1R2NzlkamowTVp3bVBjUzB1TDJNa21CQmJyZ1VFU19oTWpHUlRiU19HYzJrdjRGN1VRbUVwbkdIUEMwbkhIRXBaZ2pnSnBjS3BaTE5OdUlEa1NUQ01nV2IxRVNYTDNoakI2TmxOMFRhNk1BZ0t4QnpqWkFSdmlLWE5LRDRLbXdJc1ZoZ1BDV0pEUjdRbU5DeFFaVVpOQjZ6LVJJTmRnSzFqa3llSHBz0gHMAUFVX3lxTFA0SlRJU21CUjFVcUs1Tm9ELXRITC1aTEdkNHlUaHhHMWRiZTBxaW4wem5sZlJfYWtqTFZJb3VNSG1qaHNDSEZqYTVRaXdsMGhjWFlfVGRtOGlvRUptU2VpNF94VGQwVGllUUZicEZZVWUzbDNrLUtrMEZKSWlKcUJWYnpVd2lKQkZKYlBaYVVtM05JLVI4OW5KY0xJZXVTVFZfa1NqMnR5U05rZHVrLXdwakd1MkxGcnVNRTl2aDJaMzZQWlNSSjY2QTcwag?oc=5",
+          "publishedAt": "2026-12-14T00:30:00+00:00"
+        },
+        {
+          "name": "Dalal Street Investment Journal",
+          "title": "Sensex Falls 460 Points, Nifty 50 Slips Below 25,850; PSU Bank Stocks Under Pressure - Dalal Street Investment Journal",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOR2xXNVVsbzFVVm9HbmlJbnNPN0ZwMF9fUEZhVkxuTUtadkNFYmNfaFJzZVBWVTZEYUNYek9ydG9WOGpZcnlNNFdsUzAxX21Cak92RGxlTXlPVExaNEVQOFRYemJ2NGNjbVhMLVJyN3hYd21XZU1veEJ5MEh6Y0ZDejVjZ3Q3R1doSTQ3aUhySHVONURGU0NwWU1fem45OW1rMUYtS2dxYzl2RVVxa2tlRzAyMC00NERheHhQN3ZmZzVSZVB3NGlZM0tn?oc=5",
+          "publishedAt": "2026-12-14T06:55:34+00:00"
+        },
+        {
+          "name": "HDFC Sky",
+          "title": "India VIX Rises as Sensex, Nifty Lose Opening Gains - HDFC Sky",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOV2hodkY5UmRlNVE0aWNwUlZxUzlvaUlzaW5vb0t4VXRMdWdHYjNkZ0hSZi00RHprTS1QMXRfcE1mUmtQU1FlMEg0YjQweV9kX0JtVmhFQVpMU2NJSm0zMENkU0dZdjgwTHBQcXA4UktCUkt1VzlXSlVOSDhGZzZsYmNodklYcGpLTkxQNDVBM2F6NVRDcTZST09UVi1wMWVveDVMUzBvZzA1cWhncWJ5T3UtN0otR1kzQl9Z?oc=5",
+          "publishedAt": "2026-12-14T05:39:38+00:00"
+        },
+        {
+          "name": "HDFC Sky",
+          "title": "Sensex, Nifty Flat as Oil Prices Rise; Sun Pharma Gains - HDFC Sky",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNTI1MzkxSTM1X0hMUTFVTENOcVl0MDhHdmxKMlkwU2R0OWNXVEFya2FsQTBsLW9PQk5maEVydmd6SkhubUFEV01oTjRyYnU3WkQzaUhTUTFpalI1WWthYUI1cnlYdUJlN054dkRKb2FaVmdhQmlsTHJSMlZvZldfUmN0Y09sN1ZTa056UHNpa2ZNSjlNaEVQNHN6NlI0Z05rLVladElLVWVTX2c2VHN5aHNJdGMxOGkwbnF4aWRHZExKcXhiVWZpclFwOFI1UQ?oc=5",
+          "publishedAt": "2026-12-14T04:52:18+00:00"
+        },
+        {
+          "name": "India Today",
+          "title": "Sensex, Nifty trade higher but pare opening gains; Sun Pharma, media stocks lead - India Today",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM1U2QXBCWDhtUE1MMkxaWW5wNDZRRjRXdWs3U19yd3VKaTNMVDJtbWU1X1dLd3BxdWh2c2pYV3QxMzdOMHdud1g0c09Sbl82Ujc5MENlaVlhVGNIdE1XRHg2dlc5Zjl5UXA4MDFVMlB0SW84SE1UWHprUXZoVVV1TGY2SGtLUm9BaTNKRTE4elZIWTZQMHllUV9obkIxd1A3QlB1VlZrNEFjWFVMNlppNW5JVlZQcFpRSFhGWHdGR0pGb0HSAcgBQVVfeXFMTnd0UFZjWDA1NDZXSWR0azQ3OVlpZFFzbEhncXBuR191Q04xSmRqNXFyUTh1Zkc0WGYxSTBNTi1VTE9XNHBsQ2g4dUNwNFl3UFlsTzdWbS1TeUtSU2JvRDhUVkxMMFFqbkRpU2VtNThSeEdhX2ZYYVQtSWhueWZPekI1OUQ4MG1Tek9TLWw3M0lTSnI1b1Z0bnNXN1pQLVJrQmY4aWxWZzJzRnM3S1U3NTU1SlpEVjlJSUJnSEZSbGdNYUpsdndNcmo?oc=5",
+          "publishedAt": "2026-12-14T03:49:56+00:00"
+        },
+        {
+          "name": "NDTV Profit",
+          "title": "Stock Market Today: Sensex Volatile, Nifty Near 25,850; Paradeep Phosphates Rallies 10%, Swiggy Tumbles 6% - NDTV Profit",
+          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPZVBEMV9oLWI3SlFRTS1oMmlpYVN0MnduQWpxb1hudnNOc2M3aFJYZDhTUXpBOEF6V1FXM3M4YVRiWHFNc2E1QjBqRHhxTXlLZVg2dHVRcnJmdzhrdWJnM2VhSFZ4MWZHdmV2QlFLWTVCelkwMUc3WGVnNlVmYXB2SE40V3l6eWdOZ1ZhR3VtSl9kYTVaX2pvSTVZbUJWZG05LW1CMjZsU0VSeGRfMUMwN0tNYWc0UktIdW1tb0N5U0thMkgzV2JTZWxReTVXamFxWDBINHNUaE5vejJuT1liRlNXZjhHTFF5YUhxY19jaWFnWFoxT3FCalM4UFNWdDZGVDRWd0NkYWxTVkVtNzBsdG5R0gGaAkFVX3lxTE5ab3JRQmFLcE1VX25LbU5ncjkwQWdYU0h1Ty1jQU5EdEVYbm5lQ0dQT1djaDV4WkIzMmJjbTk1V2NGTUtZcUdDOGxzcmRsTjhKZGhCM1cwa09MSEYtZ2YzX21lQWktWS1tcnZYLVd3S1FOT3UyZlpqekZBeU1mRW5Ham5QTzZmYklGQ212TzVWbHJFNU1WWmpfUGNjSGw0Zlh3OVQ5bFhoZmxlV0MxZzdNSnYtZHBwMlZqTEZ0R2RLTHZhZURfVjgxZU42a3B2T2UtTXNFeU5FSHF5WDRVLXAzZHNiWlhNQUVfMHY4em81WDhLUzJnREJSWTdNNklsYXdrR29rUnVXSGVCYUs5VzhYeXlXV096SkxMQQ?oc=5",
+          "publishedAt": "2026-12-14T07:16:43+00:00"
         }
       ],
       "evidenceCount": 7
