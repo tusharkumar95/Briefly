@@ -1,55 +1,107 @@
 {
-  "updated": "2026-12-14T09:10:29.558363+00:00",
+  "updated": "2026-12-15T07:04:03.069882+00:00",
   "engine": "Briefly Markets Intelligence v1",
   "policy": "Index direction comes from market data; causal drivers are stated only when collected sources explicitly connect them to the same-direction final move. Otherwise items are labeled context.",
   "markets": {
     "Canada": {
       "label": "Canada",
-      "headline": "S&P/TSX Composite fell 0.38%",
+      "headline": "TSX drops 0.9% as Materials and Financials slide, Fed rate concerns curb tech rebound",
       "direction": "down",
-      "move": "S&P/TSX Composite -0.38%",
-      "why": "No single verified causal driver for the final move was established in the collected sources; the items below are context rather than proven causes.",
-      "drivers": [],
-      "sectors": [],
-      "confidence": "low",
+      "move": "S&P/TSX Composite -0.92%",
+      "why": "The market fell because materials (especially mining) and financial stocks slid, while a stalled tech rebound and worries about future U.S. Federal Reserve rate moves added pressure, despite a softer Canadian CPI reading.",
+      "drivers": [
+        {
+          "label": "Materials and Financials Slide",
+          "detail": "BBN Times explicitly links the same-direction market move to this factor in its market headline.",
+          "kind": "driver"
+        },
+        {
+          "label": "Materials sector weakness",
+          "detail": "Mining stocks dragged the market lower, as noted by BBN Times and The Motley Fool Canada.",
+          "kind": "context"
+        },
+        {
+          "label": "Financials sector weakness",
+          "detail": "Financial stocks slid, contributing to the overall drop (BBN Times).",
+          "kind": "context"
+        },
+        {
+          "label": "Fed rate concerns",
+          "detail": "Fears about future U.S. Federal Reserve rate moves weighed on sentiment (Investing.com).",
+          "kind": "context"
+        }
+      ],
+      "sectors": [
+        "Materials",
+        "Financials",
+        "Technology"
+      ],
+      "confidence": "medium",
       "primaryIndex": {
         "symbol": "^GSPTSE",
         "name": "S&P/TSX Composite",
-        "price": 34712.0,
-        "previousClose": 34845.7,
-        "change": -133.7,
-        "changePct": -0.38,
+        "price": 34394.0,
+        "previousClose": 34712.0,
+        "change": -318.0,
+        "changePct": -0.92,
         "currency": "CAD",
         "exchange": "TSI",
         "timezone": "America/Toronto",
-        "asOf": "2026-12-11T21:20:00+00:00",
+        "asOf": "2026-12-14T21:20:00+00:00",
         "source": "Yahoo Finance daily chart feed"
       },
       "secondaryIndex": null,
-      "sources": [],
-      "evidenceCount": 0
+      "sources": [
+        {
+          "name": "BBN Times",
+          "title": "Toronto Stock Exchange Today: S&P/TSX Composite Falls 0.92% to 34,393.97 as Materials and Financials Slide - BBN Times",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxON3FmRWsyQXM3eGQ3d01BLUxOWDhWTmVaYVl2UnprRG1fZERqU29vVU53QVZqV3FMSEVnM08yd3BlYjBwYi1DY1A0MVFIUG1pdnpXaGJZUTlzYm5MdU4tODlYZ3A5X0oyTlJYUmVWQWZJQkdRTjhsQUFIREtURWtzQmJhMEdnR2htZWQ5YmVrLXZGVFExSnpFXzNNVkRJUmFjWU1NY0RRemh6MkZ3YWxiNDgwS3pMUlc4N2V6ZzZEeXBWcHFOWExTMC1iSUdYRUpqdURucXVKWlp3TnA3?oc=5",
+          "publishedAt": "2026-12-14T23:28:27+00:00"
+        },
+        {
+          "name": "Investing.com",
+          "title": "TSX closes red as tech rebound stifled, Fed rate fears overshadow soft Canada CPI - Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTFJLVlFFVTNmWWV2Z2JwV3hVTUVxaURzdGoybUtmQXJuMlRUV21HRXFEdTBmUjNoVzBWdTFwc25tUWNjOFREVVB1Y1hqeTZlNU4zVWtQYkhBUktVRVZ0V0lUR1R0WnFFOTgyWFo1SzZtNXJDVEJpWkt1Y1A4S0Y3T09mVHAyeFlnTXQ0SmlUV2Y3OGlFWmVjMnR0bDVMbnJjQlZPWThxTGNNMVhxVm9LblFvelhSa3dKT2c?oc=5",
+          "publishedAt": "2026-12-14T22:19:54+00:00"
+        },
+        {
+          "name": "Investing.com",
+          "title": "Canada stocks lower at close of trade; S&P/TSX Composite down 0.92% - Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQVhSbnV0Z0FrY0FJNm00U3JNQXlMcHlITlI0Snhyb19QWXY4M1JyVUI3RWx1Z1l3WW1uamVXbWVrUDc4bjlmdDNFMzdlRUF2UUdDOWoxclZDTG1xbkwteE9YemJtNDJIZlh1T0NVV01QaHU5MC15Q1ZuSld3RlFGRmxnU1pQa045Mm5HSGRRenh3S2xOMlBXQkRyZUM2SXdubHFVU2E5MzBEaTRZM2V0MGYzVVFiQjBVQUo4?oc=5",
+          "publishedAt": "2026-12-14T22:07:12+00:00"
+        },
+        {
+          "name": "Investing.com UK",
+          "title": "Canada shares lower at close of trade; S&P/TSX Composite down 0.92% - Investing.com UK",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQc1BzajlRZ21MeWxBNlN6eDZ0Q1ZyTjluUmlLMEdzQmp0bWRDUENoYWZaTkJMaE9hVHp6Tm5iUXZlcmc5OEg2WUUtaGhMNS1tcFhwbUNDUTI4OEhpa2hTZ2VKTXY3T1V0bFg4OGFManJTdEJVeFNfbUZ6akVWQWxDT2dPaGQ0aElmSWNzTHdSQzQwN2RBdGVsSVhDNkxBRW5sRG9RTzl0bDhEMWJlWGxIS1pXdC1sNlR3S3c?oc=5",
+          "publishedAt": "2026-12-14T21:30:00+00:00"
+        },
+        {
+          "name": "The Motley Fool Canada",
+          "title": "TSX Today: Mining Stocks Drag Canadian Stocks Lower Despite Cooling Inflation - The Motley Fool Canada",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdHpGb2ZZNHJ2VDRqdFd2cWdFRnNia1BTenVHdG1ucXdjVU9vRW92ZDE3aVNrUWN3bDR5MmQ5ZmQ3SGR5WmtpMTJTMlc0a21PeTc1Wk9JTWNEOWdLYlRVUHhFLURqVkRQdHVpRjdaNnZpQWVPeXhSMXFjVTFteUR6Yy1EUktVYWV3LUcyWC16S1lFdDZjYzExdVhWanB2TWhobUdlR1hpNzZtcmhN?oc=5",
+          "publishedAt": "2026-12-14T17:00:00+00:00"
+        },
+        {
+          "name": "kalkine.ca",
+          "title": "Higher Lending Rates Meet Borrower Resilience: Canadian Imperial Bank of Commerce (TSX:CM) in Focus as the S&P/TSX Composite Sets the Tone on 14 December 2026 - kalkine.ca",
+          "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQcFplbWtOckZLN1JEcURhdmtEMU4wTGRLbWpMM1R2cHpmYU5vZ1FWV1d4RVdKWFo3YUFnQlBFbmREeGxRMTJnWjl3U191eFJXV3M0LW8yUk92clU3TnJUSGFlRjB4U0lBN2xuc1NJMV9tX2ZnZjJlTjFRbnowUU1peWh5OUFyR0V1and5UlNpaDZwU05TZVZ1bkt2b2xOZzNWNXpDRF91Z1RGUFZQN0FIXzhwTGU0ZGVpelQ2WGNKRGFMZHNNWkE3azRwX013NnB5cDkyVi1FWThDeURCT1o0T3BIVHladHE0ZUdZUzAxcW10ZWtXT2pZVUxsY1dCbVVWMDJxZGpoYkRQcDZJcXBMeVVNa3E?oc=5",
+          "publishedAt": "2026-12-14T14:35:00+00:00"
+        }
+      ],
+      "evidenceCount": 7
     },
     "India": {
       "label": "India",
-      "headline": "Nifty 50 fell 0.23%",
-      "direction": "down",
-      "move": "Nifty 50 -0.23%",
-      "why": "No single verified causal driver for the final move was established in the collected sources; the items below are context rather than proven causes.",
+      "headline": "Nifty 50 rose 0.14%",
+      "direction": "up",
+      "move": "Nifty 50 +0.14%",
+      "why": "Same-day market coverage explicitly linked the final move to: IT, FMCG stocks weigh on sentiment.",
       "drivers": [
         {
-          "label": "D-Street poised for positive start as GIFT Nifty signals gains",
-          "detail": "Relevant same-day market context from the collected source.",
-          "kind": "context"
-        },
-        {
-          "label": "Sensex Falls 460 Points, Nifty 50 Slips Below 25,850; PSU Bank Stocks Under Pressure",
-          "detail": "Relevant same-day market context from the collected source.",
-          "kind": "context"
-        },
-        {
-          "label": "India VIX Rises as Sensex, Nifty Lose Opening Gains",
-          "detail": "Relevant same-day market context from the collected source.",
-          "kind": "context"
+          "label": "IT, FMCG stocks weigh on sentiment",
+          "detail": "India Today explicitly links the same-direction market move to this factor in its market headline.",
+          "kind": "driver"
         }
       ],
       "sectors": [],
@@ -57,65 +109,65 @@
       "primaryIndex": {
         "symbol": "^NSEI",
         "name": "Nifty 50",
-        "price": 25861.0,
-        "previousClose": 25921.8,
-        "change": -60.8,
-        "changePct": -0.23,
+        "price": 25967.45,
+        "previousClose": 25931.5,
+        "change": 35.95,
+        "changePct": 0.14,
         "currency": "INR",
         "exchange": "NSI",
         "timezone": "Asia/Kolkata",
-        "asOf": "2026-12-14T09:10:29+00:00",
+        "asOf": "2026-12-15T07:04:16+00:00",
         "source": "Yahoo Finance daily chart feed"
       },
       "secondaryIndex": {
         "symbol": "^BSESN",
         "name": "Sensex",
-        "price": 84282.99,
-        "previousClose": 84605.19,
-        "change": -322.2,
-        "changePct": -0.38,
+        "price": 84460.23,
+        "previousClose": 84602.55,
+        "change": -142.32,
+        "changePct": -0.17,
         "currency": "INR",
         "exchange": "BSE",
         "timezone": "Asia/Kolkata",
-        "asOf": "2026-12-14T08:55:28+00:00",
+        "asOf": "2026-12-15T06:49:16+00:00",
         "source": "Yahoo Finance daily chart feed"
       },
       "sources": [
         {
+          "name": "Trade Brains",
+          "title": "Sensex & Nifty 50 | Stock Market Live Updates Today: India-US Trade Deal in Focus; Textile, Pharma and Export Stocks to Watch - Trade Brains",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPM0pvYnhaUU81d3lDSllNcERrSllvMERfNU0yeVpDMXdEU3RQV3cwSzVtU2N3V3NLY0RFN1ZScUd6QXZ4WThIcFlQTnZrakFhN3VuMkNrVHdNRFlmQ2VUNTdmdWRfWW9LTVc2d1hVWUZRZlVtcFlVRkNkeW9TYlVPMldnVmd3R0phSUtQeG1vcVVtYzhhZkVnTnREbUtxRWEtOHNoeXlaQVFEQXlVcjNCZEV0NFZvaGhjbXY1TEF2UGM3cTM0VHN1YURmTllHSFRCWXVtV3FaVHhiVkNrcUxNb0tKdjY4eDZLS1dnelQyMGhxbjRkNzRodnRVang4SklxNE5HeHpkZzc?oc=5",
+          "publishedAt": "2026-12-15T03:33:10+00:00"
+        },
+        {
+          "name": "HDFC Sky",
+          "title": "Gift Nifty Points to Higher Open for Sensex, Nifty on Tuesday - HDFC Sky",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVnRUd0JucjJkWDZub09VTVpXNjlCdEVJT0ZIUFBKS2ZiSDRneFFEZjFJTWktbWVsWGxHeXpuaWhwSF82M0hLR1I3V194V2M2dUFBYkRjMGlFaWxmTlhFVlZLdTdHQnkwYm9lTjhlOXRuUVl0RVgtT1pVNXM3bmUyUWNra1dUamZMdGtWY1B1d2pDb2NjVWdWaG9rWnY1UQ?oc=5",
+          "publishedAt": "2026-12-15T03:17:23+00:00"
+        },
+        {
+          "name": "theopenpress.in",
+          "title": "Stock Market Today: GIFT Nifty Above 26,090 as India-US Trade Deal Lifts Sentiment; Inflation at 6.17% - theopenpress.in",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOblJDUTUzYUJsYThQMXdhSHZPQkM0djVOXzRrbkt5Q1V6dHhXWTB5MVVtMVBqcGxrak5KcjM0R1ZCRnU4QVFWb3VqMUtjT3BiYjU2S2p6eHR6R1FodndHVjIxejNFRjNVaU5UU0JrWDV3VWdacG8wMTVHUHZ3b0RFNFF3YWNVVlh6Q0d0TFhYRmN5NUlwbUFYR2RyZjZxQQ?oc=5",
+          "publishedAt": "2026-12-15T03:12:00+00:00"
+        },
+        {
+          "name": "Hindusthan Samachar English",
+          "title": "Sensex and Nifty End Almost Flat Amid Volatility; Pharma and Metal Stocks Shine - Hindusthan Samachar English",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNlhYamJtVGdxcTA4aUxuVEx0TE1uWk9yZDdzX2RXaWdtYlJmelQtM2JqU3NvZ1dFYmF3TWZxSHhjRG96N3JILVZRb09iMk1VVExpbGJ4N2hHSG5jam5fY3Nqd0NQWTFFSFJDeUNBYmhTWmJlSUdpajFJN3pxTEt3OU05dUNrUQ?oc=5",
+          "publishedAt": "2026-12-14T13:08:53+00:00"
+        },
+        {
           "name": "The Economic Times",
-          "title": "D-Street poised for positive start as GIFT Nifty signals gains - The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNa051QXV1QnB1TkdwZno2YW5LSlFnVWtmQ1R2NzlkamowTVp3bVBjUzB1TDJNa21CQmJyZ1VFU19oTWpHUlRiU19HYzJrdjRGN1VRbUVwbkdIUEMwbkhIRXBaZ2pnSnBjS3BaTE5OdUlEa1NUQ01nV2IxRVNYTDNoakI2TmxOMFRhNk1BZ0t4QnpqWkFSdmlLWE5LRDRLbXdJc1ZoZ1BDV0pEUjdRbU5DeFFaVVpOQjZ6LVJJTmRnSzFqa3llSHBz0gHMAUFVX3lxTFA0SlRJU21CUjFVcUs1Tm9ELXRITC1aTEdkNHlUaHhHMWRiZTBxaW4wem5sZlJfYWtqTFZJb3VNSG1qaHNDSEZqYTVRaXdsMGhjWFlfVGRtOGlvRUptU2VpNF94VGQwVGllUUZicEZZVWUzbDNrLUtrMEZKSWlKcUJWYnpVd2lKQkZKYlBaYVVtM05JLVI4OW5KY0xJZXVTVFZfa1NqMnR5U05rZHVrLXdwakd1MkxGcnVNRTl2aDJaMzZQWlNSSjY2QTcwag?oc=5",
-          "publishedAt": "2026-12-14T00:30:00+00:00"
+          "title": "Nifty Bank Live | NSE Nifty Bank Index Today - S&P CNX Nifty Bank - The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1UWDgzbm9jRDVIMnYwdGNtY3NVVjdsSFhob2hXLVl1dDItVHp6SFBaaGY5M2NVeGszYm44bVVPTWc4bXF5dDU2eEJReGNuNUxiZ1ZLeTNBT1V1cEpiMEt3VjhJU0lsTE40Qm4yLUlEOWF2Rm8?oc=5",
+          "publishedAt": "2026-12-14T11:16:43+00:00"
         },
         {
-          "name": "Dalal Street Investment Journal",
-          "title": "Sensex Falls 460 Points, Nifty 50 Slips Below 25,850; PSU Bank Stocks Under Pressure - Dalal Street Investment Journal",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOR2xXNVVsbzFVVm9HbmlJbnNPN0ZwMF9fUEZhVkxuTUtadkNFYmNfaFJzZVBWVTZEYUNYek9ydG9WOGpZcnlNNFdsUzAxX21Cak92RGxlTXlPVExaNEVQOFRYemJ2NGNjbVhMLVJyN3hYd21XZU1veEJ5MEh6Y0ZDejVjZ3Q3R1doSTQ3aUhySHVONURGU0NwWU1fem45OW1rMUYtS2dxYzl2RVVxa2tlRzAyMC00NERheHhQN3ZmZzVSZVB3NGlZM0tn?oc=5",
-          "publishedAt": "2026-12-14T06:55:34+00:00"
-        },
-        {
-          "name": "HDFC Sky",
-          "title": "India VIX Rises as Sensex, Nifty Lose Opening Gains - HDFC Sky",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOV2hodkY5UmRlNVE0aWNwUlZxUzlvaUlzaW5vb0t4VXRMdWdHYjNkZ0hSZi00RHprTS1QMXRfcE1mUmtQU1FlMEg0YjQweV9kX0JtVmhFQVpMU2NJSm0zMENkU0dZdjgwTHBQcXA4UktCUkt1VzlXSlVOSDhGZzZsYmNodklYcGpLTkxQNDVBM2F6NVRDcTZST09UVi1wMWVveDVMUzBvZzA1cWhncWJ5T3UtN0otR1kzQl9Z?oc=5",
-          "publishedAt": "2026-12-14T05:39:38+00:00"
-        },
-        {
-          "name": "HDFC Sky",
-          "title": "Sensex, Nifty Flat as Oil Prices Rise; Sun Pharma Gains - HDFC Sky",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNTI1MzkxSTM1X0hMUTFVTENOcVl0MDhHdmxKMlkwU2R0OWNXVEFya2FsQTBsLW9PQk5maEVydmd6SkhubUFEV01oTjRyYnU3WkQzaUhTUTFpalI1WWthYUI1cnlYdUJlN054dkRKb2FaVmdhQmlsTHJSMlZvZldfUmN0Y09sN1ZTa056UHNpa2ZNSjlNaEVQNHN6NlI0Z05rLVladElLVWVTX2c2VHN5aHNJdGMxOGkwbnF4aWRHZExKcXhiVWZpclFwOFI1UQ?oc=5",
-          "publishedAt": "2026-12-14T04:52:18+00:00"
-        },
-        {
-          "name": "India Today",
-          "title": "Sensex, Nifty trade higher but pare opening gains; Sun Pharma, media stocks lead - India Today",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM1U2QXBCWDhtUE1MMkxaWW5wNDZRRjRXdWs3U19yd3VKaTNMVDJtbWU1X1dLd3BxdWh2c2pYV3QxMzdOMHdud1g0c09Sbl82Ujc5MENlaVlhVGNIdE1XRHg2dlc5Zjl5UXA4MDFVMlB0SW84SE1UWHprUXZoVVV1TGY2SGtLUm9BaTNKRTE4elZIWTZQMHllUV9obkIxd1A3QlB1VlZrNEFjWFVMNlppNW5JVlZQcFpRSFhGWHdGR0pGb0HSAcgBQVVfeXFMTnd0UFZjWDA1NDZXSWR0azQ3OVlpZFFzbEhncXBuR191Q04xSmRqNXFyUTh1Zkc0WGYxSTBNTi1VTE9XNHBsQ2g4dUNwNFl3UFlsTzdWbS1TeUtSU2JvRDhUVkxMMFFqbkRpU2VtNThSeEdhX2ZYYVQtSWhueWZPekI1OUQ4MG1Tek9TLWw3M0lTSnI1b1Z0bnNXN1pQLVJrQmY4aWxWZzJzRnM3S1U3NTU1SlpEVjlJSUJnSEZSbGdNYUpsdndNcmo?oc=5",
-          "publishedAt": "2026-12-14T03:49:56+00:00"
-        },
-        {
-          "name": "NDTV Profit",
-          "title": "Stock Market Today: Sensex Volatile, Nifty Near 25,850; Paradeep Phosphates Rallies 10%, Swiggy Tumbles 6% - NDTV Profit",
-          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPZVBEMV9oLWI3SlFRTS1oMmlpYVN0MnduQWpxb1hudnNOc2M3aFJYZDhTUXpBOEF6V1FXM3M4YVRiWHFNc2E1QjBqRHhxTXlLZVg2dHVRcnJmdzhrdWJnM2VhSFZ4MWZHdmV2QlFLWTVCelkwMUc3WGVnNlVmYXB2SE40V3l6eWdOZ1ZhR3VtSl9kYTVaX2pvSTVZbUJWZG05LW1CMjZsU0VSeGRfMUMwN0tNYWc0UktIdW1tb0N5U0thMkgzV2JTZWxReTVXamFxWDBINHNUaE5vejJuT1liRlNXZjhHTFF5YUhxY19jaWFnWFoxT3FCalM4UFNWdDZGVDRWd0NkYWxTVkVtNzBsdG5R0gGaAkFVX3lxTE5ab3JRQmFLcE1VX25LbU5ncjkwQWdYU0h1Ty1jQU5EdEVYbm5lQ0dQT1djaDV4WkIzMmJjbTk1V2NGTUtZcUdDOGxzcmRsTjhKZGhCM1cwa09MSEYtZ2YzX21lQWktWS1tcnZYLVd3S1FOT3UyZlpqekZBeU1mRW5Ham5QTzZmYklGQ212TzVWbHJFNU1WWmpfUGNjSGw0Zlh3OVQ5bFhoZmxlV0MxZzdNSnYtZHBwMlZqTEZ0R2RLTHZhZURfVjgxZU42a3B2T2UtTXNFeU5FSHF5WDRVLXAzZHNiWlhNQUVfMHY4em81WDhLUzJnREJSWTdNNklsYXdrR29rUnVXSGVCYUs5VzhYeXlXV096SkxMQQ?oc=5",
-          "publishedAt": "2026-12-14T07:16:43+00:00"
+          "name": "Moneycontrol.com",
+          "title": "Taking Stock: Nifty ends at 25,930, Sensex closes flat; PSU Bank index down 2.5%, pharma, realty shine - Moneycontrol.com",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPMlU3ZmJZX1dWWEk0bEFpZWNDY1NsOUxFaGdXVGZqTTdlSTl6REowaVNGQ3BZWGZXYXU2eG1sMDdPMTRLa2NZWHMtZmptNUJVWEVZdGJ0NlY0Ym9uT3BoREcyeDZJOXo3SnU4VUxvSGxyQzdSdzRDM1YyZEc3QUJaSWZfNDFWNU1SYmVPNkZqWXNrTjFlRkpMdUFwN2o0S0pLOVRUcktkWWRwLWF0Z1BTeE1kSzFtY2VQVzljMEctdHZ4bjc0RmUyNmxGLUNJRHU5N0p6czh0UG03WmQ2cGt0MDJ1SkV1RUt4dzlBUmdUeDJHZ9IB9wFBVV95cUxOQXNBM1A3Z1ZEV3RaWHRSQlREeW12UGFlR1A1cmtGVHZFY01tQmVEUzdBdy1nazc5NHZZRXhaNXh3blYxSHdPTVlJNDYtUi1sc2dvdDlRSkYwQ1BDRzBycmY5eGRLSFVXdjRvWG5Danl5Y2ZvV29aTkE4Wk8tUHQwSTNmSUl3NW8xZXY2UEpscWNhcTJHMDBEdENaTkc0bU51aGVGQl9idmRLeWtSVDhHc2VlNms3dFJOYWpyN0F4LTNrT21uZnVHUWRkMU0zWU11elc4NlZwa1hocnFxTEdGX1dETDd1VWtUSERLTDJNbE1KVU5sMTdN?oc=5",
+          "publishedAt": "2026-12-14T10:31:37+00:00"
         }
       ],
       "evidenceCount": 7
