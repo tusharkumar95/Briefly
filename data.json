@@ -1,50 +1,50 @@
 {
-  "updated": "2026-12-15T08:41:59.037820+00:00",
+  "updated": "2026-12-16T04:21:23.865321+00:00",
   "engine": "Briefly Intelligence v2",
   "editor": "Jarvis verified when evidence supports it; source-backed fallback otherwise",
   "windowHours": 24,
   "coverage": {
     "rawCandidates": 80,
-    "nonNoiseCandidates": 80,
-    "officialOrPrimaryCandidates": 16,
+    "nonNoiseCandidates": 79,
+    "officialOrPrimaryCandidates": 15,
     "enrichedCandidates": 79,
-    "readableCandidates": 54,
-    "eventClusters": 54,
-    "materialEvents": 35,
+    "readableCandidates": 60,
+    "eventClusters": 60,
+    "materialEvents": 27,
     "selectedEvents": 10,
-    "seededStories": 9,
+    "seededStories": 8,
     "corroboratedStories": 0,
     "addedCorroboratingSources": 0
   },
   "stories": [
     {
-      "id": "23ae4dd3f60faf",
+      "id": "cfd87ea7f0102b",
       "cat": "Canada",
       "icon": "🇨🇦",
       "categories": [
         "Canada"
       ],
-      "title": "November inflation falls to 2.4%, economists see signal to pause Bank of Canada rate hikes",
-      "publishedAt": "2026-12-14T13:36:22+00:00",
-      "importanceScore": 16.4,
+      "title": "Bank of Canada governor warns AI risks to financial system",
+      "publishedAt": "2026-12-15T20:23:39+00:00",
+      "importanceScore": 14.7,
       "sourceCount": 1,
       "source": "cbc.ca",
-      "url": "https://www.cbc.ca/news/business/cpi-inflation-november-9.7460429?cmp=rss",
-      "summary": "Statistics Canada reported that Canada’s consumer‑price index slowed to 2.4 % in November, driven by a sharp decline in gasoline prices and coming in below analysts’ expectations. The Bank of Canada had raised its policy rate in two consecutive meetings, increasing borrowing costs on variable‑rate mortgages, lines of credit and some student and auto loans. Economists, including BMO chief economist Douglas Porter, said the lower inflation provides a clear signal to pause further hikes and forecast the central bank will keep rates on hold through the first quarter of 2027.",
-      "why": "Inflation data can shift expectations for central-bank interest rates, bond yields, borrowing costs and household purchasing power.",
+      "url": "https://www.cbc.ca/news/business/macklem-ai-risk-9.7462772?cmp=rss",
+      "summary": "Bank of Canada Governor Tiff Macklem addressed the Greater Vancouver Board of Trade in British Columbia, noting that investment in artificial intelligence has surged and that AI infrastructure is increasingly linked to the financial system. He said the AI trade is delivering spectacular returns while also raising market volatility, and that productivity gains are still limited to some firms without broader economic impact.",
+      "why": "Policymakers and firms must manage AI‑related market and stability risks as the technology becomes more embedded in finance.",
       "confidence": "high",
       "verified": true,
       "editor": "Jarvis",
       "sources": [
         {
           "name": "cbc.ca",
-          "url": "https://www.cbc.ca/news/business/cpi-inflation-november-9.7460429?cmp=rss",
-          "publishedAt": "2026-12-14T13:36:22+00:00"
+          "url": "https://www.cbc.ca/news/business/macklem-ai-risk-9.7462772?cmp=rss",
+          "publishedAt": "2026-12-15T20:23:39+00:00"
         }
       ],
-      "firstSeen": "2026-12-14T13:36:22+00:00",
+      "firstSeen": "2026-12-15T20:23:39+00:00",
       "status": "New",
-      "lastChecked": "2026-12-15T08:41:59.037820+00:00",
+      "lastChecked": "2026-12-16T04:21:23.865321+00:00",
       "sourceQuality": "tier-1",
       "trustedSourceCount": 1,
       "primarySourceCount": 0,
@@ -54,33 +54,33 @@
       "lifecycle": "New"
     },
     {
-      "id": "3e22b04fe07e32",
-      "cat": "India",
-      "icon": "🇮🇳",
+      "id": "3fa0cac188ecd8",
+      "cat": "Indian Markets",
+      "icon": "IN",
       "categories": [
-        "India"
+        "Indian Markets"
       ],
-      "title": "India‑US interim trade deal aims for $500 billion trade, secures 17% US tariff for select sectors",
-      "publishedAt": "2026-12-15T05:08:14+00:00",
-      "importanceScore": 15.5,
-      "sourceCount": 2,
+      "title": "Indian shares fall as financial and IT stocks lead losses",
+      "publishedAt": "2026-12-16T01:33:07+00:00",
+      "importanceScore": 13.7,
+      "sourceCount": 1,
       "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-interim-trade-deal-targets-500-billion-gives-india-17-us-tariff/videoshow/136743985.cms",
-      "summary": "The Union Ministry of Commerce and Industry disclosed details of an interim bilateral trade agreement with the United States following talks between Prime Minister Narendra Modi and President Donald Trump on the sidelines of the G20 Leaders’ Summit. The deal targets roughly $500 billion in bilateral trade and grants India a 17% tariff on U.S. goods for labour‑intensive sectors that account for about $30 billion of annual shipments, while protecting domestic dairy, poultry and major agricultural commodities.",
-      "why": "Trade developments can affect currencies, business costs, market access and the external balance of the economies involved.",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hdfc-bank-maruti-share-price-16-december-2026/liveblog/136775058.cms",
+      "summary": "On Wednesday Indian equities declined, with the Sensex and Nifty 50 slipping after recent benchmark gains. Losses were led by financial and information‑technology sectors, while media and metal stocks posted gains and realty and chemicals rose modestly. Banking, auto, pharma and FMCG indices stayed under pressure.",
+      "why": "The move signals renewed investor caution in key sectors after earlier rally.",
       "confidence": "medium",
       "verified": false,
       "editor": "Jarvis",
       "sources": [
         {
           "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-interim-trade-deal-targets-500-billion-gives-india-17-us-tariff/videoshow/136743985.cms",
-          "publishedAt": "2026-12-15T01:29:01+00:00"
+          "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hdfc-bank-maruti-share-price-16-december-2026/liveblog/136775058.cms",
+          "publishedAt": "2026-12-16T01:33:07+00:00"
         }
       ],
-      "firstSeen": "2026-12-15T05:08:14+00:00",
+      "firstSeen": "2026-12-16T01:33:07+00:00",
       "status": "New",
-      "lastChecked": "2026-12-15T08:41:59.037820+00:00",
+      "lastChecked": "2026-12-16T04:21:23.865321+00:00",
       "sourceQuality": "tier-2",
       "trustedSourceCount": 0,
       "primarySourceCount": 0,
@@ -90,19 +90,91 @@
       "lifecycle": "New"
     },
     {
-      "id": "51d8bb9b293f7e",
+      "id": "188703aa673607",
+      "cat": "India",
+      "icon": "🇮🇳",
+      "categories": [
+        "India"
+      ],
+      "title": "‘India charged us a lot’: Trump’s tariff remark comes after India-US trade agreement",
+      "publishedAt": "2026-12-16T01:17:01+00:00",
+      "importanceScore": 13.2,
+      "sourceCount": 1,
+      "source": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-charged-us-a-lot-trumps-tariff-remark-comes-after-india-us-trade-agreement/videoshow/136774801.cms",
+      "summary": "Speaking at a press conference after the conclusion of the G20 summit in Miami, Trump said India had also agreed to reduce or eliminate tariffs on American industrial goods and spend at least USD 500 billion on US products. [](https://economictimes.indiatimes.com/news/economy/foreign-trade/india-charged-us-a-lot-trumps-tariff-remark-comes-after-india-us-trade-agreement/videoshow/136774801.cms \"Email this video\")",
+      "why": "Trade developments can affect currencies, business costs, market access and the external balance of the economies involved.",
+      "confidence": "low",
+      "verified": false,
+      "editor": "Source-backed fallback",
+      "sources": [
+        {
+          "name": "economictimes.indiatimes.com",
+          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-charged-us-a-lot-trumps-tariff-remark-comes-after-india-us-trade-agreement/videoshow/136774801.cms",
+          "publishedAt": "2026-12-16T01:17:01+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-16T01:17:01+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-16T04:21:23.865321+00:00",
+      "sourceQuality": "tier-2",
+      "trustedSourceCount": 0,
+      "primarySourceCount": 0,
+      "verificationScope": "source-backed",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
+    },
+    {
+      "id": "c91b0abb43a361",
+      "cat": "India",
+      "icon": "🇮🇳",
+      "categories": [
+        "India"
+      ],
+      "title": "17% tariff, safe farms, $500 billion goal: Your quick guide to what the India-US trade deal means for you",
+      "publishedAt": "2026-12-15T08:44:31+00:00",
+      "importanceScore": 13.0,
+      "sourceCount": 1,
+      "source": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/17-tariff-safe-farms-500-billion-goal-your-quick-guide-to-what-the-india-us-trade-deal-means-for-you/freeform/136751904/",
+      "summary": "It is a step towards a broader Bilateral Trade Agreement, with both countries aiming to take bilateral trade to $500 billion by 2030. India's merchandise exports to the US were about $103.78 billion in 2025, just 3.4% of that market.",
+      "why": "Trade developments can affect currencies, business costs, market access and the external balance of the economies involved.",
+      "confidence": "low",
+      "verified": false,
+      "editor": "Source-backed fallback",
+      "sources": [
+        {
+          "name": "economictimes.indiatimes.com",
+          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/17-tariff-safe-farms-500-billion-goal-your-quick-guide-to-what-the-india-us-trade-deal-means-for-you/freeform/136751904/",
+          "publishedAt": "2026-12-15T08:44:31+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-15T08:44:31+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-16T04:21:23.865321+00:00",
+      "sourceQuality": "tier-2",
+      "trustedSourceCount": 0,
+      "primarySourceCount": 0,
+      "verificationScope": "source-backed",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
+    },
+    {
+      "id": "4c7c471e937412",
       "cat": "World",
       "icon": "🌍",
       "categories": [
         "World"
       ],
-      "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-      "publishedAt": "2026-12-15T08:08:27+00:00",
-      "importanceScore": 13.5,
+      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+      "publishedAt": "2026-12-15T21:32:38+00:00",
+      "importanceScore": 12.9,
       "sourceCount": 1,
       "source": "feeds.bbci.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
-      "summary": "US President Donald Trump has said \"it takes two to tango\" to end the Ukraine war, pushing back against criticism of Russian President Vladimir Putin at the G20 summit. Speaking to reporters in Miami, Trump said: \"Well, it takes two to tango...",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+      "summary": "The first stage of a large prisoner-of-war swap between Russia and Ukraine has taken place in Belarus, Moscow and Kyiv have said. Each former prisoner arriving from Russia was wrapped in a Ukrainian flag as he stepped down into the snow.",
       "why": "This matters because it could affect economic conditions, trade, technology, public systems or international decisions.",
       "confidence": "low",
       "verified": false,
@@ -110,15 +182,87 @@
       "sources": [
         {
           "name": "feeds.bbci.co.uk",
-          "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-15T08:08:27+00:00"
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-15T21:32:38+00:00"
         }
       ],
-      "firstSeen": "2026-12-15T08:08:27+00:00",
+      "firstSeen": "2026-12-15T21:32:38+00:00",
       "status": "New",
-      "lastChecked": "2026-12-15T08:41:59.037820+00:00",
+      "lastChecked": "2026-12-16T04:21:23.865321+00:00",
       "sourceQuality": "tier-1",
       "trustedSourceCount": 1,
+      "primarySourceCount": 0,
+      "verificationScope": "source-backed",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
+    },
+    {
+      "id": "39b23f9f149ae6",
+      "cat": "AI",
+      "icon": "✦",
+      "categories": [
+        "AI"
+      ],
+      "title": "AI-Hulud virus spreads through coding‑agent configuration files",
+      "publishedAt": "2026-12-15T20:49:47+00:00",
+      "importanceScore": 12.7,
+      "sourceCount": 1,
+      "source": "techcrunch.com",
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "summary": "Air Security reported a self‑replicating virus called “AI‑Hulud” that infects markdown configuration files such as Agents.md and Claude.md used by AI coding agents. The malware has so far compromised 385 repositories across 50 accounts, inserting poisoned commands that load the virus when an agent starts a session, then steals credentials and propagates to additional repositories. It is a variation of a software supply‑chain worm, similar to the 2025 “Shai‑Hulud” attack that compromised more than 500 packages.",
+      "why": "It introduces a new supply‑chain attack vector that can hijack AI‑assisted development tools and expose developer credentials.",
+      "confidence": "medium",
+      "verified": false,
+      "editor": "Jarvis",
+      "sources": [
+        {
+          "name": "techcrunch.com",
+          "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+          "publishedAt": "2026-12-15T20:49:47+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-15T20:49:47+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-16T04:21:23.865321+00:00",
+      "sourceQuality": "tier-2",
+      "trustedSourceCount": 0,
+      "primarySourceCount": 0,
+      "verificationScope": "single-source-reviewed",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
+    },
+    {
+      "id": "c0fee29b3bdfff",
+      "cat": "Indian Markets",
+      "icon": "IN",
+      "categories": [
+        "Indian Markets"
+      ],
+      "title": "Svatantra Microfin's Rs 2,115 crore IPO opens on December 16. 7 key things to know",
+      "publishedAt": "2026-12-15T11:52:16+00:00",
+      "importanceScore": 12.4,
+      "sourceCount": 1,
+      "source": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/svatantra-microfins-rs-2115-crore-ipo-opens-on-december-16-7-key-things-to-know/slideshow/136758019.cms",
+      "summary": "Investors will have three days to bid for the IPO, starting December 16 and ending December 18. Investors are expected to know their allotment status on December 21, with refunds and demat credits likely to follow on December 22.",
+      "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
+      "confidence": "low",
+      "verified": false,
+      "editor": "Source-backed fallback",
+      "sources": [
+        {
+          "name": "economictimes.indiatimes.com",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/svatantra-microfins-rs-2115-crore-ipo-opens-on-december-16-7-key-things-to-know/slideshow/136758019.cms",
+          "publishedAt": "2026-12-15T11:52:16+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-15T11:52:16+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-16T04:21:23.865321+00:00",
+      "sourceQuality": "tier-2",
+      "trustedSourceCount": 0,
       "primarySourceCount": 0,
       "verificationScope": "source-backed",
       "changed": true,
@@ -132,17 +276,17 @@
       "categories": [
         "World"
       ],
-      "title": "Ghana's controversial anti-LGBT bill heads to president for approval",
+      "title": "Ghana parliament passes controversial LGBT rights bill, sends it to president",
       "publishedAt": "2026-12-15T07:53:08+00:00",
-      "importanceScore": 13.5,
+      "importanceScore": 11.5,
       "sourceCount": 1,
       "source": "feeds.bbci.co.uk",
       "url": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo?at_medium=RSS&at_campaign=rss",
-      "summary": "Ghana's parliament has for a third time passed a controversial bill that would impose some of the toughest restrictions on LGBT rights in Africa. The bill will now be sent to President John Mahama, who has previously pledged to sign it into law.",
-      "why": "This matters because it could affect economic conditions, trade, technology, public systems or international decisions.",
-      "confidence": "low",
-      "verified": false,
-      "editor": "Source-backed fallback",
+      "summary": "Ghana’s parliament approved for a third time the Human Sexual Rights and Family Values Bill, which imposes prison terms of up to three years, a fine or both for same‑sex sexual activity. The vote on Monday follows a November reversal after inconsistencies were found in the text. The bill is now being sent to President John Mahama, who has pledged to sign it.",
+      "why": "A penalty of this scale can increase regulatory scrutiny and compliance costs for a major global financial institution.",
+      "confidence": "high",
+      "verified": true,
+      "editor": "Jarvis",
       "sources": [
         {
           "name": "feeds.bbci.co.uk",
@@ -151,212 +295,37 @@
         }
       ],
       "firstSeen": "2026-12-15T07:53:08+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-15T08:41:59.037820+00:00",
+      "status": "Updated",
+      "lastChecked": "2026-12-16T04:21:23.865321+00:00",
       "sourceQuality": "tier-1",
       "trustedSourceCount": 1,
       "primarySourceCount": 0,
-      "verificationScope": "source-backed",
+      "verificationScope": "strong-source-or-corroborated",
+      "previousTitle": "Ghana's controversial anti-LGBT bill heads to president for approval",
+      "previousSummary": "Ghana's parliament has for a third time passed a controversial bill that would impose some of the toughest restrictions on LGBT rights in Africa. The bill will now be sent to President John Mahama, who has previously pledged to sign it into law.",
+      "previousPublishedAt": "2026-12-15T07:53:08+00:00",
+      "previousSourceCount": 1,
+      "previousImportanceScore": 13.5,
       "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
-    },
-    {
-      "id": "e2ada9832e52fc",
-      "cat": "Indian Markets",
-      "icon": "IN",
-      "categories": [
-        "Indian Markets"
-      ],
-      "title": "India-US trade deal winners? 6 sectors, 50 listed companies that could become big beneficiaries",
-      "publishedAt": "2026-12-15T06:34:01+00:00",
-      "importanceScore": 13.1,
-      "sourceCount": 1,
-      "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/india-us-trade-deal-winners-6-sectors-50-listed-companies-that-could-become-big-beneficiaries/slideshow/136749276.cms",
-      "summary": "The two countries are targeting $500 billion in bilateral trade by 2030. The opportunity is significant, given that US pharmaceutical imports are valued at $247 billion (Rs 22.82 lakh crore).",
-      "why": "Trade developments can affect currencies, business costs, market access and the external balance of the economies involved.",
-      "confidence": "low",
-      "verified": false,
-      "editor": "Source-backed fallback",
-      "sources": [
-        {
-          "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/india-us-trade-deal-winners-6-sectors-50-listed-companies-that-could-become-big-beneficiaries/slideshow/136749276.cms",
-          "publishedAt": "2026-12-15T06:34:01+00:00"
-        }
-      ],
-      "firstSeen": "2026-12-15T06:34:01+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-15T08:41:59.037820+00:00",
-      "sourceQuality": "tier-2",
-      "trustedSourceCount": 0,
-      "primarySourceCount": 0,
-      "verificationScope": "source-backed",
-      "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
-    },
-    {
-      "id": "c94a49716b5467",
-      "cat": "Indian Markets",
-      "icon": "IN",
-      "categories": [
-        "Indian Markets"
-      ],
-      "title": "Can Oracle's AI boom sustain its strong revenue growth?",
-      "publishedAt": "2026-12-15T05:45:40+00:00",
-      "importanceScore": 13.0,
-      "sourceCount": 1,
-      "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/can-oracles-ai-boom-sustain-its-strong-revenue-growth/slideshow/136747841.cms",
-      "summary": "Strong demand for artificial intelligence infrastructure supports the growth, with the company exceeding its own revenue guidance by nearly $1 billion. (Sources: CNBC, Oracle's Q2 FY27 earnings release) Oracle's total cloud revenue increases 80% year-on-year to $14.3 billion during the quarter.",
-      "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
-      "confidence": "low",
-      "verified": false,
-      "editor": "Source-backed fallback",
-      "sources": [
-        {
-          "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/can-oracles-ai-boom-sustain-its-strong-revenue-growth/slideshow/136747841.cms",
-          "publishedAt": "2026-12-15T05:45:40+00:00"
-        }
-      ],
-      "firstSeen": "2026-12-15T05:45:40+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-15T08:41:59.037820+00:00",
-      "sourceQuality": "tier-2",
-      "trustedSourceCount": 0,
-      "primarySourceCount": 0,
-      "verificationScope": "source-backed",
-      "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
-    },
-    {
-      "id": "394a2aa5916b9f",
-      "cat": "World",
-      "icon": "🌍",
-      "categories": [
-        "World"
-      ],
-      "title": "Guterres laments deepening conflict and division in farewell to United Nations",
-      "publishedAt": "2026-12-15T02:18:29+00:00",
-      "importanceScore": 12.9,
-      "sourceCount": 1,
-      "source": "feeds.bbci.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/c615e85zzq7lo?at_medium=RSS&at_campaign=rss",
-      "summary": "António Guterres, who has led the multilateral body since 2017, addressed the General Assembly for the last time on Monday, before his term wraps up at the end of the year. Guterres' tenure saw a raft of new and escalated conflicts around the world including in Ukraine, Gaza, the West Bank, Lebanon, Iran, Sudan, Yemen, and Myanmar, and warnings of the UN's imminent financial collapse due to member states like the US not paying dues.",
-      "why": "This matters because it could affect economic conditions, trade, technology, public systems or international decisions.",
-      "confidence": "low",
-      "verified": false,
-      "editor": "Source-backed fallback",
-      "sources": [
-        {
-          "name": "feeds.bbci.co.uk",
-          "url": "https://www.bbc.co.uk/news/articles/c615e85zzq7lo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-15T02:18:29+00:00"
-        }
-      ],
-      "firstSeen": "2026-12-15T02:18:29+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-15T08:41:59.037820+00:00",
-      "sourceQuality": "tier-1",
-      "trustedSourceCount": 1,
-      "primarySourceCount": 0,
-      "verificationScope": "source-backed",
-      "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
-    },
-    {
-      "id": "5373450ed8c536",
-      "cat": "Indian Markets",
-      "icon": "IN",
-      "categories": [
-        "Indian Markets"
-      ],
-      "title": "Nifty 50 beaters! These 5 large-cap stocks have stayed ahead across 1, 3 and 6 months. Are they in your portfolio?",
-      "publishedAt": "2026-12-15T06:00:17+00:00",
-      "importanceScore": 12.3,
-      "sourceCount": 1,
-      "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/nifty-50-beaters-these-5-large-cap-stocks-have-stayed-ahead-across-1-3-and-6-months-are-they-in-your-portfolio/slideshow/136748248.cms",
-      "summary": "The Nifty 50 has gained around 3% over the past month, 11% in three months and 10% in six months, as of December 14, 2026. ​ Here are five stocks from the Nifty 50 universe that have consistently outperformed the benchmark index over the 1-month, 3-month and 6-month periods.",
-      "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
-      "confidence": "low",
-      "verified": false,
-      "editor": "Source-backed fallback",
-      "sources": [
-        {
-          "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/nifty-50-beaters-these-5-large-cap-stocks-have-stayed-ahead-across-1-3-and-6-months-are-they-in-your-portfolio/slideshow/136748248.cms",
-          "publishedAt": "2026-12-15T06:00:17+00:00"
-        }
-      ],
-      "firstSeen": "2026-12-15T06:00:17+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-15T08:41:59.037820+00:00",
-      "sourceQuality": "tier-2",
-      "trustedSourceCount": 0,
-      "primarySourceCount": 0,
-      "verificationScope": "source-backed",
-      "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
-    },
-    {
-      "id": "d813bc4f5de0f5",
-      "cat": "AI",
-      "icon": "✦",
-      "categories": [
-        "AI"
-      ],
-      "title": "Kara raises $8.2 million seed round to cool AI chips with lab‑grown diamonds",
-      "publishedAt": "2026-12-14T17:00:00+00:00",
-      "importanceScore": 10.3,
-      "sourceCount": 1,
-      "source": "techcrunch.com",
-      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-      "summary": "Y Combinator‑backed startup Kara announced an $8.2 million seed financing led by Initialized Capital, with angels Paul Graham, Matt Bellamy and Jason Miller participating. The company plans to replace copper heat spreaders on AI processors with thin pieces of lab‑grown diamond, which conducts heat about five times better than copper, allowing existing air or liquid cooling to remove heat more efficiently. The two founders met at a UC Berkeley birthday party.",
-      "why": "Improving heat removal could ease a major cost and performance bottleneck in data‑center AI hardware.",
-      "confidence": "medium",
-      "verified": false,
-      "editor": "Jarvis",
-      "sources": [
-        {
-          "name": "techcrunch.com",
-          "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-          "publishedAt": "2026-12-14T17:00:00+00:00"
-        }
-      ],
-      "firstSeen": "2026-12-14T17:00:00+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-15T08:41:59.037820+00:00",
-      "sourceQuality": "tier-2",
-      "trustedSourceCount": 0,
-      "primarySourceCount": 0,
-      "verificationScope": "single-source-reviewed",
-      "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
+      "change": "Material details changed since the previous brief.",
+      "lifecycle": "Updated"
     }
   ],
-  "jarvisEditedCount": 3,
+  "jarvisEditedCount": 4,
   "finalRejectedCount": 0,
-  "previousUpdated": "2026-12-14T10:46:55.196003+00:00",
+  "previousUpdated": "2026-12-15T08:41:59.037820+00:00",
   "changeSummary": {
-    "new": 9,
-    "updated": 0,
+    "new": 7,
+    "updated": 1,
     "continuing": 0
   },
   "sourceQualityModel": "primary / tier-1 / tier-2 / general",
   "verificationPolicy": "Verified requires tier-1/primary evidence or at least two distinct sources.",
   "history": {
-    "availableFrom": "2026-12-12T16:56:45.758507+00:00",
-    "updated": "2026-12-15T08:41:59.037820+00:00",
+    "availableFrom": "2026-12-13T06:51:51.675260+00:00",
+    "updated": "2026-12-16T04:21:23.865321+00:00",
     "snapshotCount": 5,
-    "eventCount": 64,
+    "eventCount": 60,
     "retentionHours": 72
   }
 }
