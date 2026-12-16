@@ -1,19 +1,29 @@
 {
-  "updated": "2026-12-16T14:52:41.569098+00:00",
+  "updated": "2026-12-16T22:46:36.412064+00:00",
   "engine": "Briefly Markets Intelligence v1",
   "policy": "Index direction comes from market data; causal drivers are stated only when collected sources explicitly connect them to the same-direction final move. Otherwise items are labeled context.",
   "markets": {
     "Canada": {
       "label": "Canada",
-      "headline": "S&P/TSX Composite fell 0.80%",
-      "direction": "down",
-      "move": "S&P/TSX Composite -0.80%",
-      "why": "Same-day market coverage explicitly linked the final move to: U.S. core inflation data, falling oil weigh on markets.",
+      "headline": "S&P/TSX Composite was little changed 0.06%",
+      "direction": "flat",
+      "move": "S&P/TSX Composite +0.06%",
+      "why": "No single verified causal driver for the final move was established in the collected sources; the items below are context rather than proven causes.",
       "drivers": [
         {
-          "label": "U.S. core inflation data, falling oil weigh on markets",
-          "detail": "Investing.com explicitly links the same-direction market move to this factor in its market headline.",
-          "kind": "driver"
+          "label": "Canada stocks higher at close of trade; S&P/TSX Composite up 0.06%",
+          "detail": "Relevant same-day market context from the collected source.",
+          "kind": "context"
+        },
+        {
+          "label": "TSX closes higher as oil price rise offsets gold drop",
+          "detail": "Relevant same-day market context from the collected source.",
+          "kind": "context"
+        },
+        {
+          "label": "TSX closes slightly higher on oil, tech shares boost",
+          "detail": "Relevant same-day market context from the collected source.",
+          "kind": "context"
         }
       ],
       "sectors": [],
@@ -21,89 +31,94 @@
       "primaryIndex": {
         "symbol": "^GSPTSE",
         "name": "S&P/TSX Composite",
-        "price": 33948.31,
+        "price": 34241.1,
         "previousClose": 34220.9,
-        "change": -272.59,
-        "changePct": -0.8,
+        "change": 20.2,
+        "changePct": 0.06,
         "currency": "CAD",
         "exchange": "TSI",
         "timezone": "America/Toronto",
-        "asOf": "2026-12-16T14:52:31+00:00",
+        "asOf": "2026-12-16T21:20:00+00:00",
         "source": "Yahoo Finance daily chart feed"
       },
       "secondaryIndex": null,
       "sources": [
         {
-          "name": "Yahoo Finance",
-          "title": "Canadian Stock Market Today: TSX Futures Slightly Softer As Rate Concerns Meet Retail Test - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWFo1eVo0bmVkZGtlUEM2eUZhc0JyZV9YOWNpdjQyWUZ5OEZrMW5MNjZUTjFHUXJJRTVWeWVmdEhWTVpjeXVyNldDWTJrdkxXUjV0UzhudVRRZzZ3R040RUE3d0swQ2V3VmVpbVh1QkY2QjBzZ3NETXY2RnZrUmxtbkRtYU1RS1lSSzd0ZlZuWnk4aGwxSUluZk1jLUQ?oc=5",
-          "publishedAt": "2026-12-16T13:13:41+00:00"
-        },
-        {
-          "name": "kalkine.ca",
-          "title": "S&P/TSX Composite Index Braces for Further Weakness as Selling Pressure Threatens Market Recovery - kalkine.ca",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZDZKQlczdHFpbkg2Um9PTjU4X25nT3Q2TFNRT1F1OUpEZW96UGJMbGNmNDZGM3VGaG44V1R3ZVl6MVpqbVRVREtBRG5ZUzVyTmdBZ2VPdUpYakVGOGdPR3pXcFJCQVZnRElSeW43UzBKMHk1elNYS2FjOFVoR1Z0Sks0eEFYNVVxc1hYM005Ynoxd1ZrbXhkM21mMVhMRFJqWldnbEs1cjNTakx2VmpjR1EzWm8tR3hLRmVHaGRaQjJTOWtvdXJ4R1h3?oc=5",
-          "publishedAt": "2026-12-16T12:55:35+00:00"
-        },
-        {
-          "name": "The Globe and Mail",
-          "title": "TSX Today: Oil Hits a 4-Month Low, Allied Properties Jumps, While Teck Faces Fresh Scrutiny - The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQWGxEWDlqSGlSX0pPcUxBcXd2WmgxYzh2LXhzdjh5WDhzaS1JUThuc2k2OW51eGVmaXdUc2xjbDVlVXA4Vjl1alRCMjFIVzQ1bUxySGlQc3N4TkVwRnpsT1hRNHZyWXVHQk9fVEZ4LVVFNHZhLXhQdzBURDdTQUlYemlZSldIdXNDU0lYYWxVSGVWMlRaOVR1c194RXZOa1EyWEJ3RjlqOXhuTkEtV010QjRYTVdESDN4b2NuZG9JV0xIeWNoTTRDUGlCWlk0R3ZwaV9lWVNfS2ZNalo3RVJYVjAtOEh3YVRrV3FXVU9TelU2aGUtWnY5UHV2SloyVTVIenJn?oc=5",
-          "publishedAt": "2026-12-15T19:10:59+00:00"
-        },
-        {
-          "name": "The Globe and Mail",
-          "title": "TSX Today: Shopify Leads Gainers While BlackBerry and MDA Space Rally on Fresh News - The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOSi1nOGoyNFE1aF9PLTNwb2ZPQ3poZ3ltS2RsNHVSM0wycEZsb1hJZkJvMHcybEtvT2VpUEplSHRFY1JJdkxLMzhoUEFzZTN2WkxDQkhWc210LWM2TV8yZDVnZUc1bUxBendDWG5WU1FyS2tnbHpIaV90M0ZtbTF6VFdoclBrcWxVbl9fTTE1QUFlWHZtVFdJRE9CLVVFLUNQSmlITkFhV09QZ2FBUmI5Wmxyc05rUFNHcW1xcVFZVmlPakRONE8zSUpaWG14cTRDd0pZOG03Q3FuUzFmeXpLenVWc3g4R2VxNWpSUjJ4amJQcDdzaDhrbV9RRQ?oc=5",
-          "publishedAt": "2026-12-15T16:45:13+00:00"
+          "name": "Investing.com",
+          "title": "Canada stocks higher at close of trade; S&P/TSX Composite up 0.06% - Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcm90R3JLM2JrYXdmV3NQQ2s4WmNmMjBuaUJ0WWV2RHd4N0RRSHBCM2RNZG5IaERNZjJ3aGFBMW55aVRORFUtV2lwUlJmUGJwZ3B3QjAxSGZka0hVYUJlMnVaNEotd1NEdTdHMlBfc2gwN3puaDhiUE9jajdITmJNZVlfSGNfYjRseFc4SU9IbG92bm9UaTFBbF9CSlI1WGVlQlhsSmFDbTV2em9FZkxTdS1QUFhQN2RRZ1E?oc=5",
+          "publishedAt": "2026-12-16T21:47:41+00:00"
         },
         {
           "name": "Investing.com",
-          "title": "Canada stocks lower at close of trade; S&P/TSX Composite down 0.50% - Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRFJjSFhnOGdOb3ppV2JjX0tiWVROeXlpandPa0pPbmVNZU91Wlc0b3hjdERiVHdmVEtVR1ptamF5QXBpb2JwdG1EcDdEZlBQNXlXdm9sa19DRlNBdEVPSXV2UG5vOEdLSzdpMUg5SnF0cWhNZFhBRUNZVTh1N3B0UzRDSUczT1p0aUxTdHBmeW9wVUFoYUNUTzluVE9TRG9hU2RrQ3o0emw0dERkS05YRnhWQnN2ZE80VkhJ?oc=5",
-          "publishedAt": "2026-12-15T22:09:52+00:00"
+          "title": "TSX closes higher as oil price rise offsets gold drop - Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNV3hXM0tfN0RWNE1UaWhWX1dtZV9YMElicjJpdGlGTnp5NHQ1NkRvd1BLWG5KVVZWU2JQazU0bVVVLWJwb2lweVpVeDNDUVUxcHB3Y2stYURUd0VjSk05WmxyamlMaFE2X01DOGM4ZVVPaHJkU2N1R3ZvVWtRRV9fODF4bjE4eGdsTWJEWnpLLWxHYjkwelJoYzBGSTVLWlFxRXc?oc=5",
+          "publishedAt": "2026-12-16T21:45:00+00:00"
         },
         {
-          "name": "Investing.com",
-          "title": "TSX closes lower as U.S. core inflation data, falling oil weigh on markets - Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQ1dyX0NWR3dwaVFwd0RjSGZMVVFqaWJLX2JyTkw3VXdMUGNObElOY1ctdGlNb2VhNDZiZEZJRXBNUFpNbDQycEtzZlNQNTdTNFlJdDE4d3hqUWQ5ck4xdEI2VE5QQmF6MDhrV25yUmctLVlGSXk1MWlRMkZRMUZQM3NiUEFMUzZ0S1AycDBlVHJ0VHFHQnV4akZ6WTVUd1RwN1pTNXl0cVZoMHA2WHBETjI1RWd6eTk5Tk9pYnBJRGg?oc=5",
-          "publishedAt": "2026-12-15T22:02:18+00:00"
+          "name": "marketscreener.com",
+          "title": "TSX closes slightly higher on oil, tech shares boost - marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNl9aQUhqbkFKdjU2U1cwTG53UmhHeHVWaHNRWjV4UktJU0hHNUFid1hGX2hxcUdHTTk5RkM2aTVfdFJ5NWlhOEJGZ0JnU1J4ME1XYUEtZ09OVGtyMDVrMlhFOG5UVmp0Vnk3Nnk3bllCbThFMlo0NGNsNGFSVV84LVQyRWJCdmJsa3pUSU4zeVM5VWxlYTFIRWE2U2NJelpMWEZ1dmpZaw?oc=5",
+          "publishedAt": "2026-12-16T21:37:19+00:00"
+        },
+        {
+          "name": "Investing.com India",
+          "title": "Canada shares higher at close of trade; S&P/TSX Composite up 0.06% - Investing.com India",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORlhxT1lHREpkbDk5VHNfRXpNcV9PeHdDOVVaNkk1N0NURTVXU2cyS3cyNGVEX08xRWJzemduQzdIa1Q5ZTBuUWNpaUdRSG5rZDhYRnVkbTRoOXZyTS1yUlExaGttTlNXWjhRRDBqcW5MSEFuZ2dzUVJvZ2ItX09HZThWX21Cb1dqNmNDY0UxT3M5bHNVN0ZRYkdIaTV2X0ZvcXdsZFRxczRfUmdldm9rSUx1VFpiM3lU?oc=5",
+          "publishedAt": "2026-12-16T21:33:26+00:00"
+        },
+        {
+          "name": "Yahoo! Finance Canada",
+          "title": "TSX Today: Canadian Stocks Recover Most of Their Losses as Oil Rallies 3% - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTHBzNUJlNm9YQzNWcUhsby1EVm1iNVZzcE9fTG1UN1MwclV1ZllGQ2dNa3MyZjJIaDF1WUVnWkdKQVJXMGI3aGRsc1k2NE16a3loZ3UyTUNLdWNjdWlmanFTeXpwZ0JDQVBjTVJSYUlUa0Z0dTR0TTFKWkhoTEdHQVF6MXlNdzdrbkE?oc=5",
+          "publishedAt": "2026-12-16T19:00:00+00:00"
+        },
+        {
+          "name": "The Globe and Mail",
+          "title": "TSX Today: Endeavour Silver Jumps 14% as First Majestic Tumbles on US$2.6 Billion Deal - The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQbC04UHlOUVhvQWNjUlZtTTRQOVJpWkxnQWdDcDZteXNta2lWUjZIa2hBR2cxS1JqOXktMG1YWjRqWDJCc19qUWhUWGRGT1FrWUpPdlFBWEc1Zm5aLWJrZTZUSWFsNjY1TmVNaDNULUItb1pYNXp6b1cwOXp4aktvLW5rLVdONlBmay12LWxtZHdwMV9TbTBUMGg0cElmMDdtdVB5SWIzVXdJUUJVeEM1QWRVNEF6ZzVENWtYM29YTlVrbTBIbHpKTGkxaHdiV3oxZnZEVmhTM0dCM3Y5S3V3QWhmVnJfWkNMSUhZVkJUOXBlQTYwZC1FV3BtSUg?oc=5",
+          "publishedAt": "2026-12-16T16:50:40+00:00"
         }
       ],
       "evidenceCount": 7
     },
     "India": {
       "label": "India",
-      "headline": "Nifty 50 fell 0.90%",
-      "direction": "down",
-      "move": "Nifty 50 -0.90%",
-      "why": "Same-day market coverage explicitly linked the final move to: Nifty slips; Drought and Inflation Worries Spread – Wednesday Closing Report; global risk aversion; IT stocks drag.",
+      "headline": "Nifty 50 was little changed 0.12%",
+      "direction": "flat",
+      "move": "Nifty 50 -0.12%",
+      "why": "No single verified causal driver for the final move was established in the collected sources; the items below are context rather than proven causes.",
       "drivers": [
         {
-          "label": "Nifty slips",
-          "detail": "Kalkine India explicitly links the same-direction market move to this factor in its market headline.",
-          "kind": "driver"
+          "label": "Drought concerns",
+          "detail": "Widespread drought worries were cited as a factor behind the lower close.",
+          "kind": "context"
         },
         {
-          "label": "Drought and Inflation Worries Spread – Wednesday Closing Report",
-          "detail": "Moneylife explicitly links the same-direction market move to this factor in its market headline.",
-          "kind": "driver"
+          "label": "Inflation worries",
+          "detail": "Higher inflation expectations added pressure on equities, contributing to the decline.",
+          "kind": "context"
         },
         {
-          "label": "global risk aversion; IT stocks drag",
-          "detail": "ANI News explicitly links the same-direction market move to this factor in its market headline.",
-          "kind": "driver"
+          "label": "PSU banking stocks tumble",
+          "detail": "State‑run bank shares fell about 3.75%, dragging the broader indices down.",
+          "kind": "context"
+        },
+        {
+          "label": "Weak global cues",
+          "detail": "Earlier reports mentioned weak global market cues, but they were linked to the market opening rather than the final close.",
+          "kind": "context"
         }
       ],
       "sectors": [],
-      "confidence": "medium",
+      "confidence": "low",
       "primaryIndex": {
         "symbol": "^NSEI",
         "name": "Nifty 50",
-        "price": 25666.7,
-        "previousClose": 25900.6,
-        "change": -233.9,
-        "changePct": -0.9,
+        "price": 25900.6,
+        "previousClose": 25931.5,
+        "change": -30.9,
+        "changePct": -0.12,
         "currency": "INR",
         "exchange": "NSI",
         "timezone": "Asia/Kolkata",
@@ -113,10 +128,10 @@
       "secondaryIndex": {
         "symbol": "^BSESN",
         "name": "Sensex",
-        "price": 83528.36,
-        "previousClose": 84459.91,
-        "change": -931.55,
-        "changePct": -1.1,
+        "price": 84459.91,
+        "previousClose": 84602.55,
+        "change": -142.64,
+        "changePct": -0.17,
         "currency": "INR",
         "exchange": "BSE",
         "timezone": "Asia/Kolkata",
@@ -137,28 +152,28 @@
           "publishedAt": "2026-12-16T12:28:37+00:00"
         },
         {
+          "name": "Hindusthan Samachar English",
+          "title": "Dalal Street Ends Deep in the Red as Sensex, Nifty Slide Nearly 1 Per Cent - Hindusthan Samachar English",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQS2w4OTYtRmNqdlM0d3lNQlJLSkJfN2kxVGVnQnNYd2dYWjc3MVpubTQ5NzFsRFBNSkJWdHA4SmRUX3lZa0hCbl9nNXdJRXBKbVVuOUh3bnBZeHFfR0prLWZNdGdCUWZLaGV4Y2dwOVNqbmdQY3dhTTIwaExHaUdfN0FkZHJzdw?oc=5",
+          "publishedAt": "2026-12-16T12:24:02+00:00"
+        },
+        {
           "name": "Dalal Street Investment Journal",
           "title": "Closing Bell: Sensex Plunges Over 900 Points, Nifty 50 Falls Below 25,700; PSU Bank Stocks Tumble 3.75% - Dalal Street Investment Journal",
           "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVmRLUE1fSmFhcjR5bThyNnM3ckVJOUVHTXFrOFFEYUZ2Q3gtVDg0OFk0OFotUzJYMjM0WWRoeTdmRjBFdmlMMUozOXk3c2c5czVfcC1taFVZNFloU1FjSnhzQlFSTmlVQUVldmw5Y19PU0ktc09TdXo1U2YzS3g0NlhvVW1vOEM0QmpxRWVXYWRyd2pTSGdvdy1yUXNidVRSY3lJaHZOcFlxUlExaE9rak9MSG9TNEYtUW9uUDBGZEFQeU5icWJOTzhxRDRERFNEeklhdHlmbWVSbmpnZmNF?oc=5",
-          "publishedAt": "2026-12-16T10:36:05+00:00"
-        },
-        {
-          "name": "ANI News",
-          "title": "Sensex plunges 923 points, Nifty falls 234 amid global risk aversion; IT stocks drag - ANI News",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObFN4RklXRW02d0hMRWdHZFdBNUR3c2hOeWVVOFphWGw1aU1uOXdHRUVjVTAtcklFZmVuMDFrYzdXV3h4Z29KeGhxQUlxczlmZ0NGdm5KZmxFazdkZHFaODlZVHhDVGNuemZ1Vm95TTloaXkwd1VJX0RVa0ZyNzVrWGxmMXNWb245eG5xblRxRVdWLWg1cGNaODMwVjlfVElFQllWNnpTQk1WVE9UN2ZnRTVrOGU3S003OUxmVFE0N3hvTEpMOHlpeTQ0LVBrNlU?oc=5",
-          "publishedAt": "2026-12-16T10:27:00+00:00"
+          "publishedAt": "2026-12-16T10:40:36+00:00"
         },
         {
           "name": "HDFC Sky",
-          "title": "India VIX Rises 2.11% as Sensex Plunges 879 Points Intraday Amid Broad-Based Selling - HDFC Sky",
+          "title": "India VIX Rises 2.11% to 14.55 as Sensex, Nifty Fall - HDFC Sky",
           "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSmpCRDJQMGdMQXN0cjJWdWN6VkhtNnZkT1Q1M2gzWXlIbHdvOEdaTEdRdUZSRGY3Ulh5N3VYWFY2eWVQYko3MUhlSGN1dlRTRHY5R2dEYTkwRTFmamN6YndsRzVkeml6RXAwT0xjbC1VWUhrTGoyTEU4aGRDZUpWaG05b3VHcC1ORDdnVTJXdkdtSW1zaFl2cGtqQUlJM0gwcDc0aXhIa2NBMFRJd01XcHRaM3FKdi0xczRUSEJiMTNjbWtXR0E?oc=5",
           "publishedAt": "2026-12-16T10:24:35+00:00"
         },
         {
-          "name": "Moneycontrol.com",
-          "title": "Taking Stock: Nifty ends below 25,700, Sensex sheds 923 pts; IT, PSU Bank stocks lead losses - Moneycontrol.com",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWWtNb2F5NS0tYWcxOFFSZHplYnoyQnlPYXlUcWY5cDNHR0lQdW8tbUtuREJjRTZGRW15T3VPSGUxaWdUaG1zQWhLUVpMeEJzTUd4SnVLUEZjMUZTR2pvWTBTZEJ2em42VFhpaHhGT3RLQ3cwcTZ0aHFNNUtTRHZYaVZVaEctVWRFbE8zcGRXVVlZT3ZRN0ZUU3NIa1pkMmdxRVdSZG5CUXpiWlRCem5yaFFFUzBMWkJqajR5WnZubHBiUjNia0VHWWx6bGxURGpvNmd2N2NMVzdWRmQ4QU9zb9IB5gFBVV95cUxPd0RuTXoyN0N2QU9YVWRyR0RZNVVXN1VhcDVQNWFwRUhlWVdkcUxRRlJQbUlMOVcwTWtYM19VOWZGY2lLcE5MTGY5dWhNY0FhYmloRVlRNU5rWnl0NmpLS1lkNFgtM1lCV0drNmlhRWJhcGNuQ1BtMGhFZzZFMGRVZDdrdHFIOFdsUDlhbHdfQjEzajJCWGNUeWJ2aWt1cVFKOWlEeUJfenJMNTQyNExvS2QzNXp0akx2NkpaM1NIQTUxN3d1MkFQNm5GWkpDR0ZYRl84aXFCelM3em1MUUZtWTlKWkJvUQ?oc=5",
-          "publishedAt": "2026-12-16T10:23:14+00:00"
+          "name": "Business Standard",
+          "title": "Sensex tanks 1000 pts intraday, Nifty below 25,650: Top factors behind fall - Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPckVjbzJXMDloOUZOTkZQM2E0allGdlZoOE0tT1ZTeVFuSkN6MWg3VG1Na2dZTl9oaVctOGJNMW02ZTNBUlN2YnlYNFV4QzRSSlczX2NkcHJtZGxrajVxUl9jb1lYRXJtRTgyYVhpMHNmTHh2M1dWZ0RTcS0xVldBTVdJd1B1UE9QWG8tWUdYRVJrS205TU1vTFZhcmxPRDhrUV9TWHl5NVZmV1RXdkN1bU1COXdiUGhrbDNCX0g5al9meWdEdUdBZzVCNGJvcWMwSnpDMS1R?oc=5",
+          "publishedAt": "2026-12-16T07:47:33+00:00"
         }
       ],
       "evidenceCount": 7
