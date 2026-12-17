@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T03:32:37.823811+00:00",
+  "updated": "2026-12-17T10:33:55.713420+00:00",
   "engine": "Briefly Markets Intelligence v1",
   "policy": "Index direction comes from market data; causal drivers are stated only when collected sources explicitly connect them to the same-direction final move. Otherwise items are labeled context.",
   "markets": {
@@ -11,13 +11,18 @@
       "why": "No single verified causal driver for the final move was established in the collected sources; the items below are context rather than proven causes.",
       "drivers": [
         {
-          "label": "Oil price rebound",
-          "detail": "Oil rallied about 3%, and a rise in oil prices was cited as the main factor offsetting a gold decline and lifting the TSX.",
+          "label": "How Did the TSX End Its Four-Session Losing Streak on December 16, and What Has Driven Dec",
+          "detail": "Relevant same-day market context from the collected source.",
           "kind": "context"
         },
         {
-          "label": "Technology share gains",
-          "detail": "Tech stocks contributed to the advance, as noted in reports of a tech‑share boost alongside oil.",
+          "label": "TSX Today: Endeavour Silver Jumps 14% as First Majestic Tumbles on US$2.6 Billion Deal",
+          "detail": "Relevant same-day market context from the collected source.",
+          "kind": "context"
+        },
+        {
+          "label": "TSX closes higher as oil price rise offsets gold drop",
+          "detail": "Relevant same-day market context from the collected source.",
           "kind": "context"
         }
       ],
@@ -39,10 +44,10 @@
       "secondaryIndex": null,
       "sources": [
         {
-          "name": "The Globe and Mail",
-          "title": "TSX Today: Canadian Stocks Recover Most of Their Losses as Oil Rallies 3% - The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOdW4wSGQwLUlrN1JhTUNobmJFOUJvakFaWmdzZll1R1d4aXVJWEdrMXdfUE1FTnY1X1lQNThHY0laMWk5M1BEempQMzdMSFZkek1qV2VzbmM2Z1U4Nk9mTnFMLV8tQjZsdlJHc0ZkQ0pRajZxeE11NVNhMHpDQWhZRDBKSFFyVmNsYmdoZWp4OEJrXzFTUGNIc0RLc0h4Z3Z1UDV1aHZpODRlbWFZckZWWVBpcmlGVzZPbHpvTVVPbVJqcDk4REV3bldiTWw0cklNVzUtZjZ3Znpsa00zejZ3dEZCeEpVNUVTWERQRw?oc=5",
-          "publishedAt": "2026-12-17T01:01:57+00:00"
+          "name": "kalkine.ca",
+          "title": "How Did the TSX End Its Four-Session Losing Streak on December 16, and What Has Driven December's Pullback? - kalkine.ca",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWXJteVpyZkl5M3NkZjA1enk5NF95akQzb0tVN2tuallJdFZZUWFoSmpRWndzOW0xYk5KUWRObkNSODdxek00aGVlLVFiSGoyT1ZTY3V3NnVJOHM2TlNOOFFHOXVYN0RlUEtqYTVhYllEV0duTHV6V3A4bnY0R2ctRTVLZjlNMktMWl9xWXRPWXRUcmFlY0RvSlMyWFpGZjNoVmp3QV9YM1FlSkRqeERkNl9BQW9wbGs4eEtIQjYyNHNJdmhTLTBIbTR6OHVEaWZWOGRWMw?oc=5",
+          "publishedAt": "2026-12-17T09:34:00+00:00"
         },
         {
           "name": "The Globe and Mail",
@@ -79,51 +84,80 @@
     },
     "India": {
       "label": "India",
-      "headline": "Nifty 50 fell 0.90%",
-      "direction": "down",
-      "move": "Nifty 50 -0.90%",
-      "why": "Same-day market coverage explicitly linked the final move to: Nifty slips; Drought and Inflation Worries Spread – Wednesday Closing Report.",
+      "headline": "Nifty 50 was little changed 0.03%",
+      "direction": "flat",
+      "move": "Nifty 50 -0.03%",
+      "why": "No single verified causal driver for the final move was established in the collected sources; the items below are context rather than proven causes.",
       "drivers": [
         {
-          "label": "Nifty slips",
-          "detail": "Kalkine India explicitly links the same-direction market move to this factor in its market headline.",
-          "kind": "driver"
+          "label": "Market wrap, Dec 17: SENSEX closes 0.12% higher, NIFTY50 ends flat amid selling pressure; ",
+          "detail": "Relevant same-day market context from the collected source.",
+          "kind": "context"
         },
         {
-          "label": "Drought and Inflation Worries Spread – Wednesday Closing Report",
-          "detail": "Moneylife explicitly links the same-direction market move to this factor in its market headline.",
-          "kind": "driver"
+          "label": "Sensex Today | Stock Market Live: Sensex, Nifty trade flat; BSE, IndiGo, Shriram Finance t",
+          "detail": "Relevant same-day market context from the collected source.",
+          "kind": "context"
+        },
+        {
+          "label": "Sensex Today Trades Lower | Nifty Below 25,550 | HDFC Bank & Infosys Top Losers",
+          "detail": "Relevant same-day market context from the collected source.",
+          "kind": "context"
         }
       ],
       "sectors": [],
-      "confidence": "medium",
+      "confidence": "low",
       "primaryIndex": {
         "symbol": "^NSEI",
         "name": "Nifty 50",
-        "price": 25666.7,
-        "previousClose": 25900.6,
-        "change": -233.9,
-        "changePct": -0.9,
+        "price": 25660.25,
+        "previousClose": 25666.7,
+        "change": -6.45,
+        "changePct": -0.03,
         "currency": "INR",
         "exchange": "NSI",
         "timezone": "Asia/Kolkata",
-        "asOf": "2026-12-16T10:11:04+00:00",
+        "asOf": "2026-12-17T10:11:07+00:00",
         "source": "Yahoo Finance daily chart feed"
       },
       "secondaryIndex": {
         "symbol": "^BSESN",
         "name": "Sensex",
-        "price": 83537.32,
-        "previousClose": 84459.91,
-        "change": -922.59,
-        "changePct": -1.09,
+        "price": 83586.55,
+        "previousClose": 83537.32,
+        "change": 49.23,
+        "changePct": 0.06,
         "currency": "INR",
         "exchange": "BSE",
         "timezone": "Asia/Kolkata",
-        "asOf": "2026-12-16T10:12:19+00:00",
+        "asOf": "2026-12-17T10:12:20+00:00",
         "source": "Yahoo Finance daily chart feed"
       },
       "sources": [
+        {
+          "name": "Upstox",
+          "title": "Market wrap, Dec 17: SENSEX closes 0.12% higher, NIFTY50 ends flat amid selling pressure; TCS, Infosys, among top losers - Upstox",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQM2JfbEhlMDlyaGI5UWU2NGxKRG1SZ2tmd0J2QVE5YkxoTUUwcm4wQ0huMl9HamNPQzhiclFyeDdiSDN0SWhyc0p3bGF1MGkwNElINXBQQWhyT0pWemtkTHlXUGg0ZEFyR2VkVkd1X3BqU0dRT2piZGFfQ09EYTBuQjg3S2RkZkhmTjFrR1dPd2l4RmNRZm9aWVNfMUY0eXBZanl5MEJyZXN6UEZkRUtVdGRibHFQOHNGZGFlT21pWWQ2TlRPenlHVnFObW9lMlk2RzcxQjliVzF2YjVLSHBsRTU3ZVZTYmJGTTZiWlZKRGIzSVMzUWo4LWxUUkF1YVFmZzVj?oc=5",
+          "publishedAt": "2026-12-17T10:13:59+00:00"
+        },
+        {
+          "name": "Moneycontrol.com",
+          "title": "Sensex Today | Stock Market Live: Sensex, Nifty trade flat; BSE, IndiGo, Shriram Finance top losers - Moneycontrol.com",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5EdUlaR3hsWmM0NzRsdTdYd1VvWVYzakIwV01LRU9SU01mUXBQR3hLbkoxdU9jRE5IX3dzZENhT3A2SW02d0pN?oc=5",
+          "publishedAt": "2026-12-17T06:51:54+00:00"
+        },
+        {
+          "name": "Equitymaster",
+          "title": "Sensex Today Trades Lower | Nifty Below 25,550 | HDFC Bank & Infosys Top Losers - Equitymaster",
+          "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNd1Z2a0JlTGhGdXQxbjdDWVpUTlhoOXNiZGxMcGZDOWZtMi0wWXNHbm9NblRiN25RYUdacGZIQ2dFT0pmSlNVWG9ZVEFJd1NRZ1F1WnhsZ0UtRHpNYlNDb2t4NjVzYW9uSzJab2x5b3NXVHBELWhGMkNoQlNyVDYtZ2tKTFkwWmQ3VkNqUGFCdEpTRmF5TjB3aVp3S0FBVWVSQTRWSDExNlBTODJsX0hXNWRPMV9aRFB3RjZkQlhrQ191X1hEUGp1ck9Qd3JzUWRpdGV4akVUNWhTWmFUU1RnYzV3MFZyRC1aXzVodTdxM1NQN1ZxM3VGSlI2QzdyTi1nOWFySWU0LTluZU5qSnVSY1M3aWpoeUI0bzBheTJobDczX0VmZVo1ZUF5REVuRnJUd3hrb0Y5cUhjWWZudG5PV3lvZDVzVmxOSVE?oc=5",
+          "publishedAt": "2026-12-17T04:33:55+00:00"
+        },
+        {
+          "name": "The Economic Times",
+          "title": "Why is market falling today? Sensex drops over 500 points, Nifty below 25,550. 4 key factors driving D-St - The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNdVdPWGVtVUtISDRDVDRSNVdVeUF6RlQ0MzZ5MFVndllLTm9iR2dROWRwWlZkUjB5MUpLeHI5WmxheC1jSUFMQ0FrZS05VXcxUWRIQU1tRUpETFc2YTdFZjJUYW1oMjRNODJqUzB0Nk1DWlJhbUFMbDFYRlJNcndpaGN1Tm9xRktNeFhsdEdITUNQdG9pREw5RTdQZVBIUDZkTFpjTzNBSk9PN1VYdGNuS25hTUxlRnJXQXBkOEFRdWI4aDNlaGVLNW96c0x1M1BkOFBXdjRWcVlJY2tZeXdmdjFwOTFpVk0wSUltTDFkd1pZNXV6cWRWbmpaSFg5X3JrZlloc3AtOEpfSjl6ZHFj0gGUAkFVX3lxTE5fUnpvTUpCUm1zaDRfNGJaVVRvcUJXWVZMa0N4SVMza09hcjJyTmdYYlBpUlR0dGZTUGsxaTF6cUZ5T3FqNkVlZ2dsZDEwdjJVdTdpX2h5YUEtWmFDWERfRjhCNDVTVG10QkMzTEtjUHZzcTJwaGEwWFBnY1lFNmlldjVQVFNpaTJnR2JEZFRCbWYyZ1RTNklfcHI0Q1RXbTg1d1I0eXlYaklIdkRWbWV0SEtwQVdPb2tZQ1NtdTBFb1BlVTU2bmhCQXFrWjZpaVV6WWhPd2lBZV96dG9CUjV0RDNNVmpYNV9ySDZzWG9zSm5naTZLR0ZKT0FScnFFdnJoeTl2U3NLeV9MRGEzR2V2cTJuaw?oc=5",
+          "publishedAt": "2026-12-17T04:16:13+00:00"
+        },
         {
           "name": "scanx.trade",
           "title": "Trade Setup for Today: GIFT Nifty Points to Gap-Down as Wall Street Rally Fails to Lift Asian Sentiment as of December 17, 2026 - scanx.trade",
@@ -131,34 +165,10 @@
           "publishedAt": "2026-12-17T02:36:56+00:00"
         },
         {
-          "name": "Livemint",
-          "title": "After 19% fall in a year, small-cap realty stock rises 4% despite Sensex, Nifty crash | Check stock returns - Livemint",
-          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPUTFjQjA3Mm9KejVsQzYybExRR05BTXpVWVAwZGN2VGVrcm55LVI3RnpqeTVyeTlPMkxWUDJ5NkVEMGJ1eEFaQ01mS3Bxd2xadDRmN3JyY3hMTXBkSzh0VGF6c05BMEdHdlJVdjVxTUdQeHJ0TVFjM0N2Z0h5VU5pb2tXV0VlUTF6WDQ5T3pUaEdHbGt5aTlyb1dTUnRtcV8yemtyTWxPSWJLTzg0ZFNreFdTNXN1OUVNSGhob0hZTGgzVW5hM0VyNmprQ3RMcDdjOVVobTRVRjVIUzh0S0JTVGhtaGg3S0JsZlEzNXc3bVhER1hON01lemZrZ3pEZFBrM0NmVXF6Y3bSAY4CQVVfeXFMT2NDaTlVTHFoM2toTk9SNVpacWszVFF1YnpSY0kyTWxGVmx2ekl0M2JjbWpCdlhxaUJnVlo4SUI0T1VaVDJBaHNOblUtMEFZRTlQX19LakRkRVU3azc5a29nVFoyRnRKOGZuTGRYMmJIQmtjQng3LWp1TDNfTk9zRFlteWkxc1k1WFIzOEx2VDhUMVJsRzFBZ2RVOUtid3puQXlnOFpKdGdyNTRfaTlhTzl3bjZNSzFWT2tvdU94MDZBUnEwUVF5MU1wcEZVXy1aWmY2S0xSOWxXc0stUkhlNnJZNG44SE9yNkJmVkVwZHhQcF9kQ3FFVkhpdWxIUFhvcWxpMExrXzdkUVNRNXVB?oc=5",
-          "publishedAt": "2026-12-16T05:31:31+00:00"
-        },
-        {
-          "name": "NDTV Profit",
-          "title": "Stock Market Today: Gift Nifty, India-EU Trade Deal To Gol Rates; Five Key Factors That May Drive Sensex, Nifty 50 On December 17 - NDTV Profit",
-          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeElFcjJCa2x4TTlzTG1GOXZPcjBlQXRYVElvb1Zpdko0aGZQUTloTXJzLUhjMERRYk9kSE9KV3FIQVFYRVd6dTE1bU85UjhmRFZtRkI3X2p0MFNlVEs2QnQzTlcyOXF0UDZqYWxCcmRIdHo2ME5uOW10SE1sMERqMTJKcHFXb3Z6N19CV25ZRXkyOEVaN2otTk9fMDNDU3lDNmZ1S2FOdHMtLWVBZXJEd0pjTHVhUGJHLS1IelB1MHBzenpkcmVWb002aHE4ekRxWUkxOUlvdU9fVTd3ZmV6dEc0MGpFVElJSzVDbW1WZGVZOV80VHpzZEU4UlVOQdIBhgJBVV95cUxQaWNreE12R0E1U0xkYmM1dHE3SmRheXI2T1YydzNwbVNlenVWTE5TcnRUYTJYT3NDeGFyVF9XSjJFM3E0Q0UxMk1JZXdIZEM1XzAzell6MGlWOUZDX3p2ekRqWVI5UnBDdzM5Y0pManE2LVdHUTM1SlJRVHViaDRWRmltT3dnYkFkX0tUY2FUeEFZUGFrMVZITnRKSndFY0ZfVlVWOTVzM1RuZHFxeElMX0YwVE5WWmh5SjFIcjY1NHVfc3FteEUyRHdmWnpydGlhMzRqNzJ4SzM1dU51WTdtS2xsTXRmUVdBbExpQWxYcHN3TDVhUDRQTWNXdk1GeERUMkoySjRR?oc=5",
-          "publishedAt": "2026-12-17T01:48:05+00:00"
-        },
-        {
-          "name": "Livemint",
-          "title": "Stock market outlook today, 17 Dec: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
-          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNaC0zZWJ4aXlJR0VZQ0dldVpXVjZGbnBma185TEF3Um5JTXR4RXJGVXd5V2hOaHVjOE1QZkY0NkJ3eUR5NnQyenBEOEdCQXFESVNFTktMV0diNm1VTUJ6SDFYLXB2Y09ZZXdPSXRZenZQX19xUzlJZ1ZmbV9abWw4NkJua042T0JMMjRUOWdtdFA4eXRiRWlMZTNxOU4wX1NGOWRyMzNCYW12UDRDbjEtcWRKWndBbUFQbWttTk5iY1AydmFkYXBVejJlWlpBN0Q2VGEwUjNhTkROWW1GLV80SS1TNktibnRPbzl6UHlnQ1l0YWNpTHBOR0N3YTBWTzVjdTc1WFpGRFbSAY4CQVVfeXFMUGJGM05RTDFrR3JOc0MwRHZFUkRoanFvc0pCQmwtVUhIODRtSzkwVGNwa0tDVUZFLTl4Q1NRTjBWaUYyWFNvQl9tdUFpZUZxS2xsOTExbUR0ZTZpNUdUSmU0ejlNSlVkTnRCdUVuVkU0TXVuWld0SHJZTFJlR25fWWdKZ0NKblNReVByWk8wcjZFcXpaR1dIMDl5T2duWVNCbEVISDhsaU03aWV6eFkzblp2cDh5anlkYXJpeUZHTlpNbXotMzAwRFRyUUJGRnRuYU5lZDBlajlyY3I1OXhJZ3M0R3hYU1pDX1lKbzZvenNMV2NodWpoOE9SeWt1aUxTMVYtaU8yWllqNnJmT0JB?oc=5",
-          "publishedAt": "2026-12-17T01:20:49+00:00"
-        },
-        {
-          "name": "Livemint",
-          "title": "Nifty prediction for tomorrow, December 17: Experts turn cautious as index tests 20-DEMA; 25,500 make-or-break level - Livemint",
-          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOZDEtM0RDWTNxQjJoWmE4MzFENEZneWtuVHlHMXBoVFB2R1c1Z0xPOEEwamJtZ2xBZGhNb29VVmttQUxRbmozcXRFN2J6Ymo1OG5fdDdwWnlORjByYXhWeUVkNWZpWEEzN2wyaXY4dThCaGU5SlBEb3I1ODZueE5NZlVFQWxiMExxS3YzNXBRVzN1SnAzb3JESTlqSHJDRjRROWRZOEtBeEpZSkZLWG1nbGN0d0RWTHdvd0Njbm8zeWt1OU5qaTRTOFRqalNFTmtNeU1MaTE3RXFmWGg4TlEtNUg0RFhXdzNzM0Ntbk16NTQxT250ZHpfRURMNGJxcFFIdGdV0gGIAkFVX3lxTE04alo3LU16RXVBZHFHaHp2M0lER25xemZnTWlUTE5HX08tU19ERzVmb3doRzVFZDJKaEptWGJkTHdQdEFaUWZ2TjlNS1FUYWV0SzZsS0pCaGFoNlAyZGxveFdBZmZzZzhpRTg1N1d6YjVhYkVVTDhleUYyVzRtUW1qeTZHRXdFUWVzUWJrcFlMa3lrbFhGajl3RHZXbzBxd2ZMVmh6bWsxbUdsTGdOdjdyZEVnamVrV2tZclhIUW9yb2s0d3AyX1h6aEs1NEVFSnBMVUh4cHpKbG5JdmhfTXEzN0lYc3k1ZmduOTFUN3B0WVdONmk5djNuemJVUWlnSmE4cXdQRG43WA?oc=5",
-          "publishedAt": "2026-12-16T13:20:36+00:00"
-        },
-        {
-          "name": "Kalkine India",
-          "title": "Indian market close review as Nifty slips - Kalkine India",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOF9oRDFpeFZxYmZMRUh1VkxDaFVEcEdaYURFWENMbmY3eGhZY2VBQ3h3YzlpVERSbW0zaTFxd3VFZjg0U2JRQlhkZzhXOHc4ZDN0SzRFWnpSS1dsZm9sa2VZaHVYZkpQTU1hM3ZRR1Y4eU1xaWRxZDFVcGJITEYzWWU0bnRUV2NxaHNhZUpPZXh1VjZrUUxoTkZOeGhLX3IyT19ZTUk4M21sYkdtaG1UVGpLZFpHS2VS?oc=5",
-          "publishedAt": "2026-12-16T12:38:11+00:00"
+          "name": "INDIA New England News",
+          "title": "Sensex Falls 538 Points as Rising Oil Prices Weigh on Indian Markets - INDIA New England News",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOS2dOeHhtVFVhNm5kdmRpUVRKei1oUXNRSW9jZW5LRklyVU1LMXRIMkxDcW9UMHFTaVdoeExyWm9NYnFqVGxKWGpJN0tiUTFqRXN1U1ZMQ0c3T3kzVHI5OTV4cW5fMk4xMTlmQno3ZXBjbmo0MEUzZXpZQ1Z1TGxuOElDN0g3aGV6TmQ4VjM3NGROcVkwSEhqTmpDQjh1Zw?oc=5",
+          "publishedAt": "2026-12-17T02:02:11+00:00"
         }
       ],
       "evidenceCount": 7
