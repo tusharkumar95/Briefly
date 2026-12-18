@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-17T21:30:00.935345+00:00",
+  "updated": "2026-12-18T00:59:39.956350+00:00",
   "engine": "Briefly Markets Intelligence v1",
   "policy": "Index direction comes from market data; causal drivers are stated only when collected sources explicitly connect them to the same-direction final move. Otherwise items are labeled context.",
   "markets": {
     "Canada": {
       "label": "Canada",
-      "headline": "TSX rises nearly 300 points as mining stocks rally and oil prices jump",
+      "headline": "TSX jumps nearly 300 points as mining stocks rally, oil gains and US markets rise",
       "direction": "up",
       "move": "S&P/TSX Composite +0.84%",
-      "why": "Mining stocks surged and oil prices rose about 3%, while broader resource stocks added strength, collectively lifting the index.",
+      "why": "The market advance was driven by a rally in mining stocks, a 3% rise in oil prices, and supportive gains in U.S. equity markets.",
       "drivers": [
         {
           "label": "Oil Rallies 3%",
@@ -16,25 +16,25 @@
           "kind": "driver"
         },
         {
-          "label": "Mining stocks rally",
-          "detail": "Mining shares surged, accounting for the near‑300‑point gain in the index.",
-          "kind": "context"
-        },
-        {
-          "label": "Oil price rally",
-          "detail": "Oil prices jumped roughly 3%, helping Canadian stocks recover losses.",
-          "kind": "context"
-        },
-        {
-          "label": "Resource stocks boost",
-          "detail": "Broad resource‑sector gains supported the index despite rate‑fear concerns.",
+          "label": "A Santa Claus Rally",
+          "detail": "Finimize explicitly links the same-direction market move to this factor in its market headline.",
           "kind": "driver"
+        },
+        {
+          "label": "Mining stocks rally",
+          "detail": "Globe and Mail headline explicitly links the near‑300‑point jump to a rally in mining shares.",
+          "kind": "driver"
+        },
+        {
+          "label": "Oil price increase",
+          "detail": "Globe and Mail reported that oil rallied about 3%, helping Canadian stocks recover most of their earlier losses.",
+          "kind": "context"
         }
       ],
       "sectors": [
-        "Mining",
-        "Energy/Oil",
-        "Resources"
+        "Materials (Mining)",
+        "Energy (Oil)",
+        "Broad market (U.S. influence)"
       ],
       "confidence": "high",
       "primaryIndex": {
@@ -55,20 +55,20 @@
         {
           "name": "The Globe and Mail",
           "title": "TSX Today: Index Jumps Nearly 300 Points as Mining Stocks Rally and Shopify Slides - The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPYkdpS0hZbC1USWw1SnRqZ3NGT1FwSk56YWQ1SDNPUlY0SFZaLWM2QUNuQkcxNVVfeTRuSTdxS3dteXF0UjRHd0JIT2JlUkYybWdnQ3liUTBETkxMUVNIeXpqQUx1OFBXTzlNN3BEY2RPT3U5b3NhT0JWZUh2UWdXUENrRGx1Ym1NSUViM3Q1QXhhQlJaeXQwNUxvVTBGbHJsWFFTU2lnQ1gwZGVYMVA5aEFGVUQwVXViVzdYMEtveDBjRVl0ME45WWdyQ1pYRjdnNEZKcFdWS2FUUHRZN0VtS3pwS2plSGlIQ04zQjcwSC1ISVB2WFJBbjRaYlo?oc=5",
-          "publishedAt": "2026-12-17T16:50:47+00:00"
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQREJZWG1xT3Q5THBmc25Pc3dsdlIzQkc3QTBLcDNNNFNrdTZ2WHhYZGItZldHU2M3MUlBVWMtcEwzNnlWNGo0dXJVdHp5V0NsbmxWWFlmbGRVQW02NmdRWVRiNHFxVTNCTThoZnlQRGlEdmtEUEVlUVhVYVBhTzl1MFpMWGNXRm5nT3AxNGFLYUY2YXhjR3JhYTI4QkluU3J6T0FxLWY5NnBOQVN1akZ6RTFNQmxTOUxvV2JvcDlrZW9UNnV0MnQyaFpjYVBqWWNtelRDUHI0U3BacUZkaUZpNnk5SEk4RTloaWtKWm4tWHdhX1dmeVctSzBNWQ?oc=5",
+          "publishedAt": "2026-12-17T20:49:45+00:00"
         },
         {
-          "name": "The Globe and Mail",
-          "title": "TSX Today: Miners Steal the Show as Canadian Stocks Near 34,600 - The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNT1hzNDdVOGJwZ3FpNUFWUmdKMVBid0cxVzlFQ2ZTRDdkN0Q0MENUYVkwV01BSk5aS1hoTi1aUVNJZHRmR2ZPUDZkaXZBMG5zRmVXWC03NWNodEdZd2UxSjd5akFycUNQUnRzSlNHZHl0WVZVQkZvbmJZRVNQUVdBc2NSUjhrUGRVcW9fNXRsd1Z6M3JJYzlCM2ZVMGlfTE9UMVRkQlNmWEF5REFVaFNRTFh4OHFacDhLZmNrV21aMEFSQmNjLWR6aTR0WndlTC02VlEwY0ZMYXZiZlpUNG9n?oc=5",
-          "publishedAt": "2026-12-17T20:04:24+00:00"
+          "name": "Investing.com",
+          "title": "Canada stocks higher at close of trade; S&P/TSX Composite up 0.84% - Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVWhmNVh2LTRjVDZvekN1TUhsdnFhMklxNEhMZlROZjEzWWV0T3RpTE4wcy10bjlRb0NONVE4QW0xWG5QQmNqdGlVdG5rZlFubGQ5bmhJQmNaLU54Nkx0d0JQYkxFVG54MW1aMFFvSkRXZDNvcUpHYk5tZkxIRzBpbkRjX2hrNTVicEFUdnpqYWIzWlZTbGs4NTItMTBUQzNBaU1SeFdJejNVZ25QczhTaVVPc3JTWC0zOFE?oc=5",
+          "publishedAt": "2026-12-17T21:33:45+00:00"
         },
         {
-          "name": "Reuters",
-          "title": "TSX closes slightly higher on oil, tech shares boost - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRmpva2RqTDFxVzNpYlhjT1g0OVVWRkJlcVJacjViM18yVDJUa2d6SExad3phMGQ4UWFwd000RXNVM3huMUVfVnp6ZzZ1aFhYcTROQWhyUGVmTFZDMG43SzZGOUk1SHA1dkFtMnRUSE15LTBabldWLTR5WDNBQk1ldFBVR1FJel9wU214T0hWNGtBVGVMTGdmRTFJbTNFVjhYSjM0SE9rakRxMVEtbHhiRG5rY3Q0SzA?oc=5",
-          "publishedAt": "2026-12-16T21:36:53+00:00"
+          "name": "Investing.com UK",
+          "title": "Canada shares higher at close of trade; S&P/TSX Composite up 0.84% - Investing.com UK",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPN3NjSk1RTEVITXllUHdsWmgzQzh6RVdZdXNsTEV6TG9lY0FucWplTGRtVmF1dnhfYUNfcGR0b2tfNnp5NHRWSmdHdmJETC16R2JSZmU1RzJuNXZXRXdnSzRDSDdfdmoxalFJaFEycUVScnk0dnJHWUt4Qy1PdVNUSVNIeUNiUVljVFluQUlrMHhjVHJ4RXo4aE92dlF4LVB5b3BIWkROVThjMndpQzAzUm9rWFBBOWhr?oc=5",
+          "publishedAt": "2026-12-17T21:30:00+00:00"
         },
         {
           "name": "The Globe and Mail",
@@ -78,15 +78,15 @@
         },
         {
           "name": "The Globe and Mail",
-          "title": "Resource stocks boost TSX as rate fears continue to weigh on sentiment - The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQdWVDRE5YbjF0VzgxT3FaMkdBS3piUGxyMTFaSnk1Z1VjMGdqekttMF9wcFNfQU4yYi04OVZ5ZkNCQ1JfcHF4V0FzRWNSOUZEXzY3MW9jU3dzVE9XUjdoOUJwaERZYXFWRlZRNGNYd2tWN21wUUJtSzllbS1VMUZHN1ZfQ3p6dU0xbWJ4UlB5R2x6QWkxTGljeGN5ZURvNTBjWmFVeXFuVFF5WXpnV1Zic2lSS3c0UlNhVTFsVTJuM2hSaW51V2lDdVBkNExtb195V09rV3E3S1Z3MUZvbWNkbEdxanVoNmM?oc=5",
-          "publishedAt": "2026-12-17T10:20:36+00:00"
+          "title": "TSX Today: Miners Steal the Show as Canadian Stocks Near 34,600 - The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOT0trbm1QQlZQeHR0LTFyZWJaeUlRYzNvYk4tMUlJZkJYOV9FS0J4OUdmQ1NENnhhZFpxVkV4bVB3dWdFQmJwX1dvX2t6ZWJQU0padmpwVDI2OGpYc1BDZmRySmdOc044aFhSQWo2T0RudWFSeWdKbDZmZUVvR21ZajhiTWxOMXd6ME9HQTAxN0dwTEY5bFdFNkJKOUJLcHA0c2UyVmVnNVFnWDZVR21hMmhvblk4Q24wU3BfYmpGck9iQUdEeXlJYVhncFNkZHNmZEsyelBZYmRxZFlXS3huUDRR?oc=5",
+          "publishedAt": "2026-12-17T19:50:09+00:00"
         },
         {
-          "name": "kalkine.ca",
-          "title": "How Did the TSX End Its Four-Session Losing Streak on December 16, and What Has Driven December's Pullback? - kalkine.ca",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWXJteVpyZkl5M3NkZjA1enk5NF95akQzb0tVN2tuallJdFZZUWFoSmpRWndzOW0xYk5KUWRObkNSODdxek00aGVlLVFiSGoyT1ZTY3V3NnVJOHM2TlNOOFFHOXVYN0RlUEtqYTVhYllEV0duTHV6V3A4bnY0R2ctRTVLZjlNMktMWl9xWXRPWXRUcmFlY0RvSlMyWFpGZjNoVmp3QV9YM1FlSkRqeERkNl9BQW9wbGs4eEtIQjYyNHNJdmhTLTBIbTR6OHVEaWZWOGRWMw?oc=5",
-          "publishedAt": "2026-12-17T09:34:00+00:00"
+          "name": "Finimize",
+          "title": "Canada’s TSX Flirted With A Santa Claus Rally - Finimize",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB1MHU4YWc5NkZRT1dOdFE5Y3BRMmxsUkg0NEQzVHJDdG81TGtWaHVXeHpIdzJYM1plYW5rWU9JeS1aZEU4eGd2UU5iZGNjYlgxVXZlTldpVktvRERPQzlndkZMMVNaZk5lNXdkX3ZncUNzSmh4ZDlwR0lWMF9TQQ?oc=5",
+          "publishedAt": "2026-12-17T22:21:35+00:00"
         }
       ],
       "evidenceCount": 7
@@ -96,22 +96,12 @@
       "headline": "Nifty 50 fell 0.90%",
       "direction": "down",
       "move": "Nifty 50 -0.90%",
-      "why": "No single verified causal driver for the final move was established in the collected sources; the items below are context rather than proven causes.",
+      "why": "Same-day market coverage explicitly linked the final move to: IT and Metal Stocks Slide.",
       "drivers": [
         {
-          "label": "Sensex drops 374 points in early trade. Trade-deal cheer has competition",
-          "detail": "Relevant same-day market context from the collected source.",
-          "kind": "context"
-        },
-        {
-          "label": "Sensex, Nifty end flat: Why IT giants are losing momentum after November rally",
-          "detail": "Relevant same-day market context from the collected source.",
-          "kind": "context"
-        },
-        {
-          "label": "Sensex gains 49 points, Nifty ends flat as IT stocks drag market",
-          "detail": "Relevant same-day market context from the collected source.",
-          "kind": "context"
+          "label": "IT and Metal Stocks Slide",
+          "detail": "INDIA New England News explicitly links the same-direction market move to this factor in its market headline.",
+          "kind": "driver"
         }
       ],
       "sectors": [],
@@ -144,6 +134,12 @@
       },
       "sources": [
         {
+          "name": "INDIA New England News",
+          "title": "Sensex Falls 673 Points, Nifty Slips Below 25,750 as IT and Metal Stocks Slide - INDIA New England News",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbno5SVZsWVJMaW5ON0NXN3R4SzdGOUsyajRqRkFKOEZxTjJTTkk1eFdKd3gxelJmS0R1eVYzbzFyWmJNVFhpR2FvSkEwNkxMT0w3ckhianRobVJWZTVPNWN0Tk9zLUV3ajQyRzhkN0RWc3RqeWZwdGhFMFJ3NFh2dkVFYnVmOWFZcTNINGxFRm9td2NvRFlOM01pcGk2UmtmVW1YTlRBcEg?oc=5",
+          "publishedAt": "2026-12-17T19:21:47+00:00"
+        },
+        {
           "name": "Digg",
           "title": "Sensex drops 374 points in early trade. Trade-deal cheer has competition - Digg",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1CdVBOSENubHVaZ0liNGJLRTRpNVFDZzVsUkVucHJia1JTU2tCT2U5M1ctVk1pWTVUdEdDdVh6ak5tNkdET1ZEaVFDNmxGTmdta2c?oc=5",
@@ -172,12 +168,6 @@
           "title": "Why is market falling today? Sensex drops over 500 points, Nifty below 25550. 4 key factors driving D-St losses - The Economic Times",
           "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQOTVudkptaWtveHlKSUNYTEQ4NjFGclNmRW5NMHU3Ujg1YVRwZmJ2WjE5SjhnSzZpczNya3VmMU9UcjVSaEVYWVpfTWpDMGtoVHFiQ09NQjZiYmY2MHg5SGplMGpNdFVFZlgyQ2hqQWs4S0hCeDBKZ3lBSmRjMmJ5ME1vdDM1SHZfZk9pdXpqRC16eTYxX0hvVld5MDlaMzM1QkRSWE5QZ0pzUUZHeDZqU0MwYnhLcTZVZUtDR0xHQUp5MkUyV1FwWVgycWZxYUU1d19WaFpqMElRQ05TNm11cUxSUnE0LWZtQU14SDBRNlFiMkNUWGVTLU9XdzMtQ1l3N0MxMk13Z3N3UERU?oc=5",
           "publishedAt": "2026-12-17T04:16:13+00:00"
-        },
-        {
-          "name": "scanx.trade",
-          "title": "Trade Setup for Today: GIFT Nifty Points to Gap-Down as Wall Street Rally Fails to Lift Asian Sentiment as of December 17, 2026 - scanx.trade",
-          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNUmZYVU9Wd3hSUmlJbF9lWmN4aHpOS2xoMi0tV0tzRWxxZGpaenFhSWpoaHVqVXY4S2g0RzVaQVBpRkVpNC0yMmJfZ1pyTjdqa05IWWwxNEZuYkJVOGNRZVN2OFBtYjdFanNrNlFUMGVlUE5MWTFNS1dkTDA2UFBMWEhtVFRZT1FyMk1nSVBVRV9IZ0E1MHhpZlh3bExoRmYwTW5GVE42WDJDS2dvTzlhYnhjY0NORHlqVEhiTnQtVFBfNU9JNHFHTU1DN3FYMHhsaWZodnplT0xraXJ3TmRKdk5JcjZyU1ExOXZuSGVha1I5TU8tS2EwNzZhU2FmZXlE?oc=5",
-          "publishedAt": "2026-12-17T02:36:56+00:00"
         }
       ],
       "evidenceCount": 7
