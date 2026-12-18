@@ -1,94 +1,92 @@
 {
-  "updated": "2026-12-18T19:16:11.417230+00:00",
+  "updated": "2026-12-18T23:05:08.231031+00:00",
   "engine": "Briefly Markets Intelligence v1",
   "policy": "Index direction comes from market data; causal drivers are stated only when collected sources explicitly connect them to the same-direction final move. Otherwise items are labeled context.",
   "markets": {
     "Canada": {
       "label": "Canada",
-      "headline": "TSX climbs over 300 points on mining, oil and metals rally",
+      "headline": "TSX rises 0.72% as U.S. markets rally and banks, energy, IT lead gains",
       "direction": "up",
-      "move": "S&P/TSX Composite +1.07%",
-      "why": "The index rose as mining stocks surged, higher oil and metal prices boosted energy and materials, optimism about a year‑end “Santa Claus” rally lifted sentiment, U.S. equities were higher, BlackBerry jumped 13%, and the market shook off an earlier gold sell‑off.",
+      "move": "S&P/TSX Composite +0.72%",
+      "why": "The market advance was explicitly linked to a rally in U.S. stock markets and strong performance in Canadian banks, energy and information‑technology stocks.",
       "drivers": [
         {
-          "label": "hopes of 'Santa Claus' rally grow",
-          "detail": "Reuters explicitly links the same-direction market move to this factor in its market headline.",
+          "label": "U.S. stock markets rally",
+          "detail": "BNN Bloomberg explicitly links the same-direction market move to this factor in its market headline.",
           "kind": "driver"
         },
         {
-          "label": "Oil and Metals Rallied?",
-          "detail": "kalkine.ca explicitly links the same-direction market move to this factor in its market headline.",
+          "label": "a Year-End Rally Builds",
+          "detail": "The Globe and Mail explicitly links the same-direction market move to this factor in its market headline.",
           "kind": "driver"
         },
         {
-          "label": "Mining stocks rally",
-          "detail": "Mining sector gains were highlighted as a key driver of the rise.",
+          "label": "Banks and Energy Lead",
+          "detail": "BBN Times explicitly links the same-direction market move to this factor in its market headline.",
           "kind": "driver"
         },
         {
-          "label": "Oil and metals rally",
-          "detail": "Higher oil and metal prices lifted energy and materials stocks.",
+          "label": "Gains In Energy, IT Sectors",
+          "detail": "Nasdaq explicitly links the same-direction market move to this factor in its market headline.",
           "kind": "driver"
         }
       ],
       "sectors": [
-        "Mining",
+        "Banking",
         "Energy",
-        "Materials",
-        "Technology",
-        "Precious Metals"
+        "Information Technology"
       ],
       "confidence": "high",
       "primaryIndex": {
         "symbol": "^GSPTSE",
         "name": "S&P/TSX Composite",
-        "price": 34900.34,
+        "price": 34779.31,
         "previousClose": 34530.1,
-        "change": 370.24,
-        "changePct": 1.07,
+        "change": 249.21,
+        "changePct": 0.72,
         "currency": "CAD",
         "exchange": "TSI",
         "timezone": "America/Toronto",
-        "asOf": "2026-12-18T19:16:01+00:00",
+        "asOf": "2026-12-18T21:20:00+00:00",
         "source": "Yahoo Finance daily chart feed"
       },
       "secondaryIndex": null,
       "sources": [
         {
-          "name": "Reuters",
-          "title": "TSX ends higher as hopes of 'Santa Claus' rally grow - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeG8wMzVrSlZnaHB1ekhpeVFMVGNzNGN0Y2RMa3IzS2twWmdsbENZUGt6bjF5NzRpdHRXdXNCbEVoU2ZfWHlRX0VycDVRN09RcGEtRjl4SkFseWZHc0xVZVdVREdEQXJBR1lkSFlDYVlUZHdnbUlnSzlMR3JrV2pfTklDcjdUSWVDVDg2TUk0WUF2QTdMaEY0?oc=5",
-          "publishedAt": "2026-12-17T21:25:24+00:00"
+          "name": "BNN Bloomberg",
+          "title": "TSX rises nearly 250 points on third day of gains as U.S. stock markets rally - BNN Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOEdIT3JOSTRlQk9GSUNfRDAxWVh0SmQzV3ZEeFduaEhNQ01iOG42X3FjMEY0dHI4dU5CT2llZmlkWnRRZF9MREJJVjVHOUQ3dXo2djVOZE9TUGg5OW4zNEFYU0xxR0xPeTBJdHpGNS1vckppY2ppT3dQSVptdDJuRTIxZ2FuTUczeEhtdXdBblYzaEZDdkhJZWU2eVNhbWxaMlY0ZkpQY1c3ZjF2eE5za1dLaG1HZw?oc=5",
+          "publishedAt": "2026-12-18T21:49:30+00:00"
         },
         {
           "name": "The Globe and Mail",
-          "title": "TSX Today: Index Jumps Nearly 300 Points as Mining Stocks Rally and Shopify Slides - The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQREJZWG1xT3Q5THBmc25Pc3dsdlIzQkc3QTBLcDNNNFNrdTZ2WHhYZGItZldHU2M3MUlBVWMtcEwzNnlWNGo0dXJVdHp5V0NsbmxWWFlmbGRVQW02NmdRWVRiNHFxVTNCTThoZnlQRGlEdmtEUEVlUVhVYVBhTzl1MFpMWGNXRm5nT3AxNGFLYUY2YXhjR3JhYTI4QkluU3J6T0FxLWY5NnBOQVN1akZ6RTFNQmxTOUxvV2JvcDlrZW9UNnV0MnQyaFpjYVBqWWNtelRDUHI0U3BacUZkaUZpNnk5SEk4RTloaWtKWm4tWHdhX1dmeVctSzBNWQ?oc=5",
-          "publishedAt": "2026-12-17T20:49:45+00:00"
-        },
-        {
-          "name": "kalkine.ca",
-          "title": "WHY Did the TSX Jump Nearly 300 Points on December 17 as Oil and Metals Rallied? - kalkine.ca",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZVZBUGxURVE4dEtJbEpySWluZk50WE1WaEtnbmhiMF9NekQwa1dkX3pibDVJVkljX180bndBMGlNdE8tVHZvN21XbWtCTXdyUGZvYy16U2RuTkEyZXcxdE9zRDZ0a2c2eVZCdndzZ1VoSGIxZlIwVFk2djdWcDVQczhtaGlyOUhDNmpmdURoVDV5VVNHaFJFVTZlRUZuVGpLVVhobDlFQ29ET0hleVotcWxfQQ?oc=5",
-          "publishedAt": "2026-12-18T09:06:00+00:00"
-        },
-        {
-          "name": "Yahoo! Finance Canada",
-          "title": "S&P/TSX composite up more than 300 points, U.S. stock markets also rally - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51bURJcENFMWh2VUVaQnhtMnpXb3pBb202MzlySW9QSEdBTkMtLU4tZWdPNS1OM3Fxc3JaUDdjek1tb2Z1U1dUdXhJS3RYZFN0Z0hSSXpvZXBfMHRScE1icE5JdGdaVm9Cb3VHazdMSTF2VVRLMHhmNGlYMjE3QQ?oc=5",
-          "publishedAt": "2026-12-18T16:34:20+00:00"
-        },
-        {
-          "name": "The Motley Fool Canada",
-          "title": "TSX Today: BlackBerry Stock Soars 13% as Canadian Stocks Shake Off Gold Sell-off - The Motley Fool Canada",
-          "url": "https://news.google.com/rss/articles/CBMinwNBVV95cUxOemxOWTlHd3l6cklyZkVaRzcyT3F1cGR4NU9RaUU0NEp3MmFkSDVGbkFwTWtrSldybWp2d3FVd1ZIdDVYRGxCWW94a1BpRlp1WnB2eW9yVXJYLWJzVjNXamtJR0hxYjE0T1NoSGhCek1kQTloSkNtZk5SY1lSd0cyazVWRjYwd1VTOHV1a0RnNmlpSTVXc3hVV05VUFE2bF8xdV9wOG0zS3RGYlM0XzFJUllpT01Yd2pKSEE4V3pkSEE5ZkFSYlVpSVVObXc0bm5NcjJuQWFnNDdWdkZMZ0ROSmF6MG1famoxbGpsZzJmNFB4TlM0N3J6ZVlSSFhQRTNWc3Q4bUxzdnhxX3JCMkpGdHdQY2plRkZRMWx6dGZqOS1fUEZaOTF1UDAxaUt4djNhNVBUTTQ5RTFHaTRVVFBIUnVMTFFHZUYtWWRDRzkzVF9paG51VFQ5RVdTWGRiR3N2bVQ3MmI2aTV2UlIzQng1YnFzY29EMUhBSWc1OUdLWGNrZ0Y2bVhlb3Q1S3ZOTXNoY0NtQ240eWRCNDE5LVZn?oc=5",
-          "publishedAt": "2026-12-18T16:30:00+00:00"
+          "title": "TSX Today: Canadian Stocks Erase Weekly Losses as a Year-End Rally Builds - The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNaGs4bEcxWjBqTnFiejBnQ0g5SnJhaFd0WmdzRGlYekFjbS0yQy1vbWpDZTZQeUJseGNWSURLSkh2czlES1dhel96OXFwMEh5Q19pcnJXNG45dE14Z3I0ejJwRWlRaG81N3ZsdmZpdXo1dGZjWlpVREloeG8xX3FhSTUweE8yZ0E3d2VrT3JvOWJuMm8wY0Q4QWVHS1ZPLTdoRHZBOXhLWXJKaVNFbUZmQUR6Qk13TS1SVFNqLWRZb0Ryc1VhMkhsWEl6UFNWcG5jd3NtN0NsZEtCT0J4eFpfRHhaaGdCT3pJNWpRR21B?oc=5",
+          "publishedAt": "2026-12-18T19:31:53+00:00"
         },
         {
           "name": "The Globe and Mail",
-          "title": "TSX Today: Miners Steal the Show as Canadian Stocks Near 34,600 - The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOT0trbm1QQlZQeHR0LTFyZWJaeUlRYzNvYk4tMUlJZkJYOV9FS0J4OUdmQ1NENnhhZFpxVkV4bVB3dWdFQmJwX1dvX2t6ZWJQU0padmpwVDI2OGpYc1BDZmRySmdOc044aFhSQWo2T0RudWFSeWdKbDZmZUVvR21ZajhiTWxOMXd6ME9HQTAxN0dwTEY5bFdFNkJKOUJLcHA0c2UyVmVnNVFnWDZVR21hMmhvblk4Q24wU3BfYmpGck9iQUdEeXlJYVhncFNkZHNmZEsyelBZYmRxZFlXS3huUDRR?oc=5",
-          "publishedAt": "2026-12-17T19:50:09+00:00"
+          "title": "TSX Today: BlackBerry Stock Soars 13% as Canadian Stocks Shake Off Gold Sell-off - The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOeHV5ZDUtNDBObVd6bUVMMW5UcHlkczZaLUdXcS10LWRiMXgxaTBsWG5oMXFndmlEOHY0cW5uVk5JdHMxcm9PZ194QWNqZTBxTmVITkV5Yy1fZTNZZ1ZtSzNiVUVxaTEzVEs1bm4xODIycDBHN2VkUl9ISjdITE9zSXVXTFBPQ0NNM2wzZHJQSy1reUhkRExBbmg0aDFaXzJjaTNJcWVrdGVSQ2JCZzVTSUVFMHJhQW80a1FobTd1UWwxUXd4bWQ4eXBtSms0N0NFWFVCUksyeU5xN0Jqa3hyT29jRGJKTlZTQ3RVQ0FNbV9NNVMtVWc?oc=5",
+          "publishedAt": "2026-12-18T19:50:29+00:00"
+        },
+        {
+          "name": "BBN Times",
+          "title": "Toronto Stock Exchange Today: S&P/TSX Composite Rises 0.72% to 34,779.31 for a Third Straight Gain as Banks and Energy Lead - BBN Times",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQTGFFV1dTX2NzZl9wRWlKNk02NW9MOFNaZUlRNU12YU81LXVXQmFDc3ZDTGxHX0M3Rkg5TDdLSXo5Z2lQZ2JXTnIzSVBfNURwNm45czVwaExrVi1QLWk5My1PQnJ0N2l4MlF4QXY2enJiem5oSkNkVFJ6RzBOcHRBMkkxdFRvSUZSU2hyLXNtOVFKY0QwdTFYVl9HaVUza2JjaC1YOGI4Q0xMSERmb3IzZFBNdlp5eEd0XzYzeEJIekQyVWRDbzN2dkw2WEhvakVQSGlHSHhUVllpc19UbW9sdmxXZ0tPNkVSc3M0TzI1aEs1ejA?oc=5",
+          "publishedAt": "2026-12-18T23:00:37+00:00"
+        },
+        {
+          "name": "Investing.com",
+          "title": "Canada stocks higher at close of trade; S&P/TSX Composite up 0.72% - Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNd2tHUHpESVZVZ1JBc09MUFZvdHdXWEVBakpWR29pU0ota1BrZ1dpMjhIRk90YXpabWRSWGVBTE9lX3V4T2ZveF9UVktvMHFLdjFIbTRaRHFvWkZ1VjB3OS0ySGFjS3Q3dHlPc3l0VkxCd3BTTy1NTnM2SVUzRl9CNUI4WWNPYUo3X3o0R3lBaGlucmIyZXN6alhyTGNoSTdIOEc5amV1ZFVyR1dRMWhxQm9wOF81aFZteFE?oc=5",
+          "publishedAt": "2026-12-18T21:45:00+00:00"
+        },
+        {
+          "name": "Investing.com UK",
+          "title": "Canada shares higher at close of trade; S&P/TSX Composite up 0.72% - Investing.com UK",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY0YxZlA3YlVWYzExSUk4WkZFaVRKNXU2c2haVWdXRUNrZW9LdFJmZzBvZzBSTUI4SUVfMENtVkxWejdiTnVsSVpTUTd2UDBpYm9QeExxZklBXzhzbXVPZTFuRkg0ZHAzVzM2UVV1bnp2LTlMYkgySFNSS0FfeWNMYUtFbGZvV3F1a2o1RzB4T2tZY0RZU1BNT2tETVZCc09lOWVZbERLSFFtdnR5M01zVnZGNVhvOUUy?oc=5",
+          "publishedAt": "2026-12-18T21:30:00+00:00"
         }
       ],
       "evidenceCount": 7
@@ -101,12 +99,12 @@
       "why": "No single verified causal driver for the final move was established in the collected sources; the items below are context rather than proven causes.",
       "drivers": [
         {
-          "label": "Trade Setup for Today: Wall Street Surge and Asian Gains Set Positive Tone; GIFT Nifty Hin",
+          "label": "Weekly wrap: NIFTY50 and SENSEX end in red amid high volatility; IT, PSU Bank and Cement a",
           "detail": "Relevant same-day market context from the collected source.",
           "kind": "context"
         },
         {
-          "label": "Sensex, Nifty Close Slightly Higher Amid Volatile Trading",
+          "label": "Trade Setup for Today: Wall Street Surge and Asian Gains Set Positive Tone; GIFT Nifty Hin",
           "detail": "Relevant same-day market context from the collected source.",
           "kind": "context"
         },
@@ -146,16 +144,16 @@
       },
       "sources": [
         {
+          "name": "Upstox",
+          "title": "Weekly wrap: NIFTY50 and SENSEX end in red amid high volatility; IT, PSU Bank and Cement among top losers - Upstox",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPUmtGeUhKZE5nZmR5aWJQQV82elAxRkpYeFNmdjAtdnJsQUxIalo1ZnpLRnd3TkFTekthazhOcFQyWlBvTUktS2JiRW1QLUY0TmRpMDdvVlFuUWtVZHZ4bFM5Wm8yVEdNZ3lfeUtHN2FSdzF4bTh1Qlo5RllxZmFJcHNVUVV4NWxEZmlBRnN4U1djaDNJa1BsX2tUUXh3ZUk5MDBpYnBIUTlKS0E4VHJ5cHBTUHpMWHpiOEJVQldRYW12VHcwYnNwUHhQaEE4RDZsM05lZl80bXQ0VURrelRTel9uVVVjRFZGWkVnY005ZVFHVF9OTXc?oc=5",
+          "publishedAt": "2026-12-18T19:20:28+00:00"
+        },
+        {
           "name": "scanx.trade",
           "title": "Trade Setup for Today: Wall Street Surge and Asian Gains Set Positive Tone; GIFT Nifty Hints at Flat-to-Modest Open as of December 18, 2026 - scanx.trade",
           "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQYW50SVVfRUhVRFRKTXhiY1QyYWRHa09TVzlROE1CV0N2dGh3cEFXSEFEa3FWYVpuS3ZRSDhfa0tTUVpLeTlxN21qUE81YW9GdEdaN3c2RXRLY2Qxb3hITmZoTHk1Y1doTlBSczlNQmgwUEFRWndMWmw5WUNMUV8zRlB1MlZ6elRSSXBSdGRHMG90YWF1VVF4VUp6a2VtNVFTNnR2dHRZUEVFLThvbWJOYjUybmg5blQ5UGEwWVpWUG9ZTTN1UTVDQXVKQU9DN3NmVjZ2RmZaTUpKdmJQY3oxV2hhbDN2TzNrcW94akJ2VDVGM0Y0d19LbUR5OGt0Nkx0?oc=5",
           "publishedAt": "2026-12-18T16:24:02+00:00"
-        },
-        {
-          "name": "INDIA New England News",
-          "title": "Sensex, Nifty Close Slightly Higher Amid Volatile Trading - INDIA New England News",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZGNnYnd2RFpEejVCNmQ3WTc3YUFvLVBpOTM5b2QzajBoSkwyTWdDeWxYS1JfWkxLVEwwZlRvSGV4SlIzQUJVU1hpRW9TSEoxM042LUJoSjZlX0tRNnJLQ1Y0TmhDdGYwWXY0YkFzcDRRendvUk0yYlZCVlU2dnBQMGttQVR3SWQ5S3pidXV3?oc=5",
-          "publishedAt": "2026-12-18T15:10:15+00:00"
         },
         {
           "name": "Kotak Neo",
