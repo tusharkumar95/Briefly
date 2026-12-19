@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-19T08:39:53.077805+00:00",
+  "updated": "2026-12-19T14:42:34.102195+00:00",
   "engine": "Briefly Markets Intelligence v1",
   "policy": "Index direction comes from market data; causal drivers are stated only when collected sources explicitly connect them to the same-direction final move. Otherwise items are labeled context.",
   "markets": {
     "Canada": {
       "label": "Canada",
-      "headline": "S&P/TSX Composite rose 0.72%",
+      "headline": "TSX rises nearly 250 points on third day of gains as U.S. stock markets rally",
       "direction": "up",
       "move": "S&P/TSX Composite +0.72%",
-      "why": "Same-day market coverage explicitly linked the final move to: U.S. stock markets rally; Banks and Energy Lead; a Year-End Rally Builds.",
+      "why": "A rally in U.S. equity markets lifted sentiment, and strong performance in Canadian banking and energy stocks drove the TSX higher.",
       "drivers": [
         {
           "label": "U.S. stock markets rally",
@@ -24,10 +24,18 @@
           "label": "a Year-End Rally Builds",
           "detail": "The Motley Fool Canada explicitly links the same-direction market move to this factor in its market headline.",
           "kind": "driver"
+        },
+        {
+          "label": "U.S. market rally",
+          "detail": "U.S. stock markets rallied, which was cited as the primary reason for the TSX’s near‑250‑point gain.",
+          "kind": "driver"
         }
       ],
-      "sectors": [],
-      "confidence": "medium",
+      "sectors": [
+        "Banks",
+        "Energy"
+      ],
+      "confidence": "high",
       "primaryIndex": {
         "symbol": "^GSPTSE",
         "name": "S&P/TSX Composite",
@@ -50,6 +58,18 @@
           "publishedAt": "2026-12-18T21:49:30+00:00"
         },
         {
+          "name": "Investing.com",
+          "title": "Canada stocks higher at close of trade; S&P/TSX Composite up 0.72% - Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNd2tHUHpESVZVZ1JBc09MUFZvdHdXWEVBakpWR29pU0ota1BrZ1dpMjhIRk90YXpabWRSWGVBTE9lX3V4T2ZveF9UVktvMHFLdjFIbTRaRHFvWkZ1VjB3OS0ySGFjS3Q3dHlPc3l0VkxCd3BTTy1NTnM2SVUzRl9CNUI4WWNPYUo3X3o0R3lBaGlucmIyZXN6alhyTGNoSTdIOEc5amV1ZFVyR1dRMWhxQm9wOF81aFZteFE?oc=5",
+          "publishedAt": "2026-12-19T07:55:46+00:00"
+        },
+        {
+          "name": "The Globe and Mail",
+          "title": "TSX Today: BlackBerry Stock Soars 13% as Canadian Stocks Shake Off Gold Sell-off - The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNUFZDNkEwQ3MzR2RuMG5hRTBEQTNkdVpxSVN0SkRidXZCN0FQcVkxZXdYTjV4ZF80T2NaRjVKbEN5YVNfMXpSaEpnb1dTWXJwbW9TV0dyVlNvUTc4M3ViRGpnQXhaWVRDMU5vY0RHcVRDOC1rNEJuQ2xDNDBZT3g0WnR6UmJ2STBrX1RxazNlY2F3M1RVb203LVozdVpVaDIwVGQwdG8wUmpyS1h1dnJ1ejNOY3ktelc3OGZYLUVHVkdPUWN4d0ZSUFZRYy1IbE9BbVZfMFpsYlluZ3BVVld1dTJqeHptU2ZNXy1HNFVR?oc=5",
+          "publishedAt": "2026-12-18T16:30:46+00:00"
+        },
+        {
           "name": "BBN Times",
           "title": "Toronto Stock Exchange Today: S&P/TSX Composite Falls 0.92% to 34,393.97 as Materials and Financials Slide - BBN Times",
           "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxON3FmRWsyQXM3eGQ3d01BLUxOWDhWTmVaYVl2UnprRG1fZERqU29vVU53QVZqV3FMSEVnM08yd3BlYjBwYi1DY1A0MVFIUG1pdnpXaGJZUTlzYm5MdU4tODlYZ3A5X0oyTlJYUmVWQWZJQkdRTjhsQUFIREtURWtzQmJhMEdnR2htZWQ5YmVrLXZGVFExSnpFXzNNVkRJUmFjWU1NY0RRemh6MkZ3YWxiNDgwS3pMUlc4N2V6ZzZEeXBWcHFOWExTMC1iSUdYRUpqdURucXVKWlp3TnA3?oc=5",
@@ -62,22 +82,10 @@
           "publishedAt": "2026-12-18T23:04:41+00:00"
         },
         {
-          "name": "Investing.com",
-          "title": "Canada stocks higher at close of trade; S&P/TSX Composite up 0.72% - Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNd2tHUHpESVZVZ1JBc09MUFZvdHdXWEVBakpWR29pU0ota1BrZ1dpMjhIRk90YXpabWRSWGVBTE9lX3V4T2ZveF9UVktvMHFLdjFIbTRaRHFvWkZ1VjB3OS0ySGFjS3Q3dHlPc3l0VkxCd3BTTy1NTnM2SVUzRl9CNUI4WWNPYUo3X3o0R3lBaGlucmIyZXN6alhyTGNoSTdIOEc5amV1ZFVyR1dRMWhxQm9wOF81aFZteFE?oc=5",
-          "publishedAt": "2026-12-18T21:51:27+00:00"
-        },
-        {
           "name": "Investing.com UK",
           "title": "Canada shares higher at close of trade; S&P/TSX Composite up 0.72% - Investing.com UK",
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY0YxZlA3YlVWYzExSUk4WkZFaVRKNXU2c2haVWdXRUNrZW9LdFJmZzBvZzBSTUI4SUVfMENtVkxWejdiTnVsSVpTUTd2UDBpYm9QeExxZklBXzhzbXVPZTFuRkg0ZHAzVzM2UVV1bnp2LTlMYkgySFNSS0FfeWNMYUtFbGZvV3F1a2o1RzB4T2tZY0RZU1BNT2tETVZCc09lOWVZbERLSFFtdnR5M01zVnZGNVhvOUUy?oc=5",
           "publishedAt": "2026-12-18T21:30:00+00:00"
-        },
-        {
-          "name": "The Globe and Mail",
-          "title": "TSX Today: BlackBerry Stock Soars 13% as Canadian Stocks Shake Off Gold Sell-off - The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNUFZDNkEwQ3MzR2RuMG5hRTBEQTNkdVpxSVN0SkRidXZCN0FQcVkxZXdYTjV4ZF80T2NaRjVKbEN5YVNfMXpSaEpnb1dTWXJwbW9TV0dyVlNvUTc4M3ViRGpnQXhaWVRDMU5vY0RHcVRDOC1rNEJuQ2xDNDBZT3g0WnR6UmJ2STBrX1RxazNlY2F3M1RVb203LVozdVpVaDIwVGQwdG8wUmpyS1h1dnJ1ejNOY3ktelc3OGZYLUVHVkdPUWN4d0ZSUFZRYy1IbE9BbVZfMFpsYlluZ3BVVld1dTJqeHptU2ZNXy1HNFVR?oc=5",
-          "publishedAt": "2026-12-18T16:30:46+00:00"
         }
       ],
       "evidenceCount": 7
@@ -87,8 +95,18 @@
       "headline": "Nifty 50 rose 0.27%",
       "direction": "up",
       "move": "Nifty 50 +0.27%",
-      "why": "Same-day market coverage explicitly linked the final move to: of December 18, 2026; Volatile Trading; Sensex adds 68 points in muted trade.",
+      "why": "Same-day market coverage explicitly linked the final move to: Santa Claus rally 2026 buzz in Indian stock market? Top 3 factor, 10 stocks to watch; Technology and Pharma Stocks Rally; of December 18, 2026.",
       "drivers": [
+        {
+          "label": "Santa Claus rally 2026 buzz in Indian stock market? Top 3 factor, 10 stocks to watch",
+          "detail": "Livemint explicitly links the same-direction market move to this factor in its market headline.",
+          "kind": "driver"
+        },
+        {
+          "label": "Technology and Pharma Stocks Rally",
+          "detail": "INDIA New England News explicitly links the same-direction market move to this factor in its market headline.",
+          "kind": "driver"
+        },
         {
           "label": "of December 18, 2026",
           "detail": "scanx.trade explicitly links the same-direction market move to this factor in its market headline.",
@@ -97,11 +115,6 @@
         {
           "label": "Volatile Trading",
           "detail": "INDIA New England News explicitly links the same-direction market move to this factor in its market headline.",
-          "kind": "driver"
-        },
-        {
-          "label": "Sensex adds 68 points in muted trade",
-          "detail": "Multibagg AI explicitly links the same-direction market move to this factor in its market headline.",
           "kind": "driver"
         }
       ],
@@ -135,40 +148,40 @@
       },
       "sources": [
         {
+          "name": "Livemint",
+          "title": "Can Nifty 50 climb to new peak amid Santa Claus rally 2026 buzz in Indian stock market? Top 3 factor, 10 stocks to watch - Livemint",
+          "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOMGxRWVMzWVlLcTVtREU3bkJTcXQzQWZqTS1pTVc5dDBkR0FUUTBRVkxUa3pENlRkQld1WU1wNVpLVEFBdllmUWdDbGo5R0tZS0x0R3dIeEdBTWpQdi1zLVc1VmFReTc3dE03VW8zYldUem45OW1JMkIyRHFDenZTMVFZRDI1X0hwSmEyOU1OLXJQTno4bGxNT0sxYjNJc01hVWx2MUwwaWpWaUVNQm9MQmVuT2hLVFBnZGNabVZkcXRiVWxNR0E5SG81MUMzY3RtTlp4WWs0d0o5THJxWEdDWi1qLXQ0cENpbkZEaU8tLXljZllEeWtqZWtCbVNnXzlIc2pYY0tPd2o2cnRvd3g0YzZrNjQtVnfSAZwCQVVfeXFMT2ZiUmxWX2wxbl9pUmxWa2dvTXlPYkI2SUZlWVY0OWUzVHBJRkxRQkdBd0FVd0hnSFFyc3lvWkIwRVo5eHhPRi1ZV0NmbTNPb1d4SWR0UHpPV2tjRWtkZDhFOUhBUy1TbTlXQlBEZjNvbURfOWVYeVBMN0g2bHI0V211UW9MdVBIbklLUGc2ZjJwMUFpYmFvYmV1Mm1fWkNMMjg1dkFpM3k3eEZIdUI4eHdqVXpjWkRRVVJKY04zb2s4aWh3M2c1MFY3TGxNRjFzRDF6ZUFzNENvc2VoYU15YTM0Umhpak1ad0dtVVNuc1UydjFqMDhpc0RPdUo5QVB1ZndoVDR5Zy1taWYzSWtwVmNSUWNSZ3dkNzk4QVE?oc=5",
+          "publishedAt": "2026-12-19T11:23:14+00:00"
+        },
+        {
+          "name": "NiftyTrader",
+          "title": "Global Markets Today, Dec 19: Nasdaq Surges 5.51% This Week, Oil Near $90; What It Means for Nifty - NiftyTrader",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNGJNZzFocVB0cHpkLXRSRzN3VUl0bmkzLUE3dG1wbEdqajY1S2xTcXlndmZuTHRsd1pJUXM5alM5d3BBS0t1VFBFZGN6OEw2VVBLTXpJdUl5NTJ2MWt5X09wWlIydVRHRFJmUWdpQ0hfZ3M1VXpWZ1FEZ1FXcjJuREVB?oc=5",
+          "publishedAt": "2026-12-19T07:38:50+00:00"
+        },
+        {
           "name": "INDIA New England News",
           "title": "Sensex Falls 673 Points, Nifty Slips Below 25,750 as IT and Metal Stocks Slide - INDIA New England News",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbno5SVZsWVJMaW5ON0NXN3R4SzdGOUsyajRqRkFKOEZxTjJTTkk1eFdKd3gxelJmS0R1eVYzbzFyWmJNVFhpR2FvSkEwNkxMT0w3ckhianRobVJWZTVPNWN0Tk9zLUV3ajQyRzhkN0RWc3RqeWZwdGhFMFJ3NFh2dkVFYnVmOWFZcTNINGxFRm9td2NvRFlOM01pcGk2UmtmVW1YTlRBcEg?oc=5",
           "publishedAt": "2026-12-18T22:16:05+00:00"
         },
         {
+          "name": "Upstox",
+          "title": "Weekly wrap: NIFTY50 and SENSEX end in red amid high volatility; IT, PSU Bank and Cement among top losers - Upstox",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPUmtGeUhKZE5nZmR5aWJQQV82elAxRkpYeFNmdjAtdnJsQUxIalo1ZnpLRnd3TkFTekthazhOcFQyWlBvTUktS2JiRW1QLUY0TmRpMDdvVlFuUWtVZHZ4bFM5Wm8yVEdNZ3lfeUtHN2FSdzF4bTh1Qlo5RllxZmFJcHNVUVV4NWxEZmlBRnN4U1djaDNJa1BsX2tUUXh3ZUk5MDBpYnBIUTlKS0E4VHJ5cHBTUHpMWHpiOEJVQldRYW12VHcwYnNwUHhQaEE4RDZsM05lZl80bXQ0VURrelRTel9uVVVjRFZGWkVnY005ZVFHVF9OTXc?oc=5",
+          "publishedAt": "2026-12-18T19:20:28+00:00"
+        },
+        {
+          "name": "INDIA New England News",
+          "title": "Sensex Surges 681 Points, Nifty Tops 25,900 as Technology and Pharma Stocks Rally - INDIA New England News",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcHlyRFh6TTlvM0NMNzExSkFPNE1ZMFkxdmx1WlE2eFA0cVRBOFRPeHhseV9TRmhLdzhabHZZUjdZNTNYYmpEQVBFWERGb0JZLVJHaWZ1bUZMWFV0VTlDSFpWTmdTRXVORkJ4dkpPVnlNdU8tOGY2MW5pRTdYUk1IMVlXZHRTbTlqcnNVQXpfTThGUk00U21OQzZkdmFCX2k1M2JkejhnUHdKZlAx?oc=5",
+          "publishedAt": "2026-12-18T17:22:33+00:00"
+        },
+        {
           "name": "scanx.trade",
           "title": "Trade Setup for Today: Wall Street Surge and Asian Gains Set Positive Tone; GIFT Nifty Hints at Flat-to-Modest Open as of December 18, 2026 - scanx.trade",
           "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQYW50SVVfRUhVRFRKTXhiY1QyYWRHa09TVzlROE1CV0N2dGh3cEFXSEFEa3FWYVpuS3ZRSDhfa0tTUVpLeTlxN21qUE81YW9GdEdaN3c2RXRLY2Qxb3hITmZoTHk1Y1doTlBSczlNQmgwUEFRWndMWmw5WUNMUV8zRlB1MlZ6elRSSXBSdGRHMG90YWF1VVF4VUp6a2VtNVFTNnR2dHRZUEVFLThvbWJOYjUybmg5blQ5UGEwWVpWUG9ZTTN1UTVDQXVKQU9DN3NmVjZ2RmZaTUpKdmJQY3oxV2hhbDN2TzNrcW94akJ2VDVGM0Y0d19LbUR5OGt0Nkx0?oc=5",
           "publishedAt": "2026-12-18T16:24:02+00:00"
-        },
-        {
-          "name": "INDIA New England News",
-          "title": "Sensex, Nifty Close Slightly Higher Amid Volatile Trading - INDIA New England News",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZGNnYnd2RFpEejVCNmQ3WTc3YUFvLVBpOTM5b2QzajBoSkwyTWdDeWxYS1JfWkxLVEwwZlRvSGV4SlIzQUJVU1hpRW9TSEoxM042LUJoSjZlX0tRNnJLQ1Y0TmhDdGYwWXY0YkFzcDRRendvUk0yYlZCVlU2dnBQMGttQVR3SWQ5S3pidXV3?oc=5",
-          "publishedAt": "2026-12-18T15:11:04+00:00"
-        },
-        {
-          "name": "Kotak Neo",
-          "title": "Closing Bell, 18 December 2026: BSE Sensex and Nifty 50 End in the Positive Territory After a Volatile Session - Kotak Neo",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVlBaNGw5eFc0dS1zdm1XZVlRbDg4am9oN0RGZm1BeHVwaGtvbHRyQV9mM0pyMHhJWXUySGNqTkhXM0Y3LXRhQUt1T1FkWXZlejNuUTJEXzMtdWJOV1VIWTRhUlhmVzhvc05UbGgxdGZ6MWthalhXeW56ZndMSFNiRnRWSHZKb1pyRmtpVUE3V1U3cENUbmlqNWVlbXNpV2ZsWlczZGhCMWs5NHZmSDJTM3YyMVFIWFR1bkNmUmp5Y09yUEJ2NWliM01hSTdiSGwtQlJEWVZMNW9IR0h3eGFlSFhuLWVpZw?oc=5",
-          "publishedAt": "2026-12-18T11:08:04+00:00"
-        },
-        {
-          "name": "Multibagg AI",
-          "title": "Nifty rises 0.27% as Sensex adds 68 points in muted trade - Multibagg AI",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQN0twNm50X080d29jWkJZcFotM0lJbHlUTmVhbWJpNU5VNTBPblFkYm1JcjU1YXZzRDQ0SHZDdFZ1MmkxYlpycU5MSmdBY3BNYjUxdmszaGdBRU1tdXdmTGlua0doNjBuMXZ2OWV2T1ZfbGx4X3JJWU8tbHhLclotbHFJeTRvQQ?oc=5",
-          "publishedAt": "2026-12-18T11:00:30+00:00"
-        },
-        {
-          "name": "Dalal Street Investment Journal",
-          "title": "Closing Bell: Nifty 50 Gains 68 Points, Sensex Rises 68 Points; PSU Bank Stocks Rally 3.13% - Dalal Street Investment Journal",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQUhqRnF1ck1VLXI3NUoyektJTHRiLTZkSFBNR1VvWlNJQ2dhd0JhYW4xMlo5ODhRdkltbVctNUZpWXVqRElIUndyVVI2WVhZMl9hb3lCREtnblZTYjNPUGhUY1pGV3huYmxWQTMwd2JOVEFTSDJlVlBySDhOOTJfVUEtUHBWcjJ3bkJSOEdlS3FXeUxnMEx4VEhWZUFQamxCNEtoWVBKQkhUNzZHanRWNFBXNDhrUEluOGVaekFJX3NIOG9mYm00WGxVaktiOFd0?oc=5",
-          "publishedAt": "2026-12-18T10:51:10+00:00"
         }
       ],
       "evidenceCount": 7
