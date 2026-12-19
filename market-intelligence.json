@@ -1,38 +1,38 @@
 {
-  "updated": "2026-12-19T19:18:18.461827+00:00",
+  "updated": "2026-12-19T22:32:42.779617+00:00",
   "engine": "Briefly Markets Intelligence v1",
   "policy": "Index direction comes from market data; causal drivers are stated only when collected sources explicitly connect them to the same-direction final move. Otherwise items are labeled context.",
   "markets": {
     "Canada": {
       "label": "Canada",
-      "headline": "TSX climbs ~250 points, up 0.7% on third straight gain",
+      "headline": "TSX climbs 0.72% as banks and energy boost gains, buoyed by year‑end rally hopes",
       "direction": "up",
       "move": "S&P/TSX Composite +0.72%",
-      "why": "U.S. stock market rally and strong performance in Canadian banks and energy stocks lifted the index",
+      "why": "Bank and energy stocks led the market higher, and investor optimism about a year‑end rally added further support.",
       "drivers": [
-        {
-          "label": "U.S. stock markets rally",
-          "detail": "BNN Bloomberg explicitly links the same-direction market move to this factor in its market headline.",
-          "kind": "driver"
-        },
-        {
-          "label": "a Year-End Rally Builds",
-          "detail": "The Globe and Mail explicitly links the same-direction market move to this factor in its market headline.",
-          "kind": "driver"
-        },
         {
           "label": "Banks and Energy Lead",
           "detail": "BBN Times explicitly links the same-direction market move to this factor in its market headline.",
           "kind": "driver"
         },
         {
-          "label": "U.S. market rally",
-          "detail": "U.S. equity markets rallied, providing a lift to the TSX",
+          "label": "hopes for year-end rally",
+          "detail": "Investing.com explicitly links the same-direction market move to this factor in its market headline.",
+          "kind": "driver"
+        },
+        {
+          "label": "Banks and Energy",
+          "detail": "Banking and energy sector stocks were the primary contributors to the rise.",
+          "kind": "driver"
+        },
+        {
+          "label": "Year‑end rally optimism",
+          "detail": "Investor hopes for a rally at year‑end were cited as a factor behind the higher close.",
           "kind": "driver"
         }
       ],
       "sectors": [
-        "Banks",
+        "Financials (Banks)",
         "Energy"
       ],
       "confidence": "high",
@@ -52,28 +52,10 @@
       "secondaryIndex": null,
       "sources": [
         {
-          "name": "BNN Bloomberg",
-          "title": "TSX rises nearly 250 points on third day of gains as U.S. stock markets rally - BNN Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOEdIT3JOSTRlQk9GSUNfRDAxWVh0SmQzV3ZEeFduaEhNQ01iOG42X3FjMEY0dHI4dU5CT2llZmlkWnRRZF9MREJJVjVHOUQ3dXo2djVOZE9TUGg5OW4zNEFYU0xxR0xPeTBJdHpGNS1vckppY2ppT3dQSVptdDJuRTIxZ2FuTUczeEhtdXdBblYzaEZDdkhJZWU2eVNhbWxaMlY0ZkpQY1c3ZjF2eE5za1dLaG1HZw?oc=5",
-          "publishedAt": "2026-12-18T21:49:30+00:00"
-        },
-        {
-          "name": "The Globe and Mail",
-          "title": "TSX Today: Canadian Stocks Erase Weekly Losses as a Year-End Rally Builds - The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNaGs4bEcxWjBqTnFiejBnQ0g5SnJhaFd0WmdzRGlYekFjbS0yQy1vbWpDZTZQeUJseGNWSURLSkh2czlES1dhel96OXFwMEh5Q19pcnJXNG45dE14Z3I0ejJwRWlRaG81N3ZsdmZpdXo1dGZjWlpVREloeG8xX3FhSTUweE8yZ0E3d2VrT3JvOWJuMm8wY0Q4QWVHS1ZPLTdoRHZBOXhLWXJKaVNFbUZmQUR6Qk13TS1SVFNqLWRZb0Ryc1VhMkhsWEl6UFNWcG5jd3NtN0NsZEtCT0J4eFpfRHhaaGdCT3pJNWpRR21B?oc=5",
-          "publishedAt": "2026-12-18T19:31:53+00:00"
-        },
-        {
           "name": "Investing.com",
           "title": "Canada stocks higher at close of trade; S&P/TSX Composite up 0.72% - Investing.com",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNd2tHUHpESVZVZ1JBc09MUFZvdHdXWEVBakpWR29pU0ota1BrZ1dpMjhIRk90YXpabWRSWGVBTE9lX3V4T2ZveF9UVktvMHFLdjFIbTRaRHFvWkZ1VjB3OS0ySGFjS3Q3dHlPc3l0VkxCd3BTTy1NTnM2SVUzRl9CNUI4WWNPYUo3X3o0R3lBaGlucmIyZXN6alhyTGNoSTdIOEc5amV1ZFVyR1dRMWhxQm9wOF81aFZteFE?oc=5",
           "publishedAt": "2026-12-19T07:55:46+00:00"
-        },
-        {
-          "name": "The Globe and Mail",
-          "title": "TSX Today: BlackBerry Stock Soars 13% as Canadian Stocks Shake Off Gold Sell-off - The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOeHV5ZDUtNDBObVd6bUVMMW5UcHlkczZaLUdXcS10LWRiMXgxaTBsWG5oMXFndmlEOHY0cW5uVk5JdHMxcm9PZ194QWNqZTBxTmVITkV5Yy1fZTNZZ1ZtSzNiVUVxaTEzVEs1bm4xODIycDBHN2VkUl9ISjdITE9zSXVXTFBPQ0NNM2wzZHJQSy1reUhkRExBbmg0aDFaXzJjaTNJcWVrdGVSQ2JCZzVTSUVFMHJhQW80a1FobTd1UWwxUXd4bWQ4eXBtSms0N0NFWFVCUksyeU5xN0Jqa3hyT29jRGJKTlZTQ3RVQ0FNbV9NNVMtVWc?oc=5",
-          "publishedAt": "2026-12-18T19:50:29+00:00"
         },
         {
           "name": "BBN Times",
@@ -86,9 +68,15 @@
           "title": "Toronto Stock Exchange Today: S&P/TSX Composite Rises 0.72% to 34,779.31 for a Third Straight Gain as Banks and Energy Lead - BBN Times",
           "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQTGFFV1dTX2NzZl9wRWlKNk02NW9MOFNaZUlRNU12YU81LXVXQmFDc3ZDTGxHX0M3Rkg5TDdLSXo5Z2lQZ2JXTnIzSVBfNURwNm45czVwaExrVi1QLWk5My1PQnJ0N2l4MlF4QXY2enJiem5oSkNkVFJ6RzBOcHRBMkkxdFRvSUZSU2hyLXNtOVFKY0QwdTFYVl9HaVUza2JjaC1YOGI4Q0xMSERmb3IzZFBNdlp5eEd0XzYzeEJIekQyVWRDbzN2dkw2WEhvakVQSGlHSHhUVllpc19UbW9sdmxXZ0tPNkVSc3M0TzI1aEs1ejA?oc=5",
           "publishedAt": "2026-12-18T23:04:41+00:00"
+        },
+        {
+          "name": "Investing.com",
+          "title": "Canadian stocks close higher amid hopes for year-end rally - Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQm1lS2M4dTF1OUp2Sjhpb3laLXRsU2NKUXg1TUFBYWYyeDNoU1dyN25jaldYeDNkdEd6cnNnUXd1Z0R5Y2FSVUdjeF9DMmpncEZYRzM4VFBmc182M2NmZTBmQnh5Y3ZCYVhJalRVTzhZZ2JYc1FJYXdvQUxIOU5xSDRMQ1labkFncVlVdnBBbms5UEl3cHlOa2FLSDNYODBRRmMwNmFCaEpSOTQ4dmc?oc=5",
+          "publishedAt": "2026-12-18T22:33:55+00:00"
         }
       ],
-      "evidenceCount": 7
+      "evidenceCount": 4
     },
     "India": {
       "label": "India",
@@ -139,22 +127,22 @@
           "publishedAt": "2026-12-19T11:23:14+00:00"
         },
         {
+          "name": "INDIA New England News",
+          "title": "Sensex Falls 673 Points, Nifty Slips Below 25,750 as IT and Metal Stocks Slide - INDIA New England News",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbno5SVZsWVJMaW5ON0NXN3R4SzdGOUsyajRqRkFKOEZxTjJTTkk1eFdKd3gxelJmS0R1eVYzbzFyWmJNVFhpR2FvSkEwNkxMT0w3ckhianRobVJWZTVPNWN0Tk9zLUV3ajQyRzhkN0RWc3RqeWZwdGhFMFJ3NFh2dkVFYnVmOWFZcTNINGxFRm9td2NvRFlOM01pcGk2UmtmVW1YTlRBcEg?oc=5",
+          "publishedAt": "2026-12-19T19:42:53+00:00"
+        },
+        {
+          "name": "theopenpress.in",
+          "title": "Sensex Today: Sensex Surges 448 Points, Nifty Closes Above 25,966; What to Expect on Monday? - theopenpress.in",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVTZoSEtGaXNELVBMMFhGYXFpV1lWLU1ONm9vMGRHRURjbGxRMlBJVFNhNl83cUV0V0pIZ3V4SzNiNFdmTjNHUS1UUWtVV18yVS05T1hUNGtGRnYzdWQ4UVhqZEJTbm5YQzJBNnJnTzBRTnh2aGwwanZ6X19qLW5lQ2JFakdMdw?oc=5",
+          "publishedAt": "2026-12-19T19:45:00+00:00"
+        },
+        {
           "name": "NiftyTrader",
           "title": "Global Markets Today, Dec 19: Nasdaq Surges 5.51% This Week, Oil Near $90; What It Means for Nifty - NiftyTrader",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNGJNZzFocVB0cHpkLXRSRzN3VUl0bmkzLUE3dG1wbEdqajY1S2xTcXlndmZuTHRsd1pJUXM5alM5d3BBS0t1VFBFZGN6OEw2VVBLTXpJdUl5NTJ2MWt5X09wWlIydVRHRFJmUWdpQ0hfZ3M1VXpWZ1FEZ1FXcjJuREVB?oc=5",
           "publishedAt": "2026-12-19T07:38:50+00:00"
-        },
-        {
-          "name": "INDIA New England News",
-          "title": "Sensex Falls 673 Points, Nifty Slips Below 25,750 as IT and Metal Stocks Slide - INDIA New England News",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbno5SVZsWVJMaW5ON0NXN3R4SzdGOUsyajRqRkFKOEZxTjJTTkk1eFdKd3gxelJmS0R1eVYzbzFyWmJNVFhpR2FvSkEwNkxMT0w3ckhianRobVJWZTVPNWN0Tk9zLUV3ajQyRzhkN0RWc3RqeWZwdGhFMFJ3NFh2dkVFYnVmOWFZcTNINGxFRm9td2NvRFlOM01pcGk2UmtmVW1YTlRBcEg?oc=5",
-          "publishedAt": "2026-12-18T22:16:05+00:00"
-        },
-        {
-          "name": "Upstox",
-          "title": "Weekly wrap: NIFTY50 and SENSEX end in red amid high volatility; IT, PSU Bank and Cement among top losers - Upstox",
-          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPUmtGeUhKZE5nZmR5aWJQQV82elAxRkpYeFNmdjAtdnJsQUxIalo1ZnpLRnd3TkFTekthazhOcFQyWlBvTUktS2JiRW1QLUY0TmRpMDdvVlFuUWtVZHZ4bFM5Wm8yVEdNZ3lfeUtHN2FSdzF4bTh1Qlo5RllxZmFJcHNVUVV4NWxEZmlBRnN4U1djaDNJa1BsX2tUUXh3ZUk5MDBpYnBIUTlKS0E4VHJ5cHBTUHpMWHpiOEJVQldRYW12VHcwYnNwUHhQaEE4RDZsM05lZl80bXQ0VURrelRTel9uVVVjRFZGWkVnY005ZVFHVF9OTXc?oc=5",
-          "publishedAt": "2026-12-18T19:20:28+00:00"
         },
         {
           "name": "NDTV Profit",
@@ -163,10 +151,10 @@
           "publishedAt": "2026-12-19T11:48:47+00:00"
         },
         {
-          "name": "HDFC Sky",
-          "title": "Stock Market Weekly: Nifty Falls 0.75%, Pharma Soars - HDFC Sky",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbHphc0ZYbUlXTmkyNDByaDJtQjhreVdXN1hOMl9uWnN0bl9jYUpyOUZvWHd0b3k0S1pfZ0xYSDlQUnVwSEVYOXRkUkVqc0lWSmVfbTJMMkJrYVcxLUZIeENJaHRhTElRRXJZYUhVU2c1RFlGWENad29FS3Y5VEhXZ1QtWDI4YnRIT0hkNUd2V250ZWNxSWRIbVRMQzMzSnU0eHZBMEduRGE0clFCd3dzajB1NA?oc=5",
-          "publishedAt": "2026-12-19T08:13:04+00:00"
+          "name": "DD News",
+          "title": "Sensex opens lower, Nifty slips below key 25,800 mark - DD News",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNWVYd2gwS0V4RmJIYzl4RHZLeVFEc05pWWhfdjhrY1NDWE9ydXBzWmZKMDlrRXZsaWNZS3B2TWtzZkttNXpEYVRTV01LODNXMG1VSXVyeDlReW1teVBQUXd3MW5hY3BaZnN1bVpVOG1wcEUwMlRsWDh6c1Q4bjFmdU1GRQ?oc=5",
+          "publishedAt": "2026-12-19T08:35:27+00:00"
         }
       ],
       "evidenceCount": 7
