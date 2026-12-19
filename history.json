@@ -3,160 +3,6 @@
   "eventRetentionDays": 7,
   "snapshots": [
     {
-      "at": "2026-12-16T15:59:55.105994+00:00",
-      "changeSummary": {
-        "new": 5,
-        "updated": 2,
-        "continuing": 1
-      },
-      "stories": [
-        {
-          "id": "cfd87ea7f0102b",
-          "cat": "Canada",
-          "title": "Bank of Canada governor warns AI risks to cyber and financial stability",
-          "summary": "Governor Tiff Macklem addressed the Greater Vancouver Board of Trade in British Columbia, noting that investment in artificial intelligence has surged and is increasingly tied to the financial system. He said the AI sector is fueling market activity with notable returns but also heightened volatility, and while some Canadian firms see productivity gains, those benefits have not yet spread widely across the economy.",
-          "why": "The remarks highlight potential threats to Canada’s financial system and cyber security as AI becomes more embedded in critical infrastructure.",
-          "publishedAt": "2026-12-15T20:23:39+00:00",
-          "firstSeen": "2026-12-15T20:23:39+00:00",
-          "importanceScore": 13.7,
-          "sourceCount": 1,
-          "sourceQuality": "tier-1",
-          "verified": true,
-          "confidence": "high",
-          "lifecycle": "Continuing",
-          "changed": false,
-          "change": "No material change since the previous brief.",
-          "url": "https://www.cbc.ca/news/business/macklem-ai-risk-9.7462772?cmp=rss"
-        },
-        {
-          "id": "6b3dac282e5294",
-          "cat": "Indian Markets",
-          "title": "Carlsberg India launches Rs 3,673 crore IPO at ~Rs 24,500 crore valuation",
-          "summary": "Carlsberg India has filed for an IPO of Rs 3,673 crore, valuing the company at about Rs 24,500 crore. The prospectus advises investors to assess the firm’s market opportunity, financial profile, brand concentration and key risks before applying. The offering opens a channel for investors to obtain exposure to India’s beer market.",
-          "why": "It creates a new investment avenue in a sector that is expanding in India.",
-          "publishedAt": "2026-12-16T09:41:01+00:00",
-          "firstSeen": "2026-12-16T09:41:01+00:00",
-          "importanceScore": 13.4,
-          "sourceCount": 1,
-          "sourceQuality": "tier-2",
-          "verified": false,
-          "confidence": "medium",
-          "lifecycle": "New",
-          "changed": true,
-          "change": "New high-signal event entered the brief.",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/carlsberg-india-ipo-is-this-beer-stock-worth-a-toast/videoshow/136785118.cms"
-        },
-        {
-          "id": "274b8ea460fad6",
-          "cat": "Indian Markets",
-          "title": "Indian bond yields rise as oil prices and US Treasury yields climb",
-          "summary": "Indian government bond yields edged higher on Wednesday, ending a three‑session rally as crude oil prices and US Treasury yields rebounded. The benchmark 2036‑year bond yield rose two basis points, while Brent crude touched about $84 a barrel and the US 10‑year Treasury yield advanced in Asian markets. The RBI conducted a two‑trillion‑rupee repo auction amid expectations of state‑owned borrowing and tighter liquidity.",
-          "why": "Higher yields raise borrowing costs and signal tighter liquidity for Indian issuers, affecting market conditions and fiscal planning.",
-          "publishedAt": "2026-12-16T12:55:19+00:00",
-          "firstSeen": "2026-12-16T12:55:19+00:00",
-          "importanceScore": 12.8,
-          "sourceCount": 1,
-          "sourceQuality": "tier-2",
-          "verified": false,
-          "confidence": "medium",
-          "lifecycle": "New",
-          "changed": true,
-          "change": "New high-signal event entered the brief.",
-          "url": "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-fall-hit-by-higher-oil-prices-us-yields/articleshow/136791620.cms"
-        },
-        {
-          "id": "bbc0939f1157fd",
-          "cat": "India",
-          "title": "India-US trade deal to boost food processing, labour-intensive sector exports: TPCI",
-          "summary": "India’s deal with the United States is expected to boost food and labour-intensive exports. New Delhi, The India-US interim trade agreement is expected to boost exports from the food processing and labour-intensive sectors, the Trade Promotion Council of India (TPCI) said on Wednesday.",
-          "why": "Trade developments can affect currencies, business costs, market access and the external balance of the economies involved.",
-          "publishedAt": "2026-12-16T08:53:47+00:00",
-          "firstSeen": "2026-12-16T08:53:47+00:00",
-          "importanceScore": 12.6,
-          "sourceCount": 1,
-          "sourceQuality": "tier-2",
-          "verified": false,
-          "confidence": "low",
-          "lifecycle": "New",
-          "changed": true,
-          "change": "New high-signal event entered the brief.",
-          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-deal-to-boost-food-processing-labour-intensive-sector-exports-tpci/articleshow/136783851.cms"
-        },
-        {
-          "id": "feb9e905720dd3",
-          "cat": "World",
-          "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
-          "summary": "Rwanda's President Paul Kagame has accused the European Union of targeting his country, condemning sanctions imposed on newly appointed minister Alice Uwase. Kagame dismissed the sanctions, saying they were an act of \"contempt\" and an attempt to punish Rwanda.",
-          "why": "This matters because it could affect economic conditions, trade, technology, public systems or international decisions.",
-          "publishedAt": "2026-12-16T07:38:40+00:00",
-          "firstSeen": "2026-12-16T07:38:40+00:00",
-          "importanceScore": 12.5,
-          "sourceCount": 1,
-          "sourceQuality": "tier-1",
-          "verified": false,
-          "confidence": "low",
-          "lifecycle": "New",
-          "changed": true,
-          "change": "New high-signal event entered the brief.",
-          "url": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "39b23f9f149ae6",
-          "cat": "AI",
-          "title": "A new kind of cyberattack is targeting coding agents",
-          "summary": "In a report last week, Air Security detailed a new self-replicating computer virus it calls “AI-Hulud,” which specifically targets coding agents as a means of spreading. So far, the virus’ reach is limited to 385 repositories across 50 accounts (a small footprint, by cybersecurity standards), but its tactics are novel enough that it could be a sign of things to come.",
-          "why": "This matters because it could change AI capabilities, costs, adoption, regulation or competitive positioning.",
-          "publishedAt": "2026-12-15T20:49:47+00:00",
-          "firstSeen": "2026-12-15T20:49:47+00:00",
-          "importanceScore": 11.7,
-          "sourceCount": 1,
-          "sourceQuality": "tier-2",
-          "verified": false,
-          "confidence": "low",
-          "lifecycle": "Updated",
-          "changed": true,
-          "change": "Material details changed since the previous brief.",
-          "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
-        },
-        {
-          "id": "188703aa673607",
-          "cat": "India",
-          "title": "‘India charged us a lot’: Trump’s tariff remark comes after India-US trade agreement",
-          "summary": "US President Donald Trump on Tuesday said India would buy “almost all” its coal from the United States under the newly announced interim trade agreement, presenting the proposed purchases as a boost for American coal-producing states. Speaking at a press conference after the conclusion of the G20 summit in Miami, Trump said India had also agreed to reduce or eliminate tariffs on American industrial goods and spend at least USD 500 billion on US products.",
-          "why": "Trade developments can affect currencies, business costs, market access and the external balance of the economies involved.",
-          "publishedAt": "2026-12-16T01:17:01+00:00",
-          "firstSeen": "2026-12-16T01:17:01+00:00",
-          "importanceScore": 11.0,
-          "sourceCount": 1,
-          "sourceQuality": "tier-2",
-          "verified": false,
-          "confidence": "low",
-          "lifecycle": "Updated",
-          "changed": true,
-          "change": "Material facts or figures changed since the previous brief.",
-          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-charged-us-a-lot-trumps-tariff-remark-comes-after-india-us-trade-agreement/videoshow/136774801.cms"
-        },
-        {
-          "id": "ca2d5b0baaef00",
-          "cat": "AI",
-          "title": "Nvidia releases open‑weight 8‑billion‑parameter Nemotron 3.5 Decision model",
-          "summary": "Nvidia announced the NvidiaNemotron 3.5 Decision model, an open‑weight, customizable model with 8 billion parameters. Decision models are high‑speed, low‑cost alternatives to larger LLMs for simple, repeatable tasks such as probability assessment and are frequently paired with AI agents. Unlike the earlier Jev model, Nvidia’s version is freely available on Hugging Face, can be fine‑tuned by users, and is tuned for Nvidia hardware.",
-          "why": "It provides developers with a free, tunable model that runs efficiently on Nvidia GPUs, broadening low‑cost AI tooling for enterprises and developers.",
-          "publishedAt": "2026-12-15T21:34:10+00:00",
-          "firstSeen": "2026-12-15T21:34:10+00:00",
-          "importanceScore": 8.9,
-          "sourceCount": 1,
-          "sourceQuality": "tier-2",
-          "verified": false,
-          "confidence": "medium",
-          "lifecycle": "New",
-          "changed": true,
-          "change": "New high-signal event entered the brief.",
-          "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"
-        }
-      ]
-    },
-    {
       "at": "2026-12-16T23:04:48.421263+00:00",
       "changeSummary": {
         "new": 2,
@@ -1527,47 +1373,163 @@
           "url": "https://economictimes.indiatimes.com/markets/stocks/news/best-smallcap-stocks-of-2026-hfcl-honasa-consumer-and-8-others-make-the-list-own-any/slideshow/136871344.cms"
         }
       ]
-    }
-  ],
-  "events": {
-    "43cfeb334b550a": {
-      "id": "43cfeb334b550a",
-      "firstSeen": "2026-12-11T20:57:05+00:00",
-      "snapshots": [
+    },
+    {
+      "at": "2026-12-19T18:32:43.192524+00:00",
+      "changeSummary": {
+        "new": 4,
+        "updated": 3,
+        "continuing": 1
+      },
+      "stories": [
         {
-          "at": "2026-12-12T01:32:58.816133+00:00",
-          "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-          "summary": "SpaceX plans to build a six-story wall around the Southaven, Mississippi, power plant that feeds its Colossus data centers. Fox13 Memphis reported that the 64-foot wall is expected to be operational by the end of January, according to Southaven mayor Darren Musselwhite.",
-          "importanceScore": 8.8,
+          "id": "2a755b18a5957f",
+          "cat": "India",
+          "title": "RBI likely to hold rates steady until Union Budget, shift to neutral stance: SBI Research",
+          "summary": "SBI Research expects the Reserve Bank of India to keep the policy repo rate unchanged until the Union Budget for FY 2027‑28 while it assesses the impact of recent hikes. It projects the RBI will move from a calibrated tightening approach to a neutral stance before any further monetary action. The December rate increase added 50 basis points, double the October hike.",
+          "why": "RBI action or currency-market developments can affect rupee volatility, hedging costs and foreign-exchange conditions for businesses and investors.",
+          "publishedAt": "2026-12-19T07:26:58+00:00",
+          "firstSeen": "2026-12-19T07:26:58+00:00",
+          "importanceScore": 12.7,
+          "sourceCount": 1,
+          "sourceQuality": "tier-2",
+          "verified": false,
+          "confidence": "medium",
+          "lifecycle": "New",
+          "changed": true,
+          "change": "New high-signal event entered the brief.",
+          "url": "https://economictimes.indiatimes.com/news/economy/finance/rbi-likely-to-hold-rates-steady-until-union-budget-shift-stance-to-neutral-sbi-research/articleshow/136871424.cms"
+        },
+        {
+          "id": "458aa2361f54be",
+          "cat": "World",
+          "title": "Fiji extends state of disaster as El Niño drought worsens",
+          "summary": "Fiji’s cabinet approved a 30‑day extension of the national state of disaster, now set to run until 16 January, after Prime Minister Sitiveni Rabuka announced the decision on Friday. The extension follows an El Niño event, described as the strongest on record, that has driven a severe drought with more than 65 % of monitored water sources at critical levels.",
+          "why": "The extension highlights ongoing water‑security risks and potential impacts on agriculture and livelihoods.",
+          "publishedAt": "2026-12-19T04:47:47+00:00",
+          "firstSeen": "2026-12-19T04:47:47+00:00",
+          "importanceScore": 12.4,
+          "sourceCount": 1,
+          "sourceQuality": "tier-1",
+          "verified": true,
+          "confidence": "high",
+          "lifecycle": "Continuing",
+          "changed": false,
+          "change": "No material change since the previous brief.",
+          "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "a64afd436330b2",
+          "cat": "World",
+          "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+          "summary": "Hundreds gathered on Friday for a memorial service honouring Liang 'Jacky' Jie Cai, the chef killed in a brutal New York subway attack last month, including family members, public officials, fellow immigrants and many others who'd never met him. Liang's cousin Jimmy Wu spoke at the memorial service largely in Mandarin but switched to English to say: \"We are standing here, not because of hatred but because of love.\" Wu previously described Liang as a \"hardworking chef, a loving father, a devoted husband, and a responsible son\", and said Liang came to the US in 2022.",
+          "why": "This matters because it could affect economic conditions, trade, technology, public systems or international decisions.",
+          "publishedAt": "2026-12-18T19:55:02+00:00",
+          "firstSeen": "2026-12-18T19:55:02+00:00",
+          "importanceScore": 12.2,
+          "sourceCount": 1,
+          "sourceQuality": "tier-1",
+          "verified": false,
+          "confidence": "low",
+          "lifecycle": "Updated",
+          "changed": true,
+          "change": "Material details changed since the previous brief.",
+          "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "c6417f650fd3c5",
+          "cat": "Indian Markets",
+          "title": "Weight loss drug boom sends these 5 pharma stocks surging up to 145% in 2026. What lies ahead for the sector?",
+          "summary": "Pharmaceutical stocks are leading India’s stock market in 2026, with the Nifty Pharma index surging 39% year-to-date against a 2% decline in the Nifty 50. Another Hyderabad-based company in the winner’s list, which saw its stock surging 100% in 2026.",
+          "why": "This matters because it could expand treatment options or demonstrate a clinically meaningful new medical technology.",
+          "publishedAt": "2026-12-19T09:07:54+00:00",
+          "firstSeen": "2026-12-19T09:07:54+00:00",
+          "importanceScore": 12.0,
+          "sourceCount": 1,
+          "sourceQuality": "tier-2",
+          "verified": false,
+          "confidence": "low",
+          "lifecycle": "Updated",
+          "changed": true,
+          "change": "Material details changed since the previous brief.",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/weight-loss-drug-boom-sends-these-5-pharma-stocks-surging-up-to-145-in-2026-what-lies-ahead-for-the-sector/slideshow/136873033.cms"
+        },
+        {
+          "id": "6fe39e2f28120c",
+          "cat": "Canada",
+          "title": "Alberta town issues emergency alert following break to its sole waterline",
+          "summary": "An Alberta town is asking residents to significantly cut back on water use while it scrambles to repair a break in its sole waterline. The Town of Strathmore issued an emergency alert Friday asking residents to halt all non-essential water use.",
+          "why": "This matters because it could affect Canada’s economy, major industries, investment, jobs or household costs.",
+          "publishedAt": "2026-12-19T16:30:37+00:00",
+          "firstSeen": "2026-12-19T16:30:37+00:00",
+          "importanceScore": 11.4,
           "sourceCount": 1,
           "sourceQuality": "tier-2",
           "verified": false,
           "confidence": "low",
           "lifecycle": "New",
           "changed": true,
-          "change": "New high-signal event entered the brief."
+          "change": "New high-signal event entered the brief.",
+          "url": "https://globalnews.ca/news/12199537/strathmore-emergency-water-alert/"
         },
         {
-          "at": "2026-12-12T16:56:45.758507+00:00",
-          "title": "SpaceX to build 64‑foot wall around Mississippi data‑center power plant",
-          "summary": "SpaceX plans to construct a six‑story, 64‑foot wall around its power plant in Southaven, Mississippi, which supplies the Colossus data centers. Mayor Darren Musselwhite said the barrier is intended to curb noise complaints from nearby residents, and Fox13 Memphis reported it should be operational by the end of January. The site already has a shorter wall that does not rise above the gas‑turbine exhaust stacks.",
-          "importanceScore": 7.8,
+          "id": "338f5f70e2c911",
+          "cat": "Indian Markets",
+          "title": "Best smallcap stocks of 2026! HFCL, Honasa Consumer, and 8 others make the list. Own any?",
+          "summary": "Welspun Corp has delivered a 195.58% return over one year, while its year-to-date and three-year gains stand at 182.18% and 326.92%, respectively. HFCL has gained 175.16% over one year, with year-to-date returns at 160.26% and three-year gains at 117.68%.",
+          "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
+          "publishedAt": "2026-12-19T07:05:23+00:00",
+          "firstSeen": "2026-12-19T07:05:23+00:00",
+          "importanceScore": 11.3,
           "sourceCount": 1,
           "sourceQuality": "tier-2",
           "verified": false,
+          "confidence": "low",
+          "lifecycle": "Updated",
+          "changed": true,
+          "change": "Material facts or figures changed since the previous brief.",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/best-smallcap-stocks-of-2026-hfcl-honasa-consumer-and-8-others-make-the-list-own-any/slideshow/136871344.cms"
+        },
+        {
+          "id": "b22360f460556a",
+          "cat": "Indian Markets",
+          "title": "Concurrent Gainers: 9 stocks gained for 5 days in a row",
+          "summary": "Over the five trading sessions ending December 18, the Sensex surged 0.08%, or 67.85 points, to close at 83,654, marking gains in two of the five sessions. 9 stocks from the BSE 500 index advanced in all five consecutive sessions from December 11 to December 18, delivering cumulative returns ranging from 2% to 18%.",
+          "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
+          "publishedAt": "2026-12-19T07:20:11+00:00",
+          "firstSeen": "2026-12-19T07:20:11+00:00",
+          "importanceScore": 11.1,
+          "sourceCount": 1,
+          "sourceQuality": "tier-2",
+          "verified": false,
+          "confidence": "low",
+          "lifecycle": "New",
+          "changed": true,
+          "change": "New high-signal event entered the brief.",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-9-stocks-gained-for-5-days-in-a-row/slideshow/136871497.cms"
+        },
+        {
+          "id": "4bd85475de993c",
+          "cat": "AI",
+          "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+          "summary": "Two analyst reports published this week initiated coverage of Anthropic with overweight ratings, projecting that the Claude maker could generate more than $1 trillion in annual revenue by 2031. And while Wall Street is busy projecting trillion-dollar revenues, researchers, lawmakers, and state attorneys general are pushing for enforceable limits on how quickly those capabilities can advance.",
+          "why": "This matters because it could change AI capabilities, costs, adoption, regulation or competitive positioning.",
+          "publishedAt": "2026-12-18T20:48:26+00:00",
+          "firstSeen": "2026-12-18T20:48:26+00:00",
+          "importanceScore": 10.5,
+          "sourceCount": 2,
+          "sourceQuality": "tier-2",
+          "verified": false,
           "confidence": "medium",
-          "lifecycle": "Continuing",
-          "changed": false,
-          "change": "No material change since the previous brief."
+          "lifecycle": "New",
+          "changed": true,
+          "change": "New high-signal event entered the brief.",
+          "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
         }
-      ],
-      "lastSeen": "2026-12-12T16:56:45.758507+00:00",
-      "cat": "AI",
-      "latestTitle": "SpaceX to build 64‑foot wall around Mississippi data‑center power plant",
-      "latestSummary": "SpaceX plans to construct a six‑story, 64‑foot wall around its power plant in Southaven, Mississippi, which supplies the Colossus data centers. Mayor Darren Musselwhite said the barrier is intended to curb noise complaints from nearby residents, and Fox13 Memphis reported it should be operational by the end of January. The site already has a shorter wall that does not rise above the gas‑turbine exhaust stacks.",
-      "why": "Reducing noise seeks to ease community tensions and limit legal risk that could disrupt the data‑center operations.",
-      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
-    },
+      ]
+    }
+  ],
+  "events": {
     "f394c0854278af": {
       "id": "f394c0854278af",
       "firstSeen": "2026-12-12T14:21:38+00:00",
@@ -1605,56 +1567,6 @@
       "latestSummary": "A 19‑year‑old gunman wearing body armour marked with a swastika emerged from a vehicle outside the Islamic Dawah Center in Milwaukee, Wisconsin, and opened fire on worshippers during a prayer service at about 13:15 local time on Friday. One person was killed and another wounded. Police said the shooter was subsequently shot dead by an armed individual, and the attack was livestreamed.",
       "why": "The incident underscores the risk of hate‑motivated violence against Muslim communities in the United States.",
       "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss"
-    },
-    "286aac40263eb7": {
-      "id": "286aac40263eb7",
-      "firstSeen": "2026-12-11T19:32:10+00:00",
-      "snapshots": [
-        {
-          "at": "2026-12-12T16:56:45.758507+00:00",
-          "title": "Eritrea says it will take reciprocal measures after UK suspends Eritrean visitor visas",
-          "summary": "The United Kingdom announced a suspension of visitor visas for Eritrean nationals, a decision announced by Home Secretary Shabana Mahmood. In response, the Eritrean embassy in London said the country would have “no option” but to take reciprocal measures, condemning the UK for depicting Eritrea as an “unwilling partner” in migrant returns and reiterating its policy of refusing forced return of its citizens. A Home Office spokesperson replied that Eritrea refuses to take back foreign criminals and illegal migrants and that non‑cooperation precludes a normal visa relationship.",
-          "importanceScore": 11.5,
-          "sourceCount": 1,
-          "sourceQuality": "tier-1",
-          "verified": true,
-          "confidence": "high",
-          "lifecycle": "New",
-          "changed": true,
-          "change": "New high-signal event entered the brief."
-        }
-      ],
-      "lastSeen": "2026-12-12T16:56:45.758507+00:00",
-      "cat": "World",
-      "latestTitle": "Eritrea says it will take reciprocal measures after UK suspends Eritrean visitor visas",
-      "latestSummary": "The United Kingdom announced a suspension of visitor visas for Eritrean nationals, a decision announced by Home Secretary Shabana Mahmood. In response, the Eritrean embassy in London said the country would have “no option” but to take reciprocal measures, condemning the UK for depicting Eritrea as an “unwilling partner” in migrant returns and reiterating its policy of refusing forced return of its citizens. A Home Office spokesperson replied that Eritrea refuses to take back foreign criminals and illegal migrants and that non‑cooperation precludes a normal visa relationship.",
-      "why": "The disagreement may impact travel, migration management and overall diplomatic relations between the two countries.",
-      "url": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss"
-    },
-    "7cf6da8f417e20": {
-      "id": "7cf6da8f417e20",
-      "firstSeen": "2026-12-12T09:50:34+00:00",
-      "snapshots": [
-        {
-          "at": "2026-12-12T16:56:45.758507+00:00",
-          "title": "Rs 8 lakh crore in 5 years! SBI, Bharti Airtel among biggest wealth creators. How many do you know?",
-          "summary": "Bharti Airtel emerged as India's biggest wealth creator between 2021 and 2026, generating wealth worth Rs 8.01 lakh crore. State Bank of India secured the second spot among India's biggest wealth creators, adding Rs 6.13 lakh crore in wealth during the period.",
-          "importanceScore": 11.3,
-          "sourceCount": 1,
-          "sourceQuality": "tier-2",
-          "verified": false,
-          "confidence": "low",
-          "lifecycle": "New",
-          "changed": true,
-          "change": "New high-signal event entered the brief."
-        }
-      ],
-      "lastSeen": "2026-12-12T16:56:45.758507+00:00",
-      "cat": "Indian Markets",
-      "latestTitle": "Rs 8 lakh crore in 5 years! SBI, Bharti Airtel among biggest wealth creators. How many do you know?",
-      "latestSummary": "Bharti Airtel emerged as India's biggest wealth creator between 2021 and 2026, generating wealth worth Rs 8.01 lakh crore. State Bank of India secured the second spot among India's biggest wealth creators, adding Rs 6.13 lakh crore in wealth during the period.",
-      "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/rs-8-lakh-crore-in-5-years-sbi-bharti-airtel-among-biggest-wealth-creators-how-many-do-you-know/slideshow/136677783.cms"
     },
     "34353ccd5077fb": {
       "id": "34353ccd5077fb",
@@ -3554,13 +3466,26 @@
           "lifecycle": "Updated",
           "changed": true,
           "change": "Material details changed since the previous brief."
+        },
+        {
+          "at": "2026-12-19T18:32:43.192524+00:00",
+          "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+          "summary": "Hundreds gathered on Friday for a memorial service honouring Liang 'Jacky' Jie Cai, the chef killed in a brutal New York subway attack last month, including family members, public officials, fellow immigrants and many others who'd never met him. Liang's cousin Jimmy Wu spoke at the memorial service largely in Mandarin but switched to English to say: \"We are standing here, not because of hatred but because of love.\" Wu previously described Liang as a \"hardworking chef, a loving father, a devoted husband, and a responsible son\", and said Liang came to the US in 2022.",
+          "importanceScore": 12.2,
+          "sourceCount": 1,
+          "sourceQuality": "tier-1",
+          "verified": false,
+          "confidence": "low",
+          "lifecycle": "Updated",
+          "changed": true,
+          "change": "Material details changed since the previous brief."
         }
       ],
-      "lastSeen": "2026-12-19T14:14:48.599517+00:00",
+      "lastSeen": "2026-12-19T18:32:43.192524+00:00",
       "cat": "World",
-      "latestTitle": "Brooklyn memorial honors Chinese chef killed in New York subway attack",
-      "latestSummary": "Hundreds gathered on Friday in Brooklyn for a memorial service honoring Liang “Jacky” Jie Cai, a 42‑year‑old Chinese chef who was attacked on a subway platform on 25 November after a confrontation on a train and died from his injuries on 4 December. Family members, public officials and other attendees spoke, urging improvements to subway safety.",
-      "why": "The service highlighted public calls for better subway security.",
+      "latestTitle": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+      "latestSummary": "Hundreds gathered on Friday for a memorial service honouring Liang 'Jacky' Jie Cai, the chef killed in a brutal New York subway attack last month, including family members, public officials, fellow immigrants and many others who'd never met him. Liang's cousin Jimmy Wu spoke at the memorial service largely in Mandarin but switched to English to say: \"We are standing here, not because of hatred but because of love.\" Wu previously described Liang as a \"hardworking chef, a loving father, a devoted husband, and a responsible son\", and said Liang came to the US in 2022.",
+      "why": "This matters because it could affect economic conditions, trade, technology, public systems or international decisions.",
       "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss"
     },
     "c17276eb2c16fb": {
@@ -3668,9 +3593,22 @@
           "lifecycle": "Continuing",
           "changed": false,
           "change": "No material change since the previous brief."
+        },
+        {
+          "at": "2026-12-19T18:32:43.192524+00:00",
+          "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+          "summary": "Two analyst reports published this week initiated coverage of Anthropic with overweight ratings, projecting that the Claude maker could generate more than $1 trillion in annual revenue by 2031. And while Wall Street is busy projecting trillion-dollar revenues, researchers, lawmakers, and state attorneys general are pushing for enforceable limits on how quickly those capabilities can advance.",
+          "importanceScore": 10.5,
+          "sourceCount": 2,
+          "sourceQuality": "tier-2",
+          "verified": false,
+          "confidence": "medium",
+          "lifecycle": "New",
+          "changed": true,
+          "change": "New high-signal event entered the brief."
         }
       ],
-      "lastSeen": "2026-12-19T08:02:37.058558+00:00",
+      "lastSeen": "2026-12-19T18:32:43.192524+00:00",
       "cat": "AI",
       "latestTitle": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
       "latestSummary": "Two analyst reports published this week initiated coverage of Anthropic with overweight ratings, projecting that the Claude maker could generate more than $1 trillion in annual revenue by 2031. And while Wall Street is busy projecting trillion-dollar revenues, researchers, lawmakers, and state attorneys general are pushing for enforceable limits on how quickly those capabilities can advance.",
@@ -3706,13 +3644,26 @@
           "lifecycle": "Continuing",
           "changed": false,
           "change": "No material change since the previous brief."
+        },
+        {
+          "at": "2026-12-19T18:32:43.192524+00:00",
+          "title": "Fiji extends state of disaster as El Niño drought worsens",
+          "summary": "Fiji’s cabinet approved a 30‑day extension of the national state of disaster, now set to run until 16 January, after Prime Minister Sitiveni Rabuka announced the decision on Friday. The extension follows an El Niño event, described as the strongest on record, that has driven a severe drought with more than 65 % of monitored water sources at critical levels.",
+          "importanceScore": 12.4,
+          "sourceCount": 1,
+          "sourceQuality": "tier-1",
+          "verified": true,
+          "confidence": "high",
+          "lifecycle": "Continuing",
+          "changed": false,
+          "change": "No material change since the previous brief."
         }
       ],
-      "lastSeen": "2026-12-19T14:14:48.599517+00:00",
+      "lastSeen": "2026-12-19T18:32:43.192524+00:00",
       "cat": "World",
-      "latestTitle": "Fiji extends national state of disaster for 30 days amid severe El Niño drought",
-      "latestSummary": "Fiji has extended its nationwide state of disaster for an additional 30 days, now running until 16 January, after cabinet approval and advice from the National Disaster Risk Management Council. The extension responds to an El Niño event described as the strongest on record, which has driven a severe drought with more than 65 % of monitored water sources at critical levels. Prime Minister Sitiveni Rabuka announced the decision on Friday.",
-      "why": "The drought threatens water security and may require emergency assistance and resource management.",
+      "latestTitle": "Fiji extends state of disaster as El Niño drought worsens",
+      "latestSummary": "Fiji’s cabinet approved a 30‑day extension of the national state of disaster, now set to run until 16 January, after Prime Minister Sitiveni Rabuka announced the decision on Friday. The extension follows an El Niño event, described as the strongest on record, that has driven a severe drought with more than 65 % of monitored water sources at critical levels.",
+      "why": "The extension highlights ongoing water‑security risks and potential impacts on agriculture and livelihoods.",
       "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss"
     },
     "338f5f70e2c911": {
@@ -3744,13 +3695,26 @@
           "lifecycle": "Continuing",
           "changed": false,
           "change": "No material change since the previous brief."
+        },
+        {
+          "at": "2026-12-19T18:32:43.192524+00:00",
+          "title": "Best smallcap stocks of 2026! HFCL, Honasa Consumer, and 8 others make the list. Own any?",
+          "summary": "Welspun Corp has delivered a 195.58% return over one year, while its year-to-date and three-year gains stand at 182.18% and 326.92%, respectively. HFCL has gained 175.16% over one year, with year-to-date returns at 160.26% and three-year gains at 117.68%.",
+          "importanceScore": 11.3,
+          "sourceCount": 1,
+          "sourceQuality": "tier-2",
+          "verified": false,
+          "confidence": "low",
+          "lifecycle": "Updated",
+          "changed": true,
+          "change": "Material facts or figures changed since the previous brief."
         }
       ],
-      "lastSeen": "2026-12-19T14:14:48.599517+00:00",
+      "lastSeen": "2026-12-19T18:32:43.192524+00:00",
       "cat": "Indian Markets",
-      "latestTitle": "Welspun Corp, HFCL, Laurus Labs top 2026 small‑cap winners",
-      "latestSummary": "Gains in Indian small‑cap stocks in 2026 were driven by improving earnings, resilient domestic liquidity and renewed foreign‑capital interest. The Economic Times listed the top ten performers, noting Welspun Corp posted a 195.58% one‑year return, HFCL 175.16%, Laurus Labs 160.09% and Raymond 155.95%. Analysts question whether this earnings‑driven rally will extend beyond large caps into 2027.",
-      "why": "Highlights which small‑caps have delivered outsized returns, signalling sectors and stocks that may attract further investor attention.",
+      "latestTitle": "Best smallcap stocks of 2026! HFCL, Honasa Consumer, and 8 others make the list. Own any?",
+      "latestSummary": "Welspun Corp has delivered a 195.58% return over one year, while its year-to-date and three-year gains stand at 182.18% and 326.92%, respectively. HFCL has gained 175.16% over one year, with year-to-date returns at 160.26% and three-year gains at 117.68%.",
+      "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/best-smallcap-stocks-of-2026-hfcl-honasa-consumer-and-8-others-make-the-list-own-any/slideshow/136871344.cms"
     },
     "bfb079c90e0040": {
@@ -3819,15 +3783,103 @@
           "lifecycle": "New",
           "changed": true,
           "change": "New high-signal event entered the brief."
+        },
+        {
+          "at": "2026-12-19T18:32:43.192524+00:00",
+          "title": "Weight loss drug boom sends these 5 pharma stocks surging up to 145% in 2026. What lies ahead for the sector?",
+          "summary": "Pharmaceutical stocks are leading India’s stock market in 2026, with the Nifty Pharma index surging 39% year-to-date against a 2% decline in the Nifty 50. Another Hyderabad-based company in the winner’s list, which saw its stock surging 100% in 2026.",
+          "importanceScore": 12.0,
+          "sourceCount": 1,
+          "sourceQuality": "tier-2",
+          "verified": false,
+          "confidence": "low",
+          "lifecycle": "Updated",
+          "changed": true,
+          "change": "Material details changed since the previous brief."
         }
       ],
-      "lastSeen": "2026-12-19T14:14:48.599517+00:00",
+      "lastSeen": "2026-12-19T18:32:43.192524+00:00",
       "cat": "Indian Markets",
-      "latestTitle": "GLP‑1 optimism lifts Indian pharma stocks, five large‑caps surge up to 145% in 2026",
-      "latestSummary": "In 2026 the Nifty Pharma index rose about 39% year‑to‑date while the broader Nifty 50 fell roughly 2%, as optimism over global GLP‑1 weight‑loss drugs and semaglutide patent expiries boosted expectations for Indian generic makers. Five large‑cap pharma companies with GLP‑1 exposure were the top gainers, including a Hyderabad firm up 145% to Rs 2,719, another Hyderabad firm up 100% to Rs 12,655, and a generics supplier up 62% to Rs 1,930.",
-      "why": "The rally reflects investor confidence that Indian manufacturers can supply affordable GLP‑1 medicines, influencing sector performance and capital allocation.",
+      "latestTitle": "Weight loss drug boom sends these 5 pharma stocks surging up to 145% in 2026. What lies ahead for the sector?",
+      "latestSummary": "Pharmaceutical stocks are leading India’s stock market in 2026, with the Nifty Pharma index surging 39% year-to-date against a 2% decline in the Nifty 50. Another Hyderabad-based company in the winner’s list, which saw its stock surging 100% in 2026.",
+      "why": "This matters because it could expand treatment options or demonstrate a clinically meaningful new medical technology.",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/weight-loss-drug-boom-sends-these-5-pharma-stocks-surging-up-to-145-in-2026-what-lies-ahead-for-the-sector/slideshow/136873033.cms"
+    },
+    "2a755b18a5957f": {
+      "id": "2a755b18a5957f",
+      "firstSeen": "2026-12-19T07:26:58+00:00",
+      "snapshots": [
+        {
+          "at": "2026-12-19T18:32:43.192524+00:00",
+          "title": "RBI likely to hold rates steady until Union Budget, shift to neutral stance: SBI Research",
+          "summary": "SBI Research expects the Reserve Bank of India to keep the policy repo rate unchanged until the Union Budget for FY 2027‑28 while it assesses the impact of recent hikes. It projects the RBI will move from a calibrated tightening approach to a neutral stance before any further monetary action. The December rate increase added 50 basis points, double the October hike.",
+          "importanceScore": 12.7,
+          "sourceCount": 1,
+          "sourceQuality": "tier-2",
+          "verified": false,
+          "confidence": "medium",
+          "lifecycle": "New",
+          "changed": true,
+          "change": "New high-signal event entered the brief."
+        }
+      ],
+      "lastSeen": "2026-12-19T18:32:43.192524+00:00",
+      "cat": "India",
+      "latestTitle": "RBI likely to hold rates steady until Union Budget, shift to neutral stance: SBI Research",
+      "latestSummary": "SBI Research expects the Reserve Bank of India to keep the policy repo rate unchanged until the Union Budget for FY 2027‑28 while it assesses the impact of recent hikes. It projects the RBI will move from a calibrated tightening approach to a neutral stance before any further monetary action. The December rate increase added 50 basis points, double the October hike.",
+      "why": "RBI action or currency-market developments can affect rupee volatility, hedging costs and foreign-exchange conditions for businesses and investors.",
+      "url": "https://economictimes.indiatimes.com/news/economy/finance/rbi-likely-to-hold-rates-steady-until-union-budget-shift-stance-to-neutral-sbi-research/articleshow/136871424.cms"
+    },
+    "6fe39e2f28120c": {
+      "id": "6fe39e2f28120c",
+      "firstSeen": "2026-12-19T16:30:37+00:00",
+      "snapshots": [
+        {
+          "at": "2026-12-19T18:32:43.192524+00:00",
+          "title": "Alberta town issues emergency alert following break to its sole waterline",
+          "summary": "An Alberta town is asking residents to significantly cut back on water use while it scrambles to repair a break in its sole waterline. The Town of Strathmore issued an emergency alert Friday asking residents to halt all non-essential water use.",
+          "importanceScore": 11.4,
+          "sourceCount": 1,
+          "sourceQuality": "tier-2",
+          "verified": false,
+          "confidence": "low",
+          "lifecycle": "New",
+          "changed": true,
+          "change": "New high-signal event entered the brief."
+        }
+      ],
+      "lastSeen": "2026-12-19T18:32:43.192524+00:00",
+      "cat": "Canada",
+      "latestTitle": "Alberta town issues emergency alert following break to its sole waterline",
+      "latestSummary": "An Alberta town is asking residents to significantly cut back on water use while it scrambles to repair a break in its sole waterline. The Town of Strathmore issued an emergency alert Friday asking residents to halt all non-essential water use.",
+      "why": "This matters because it could affect Canada’s economy, major industries, investment, jobs or household costs.",
+      "url": "https://globalnews.ca/news/12199537/strathmore-emergency-water-alert/"
+    },
+    "b22360f460556a": {
+      "id": "b22360f460556a",
+      "firstSeen": "2026-12-19T07:20:11+00:00",
+      "snapshots": [
+        {
+          "at": "2026-12-19T18:32:43.192524+00:00",
+          "title": "Concurrent Gainers: 9 stocks gained for 5 days in a row",
+          "summary": "Over the five trading sessions ending December 18, the Sensex surged 0.08%, or 67.85 points, to close at 83,654, marking gains in two of the five sessions. 9 stocks from the BSE 500 index advanced in all five consecutive sessions from December 11 to December 18, delivering cumulative returns ranging from 2% to 18%.",
+          "importanceScore": 11.1,
+          "sourceCount": 1,
+          "sourceQuality": "tier-2",
+          "verified": false,
+          "confidence": "low",
+          "lifecycle": "New",
+          "changed": true,
+          "change": "New high-signal event entered the brief."
+        }
+      ],
+      "lastSeen": "2026-12-19T18:32:43.192524+00:00",
+      "cat": "Indian Markets",
+      "latestTitle": "Concurrent Gainers: 9 stocks gained for 5 days in a row",
+      "latestSummary": "Over the five trading sessions ending December 18, the Sensex surged 0.08%, or 67.85 points, to close at 83,654, marking gains in two of the five sessions. 9 stocks from the BSE 500 index advanced in all five consecutive sessions from December 11 to December 18, delivering cumulative returns ranging from 2% to 18%.",
+      "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-9-stocks-gained-for-5-days-in-a-row/slideshow/136871497.cms"
     }
   },
-  "updated": "2026-12-19T14:14:48.599517+00:00"
+  "updated": "2026-12-19T18:32:43.192524+00:00"
 }
