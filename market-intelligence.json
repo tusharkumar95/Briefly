@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-20T13:47:26.937753+00:00",
+  "updated": "2026-12-20T18:49:47.445184+00:00",
   "engine": "Briefly Markets Intelligence v1",
   "policy": "Index direction comes from market data; causal drivers are stated only when collected sources explicitly connect them to the same-direction final move. Otherwise items are labeled context.",
   "markets": {
     "Canada": {
       "label": "Canada",
-      "headline": "S&P/TSX Composite rises 0.72% to 34,779.3",
+      "headline": "TSX rises 0.7% as banks recover",
       "direction": "up",
       "move": "S&P/TSX Composite +0.72%",
       "why": "No single verified causal driver for the final move was established in the collected sources; the items below are context rather than proven causes.",
       "drivers": [
         {
-          "label": "Bank recovery (context)",
-          "detail": "BBN Times reported that banks were recovering, which helped the TSX edge up in a later session.",
+          "label": "Bank recovery",
+          "detail": "Banks recovered, helping the index snap a four‑day losing streak",
           "kind": "context"
         }
       ],
@@ -47,26 +47,16 @@
       "headline": "Nifty 50 rose 0.27%",
       "direction": "up",
       "move": "Nifty 50 +0.27%",
-      "why": "Same-day market coverage explicitly linked the final move to: Consumer Durables Lead Gains; Technology and Pharma Stocks Rally; IT stocks lead market recovery.",
+      "why": "Same-day market coverage explicitly linked the final move to: Technology and Pharma Stocks Rally.",
       "drivers": [
-        {
-          "label": "Consumer Durables Lead Gains",
-          "detail": "scanx.trade explicitly links the same-direction market move to this factor in its market headline.",
-          "kind": "driver"
-        },
         {
           "label": "Technology and Pharma Stocks Rally",
           "detail": "INDIA New England News explicitly links the same-direction market move to this factor in its market headline.",
           "kind": "driver"
-        },
-        {
-          "label": "IT stocks lead market recovery",
-          "detail": "DD News explicitly links the same-direction market move to this factor in its market headline.",
-          "kind": "driver"
         }
       ],
       "sectors": [],
-      "confidence": "medium",
+      "confidence": "low",
       "primaryIndex": {
         "symbol": "^NSEI",
         "name": "Nifty 50",
@@ -95,12 +85,6 @@
       },
       "sources": [
         {
-          "name": "scanx.trade",
-          "title": "Mid Day Bell: Nifty Edges Higher as Consumer Durables Lead Gains - scanx.trade",
-          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxORGo0SE03MHppbjg1RHhkcjN3TURFNVlhNE1OZXpKS0RUZUhzRmpxNl9ISkpQZU1qOEl1cXZBSXBDa1V3bUhIWW1EZjlNS2kwSGZfZnBWMHJGMENQNEVMVW9kM2RXcWxoSXloWGF4bTBPSHNILU11N05MVTQ4SXM5cmE4WnMxSWVFaGpfSTRicW1QcklYUk8zbUZXRGFJeDUtUXdJU2dxT0Ixd1VIbWJoNldPcHhsTmctbnFMM3J2WGluSnZOYXRreXZQY2FQMEkySWRVUFNVdnU2Um5jQTBIV05IS2dMQTFJbE44WUozYjJhdkJIM2ZQQVhHOA?oc=5",
-          "publishedAt": "2026-12-20T10:56:37+00:00"
-        },
-        {
           "name": "DD India",
           "title": "Sensex slips in early trade; Nifty below 25,600 - DD India",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQLUhnMnBrVGpUUEd4YlNEbXUwSmdqLXJaR0x1RzBtVVZpSWpxdldvLUdWTVlLT05TbnJRcVd3eF9SR0hCSG40WHpkYW95Q215RXlzQjhKZWFUajVzZU5HSXgwNzBKa1Y2eE5Iem5mVV9DOEJmOXVnb2h5VWJIU0g4T0l3?oc=5",
@@ -119,16 +103,22 @@
           "publishedAt": "2026-12-20T07:38:37+00:00"
         },
         {
-          "name": "DD News",
-          "title": "Sensex surges 1,109 points, Nifty closes above 22,700 as IT stocks lead market recovery - DD News",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQU5lZUF0cDJFdWtHTGRiN1JDak1IMnNiMnJXVmdlaHJ0ODRSSDVWcDk2SlMydTNFTDhvWmJLOFFMZnM3Mkd2R1RvSnBxeFJzV2tjZEJfYnhHbDhwRk0yNWNMajZBcjZValVMZ2NydlRMQ3pvTDg4bXByV3RfNGhlM19Gd19NWEtsOFJaUlhZZ2FObS1qNG1uTGJwYmp4a0pROExJaF83NThLUURnTHRj?oc=5",
-          "publishedAt": "2026-12-20T04:15:25+00:00"
+          "name": "NDTV Profit",
+          "title": "Trade Setup For Dec 21: Nifty Stuck In Tight Tug-Of-War Range; Can Bulls Hit 26,100? - NDTV Profit",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOa2ttMG5TRkhBLV94WTRPdHEyeW5OMDJOblBjRXJpc0dzaVRQWU5ONF9odUdqUnpUaDk2Nk5DeVBBdHBSMGxzTFhJVm5KT0p3SG1NY09Hbll5QlB5U214WFV2M3I3WmZEcmx6R3R6UVlNNVFncG9ZVHUtUU5wYk5tam9IX29JTGRPSTBNSlpXcFV0QmNFbU5rdkkwUjlUR3d3NjNUVE1ITEFMWHVZalA2ZG9jUlM1UF9XeHUzN08tS2Y2REnSAcsBQVVfeXFMTXVtNm9CYVJIcERSaVZSQUNnTnd1dFhMTElWWVFrelRJV2lHaFUyaHJ4aUplcmtCcTJ6WldOdXhkSXpqclVCTW5GUHg2QmFEbnBFR280RFQ4WlBsblNpTUNLSEFHT2puVm85a0c0RzBJY29oNkZsZlFsQl8tY01LZGNXaUpidlQxNGpCU2h3TktBcGJOZlQzS0xwbVJmRWdhNFk0ZmdiOFVEQkJVNS1KLTVBQTJZZXlELXpxVVltakt0VmtrNlJwZXRQb3M?oc=5",
+          "publishedAt": "2026-12-20T15:15:45+00:00"
         },
         {
-          "name": "DD News",
-          "title": "Sensex closes in red, Nifty settles below 23,100 on spike in crude oil - DD News",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRlVKbFBuMkxHMWVDMkdLbkxzWUwtTDdWN0hqT2xXdHBBR1dhb1Z3M3pUcThKdTBQN2kzS3NVWFF5QmUtVXozWERsQ0pnTlhpZXE3WUt3enhReWljNy1JbkR2Mm95Z3BIYk00Zk05Wlg5RUJ6elBGZ1Z3dWNDQUE3V2VBam8wYzlCOHUxdVd3MDF5dXVUcWV3MzFn?oc=5",
-          "publishedAt": "2026-12-20T04:11:14+00:00"
+          "name": "CNBC TV18",
+          "title": "Nifty Outlook for December 21: Index likely to remain range-bound; 26,100 breakout key for next leg of rally - CNBC TV18",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQd1EySF9hZlBqb3BpNk9tVGFyMGh4SVRyNjVBVnEwdjhCT0lQSDFydHQwejVEWnBpMnk3dnU2WDRRVEdveWpzNzMwc1RGTnl6SXhpMlFqY1ZxWGxocG53VmVBTE84VVoxcEstOHh4YU5wUU1KUEd5bFg3LUZxejdNVmlJSTRSdTk0UXpaa2dLak40ZDRXMXJBNG91VEV3SEVDZzhXdS1ZMFFSYWl6dnlRclpiMmQydkVkOEhjOGkzNWZDNkc4cHBnZkpsbjBzU3hydTlqdlRiVjFWcm5hdWhxNmE1MDFNM05J0gHuAUFVX3lxTE1nOUZ0X25IdE9yMDMyMkNGZ1hJcG4tdnBMMmVjaHNmdjlBREtlR3h3SEFHOE1sLTFldUVtMmFYMngtc1FWVnNwSHpkTGlLSWZyUU9IQ2NXemR4LTFHalpvVXk2cC03YXpmQTJQMm9WUFBCNGNtRU9FcUZQOXVUbWZDVWRMREY1NGV5cE10Ry01aEFfTEFxVURubFJXcGFIUXZnZWtFZG5xdHNWV0FVMldHU2tIbnVENmxoQWhxYi1NRHpQUjRBb19MRm0xbnpXYVFncXZlbHVobmxRX2xmcjRaSE5NTlBxWkswYl96ekE?oc=5",
+          "publishedAt": "2026-12-20T07:27:41+00:00"
+        },
+        {
+          "name": "INDIA New England News",
+          "title": "Sensex Falls 673 Points, Nifty Slips Below 25,750 as IT and Metal Stocks Slide - INDIA New England News",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbno5SVZsWVJMaW5ON0NXN3R4SzdGOUsyajRqRkFKOEZxTjJTTkk1eFdKd3gxelJmS0R1eVYzbzFyWmJNVFhpR2FvSkEwNkxMT0w3ckhianRobVJWZTVPNWN0Tk9zLUV3ajQyRzhkN0RWc3RqeWZwdGhFMFJ3NFh2dkVFYnVmOWFZcTNINGxFRm9td2NvRFlOM01pcGk2UmtmVW1YTlRBcEg?oc=5",
+          "publishedAt": "2026-12-19T19:42:53+00:00"
         }
       ],
       "evidenceCount": 7
