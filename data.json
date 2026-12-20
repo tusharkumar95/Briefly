@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-20T01:01:48.198456+00:00",
+  "updated": "2026-12-20T06:24:21.146360+00:00",
   "engine": "Briefly Intelligence v2",
   "editor": "Jarvis verified when evidence supports it; source-backed fallback otherwise",
   "windowHours": 24,
   "coverage": {
-    "rawCandidates": 65,
-    "nonNoiseCandidates": 65,
-    "officialOrPrimaryCandidates": 7,
-    "enrichedCandidates": 63,
-    "readableCandidates": 33,
-    "eventClusters": 33,
-    "materialEvents": 18,
-    "selectedEvents": 8,
-    "seededStories": 6,
+    "rawCandidates": 51,
+    "nonNoiseCandidates": 50,
+    "officialOrPrimaryCandidates": 5,
+    "enrichedCandidates": 50,
+    "readableCandidates": 27,
+    "eventClusters": 27,
+    "materialEvents": 10,
+    "selectedEvents": 6,
+    "seededStories": 5,
     "corroboratedStories": 0,
     "addedCorroboratingSources": 0
   },
@@ -24,17 +24,17 @@
       "categories": [
         "Canada"
       ],
-      "title": "Approximately 350K people impacted by cyberattack on Alberta government",
+      "title": "Alberta government says cyberattack may have exposed data of ~350,000 residents",
       "publishedAt": "2026-12-19T22:45:02+00:00",
       "importanceScore": 13.0,
       "sourceCount": 1,
       "source": "globalnews.ca",
       "url": "https://globalnews.ca/news/12199783/alberta-government-cyberattack-impacts-350k/",
-      "summary": "The Alberta government says the personal information of approximately 350,000 people in the province may have been compromised in a recent cyberattack. Premier Danielle Smith told Global News Saturday that the government is still sorting through the data to find out exactly how many people were affected.",
-      "why": "This matters because it could affect Canada’s economy, major industries, investment, jobs or household costs.",
-      "confidence": "low",
+      "summary": "The Alberta government confirmed that a cyberattack on a testing system on Dec. 12 may have compromised personal information for about 350,000 Albertans. Technology Minister Nate Glubish announced the breach on social media, and Premier Danielle Smith said officials are still reviewing the data to determine the exact number of affected individuals. The system contained both real and synthetic personal data.",
+      "why": "The breach raises privacy risks for many residents and highlights the need for stronger government data‑security measures.",
+      "confidence": "medium",
       "verified": false,
-      "editor": "Source-backed fallback",
+      "editor": "Jarvis",
       "sources": [
         {
           "name": "globalnews.ca",
@@ -43,53 +43,17 @@
         }
       ],
       "firstSeen": "2026-12-19T22:45:02+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-20T01:01:48.198456+00:00",
+      "status": "Updated",
+      "lastChecked": "2026-12-20T06:24:21.146360+00:00",
       "sourceQuality": "tier-2",
       "trustedSourceCount": 0,
       "primarySourceCount": 0,
-      "verificationScope": "source-backed",
-      "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
-    },
-    {
-      "id": "458aa2361f54be",
-      "cat": "World",
-      "icon": "🌍",
-      "categories": [
-        "World"
-      ],
-      "title": "Fiji extends state of disaster by 30 days as El Niño fuels severe drought",
-      "publishedAt": "2026-12-19T04:47:47+00:00",
-      "importanceScore": 12.4,
-      "sourceCount": 1,
-      "source": "feeds.bbci.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
-      "summary": "Fiji’s government has extended the nationwide state of disaster for an additional 30 days, now running until 16 January, after cabinet approval and advice from the National Disaster Risk Management Council. The extension follows the strongest‑on‑record El Niño, which has driven a severe drought with more than 65 % of monitored water sources at critical levels. The original declaration was made on 18 November.",
-      "why": "The extension signals acute water‑supply risks for Fiji’s population and the need for coordinated relief.",
-      "confidence": "high",
-      "verified": true,
-      "editor": "Jarvis",
-      "sources": [
-        {
-          "name": "feeds.bbci.co.uk",
-          "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-19T04:47:47+00:00"
-        }
-      ],
-      "firstSeen": "2026-12-19T04:47:47+00:00",
-      "status": "Updated",
-      "lastChecked": "2026-12-20T01:01:48.198456+00:00",
-      "sourceQuality": "tier-1",
-      "trustedSourceCount": 1,
-      "primarySourceCount": 0,
-      "verificationScope": "strong-source-or-corroborated",
-      "previousTitle": "Fiji extends national state of disaster amid severe El Niño‑driven drought",
-      "previousSummary": "Fiji has extended its national state of disaster for an additional 30 days, keeping the measure in place until 16 January after the cabinet approved the extension on Friday on advice from the National Disaster Risk Management Council. The extension follows a severe El Niño‑related drought that has left more than 65 % of monitored water sources at critical levels. The current El Niño is described as the strongest on record.",
-      "previousPublishedAt": "2026-12-19T04:47:47+00:00",
+      "verificationScope": "single-source-reviewed",
+      "previousTitle": "Approximately 350K people impacted by cyberattack on Alberta government",
+      "previousSummary": "The Alberta government says the personal information of approximately 350,000 people in the province may have been compromised in a recent cyberattack. Premier Danielle Smith told Global News Saturday that the government is still sorting through the data to find out exactly how many people were affected.",
+      "previousPublishedAt": "2026-12-19T22:45:02+00:00",
       "previousSourceCount": 1,
-      "previousImportanceScore": 12.4,
+      "previousImportanceScore": 13.0,
       "changed": true,
       "change": "Material facts or figures changed since the previous brief.",
       "lifecycle": "Updated"
@@ -120,15 +84,20 @@
         }
       ],
       "firstSeen": "2026-12-19T07:26:58+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-20T01:01:48.198456+00:00",
+      "status": "Updated",
+      "lastChecked": "2026-12-20T06:24:21.146360+00:00",
       "sourceQuality": "tier-2",
       "trustedSourceCount": 0,
       "primarySourceCount": 0,
       "verificationScope": "source-backed",
-      "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
+      "previousTitle": "RBI likely to hold rates steady until Union Budget, shift stance to neutral: SBI Research",
+      "previousSummary": "It expects RBI to shift from calibrated tightening to neutral before considering further monetary measures. RBI is expected to hold interest rates steady until the Union Budget 2027-28 as it assesses the impact of earlier rate hikes",
+      "previousPublishedAt": "2026-12-19T07:26:58+00:00",
+      "previousSourceCount": 1,
+      "previousImportanceScore": 11.7,
+      "changed": false,
+      "change": "No material change since the previous brief.",
+      "lifecycle": "Continuing"
     },
     {
       "id": "338f5f70e2c911",
@@ -157,7 +126,7 @@
       ],
       "firstSeen": "2026-12-19T07:05:23+00:00",
       "status": "Updated",
-      "lastChecked": "2026-12-20T01:01:48.198456+00:00",
+      "lastChecked": "2026-12-20T06:24:21.146360+00:00",
       "sourceQuality": "tier-2",
       "trustedSourceCount": 0,
       "primarySourceCount": 0,
@@ -170,57 +139,21 @@
       "changed": false,
       "change": "No material change since the previous brief.",
       "lifecycle": "Continuing"
-    },
-    {
-      "id": "8fba9c8924b355",
-      "cat": "India",
-      "icon": "🇮🇳",
-      "categories": [
-        "India"
-      ],
-      "title": "US imposes Iran-linked sanctions on two Indian companies, their three officials",
-      "publishedAt": "2026-12-19T01:29:32+00:00",
-      "importanceScore": 9.9,
-      "sourceCount": 1,
-      "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/us-imposes-iran-linked-sanctions-on-two-indian-companies-their-three-officials/articleshow/136866610.cms",
-      "summary": "Mumbai broker U M Khona and Company and its two executives faced sanctions for facilitating multiple imports from Iran. Washington: The US has imposed sanctions on an India-based customs broker and a shipping agent and associated officials for facilitating trade in Iranian petroleum products.",
-      "why": "Trade developments can affect currencies, business costs, market access and the external balance of the economies involved.",
-      "confidence": "low",
-      "verified": false,
-      "editor": "Source-backed fallback",
-      "sources": [
-        {
-          "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/us-imposes-iran-linked-sanctions-on-two-indian-companies-their-three-officials/articleshow/136866610.cms",
-          "publishedAt": "2026-12-19T01:29:32+00:00"
-        }
-      ],
-      "firstSeen": "2026-12-19T01:29:32+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-20T01:01:48.198456+00:00",
-      "sourceQuality": "tier-2",
-      "trustedSourceCount": 0,
-      "primarySourceCount": 0,
-      "verificationScope": "source-backed",
-      "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
     }
   ],
-  "jarvisEditedCount": 2,
-  "finalRejectedCount": 1,
-  "previousUpdated": "2026-12-19T22:12:59.043256+00:00",
+  "jarvisEditedCount": 3,
+  "finalRejectedCount": 2,
+  "previousUpdated": "2026-12-20T01:01:48.198456+00:00",
   "changeSummary": {
-    "new": 3,
+    "new": 0,
     "updated": 1,
-    "continuing": 1
+    "continuing": 2
   },
   "sourceQualityModel": "primary / tier-1 / tier-2 / general",
   "verificationPolicy": "Verified requires tier-1/primary evidence or at least two distinct sources.",
   "history": {
-    "availableFrom": "2026-12-17T03:16:46.452658+00:00",
-    "updated": "2026-12-20T01:01:48.198456+00:00",
+    "availableFrom": "2026-12-17T10:06:56.526808+00:00",
+    "updated": "2026-12-20T06:24:21.146360+00:00",
     "snapshotCount": 15,
     "eventCount": 70,
     "retentionHours": 72
