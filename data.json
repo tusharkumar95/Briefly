@@ -1,161 +1,74 @@
 {
-  "updated": "2026-12-20T06:24:21.146360+00:00",
+  "updated": "2026-12-20T13:24:13.264407+00:00",
   "engine": "Briefly Intelligence v2",
   "editor": "Jarvis verified when evidence supports it; source-backed fallback otherwise",
   "windowHours": 24,
   "coverage": {
-    "rawCandidates": 51,
-    "nonNoiseCandidates": 50,
-    "officialOrPrimaryCandidates": 5,
-    "enrichedCandidates": 50,
-    "readableCandidates": 27,
-    "eventClusters": 27,
-    "materialEvents": 10,
-    "selectedEvents": 6,
-    "seededStories": 5,
+    "rawCandidates": 44,
+    "nonNoiseCandidates": 43,
+    "officialOrPrimaryCandidates": 4,
+    "enrichedCandidates": 43,
+    "readableCandidates": 22,
+    "eventClusters": 22,
+    "materialEvents": 3,
+    "selectedEvents": 3,
+    "seededStories": 2,
     "corroboratedStories": 0,
     "addedCorroboratingSources": 0
   },
   "stories": [
     {
-      "id": "b135e61fdd7a7a",
-      "cat": "Canada",
-      "icon": "🇨🇦",
-      "categories": [
-        "Canada"
-      ],
-      "title": "Alberta government says cyberattack may have exposed data of ~350,000 residents",
-      "publishedAt": "2026-12-19T22:45:02+00:00",
-      "importanceScore": 13.0,
-      "sourceCount": 1,
-      "source": "globalnews.ca",
-      "url": "https://globalnews.ca/news/12199783/alberta-government-cyberattack-impacts-350k/",
-      "summary": "The Alberta government confirmed that a cyberattack on a testing system on Dec. 12 may have compromised personal information for about 350,000 Albertans. Technology Minister Nate Glubish announced the breach on social media, and Premier Danielle Smith said officials are still reviewing the data to determine the exact number of affected individuals. The system contained both real and synthetic personal data.",
-      "why": "The breach raises privacy risks for many residents and highlights the need for stronger government data‑security measures.",
-      "confidence": "medium",
-      "verified": false,
-      "editor": "Jarvis",
-      "sources": [
-        {
-          "name": "globalnews.ca",
-          "url": "https://globalnews.ca/news/12199783/alberta-government-cyberattack-impacts-350k/",
-          "publishedAt": "2026-12-19T22:45:02+00:00"
-        }
-      ],
-      "firstSeen": "2026-12-19T22:45:02+00:00",
-      "status": "Updated",
-      "lastChecked": "2026-12-20T06:24:21.146360+00:00",
-      "sourceQuality": "tier-2",
-      "trustedSourceCount": 0,
-      "primarySourceCount": 0,
-      "verificationScope": "single-source-reviewed",
-      "previousTitle": "Approximately 350K people impacted by cyberattack on Alberta government",
-      "previousSummary": "The Alberta government says the personal information of approximately 350,000 people in the province may have been compromised in a recent cyberattack. Premier Danielle Smith told Global News Saturday that the government is still sorting through the data to find out exactly how many people were affected.",
-      "previousPublishedAt": "2026-12-19T22:45:02+00:00",
-      "previousSourceCount": 1,
-      "previousImportanceScore": 13.0,
-      "changed": true,
-      "change": "Material facts or figures changed since the previous brief.",
-      "lifecycle": "Updated"
-    },
-    {
-      "id": "2a755b18a5957f",
-      "cat": "India",
-      "icon": "🇮🇳",
-      "categories": [
-        "India"
-      ],
-      "title": "RBI likely to hold rates steady until Union Budget, shift stance to neutral: SBI Research",
-      "publishedAt": "2026-12-19T07:26:58+00:00",
-      "importanceScore": 11.7,
-      "sourceCount": 1,
-      "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/news/economy/finance/rbi-likely-to-hold-rates-steady-until-union-budget-shift-stance-to-neutral-sbi-research/articleshow/136871424.cms",
-      "summary": "It expects RBI to shift from calibrated tightening to neutral before considering further monetary measures. RBI is expected to hold interest rates steady until the Union Budget 2027-28 as it assesses the impact of earlier rate hikes",
-      "why": "RBI action or currency-market developments can affect rupee volatility, hedging costs and foreign-exchange conditions for businesses and investors.",
-      "confidence": "low",
-      "verified": false,
-      "editor": "Source-backed fallback",
-      "sources": [
-        {
-          "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/news/economy/finance/rbi-likely-to-hold-rates-steady-until-union-budget-shift-stance-to-neutral-sbi-research/articleshow/136871424.cms",
-          "publishedAt": "2026-12-19T07:26:58+00:00"
-        }
-      ],
-      "firstSeen": "2026-12-19T07:26:58+00:00",
-      "status": "Updated",
-      "lastChecked": "2026-12-20T06:24:21.146360+00:00",
-      "sourceQuality": "tier-2",
-      "trustedSourceCount": 0,
-      "primarySourceCount": 0,
-      "verificationScope": "source-backed",
-      "previousTitle": "RBI likely to hold rates steady until Union Budget, shift stance to neutral: SBI Research",
-      "previousSummary": "It expects RBI to shift from calibrated tightening to neutral before considering further monetary measures. RBI is expected to hold interest rates steady until the Union Budget 2027-28 as it assesses the impact of earlier rate hikes",
-      "previousPublishedAt": "2026-12-19T07:26:58+00:00",
-      "previousSourceCount": 1,
-      "previousImportanceScore": 11.7,
-      "changed": false,
-      "change": "No material change since the previous brief.",
-      "lifecycle": "Continuing"
-    },
-    {
-      "id": "338f5f70e2c911",
+      "id": "d71a079a90ddd8",
       "cat": "Indian Markets",
       "icon": "IN",
       "categories": [
         "Indian Markets"
       ],
-      "title": "Best smallcap stocks of 2026! HFCL, Honasa Consumer, and 8 others make the list. Own any?",
-      "publishedAt": "2026-12-19T07:05:23+00:00",
-      "importanceScore": 10.3,
+      "title": "US OCC finalises GENIUS Act rules for payment stablecoins as usage spikes in 2026",
+      "publishedAt": "2026-12-20T05:58:53+00:00",
+      "importanceScore": 11.3,
       "sourceCount": 1,
       "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/best-smallcap-stocks-of-2026-hfcl-honasa-consumer-and-8-others-make-the-list-own-any/slideshow/136871344.cms",
-      "summary": "Welspun Corp has delivered a 195.58% return over one year, while its year-to-date and three-year gains stand at 182.18% and 326.92%, respectively. HFCL has gained 175.16% over one year, with year-to-date returns at 160.26% and three-year gains at 117.68%.",
-      "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
-      "confidence": "low",
+      "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/crypto-outlook-2027-four-structural-shifts-that-could-redefine-the-digital-asset-ecosystem/articleshow/136890438.cms",
+      "summary": "In October 2026 the U.S. Office of the Comptroller of the Currency finalized rules under the GENIUS Act that will govern authorised payment‑stablecoin issuers and related custody activities, taking effect in January 2027. During the January‑August period of 2026, stablecoin payment volumes reached roughly $401 billion, a 42 % increase from the same period in 2025, and total stablecoin supply was about $303 billion in August 2026.",
+      "why": "The new regulatory framework and the rapid growth in stablecoin payments indicate deeper integration of digital assets into mainstream finance, affecting investors, businesses, and policymakers.",
+      "confidence": "medium",
       "verified": false,
-      "editor": "Source-backed fallback",
+      "editor": "Jarvis",
       "sources": [
         {
           "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/best-smallcap-stocks-of-2026-hfcl-honasa-consumer-and-8-others-make-the-list-own-any/slideshow/136871344.cms",
-          "publishedAt": "2026-12-19T07:05:23+00:00"
+          "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/crypto-outlook-2027-four-structural-shifts-that-could-redefine-the-digital-asset-ecosystem/articleshow/136890438.cms",
+          "publishedAt": "2026-12-20T05:58:53+00:00"
         }
       ],
-      "firstSeen": "2026-12-19T07:05:23+00:00",
-      "status": "Updated",
-      "lastChecked": "2026-12-20T06:24:21.146360+00:00",
+      "firstSeen": "2026-12-20T05:58:53+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-20T13:24:13.264407+00:00",
       "sourceQuality": "tier-2",
       "trustedSourceCount": 0,
       "primarySourceCount": 0,
-      "verificationScope": "source-backed",
-      "previousTitle": "Best smallcap stocks of 2026! HFCL, Honasa Consumer, and 8 others make the list. Own any?",
-      "previousSummary": "Welspun Corp has delivered a 195.58% return over one year, while its year-to-date and three-year gains stand at 182.18% and 326.92%, respectively. HFCL has gained 175.16% over one year, with year-to-date returns at 160.26% and three-year gains at 117.68%.",
-      "previousPublishedAt": "2026-12-19T07:05:23+00:00",
-      "previousSourceCount": 1,
-      "previousImportanceScore": 10.3,
-      "changed": false,
-      "change": "No material change since the previous brief.",
-      "lifecycle": "Continuing"
+      "verificationScope": "single-source-reviewed",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
     }
   ],
-  "jarvisEditedCount": 3,
-  "finalRejectedCount": 2,
-  "previousUpdated": "2026-12-20T01:01:48.198456+00:00",
+  "jarvisEditedCount": 2,
+  "finalRejectedCount": 1,
+  "previousUpdated": "2026-12-20T06:24:21.146360+00:00",
   "changeSummary": {
-    "new": 0,
-    "updated": 1,
-    "continuing": 2
+    "new": 1,
+    "updated": 0,
+    "continuing": 0
   },
   "sourceQualityModel": "primary / tier-1 / tier-2 / general",
   "verificationPolicy": "Verified requires tier-1/primary evidence or at least two distinct sources.",
   "history": {
-    "availableFrom": "2026-12-17T10:06:56.526808+00:00",
-    "updated": "2026-12-20T06:24:21.146360+00:00",
+    "availableFrom": "2026-12-17T16:38:02.883082+00:00",
+    "updated": "2026-12-20T13:24:13.264407+00:00",
     "snapshotCount": 15,
-    "eventCount": 70,
+    "eventCount": 68,
     "retentionHours": 72
   }
 }
