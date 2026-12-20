@@ -1,22 +1,58 @@
 {
-  "updated": "2026-12-20T18:27:53.865847+00:00",
+  "updated": "2026-12-20T22:27:01.172346+00:00",
   "engine": "Briefly Intelligence v2",
   "editor": "Jarvis verified when evidence supports it; source-backed fallback otherwise",
   "windowHours": 24,
   "coverage": {
     "rawCandidates": 47,
-    "nonNoiseCandidates": 44,
-    "officialOrPrimaryCandidates": 6,
-    "enrichedCandidates": 43,
-    "readableCandidates": 24,
-    "eventClusters": 24,
+    "nonNoiseCandidates": 45,
+    "officialOrPrimaryCandidates": 7,
+    "enrichedCandidates": 44,
+    "readableCandidates": 25,
+    "eventClusters": 25,
     "materialEvents": 3,
     "selectedEvents": 3,
-    "seededStories": 2,
+    "seededStories": 3,
     "corroboratedStories": 0,
     "addedCorroboratingSources": 0
   },
   "stories": [
+    {
+      "id": "a5db8cc53b3026",
+      "cat": "AI",
+      "icon": "✦",
+      "categories": [
+        "AI"
+      ],
+      "title": "US Senate unanimously passes new export controls on advanced AI chips",
+      "publishedAt": "2026-12-20T21:05:06+00:00",
+      "importanceScore": 11.9,
+      "sourceCount": 1,
+      "source": "techcrunch.com",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "summary": "The Senate voted unanimously to adopt legislation that adds export restrictions on advanced artificial‑intelligence chips and related manufacturing equipment. The bill incorporates language from the AI Overwatch Act, the Chip Security Act and the MATCH Act, and would prohibit sales of the most powerful AI chips and chipmaking tools to countries identified as U.S. adversaries such as China and Iran, while requiring firms to monitor chip locations. Senator Elizabeth Warren praised the measure as a step to keep cutting‑edge technology from hostile nations.",
+      "why": "Trade developments can affect currencies, business costs, market access and the external balance of the economies involved.",
+      "confidence": "medium",
+      "verified": false,
+      "editor": "Jarvis",
+      "sources": [
+        {
+          "name": "techcrunch.com",
+          "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+          "publishedAt": "2026-12-20T21:05:06+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-20T21:05:06+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-20T22:27:01.172346+00:00",
+      "sourceQuality": "tier-2",
+      "trustedSourceCount": 0,
+      "primarySourceCount": 0,
+      "verificationScope": "single-source-reviewed",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
+    },
     {
       "id": "d71a079a90ddd8",
       "cat": "Indian Markets",
@@ -24,14 +60,14 @@
       "categories": [
         "Indian Markets"
       ],
-      "title": "Crypto outlook 2027: four structural shifts reshaping the ecosystem",
+      "title": "US OCC finalises GENIUS Act stablecoin rules as payment volumes jump 42% in 2026",
       "publishedAt": "2026-12-20T05:58:53+00:00",
-      "importanceScore": 8.0,
+      "importanceScore": 10.3,
       "sourceCount": 1,
       "source": "economictimes.indiatimes.com",
       "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/crypto-outlook-2027-four-structural-shifts-that-could-redefine-the-digital-asset-ecosystem/articleshow/136890438.cms",
-      "summary": "The digital asset market is gradually moving beyond price‑driven speculation toward broader financial adoption. In 2026, growing institutional participation, the launch of spot Bitcoin ETFs, expanding stable‑coin applications, development of blockchain‑based financial infrastructure, and clearer regulatory frameworks helped strengthen crypto’s integration with traditional financial markets.",
-      "why": "The shifts deepen crypto’s role in mainstream finance, influencing market participants and regulators.",
+      "summary": "Stablecoin payment volumes reached roughly $401 billion in the January‑August 2026 period, a 42 % increase from the same span in 2025, while the total stablecoin supply was about $303 billion in August 2026. In October 2026 the U.S. Office of the Comptroller of the Currency finalized rules under the GENIUS Act, which will take effect in January 2027 and set obligations for authorized payment‑stablecoin issuers and custodians.",
+      "why": "The combination of rapid payment‑volume growth and clear U.S. regulatory requirements signals expanding mainstream use of stablecoins.",
       "confidence": "medium",
       "verified": false,
       "editor": "Jarvis",
@@ -44,36 +80,36 @@
       ],
       "firstSeen": "2026-12-20T05:58:53+00:00",
       "status": "Updated",
-      "lastChecked": "2026-12-20T18:27:53.865847+00:00",
+      "lastChecked": "2026-12-20T22:27:01.172346+00:00",
       "sourceQuality": "tier-2",
       "trustedSourceCount": 0,
       "primarySourceCount": 0,
       "verificationScope": "single-source-reviewed",
-      "previousTitle": "US OCC finalises GENIUS Act rules for payment stablecoins as usage spikes in 2026",
-      "previousSummary": "In October 2026 the U.S. Office of the Comptroller of the Currency finalized rules under the GENIUS Act that will govern authorised payment‑stablecoin issuers and related custody activities, taking effect in January 2027. During the January‑August period of 2026, stablecoin payment volumes reached roughly $401 billion, a 42 % increase from the same period in 2025, and total stablecoin supply was about $303 billion in August 2026.",
+      "previousTitle": "Crypto outlook 2027: four structural shifts reshaping the ecosystem",
+      "previousSummary": "The digital asset market is gradually moving beyond price‑driven speculation toward broader financial adoption. In 2026, growing institutional participation, the launch of spot Bitcoin ETFs, expanding stable‑coin applications, development of blockchain‑based financial infrastructure, and clearer regulatory frameworks helped strengthen crypto’s integration with traditional financial markets.",
       "previousPublishedAt": "2026-12-20T05:58:53+00:00",
       "previousSourceCount": 1,
-      "previousImportanceScore": 11.3,
+      "previousImportanceScore": 8.0,
       "changed": true,
       "change": "Material details changed since the previous brief.",
       "lifecycle": "Updated"
     }
   ],
-  "jarvisEditedCount": 2,
+  "jarvisEditedCount": 3,
   "finalRejectedCount": 1,
-  "previousUpdated": "2026-12-20T13:24:13.264407+00:00",
+  "previousUpdated": "2026-12-20T18:27:53.865847+00:00",
   "changeSummary": {
-    "new": 0,
+    "new": 1,
     "updated": 1,
     "continuing": 0
   },
   "sourceQualityModel": "primary / tier-1 / tier-2 / general",
   "verificationPolicy": "Verified requires tier-1/primary evidence or at least two distinct sources.",
   "history": {
-    "availableFrom": "2026-12-17T21:16:16.596526+00:00",
-    "updated": "2026-12-20T18:27:53.865847+00:00",
+    "availableFrom": "2026-12-18T00:46:30.772251+00:00",
+    "updated": "2026-12-20T22:27:01.172346+00:00",
     "snapshotCount": 15,
-    "eventCount": 68,
+    "eventCount": 69,
     "retentionHours": 72
   }
 }
