@@ -1,17 +1,106 @@
 {
-  "updated": "2026-12-21T09:44:44.123316+00:00",
+  "updated": "2026-12-21T19:57:03.706011+00:00",
   "engine": "Briefly Markets Intelligence v1",
   "policy": "Index direction comes from market data; causal drivers are stated only when collected sources explicitly connect them to the same-direction final move. Otherwise items are labeled context.",
   "markets": {
     "Canada": {
       "label": "Canada",
-      "headline": "S&P/TSX Composite gains modestly",
+      "headline": "S&P/TSX Composite rose 0.43%",
       "direction": "up",
-      "move": "S&P/TSX Composite +0.72%",
+      "move": "S&P/TSX Composite +0.43%",
+      "why": "Same-day market coverage explicitly linked the final move to: energy, tech gains offset mining losses; Energy and Technology Gains Fuel Further Upside Momentum; Banks and Energy Lead.",
+      "drivers": [
+        {
+          "label": "energy, tech gains offset mining losses",
+          "detail": "The Globe and Mail explicitly links the same-direction market move to this factor in its market headline.",
+          "kind": "driver"
+        },
+        {
+          "label": "Energy and Technology Gains Fuel Further Upside Momentum",
+          "detail": "kalkine.ca explicitly links the same-direction market move to this factor in its market headline.",
+          "kind": "driver"
+        },
+        {
+          "label": "Banks and Energy Lead",
+          "detail": "BBN Times explicitly links the same-direction market move to this factor in its market headline.",
+          "kind": "driver"
+        }
+      ],
+      "sectors": [],
+      "confidence": "medium",
+      "primaryIndex": {
+        "symbol": "^GSPTSE",
+        "name": "S&P/TSX Composite",
+        "price": 34927.32,
+        "previousClose": 34779.3,
+        "change": 148.02,
+        "changePct": 0.43,
+        "currency": "CAD",
+        "exchange": "TSI",
+        "timezone": "America/Toronto",
+        "asOf": "2026-12-21T19:57:01+00:00",
+        "source": "Yahoo Finance daily chart feed"
+      },
+      "secondaryIndex": null,
+      "sources": [
+        {
+          "name": "The Globe and Mail",
+          "title": "TSX inches higher as energy, tech gains offset mining losses - The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQTmx4WlcydWJxVFZPS05KdUxQWmhQczRwaEtLNHRIUTZqX1o1amZUV0ppaHVXSll2aFdYOUJRbkNkdkhXV25XSDc2cmNEMmk0eUNLYkhkOVlMV0RkdG5BS1lHdmlZdVN5TV9jbkwzbWxPOGhWTkNteGVjbnB0R01rWG9OYXJTbnEyZGpsM05ZYVBKVWRtT2FwdHVlLURWemNVMW9pUjQ3eFBpNFdkQmpYSjIzd3F3ZnhiUWU3WU1ydDhwMTNoSmZualdtOHhLZmpTeUI1ZGNEQ3owUlNDd0ctcFdmZUVscXp4dEE?oc=5",
+          "publishedAt": "2026-12-21T10:05:02+00:00"
+        },
+        {
+          "name": "The Globe and Mail",
+          "title": "TSX Today: Silver Stocks Defy Metals Sell-off as Canadian Stocks Fight Back - The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOd3lNZXZVYmF5cVZ5d1pxMW9wWWJXcXBFN3NYWm1yMEhpX242aS03bk1hT1hBVjczVDBpQ1k3TFJ3Z0dIbWhKdUw2QVh2dmxwZzJoSENtelVoY2x5TzNDLWxVZWpNU0oyOXVQbEJNT3hLdDhXSzJPX09yVW5BVTlqb29JaVlScXRmRjNwMmtBeHhMTHBVTXhvbnBOblhZMlZrVzhsUW9GUExaYndzZGZmdFlYZTY3NDRHS0o0ZUZwYlJ2NjR1eDh0TFJyemZWODM3VlRlYV9rWFNxVl85OFBoTUZKeUdlRVhkLUhDUmU2VUpDZw?oc=5",
+          "publishedAt": "2026-12-21T19:32:11+00:00"
+        },
+        {
+          "name": "The Globe and Mail",
+          "title": "TSX Today: Why Energy Fuels and Shopify Are Defying Market Weakness - The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQc09BbmViM3BjZWlQc1FJMHJiSGtaemhrVmdHWmw0OHRSYnVIaWJXek5KMkpMRzUxTFdldGl1MFNFUVp1dlB0SnpDMWJPZXlPUzRBY2kzRUc3TmpTV09vd0pHOXNvUDJzNlgwZjVNRzRJX0cwbkxCZ3Z1QjBMWWdEZ3NwNENBQlB4aFRScWd6dHRsTXpqRHVWa0hnVXJ4LXYxaDZncmVmN3lQZHhHSnNudHhnczB2TW9mVWtYaHFjVG5PenZGbGdXdVVtUFBnd0phVVEteEZpazQteC1GRFE?oc=5",
+          "publishedAt": "2026-12-21T17:04:49+00:00"
+        },
+        {
+          "name": "kalkine.ca",
+          "title": "S&P/TSX Composite Index Extends Winning Streak as Energy and Technology Gains Fuel Further Upside Momentum - kalkine.ca",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOeFBGeXJMN29GS0JBSmFEcU02LUxTZERYN3BWY01UM2FaSmpnVl90NHFZUTJTazBNNFcyN0dtVV9yN2trbzZvTFVxRHJhNTRMRGJTeXgzUjVJZTdxdkFPcmJ0VFlpQUhONWZjUzdCYTdiYURicVJsNzBkUi1xUHhKckk2TlVKLTVOUEJ4OEoxWTlPX2FqODBCZFpONE5CZ3U0OVFqZEQyakl1OHIxV1lHMnJmUVI5WXlnRHE5TnBCblFiUWd0VGRPVHRDbHVDNTBNWjE2SGtR?oc=5",
+          "publishedAt": "2026-12-21T12:48:26+00:00"
+        },
+        {
+          "name": "Yahoo Finance",
+          "title": "Fury Gold Mines Limited (TSX:FURY) Closes Private Placement Financings Raising Approximately C$6.65 Million - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQY3Y1aGd1azRtTUlYWHZXZlR3azhZSkVkVml1bDM3QmdUc2QtNlB2ZmxzRGlnQjRXTUVVMDRmTHhkdFA5WW5ndlpycFVEb0E5TURsd0R4czBiUXZMajZJZHVQTEs2dmtjMm1rbnVFVjBvM3dWQkhlM1hka3hqLU82eDRXdV9fblFiTWFfbUNfQkRBWWt3d1RZ?oc=5",
+          "publishedAt": "2026-12-21T11:59:05+00:00"
+        },
+        {
+          "name": "kalkine.ca",
+          "title": "Alimentation Couche-Tard Inc. (TSX:ATD) Closes Acquisition of Irving Oil Retail Fuel and Cardlock Assets in Quebec and Ontario - kalkine.ca",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQTnpNWTFXNTFGS0x2MUdHUzJIaGF0a3NsTWVMVHZrXzdiR2w0M2N6RjJhbFdLQTU1MjZ1YXRjS0kyNllYcVdFZzI5X0w4OTFMQm1mY1Q0RktuNE0xNVEwNmtvYzhDa1JtOGp5SVBSYVlWNUV2a25wT1VHZDYwN1FxOHhZMkZqN3JJek1rbXFEYUtETzJFVkJsWUVpbXZ0b0hQejgxZjUydG4zd1dKZ3BSbjN4SVhlSlNldXhTZmlaRGRVMVJHTmJFWlYxR01WZVFzNERnMlBMTWZ5SFdVVDZtTTV3RnRGUkx6?oc=5",
+          "publishedAt": "2026-12-21T10:34:00+00:00"
+        }
+      ],
+      "evidenceCount": 7
+    },
+    "India": {
+      "label": "India",
+      "headline": "Nifty 50 rose 0.27%",
+      "direction": "up",
+      "move": "Nifty 50 +0.27%",
       "why": "No single verified causal driver for the final move was established in the collected sources; the items below are context rather than proven causes.",
       "drivers": [
         {
-          "label": "Toronto Stock Exchange Today: S&P/TSX Composite Edges Up to 34,241.10, Snapping a Four-Day",
+          "label": "Stock Market Today: Sensex Sheds 377 Pts, Nifty Falls Below 25,600; PSU Bank Stocks Lead S",
+          "detail": "Relevant same-day market context from the collected source.",
+          "kind": "context"
+        },
+        {
+          "label": "Sensex closes in red, Nifty settles below 23,100 on spike in crude oil",
+          "detail": "Relevant same-day market context from the collected source.",
+          "kind": "context"
+        },
+        {
+          "label": "Sensex Falls 377 Points, Nifty Slips Below 25,600 as PSU Bank Rout, Pharma Selloff and $90",
           "detail": "Relevant same-day market context from the collected source.",
           "kind": "context"
         }
@@ -19,111 +108,67 @@
       "sectors": [],
       "confidence": "low",
       "primaryIndex": {
-        "symbol": "^GSPTSE",
-        "name": "S&P/TSX Composite",
-        "price": 34779.3,
-        "previousClose": 34530.1,
-        "change": 249.2,
-        "changePct": 0.72,
-        "currency": "CAD",
-        "exchange": "TSI",
-        "timezone": "America/Toronto",
-        "asOf": "2026-12-18T21:20:01+00:00",
-        "source": "Yahoo Finance daily chart feed"
-      },
-      "secondaryIndex": null,
-      "sources": [
-        {
-          "name": "BBN Times",
-          "title": "Toronto Stock Exchange Today: S&P/TSX Composite Edges Up to 34,241.10, Snapping a Four-Day Losing Streak as Banks Recover - BBN Times",
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZUdNNmtRenNPMjVnRXlxQ1NRWVZER0kzdUNNV2sxVlFpVzV2cnF1bVBaM2p4aHRUcFRPUGRiX3dROHh0WjFvckhSTEQ2NnQzemw1NFRDWk50OTlqYW83bXotdTAya0xYdUpkd2xia2dubTFyOVhoamJ3SFpMa2drRzNHOW5DSUZkN1pjdEE4M2lxOEExWFdvNjJhaUVTMkJkVUIzREp0ZElMUFZ5bTdLQXVydzNKdWxoVlMzQWNSOEVGanNabXZCbXpzRUpocElCM2JPUGVyTWxEU1pRU0w0UHVGd0ZVSlEtVVNNeTVIWno?oc=5",
-          "publishedAt": "2026-12-20T23:02:11+00:00"
-        }
-      ],
-      "evidenceCount": 1
-    },
-    "India": {
-      "label": "India",
-      "headline": "Nifty 50 fell 0.71%",
-      "direction": "down",
-      "move": "Nifty 50 -0.71%",
-      "why": "Same-day market coverage explicitly linked the final move to: IT and Metal Stocks Slide; Adani Enterprises plunges 4.5%, drags markets lower.",
-      "drivers": [
-        {
-          "label": "IT and Metal Stocks Slide",
-          "detail": "INDIA New England News explicitly links the same-direction market move to this factor in its market headline.",
-          "kind": "driver"
-        },
-        {
-          "label": "Adani Enterprises plunges 4.5%, drags markets lower",
-          "detail": "Fortune India explicitly links the same-direction market move to this factor in its market headline.",
-          "kind": "driver"
-        }
-      ],
-      "sectors": [],
-      "confidence": "medium",
-      "primaryIndex": {
         "symbol": "^NSEI",
         "name": "Nifty 50",
-        "price": 25546.05,
-        "previousClose": 25728.55,
-        "change": -182.5,
-        "changePct": -0.71,
+        "price": 25728.55,
+        "previousClose": 25660.25,
+        "change": 68.3,
+        "changePct": 0.27,
         "currency": "INR",
         "exchange": "NSI",
         "timezone": "Asia/Kolkata",
-        "asOf": "2026-12-21T09:45:01+00:00",
+        "asOf": "2026-12-21T10:11:08+00:00",
         "source": "Yahoo Finance daily chart feed"
       },
       "secondaryIndex": {
         "symbol": "^BSESN",
         "name": "Sensex",
-        "price": 83197.7,
-        "previousClose": 83654.4,
-        "change": -456.7,
-        "changePct": -0.55,
+        "price": 83654.4,
+        "previousClose": 83586.55,
+        "change": 67.85,
+        "changePct": 0.08,
         "currency": "INR",
         "exchange": "BSE",
         "timezone": "Asia/Kolkata",
-        "asOf": "2026-12-21T09:30:01+00:00",
+        "asOf": "2026-12-21T10:12:27+00:00",
         "source": "Yahoo Finance daily chart feed"
       },
       "sources": [
+        {
+          "name": "APAC Media",
+          "title": "Stock Market Today: Sensex Sheds 377 Pts, Nifty Falls Below 25,600; PSU Bank Stocks Lead Sell-Off - APAC Media",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQ0VzYks1Zmlfam1vSW1WbFBPTzdZQ3VZRkxrR0NLQXpodm9acmFxa1FFQmFaTmtoeU1HblRTbW1zdFBCdEdPMVdfZjRxWGpRM1hJaklreHoteUJwcW1jTHQyVWlmNGlCbVJaaWs3WV9NS19PUmVLTGVxN3d1d0FIeF82WXlrZmU5QVo1UGh4OUd0QnBuQ0Q0Z2xjX0Y3QQ?oc=5",
+          "publishedAt": "2026-12-21T15:54:43+00:00"
+        },
+        {
+          "name": "DD News",
+          "title": "Sensex closes in red, Nifty settles below 23,100 on spike in crude oil - DD News",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRlVKbFBuMkxHMWVDMkdLbkxzWUwtTDdWN0hqT2xXdHBBR1dhb1Z3M3pUcThKdTBQN2kzS3NVWFF5QmUtVXozWERsQ0pnTlhpZXE3WUt3enhReWljNy1JbkR2Mm95Z3BIYk00Zk05Wlg5RUJ6elBGZ1Z3dWNDQUE3V2VBam8wYzlCOHUxdVd3MDF5dXVUcWV3MzFn?oc=5",
+          "publishedAt": "2026-12-21T15:09:06+00:00"
+        },
+        {
+          "name": "International Business Times Australia",
+          "title": "Sensex Falls 377 Points, Nifty Slips Below 25,600 as PSU Bank Rout, Pharma Selloff and $90 Oil Hit Markets - International Business Times Australia",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMm5PSG5ncUt6cGtQZUVsM1RLQ0pIT182Z3JGWGJ6blViaWVYNFM3eWpZMDlzaTFjQU5yLVVNLVNQeC1xWldVaXctRnB6NXg1SE5MXzhvUG9JMGtTNDUyMExvTkh1T0ttelBVQmJSckpPMC1yVEh6enhrX19lRDYxWVExZk5penNVVUxyRmtPdw?oc=5",
+          "publishedAt": "2026-12-21T15:02:56+00:00"
+        },
+        {
+          "name": "scanx.trade",
+          "title": "Market Wrap: Nifty Slips Below 25,600 as Auto Stocks Drag Indices Down - scanx.trade",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOamM2cVN1SGR0b2tFN2JmMkJLZURMZDVPdHNSemZ0Z2tDWXRtUWdvOGJ5MWEzdkJPbnZlalBnWmhSUjV6VExiRjdwenM2WlNwWEFlcW1YSEhseDV6aHRmLWNqbWNhaU1EOG1fSlJRTEI4YnZ3RTM2dVFnTnpqRkFoZ0pjV3dqWUlsV3RCMFFta0hSczdwTXh4MV83VWZwYWI0OWZUWEdXWWRvU3hBN3M2M0ExT3V0NVdsSng1ZUcyaXdfbWZMcEtyeHRRMi05U0U5X2M3bWRBYlZ5T000R2xOQTVsaHF6MUlNQTlVam1UUF9WcDk5Z3NTcUpNQ0VuOTdC?oc=5",
+          "publishedAt": "2026-12-21T10:22:39+00:00"
+        },
+        {
+          "name": "Moneycontrol.com",
+          "title": "Taking Stock: Sensex tanks 377 pts, Nifty ends below 25,600, dragged by PSU banks; defence stocks rally - Moneycontrol.com",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPY3BIWHZ3aWFjRElPQVpOWklWaHJDRGlOaTdzVEt5TjZGQVpFVzB6QW00OU8xX2Y1aWc4Z25jME0xZjEwME9vbGhLN0JFRmZSaVl4aXZGWnhkNTR1MTJ1MGh3S2VCV2dIbDVSQVFDWGxYTlItRXZ4VDRmVWtLSGFhU0RyU3Y3b1VuUlpoeTF4Z3NCeE8yclBfcTN2dlkxQXdWRGhQU1E3UTdYOC12NGpTMVgycGZNVHRidWZndjFtcHFGT1FOYlQ1cnVhQmZKMEpfME5wVVducDJEb0FsbUp6STlpY1ZXYU5VcDlJWlBjaFNmci1jdGtV0gH8AUFVX3lxTE5UYzZfTkl5WU1mbmtQWkM4cnlPODdMTTcxWHVRX2V2Y0JINDNCeUJpc3NhVWV4TS1NWnhHTWFmSW8tY0tVOUZEd25ibVpQRjZfbEdQWHZSOE1Cd0JZRkZxWDF6UHBkRXE0NjRaNVowdFVaMndiaFNrNmh5M1FpLVJJR19TdFY4SzBDVUlkUUFZamh1SlhValVYS3FxY0kxUmhBQm9tVUVvTmdoSXc2aHhLOGFIOVh6VzdKNzZna25HS3JLelpQUmJPVloyTE16a1B6NTdtU1ZDSU1pVjBkRTB3VWc3NzdjekZxWV9Vdm9XR0swY2lYS3NYZDZ5RA?oc=5",
+          "publishedAt": "2026-12-21T10:21:27+00:00"
+        },
         {
           "name": "INDIA New England News",
           "title": "Sensex Falls 673 Points, Nifty Slips Below 25,750 as IT and Metal Stocks Slide - INDIA New England News",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbno5SVZsWVJMaW5ON0NXN3R4SzdGOUsyajRqRkFKOEZxTjJTTkk1eFdKd3gxelJmS0R1eVYzbzFyWmJNVFhpR2FvSkEwNkxMT0w3ckhianRobVJWZTVPNWN0Tk9zLUV3ajQyRzhkN0RWc3RqeWZwdGhFMFJ3NFh2dkVFYnVmOWFZcTNINGxFRm9td2NvRFlOM01pcGk2UmtmVW1YTlRBcEg?oc=5",
           "publishedAt": "2026-12-21T07:21:33+00:00"
-        },
-        {
-          "name": "Livemint",
-          "title": "Why small-cap renewable energy stock snapped 7-day losing streak, jumps 9% despite Sensex, Nifty fall? Target, returns - Livemint",
-          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQV0ZHUnR3WXVmWlpheGRBYUJtNDNXLUhSbGZjaEhrbGRVZ3JkbVJ2NzI1dU5CeTRjRTl2N3FyNVlUVm56RTRjQXRVVnpCZWRCcEl5SW5Hd09yMHVuY21GaDNKQ2p3WmlMMXJrRWFEem1HQmI2M3pfZmJJMklIUUhZS1dNRFlPMHFZQTNha0ZjazlTNTN6Uk1pWHpIWFNhMUdodmpubkU4UEVBOXFQT1FjWlZDdEdHTWJiZW9lQ2l0QVdOcHVWdzhwX2drdGZ4N2x2WjVvMElyanJaWnFrS1ZjNjZ1UlVUU0NhRG5ldWdCZlZaa1FjSmhleWRjV3JyaDR6STRYU25B0gGLAkFVX3lxTFA4MVYzZ1N6a0ppTEFKdjFYYWZKOWxFREVuYldwdjRMZFBuWmJ6YjE3bDRid3lVR2tqdHBWMVNwWEpmOXpJR3hIYl9DNkVXTE1sdy0zSW9VcmNsdVIzNmQyNWZ0SEIyeG9mNmlJRnNsMTc0cnBzNnJaY3ZkeUMxR3dWdU9xMkNHa0NkTHBpSjl1VFRaLWxHZzJNeVlMdXZnZ1hMQWlEMkpTT3gzRTY1TF9JcE5mV3RxS3hJRXk4Z2ZvSUNabVhKTy1sMi1VT0hfbS1ZTUhZOENVMjFyUkRHcU5YNktKd3NqNGxDTmQ3dS1nVldfeWNLZXgxczc2a0NkTUw4Sm5QZTdTak80UQ?oc=5",
-          "publishedAt": "2026-12-21T05:56:28+00:00"
-        },
-        {
-          "name": "Fortune India",
-          "title": "Sensex falls 257 points, Nifty slips below 25,650 as Adani Enterprises plunges 4.5%, drags markets lower - Fortune India",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPeUhPLW9SR1NjbXJUaUthOXR1QzlrRVhGVFdqWnAxZVRqdjM5NDBYaGRrTTFBZVJuY2YxWW1CVkV5UldOSTYtUFhBOTViX0JUbklVSldVN2VHbV9oY3BKNklXemhMc0R2QVJmdTdBR3VZRk56UkNLYV9uSkx1ZGVpRDVxR0xKVzNzN3g1TnBvaHIxWTlaSTlqUVJtSFplRVZubFZ6WEN6eW04cVdESGJaX3M0M3lRcE5wSl9tQklxRW9HcUdScUJZckpDTVpxLVhMam1KS0lmTEU5UDdUQjJIMnRGQdIB8AFBVV95cUxQYlFBbUJaOXVYcmFNVTZLTUljMjM4dDJveDFQWkNNQlkteW9PZGRLUmZ5QkhxQmpNWHZVQjY2VjBrdDRuQ3B4Y0xVb08wZUVzYjNZUlM0Q3U0c2NlRF8wRmVSVW5XRzZqdXc5LW93RUR5Ql9UZ2tRZVpLMGlmSml5eGh0UC16TGFKQUlCTW5oTVQ0Z3NUc193ODJraEp3bjg4TEw0bW43WFFTbHEyN1hPQXBOZ2Z2SHhscllrWWxrb1c4ZERnTlo1OFpBLVozMnp2MTNwRk5hNy1UTEhmdWZ5dURNamVkbGhTUHFpOFVPRFg?oc=5",
-          "publishedAt": "2026-12-21T05:11:26+00:00"
-        },
-        {
-          "name": "News18",
-          "title": "Market Update: Sensex Falls 400 Points, Nifty Below 25,600; PSU Bank, Cement Stocks Drag - News18",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNa1c4NmtOT0xHMjlBd1VfT1ZSX1dYSzFac09UTXo5Y3RFaDNnZXBiUlNDandVNWNTc0JPbTg4cXJLdUtBazU2OHNyNDR5eFBPc0R4SEFJUnNjU0thRjVxckpVWU9pbEFucFJ2TEJxN0xiMjZ4X2VlcGNJc3NQMXNCS0g0eS11WWNmbGxwV2VOcVNmaElHTzVva21vbS1JMUVyWXgxSGZ4Q1VXUmhMMW84WWhhazZ1RXVHQVBlZE5xNjNQOWlKRnBWZG56YjFhbm1XOEx0VFphaF8?oc=5",
-          "publishedAt": "2026-12-21T03:52:00+00:00"
-        },
-        {
-          "name": "scanx.trade",
-          "title": "Trade Setup for Today: Wall Street Surge and Asian Gains Set Positive Tone; GIFT Nifty Flat as of December 21, 2026 - scanx.trade",
-          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNZjVfTGFNREF1Z19BaWlZU2JEMklKUEkzT3Jkby1JWmE5UVVDMXdjUzRXblBXd3VKWU53Z1p1bGh1Q0w5a2dDNVdRc0pFbndUZlE5RTNoSzNHR1diMmVlMi1zTE4yVFVnYkRuME5URnJRVE91MkZxSTJHamlVNHpjMm55UVJHSlk5LWp6dWVjbzhmRndYbUdJLVozRGdTTVhDcnVGb3RocHRvSGpWOTJkTmIyTnl6Tlp2QjJMQXNBajdoczNhblI5aGRtS2dUbnBiZ010R1F5VE95V3pfZDhaZ2hPaVloNE5IV3FBRVBlZmZRX1ZyZUdUVTk1WHFZeGtL?oc=5",
-          "publishedAt": "2026-12-21T02:37:03+00:00"
-        },
-        {
-          "name": "Kotak Neo",
-          "title": "Nifty India Defence Hits Record High of 10,102; Paras Defence, HAL, BEL and BDL Shares Rally - Kotak Neo",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWXZLd0kwNmJycTdoYzZBQ3pocmxaQkc5SXVvb2pxOEo0dzRnUHY0MTEwczhLeGhxMWNKVDRMbDFFVFl5TlNNUU9FSlBDeXBkZFozZ0syTXlmSDRQd2xQTWxLUXFORll1elBleXZCZ19SZVZWOC0wN0lUdlZ1U0xWdUNKNXFfQnBhMGRjR3lYRk81LWJHRG9JSzRoMnFxZlJxQWpKTXZTM25HWjhFcEJNR1FLMGNKeXlxTXpWVVJxVjBrM3B3MUVz?oc=5",
-          "publishedAt": "2026-12-21T08:00:48+00:00"
         }
       ],
       "evidenceCount": 7
