@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-21T02:40:35.196109+00:00",
+  "updated": "2026-12-21T09:44:44.123316+00:00",
   "engine": "Briefly Markets Intelligence v1",
   "policy": "Index direction comes from market data; causal drivers are stated only when collected sources explicitly connect them to the same-direction final move. Otherwise items are labeled context.",
   "markets": {
     "Canada": {
       "label": "Canada",
-      "headline": "TSX Composite rises 0.7% to 34,779",
+      "headline": "S&P/TSX Composite gains modestly",
       "direction": "up",
       "move": "S&P/TSX Composite +0.72%",
       "why": "No single verified causal driver for the final move was established in the collected sources; the items below are context rather than proven causes.",
       "drivers": [
         {
-          "label": "Bank sector recovery",
-          "detail": "BBN Times reported that banks were recovering, helping the TSX edge up on a later date.",
+          "label": "Toronto Stock Exchange Today: S&P/TSX Composite Edges Up to 34,241.10, Snapping a Four-Day",
+          "detail": "Relevant same-day market context from the collected source.",
           "kind": "context"
         }
       ],
@@ -44,19 +44,19 @@
     },
     "India": {
       "label": "India",
-      "headline": "Nifty 50 rose 0.27%",
-      "direction": "up",
-      "move": "Nifty 50 +0.27%",
-      "why": "Same-day market coverage explicitly linked the final move to: of December 21, 2026; IT stocks lead market recovery.",
+      "headline": "Nifty 50 fell 0.71%",
+      "direction": "down",
+      "move": "Nifty 50 -0.71%",
+      "why": "Same-day market coverage explicitly linked the final move to: IT and Metal Stocks Slide; Adani Enterprises plunges 4.5%, drags markets lower.",
       "drivers": [
         {
-          "label": "of December 21, 2026",
-          "detail": "scanx.trade explicitly links the same-direction market move to this factor in its market headline.",
+          "label": "IT and Metal Stocks Slide",
+          "detail": "INDIA New England News explicitly links the same-direction market move to this factor in its market headline.",
           "kind": "driver"
         },
         {
-          "label": "IT stocks lead market recovery",
-          "detail": "DD News explicitly links the same-direction market move to this factor in its market headline.",
+          "label": "Adani Enterprises plunges 4.5%, drags markets lower",
+          "detail": "Fortune India explicitly links the same-direction market move to this factor in its market headline.",
           "kind": "driver"
         }
       ],
@@ -65,30 +65,54 @@
       "primaryIndex": {
         "symbol": "^NSEI",
         "name": "Nifty 50",
-        "price": 25728.55,
-        "previousClose": 25660.25,
-        "change": 68.3,
-        "changePct": 0.27,
+        "price": 25546.05,
+        "previousClose": 25728.55,
+        "change": -182.5,
+        "changePct": -0.71,
         "currency": "INR",
         "exchange": "NSI",
         "timezone": "Asia/Kolkata",
-        "asOf": "2026-12-18T10:11:20+00:00",
+        "asOf": "2026-12-21T09:45:01+00:00",
         "source": "Yahoo Finance daily chart feed"
       },
       "secondaryIndex": {
         "symbol": "^BSESN",
         "name": "Sensex",
-        "price": 83654.4,
-        "previousClose": 83586.55,
-        "change": 67.85,
-        "changePct": 0.08,
+        "price": 83197.7,
+        "previousClose": 83654.4,
+        "change": -456.7,
+        "changePct": -0.55,
         "currency": "INR",
         "exchange": "BSE",
         "timezone": "Asia/Kolkata",
-        "asOf": "2026-12-18T10:12:21+00:00",
+        "asOf": "2026-12-21T09:30:01+00:00",
         "source": "Yahoo Finance daily chart feed"
       },
       "sources": [
+        {
+          "name": "INDIA New England News",
+          "title": "Sensex Falls 673 Points, Nifty Slips Below 25,750 as IT and Metal Stocks Slide - INDIA New England News",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbno5SVZsWVJMaW5ON0NXN3R4SzdGOUsyajRqRkFKOEZxTjJTTkk1eFdKd3gxelJmS0R1eVYzbzFyWmJNVFhpR2FvSkEwNkxMT0w3ckhianRobVJWZTVPNWN0Tk9zLUV3ajQyRzhkN0RWc3RqeWZwdGhFMFJ3NFh2dkVFYnVmOWFZcTNINGxFRm9td2NvRFlOM01pcGk2UmtmVW1YTlRBcEg?oc=5",
+          "publishedAt": "2026-12-21T07:21:33+00:00"
+        },
+        {
+          "name": "Livemint",
+          "title": "Why small-cap renewable energy stock snapped 7-day losing streak, jumps 9% despite Sensex, Nifty fall? Target, returns - Livemint",
+          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQV0ZHUnR3WXVmWlpheGRBYUJtNDNXLUhSbGZjaEhrbGRVZ3JkbVJ2NzI1dU5CeTRjRTl2N3FyNVlUVm56RTRjQXRVVnpCZWRCcEl5SW5Hd09yMHVuY21GaDNKQ2p3WmlMMXJrRWFEem1HQmI2M3pfZmJJMklIUUhZS1dNRFlPMHFZQTNha0ZjazlTNTN6Uk1pWHpIWFNhMUdodmpubkU4UEVBOXFQT1FjWlZDdEdHTWJiZW9lQ2l0QVdOcHVWdzhwX2drdGZ4N2x2WjVvMElyanJaWnFrS1ZjNjZ1UlVUU0NhRG5ldWdCZlZaa1FjSmhleWRjV3JyaDR6STRYU25B0gGLAkFVX3lxTFA4MVYzZ1N6a0ppTEFKdjFYYWZKOWxFREVuYldwdjRMZFBuWmJ6YjE3bDRid3lVR2tqdHBWMVNwWEpmOXpJR3hIYl9DNkVXTE1sdy0zSW9VcmNsdVIzNmQyNWZ0SEIyeG9mNmlJRnNsMTc0cnBzNnJaY3ZkeUMxR3dWdU9xMkNHa0NkTHBpSjl1VFRaLWxHZzJNeVlMdXZnZ1hMQWlEMkpTT3gzRTY1TF9JcE5mV3RxS3hJRXk4Z2ZvSUNabVhKTy1sMi1VT0hfbS1ZTUhZOENVMjFyUkRHcU5YNktKd3NqNGxDTmQ3dS1nVldfeWNLZXgxczc2a0NkTUw4Sm5QZTdTak80UQ?oc=5",
+          "publishedAt": "2026-12-21T05:56:28+00:00"
+        },
+        {
+          "name": "Fortune India",
+          "title": "Sensex falls 257 points, Nifty slips below 25,650 as Adani Enterprises plunges 4.5%, drags markets lower - Fortune India",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPeUhPLW9SR1NjbXJUaUthOXR1QzlrRVhGVFdqWnAxZVRqdjM5NDBYaGRrTTFBZVJuY2YxWW1CVkV5UldOSTYtUFhBOTViX0JUbklVSldVN2VHbV9oY3BKNklXemhMc0R2QVJmdTdBR3VZRk56UkNLYV9uSkx1ZGVpRDVxR0xKVzNzN3g1TnBvaHIxWTlaSTlqUVJtSFplRVZubFZ6WEN6eW04cVdESGJaX3M0M3lRcE5wSl9tQklxRW9HcUdScUJZckpDTVpxLVhMam1KS0lmTEU5UDdUQjJIMnRGQdIB8AFBVV95cUxQYlFBbUJaOXVYcmFNVTZLTUljMjM4dDJveDFQWkNNQlkteW9PZGRLUmZ5QkhxQmpNWHZVQjY2VjBrdDRuQ3B4Y0xVb08wZUVzYjNZUlM0Q3U0c2NlRF8wRmVSVW5XRzZqdXc5LW93RUR5Ql9UZ2tRZVpLMGlmSml5eGh0UC16TGFKQUlCTW5oTVQ0Z3NUc193ODJraEp3bjg4TEw0bW43WFFTbHEyN1hPQXBOZ2Z2SHhscllrWWxrb1c4ZERnTlo1OFpBLVozMnp2MTNwRk5hNy1UTEhmdWZ5dURNamVkbGhTUHFpOFVPRFg?oc=5",
+          "publishedAt": "2026-12-21T05:11:26+00:00"
+        },
+        {
+          "name": "News18",
+          "title": "Market Update: Sensex Falls 400 Points, Nifty Below 25,600; PSU Bank, Cement Stocks Drag - News18",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNa1c4NmtOT0xHMjlBd1VfT1ZSX1dYSzFac09UTXo5Y3RFaDNnZXBiUlNDandVNWNTc0JPbTg4cXJLdUtBazU2OHNyNDR5eFBPc0R4SEFJUnNjU0thRjVxckpVWU9pbEFucFJ2TEJxN0xiMjZ4X2VlcGNJc3NQMXNCS0g0eS11WWNmbGxwV2VOcVNmaElHTzVva21vbS1JMUVyWXgxSGZ4Q1VXUmhMMW84WWhhazZ1RXVHQVBlZE5xNjNQOWlKRnBWZG56YjFhbm1XOEx0VFphaF8?oc=5",
+          "publishedAt": "2026-12-21T03:52:00+00:00"
+        },
         {
           "name": "scanx.trade",
           "title": "Trade Setup for Today: Wall Street Surge and Asian Gains Set Positive Tone; GIFT Nifty Flat as of December 21, 2026 - scanx.trade",
@@ -96,34 +120,10 @@
           "publishedAt": "2026-12-21T02:37:03+00:00"
         },
         {
-          "name": "INDIA New England News",
-          "title": "Sensex Falls 673 Points, Nifty Slips Below 25,750 as IT and Metal Stocks Slide - INDIA New England News",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbno5SVZsWVJMaW5ON0NXN3R4SzdGOUsyajRqRkFKOEZxTjJTTkk1eFdKd3gxelJmS0R1eVYzbzFyWmJNVFhpR2FvSkEwNkxMT0w3ckhianRobVJWZTVPNWN0Tk9zLUV3ajQyRzhkN0RWc3RqeWZwdGhFMFJ3NFh2dkVFYnVmOWFZcTNINGxFRm9td2NvRFlOM01pcGk2UmtmVW1YTlRBcEg?oc=5",
-          "publishedAt": "2026-12-20T18:27:48+00:00"
-        },
-        {
-          "name": "Livemint",
-          "title": "Stock market outlook today, Dec 21: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
-          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNa2NYTUctVkxuNmxwOU9HeXNEQnFDVGJQZzlZQml1QTBKSmRlajhJSEpkQ1hmTVdWb1VIQXRuUk9RR1NIME5ZeGE4VGNELWsxUXlkSnJCUjBSUTlTeklSZXlDSWktdlF2LVBMZk5TVU5xWDAxQmdOYUYxbXZEMER1bVdNOFhWbnRZU1E1VnVkTzBDbWhzSkRNbVRJbzd3czV3QTdlZ3VmOW1uUXVJdjNyd0dwbTB6MGd3ZHdLZ05rWG00bS01WUM2bTR5V1hQMW9PWk9PWENxN1Z6R29NVndlQXcyOHk1VmsxSlg4cDRHYTV0b0JyMTZraDN3QWg0NW92eEhQdNIBigJBVV95cUxPRGhGMUl2Mi1mZnkxdXQ5X2RXVnpIa0N1dTZKbGktSGJrZ0NGRk5RTU00Q0lzSGFyS0tDX3ZVVkgzU3g2Z0ZBeDVwNU1oYkpKWXM3NVFCWXdJa19NZnItN1NINkxvZkZXbHpDb3gzOWYwS2YtS1M5cFNBVkNUOHU0bkJxdUtWZTE0RGs2Nk5zZk1YNFNFOWZqREhyMnNIU2NuU0hkeWVjVG9xaEJ6LUY0YXBTM2lxdHl3T1NTeVY5czItejRRVndPLWhXa3psalJpbVhCYnh6TjFuVnBLdHNKZlR2Q3NRQ3IzQzVhOXFZTERid1l1UFlkTHpCSDFRXzBiNTk1TEZ1Z2g0UQ?oc=5",
-          "publishedAt": "2026-12-21T01:26:24+00:00"
-        },
-        {
-          "name": "NDTV Profit",
-          "title": "Stock Market Today: Gift Nifty, FPI Inflows To Gold Rates; Five Key Factors That May Drive Sensex, Nifty 50 On Dec 21 - NDTV Profit",
-          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNQmZNSng2VDJWTk9XNFN4dTBQUEc2TWVTdHZwOFdKbEVVTWpONkIwWHJWS2U1NVJRUEJnbWdfbTktNmtmTUdZR3BhY2JBdFVTNHJFT2xCY2lFVjJrSkZLWTFkMkhPVWtoYmpFLVEzQUpiTWdJT1I3bDJmZWR2dWFHZkp0a2ljVDMzOFZHLU03a1lQQmVUTXdGbk9NbHl1RVkweUpyVF9xQnZjMmtSdkMtekRQRmgwdTRIcTg3ZEFJXzJVcHBSZHNmSVNXMmU1em96TWhLN0VMbEN0Q1ZnWGNiVkJiNFZqZkpEN0phVVRrY1Nwc0hk0gH8AUFVX3lxTFBsb0RvU0ZqUmFMQndJU3Y0d0tfSTF0cUUxMVdueFJETEhXb0VXNTFXQzJDajZmem5HRlRaLVNXbW5lOW15c3p2TkxmVVBUeDVYYnRQUklzQy1mbTA2VUlLRGJaMXB0S2ZqTEprSHlfSnQzYWd4TUxDQWpvbHN0ajFWT1BVVVd0dEQ5RVpSdGxqMDRlODlGUkJtSUlWdzluZElLbXdwakVwcEExTU9sYnBhNm9ueEp0RXNKRkEzblZlY0plM1o2aU50OUZCZHA5V2V3YXlRcnZ4MlV0c2F0ZS13WHJSNEp5NGZzZ3pub29HSmJuNGdLbXZQSmNtLQ?oc=5",
-          "publishedAt": "2026-12-21T01:16:06+00:00"
-        },
-        {
-          "name": "Livemint",
-          "title": "Stock market outlook for upcoming week Dec 21-25: US inflation data to FII flows - 5 factors to dictate Sensex, Nifty - Livemint",
-          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOempJWkMyVWNuaGdROE8tQ093V1RwcXlVTHZpanFydnNmNUJrc04zYzlMMVEyYjlCOEhycWttcjRpdkF2SkRyUlVQak9VNjFhcVZLcWhaVTVvUnE1bXdHdGZyM0RfQmR6TlpTdzk1ZjhuTHZhTFVEaEE3ekRHU19BN3k1SUhCVlZIcUYwRkNiYnRzNmktekl5endMLTZzT1ZUNVZVcUdweHR0TFJXY0QtWjNvN3laTDFBdUJNOUhuTGYzd2I2OEc5cF9jek5Xd1dQbUdMWXZ4YTdTM2duT3VJbkw5RnpTX2pZSmg5YURWanBtel9ZY2x6T3lZNGpUMW9rdjZUc1hmMWFub3RUZnlnX9IBlgJBVV95cUxPVnVHVGZzY09LcHdKQkJzaC1zaWNhd25ydUc2SFhjZTZBNlhhbm9VNTZMVDdIQk1vU2lKUE5ZRDU0TGNmRWpQNy1RMTktNy1hT3lrRUs2VjhmdzVvdDZ6VGxqSVBxbk9YaDhTcEhtQUExV0sxR0JrYjVqM0VLTUxDRUpETjQ1SmpONENGWXpsbjVPMTZxTExGSFZUWF9LMVlhYW8tcUtoTkxJWi1Ga1RueXl2ejlhZ3VFZERPTmszNzFXSnBpb2U4YmdDbnlSbEY2SDE5ZlEzZC0zaTA0N3NucTktejdIWnY5QjlmbURXcTR0N1VFd0hwQUxpdF9sVGRoN2VkbzNQYkFsTkRqVG95aTg3ZGtMUQ?oc=5",
-          "publishedAt": "2026-12-20T07:38:37+00:00"
-        },
-        {
-          "name": "DD News",
-          "title": "Sensex surges 1,109 points, Nifty closes above 22,700 as IT stocks lead market recovery - DD News",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQU5lZUF0cDJFdWtHTGRiN1JDak1IMnNiMnJXVmdlaHJ0ODRSSDVWcDk2SlMydTNFTDhvWmJLOFFMZnM3Mkd2R1RvSnBxeFJzV2tjZEJfYnhHbDhwRk0yNWNMajZBcjZValVMZ2NydlRMQ3pvTDg4bXByV3RfNGhlM19Gd19NWEtsOFJaUlhZZ2FObS1qNG1uTGJwYmp4a0pROExJaF83NThLUURnTHRj?oc=5",
-          "publishedAt": "2026-12-20T04:15:25+00:00"
+          "name": "Kotak Neo",
+          "title": "Nifty India Defence Hits Record High of 10,102; Paras Defence, HAL, BEL and BDL Shares Rally - Kotak Neo",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWXZLd0kwNmJycTdoYzZBQ3pocmxaQkc5SXVvb2pxOEo0dzRnUHY0MTEwczhLeGhxMWNKVDRMbDFFVFl5TlNNUU9FSlBDeXBkZFozZ0syTXlmSDRQd2xQTWxLUXFORll1elBleXZCZ19SZVZWOC0wN0lUdlZ1U0xWdUNKNXFfQnBhMGRjR3lYRk81LWJHRG9JSzRoMnFxZlJxQWpKTXZTM25HWjhFcEJNR1FLMGNKeXlxTXpWVVJxVjBrM3B3MUVz?oc=5",
+          "publishedAt": "2026-12-21T08:00:48+00:00"
         }
       ],
       "evidenceCount": 7
