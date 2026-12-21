@@ -3,106 +3,6 @@
   "eventRetentionDays": 7,
   "snapshots": [
     {
-      "at": "2026-12-18T06:39:14.720894+00:00",
-      "changeSummary": {
-        "new": 2,
-        "updated": 1,
-        "continuing": 2
-      },
-      "stories": [
-        {
-          "id": "cbfe954f9bb0eb",
-          "cat": "World",
-          "title": "US commerce secretary rejects blame for AI chip smuggling to China",
-          "summary": "In a three‑hour Senate Banking Committee hearing, the U.S. commerce secretary denied responsibility for the illicit export of advanced AI chips to China, acknowledging that “chip smuggling happens” and saying he has worked to close export‑control loopholes while attributing blame to other officials. During the same hearing, industry figure Howard Lutnick said he expects former Megaspeed head Alice Huang to be indicted soon.",
-          "why": "Trade developments can affect currencies, business costs, market access and the external balance of the economies involved.",
-          "publishedAt": "2026-12-17T23:22:33+00:00",
-          "firstSeen": "2026-12-17T23:22:33+00:00",
-          "importanceScore": 12.5,
-          "sourceCount": 1,
-          "sourceQuality": "tier-1",
-          "verified": true,
-          "confidence": "medium",
-          "lifecycle": "New",
-          "changed": true,
-          "change": "New high-signal event entered the brief.",
-          "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "a80df4873cc3cb",
-          "cat": "World",
-          "title": "Auckland mayor to undergo conflict‑resolution training after threatening journalist",
-          "summary": "Auckland Mayor Wayne Brown said he will take conflict‑resolution training after a recorded outburst in which he threatened journalist Anna Fifield when she asked about his recent trip to China. The incident followed Brown’s remarks praising China’s one‑party system and saying “democracy’s had its day.” He later apologized to local media, while disputing whether he was approached at a private event.",
-          "why": "It raises concerns about a public official’s treatment of the press and the need for accountability.",
-          "publishedAt": "2026-12-17T07:58:48+00:00",
-          "firstSeen": "2026-12-17T07:58:48+00:00",
-          "importanceScore": 11.5,
-          "sourceCount": 1,
-          "sourceQuality": "tier-1",
-          "verified": true,
-          "confidence": "high",
-          "lifecycle": "Continuing",
-          "changed": false,
-          "change": "No material change since the previous brief.",
-          "url": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "85c132fb525e4e",
-          "cat": "AI",
-          "title": "Commerce Dept to require AI chip makers to embed location‑tracking and disabling software",
-          "summary": "During a Senate Banking Committee hearing on Dec 17, 2026, Commerce Secretary Howard Lutnick said the department will issue a rule obligating manufacturers of export‑restricted AI chips to embed software that monitors the chips’ physical location and automatically disables them if they are detected in China. He cited Nvidia as a company that would need to provide the “bricking” capability and warned that smuggling of such chips is occurring, noting the department’s limited resources to stop it.",
-          "why": "Trade developments can affect currencies, business costs, market access and the external balance of the economies involved.",
-          "publishedAt": "2026-12-17T19:55:41+00:00",
-          "firstSeen": "2026-12-17T19:55:41+00:00",
-          "importanceScore": 10.4,
-          "sourceCount": 1,
-          "sourceQuality": "tier-2",
-          "verified": false,
-          "confidence": "medium",
-          "lifecycle": "Updated",
-          "changed": true,
-          "change": "Material details changed since the previous brief.",
-          "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
-        },
-        {
-          "id": "da6cfef236ac21",
-          "cat": "AI",
-          "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
-          "summary": "Nvidia Chairman Harvey Jones has been asked to testify publicly in January about allegations that the company’s advanced AI chips were smuggled into China. By the time of the hearing, Democrats will control the chamber and Warren will chair the committee, but Scott’s participation signals a bipartisan commitment to investigating Nvidia’s role in chip smuggling.",
-          "why": "This matters because it could change AI capabilities, costs, adoption, regulation or competitive positioning.",
-          "publishedAt": "2026-12-17T17:42:57+00:00",
-          "firstSeen": "2026-12-17T17:42:57+00:00",
-          "importanceScore": 9.9,
-          "sourceCount": 1,
-          "sourceQuality": "tier-2",
-          "verified": false,
-          "confidence": "low",
-          "lifecycle": "Continuing",
-          "changed": false,
-          "change": "No material change since the previous brief.",
-          "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/"
-        },
-        {
-          "id": "15ed5dc909e1bf",
-          "cat": "AI",
-          "title": "Thinking Machines Lab opens limited preview of Inkling Interaction real‑time AI model",
-          "summary": "Thinking Machines Lab (TML) has launched a limited public preview of its real‑time multimodal model, Inkling Interaction, available to U.S. users through a free web demo. The model processes voice, video, and screen‑sharing together, remains continuously active, decides when to interject or stay silent, and can offload harder tasks to background agents. Demo videos show it interrupting a tutoring scenario and turning spoken ideas into a chart, a 3‑D model, and a web page.",
-          "why": "The preview lets developers and users evaluate a continuously listening, multimodal AI, marking a step toward more interactive autonomous assistants.",
-          "publishedAt": "2026-12-18T01:32:25+00:00",
-          "firstSeen": "2026-12-18T01:32:25+00:00",
-          "importanceScore": 9.7,
-          "sourceCount": 1,
-          "sourceQuality": "tier-2",
-          "verified": false,
-          "confidence": "medium",
-          "lifecycle": "New",
-          "changed": true,
-          "change": "New high-signal event entered the brief.",
-          "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
-        }
-      ]
-    },
-    {
       "at": "2026-12-18T13:56:10.484068+00:00",
       "changeSummary": {
         "new": 3,
@@ -1228,6 +1128,70 @@
           "lifecycle": "Updated",
           "changed": true,
           "change": "Material details changed since the previous brief.",
+          "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-21T08:58:52.865789+00:00",
+      "changeSummary": {
+        "new": 2,
+        "updated": 0,
+        "continuing": 1
+      },
+      "stories": [
+        {
+          "id": "167a817a2ac7c8",
+          "cat": "Indian Markets",
+          "title": "Indian government bonds hold steady as oil prices stay above $90 and inflation pressures rise",
+          "summary": "Indian government bond yields stayed range‑bound on Monday, with the benchmark yield near 7.21%, as investors remained cautious amid elevated oil prices and central bank policy minutes. Brent crude stayed above $90 per barrel after regional attacks, prompting concerns about higher import costs, rupee pressure and inflation. November retail inflation rose to 6.17%, above the RBI’s target band for a second month.",
+          "why": "Inflation data can shift expectations for central-bank interest rates, bond yields, borrowing costs and household purchasing power.",
+          "publishedAt": "2026-12-21T07:03:23+00:00",
+          "firstSeen": "2026-12-21T07:03:23+00:00",
+          "importanceScore": 13.9,
+          "sourceCount": 1,
+          "sourceQuality": "tier-2",
+          "verified": false,
+          "confidence": "medium",
+          "lifecycle": "New",
+          "changed": true,
+          "change": "New high-signal event entered the brief.",
+          "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-tread-water-oil-rally-keeps-traders-wary/articleshow/136913797.cms"
+        },
+        {
+          "id": "8848d16d1976d6",
+          "cat": "Indian Markets",
+          "title": "Jefferies adds HDFC Bank to its 2027 top stock picks",
+          "summary": "International brokerage Jefferies projects the Nifty 50 to reach 29,500 by December 2027 and maintains a large‑cap bias, especially toward financials. It named HDFC Bank among its ten top picks for 2027, noting the bank’s shares have fallen more than 11% in 2026 so far but gained around 8% in the past month and just over 1% in the last week. The list also includes Kotak Mahindra, Axis Bank, Zomato‑parent Eternal, Adani Energy Solutions and Max Healthcare.",
+          "why": "The pick underscores a bullish view on India’s banking sector and could steer investor allocations toward large‑cap financials.",
+          "publishedAt": "2026-12-21T07:24:37+00:00",
+          "firstSeen": "2026-12-21T07:24:37+00:00",
+          "importanceScore": 13.7,
+          "sourceCount": 1,
+          "sourceQuality": "tier-2",
+          "verified": false,
+          "confidence": "medium",
+          "lifecycle": "New",
+          "changed": true,
+          "change": "New high-signal event entered the brief.",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-jefferies-lists-hdfc-bank-groww-among-its-10-top-stock-picks-for-2027/slideshow/136914992.cms"
+        },
+        {
+          "id": "a5db8cc53b3026",
+          "cat": "AI",
+          "title": "US Senate passes new chip export controls",
+          "summary": "Senate has unanimously passed additional export controls, according to CNBC . The Senate bill includes text from the AI Overwatch Act, the Chip Security Act, and the Match Act, which had all previously been included in a defense spending bill that failed to pass .",
+          "why": "Trade developments can affect currencies, business costs, market access and the external balance of the economies involved.",
+          "publishedAt": "2026-12-20T21:05:06+00:00",
+          "firstSeen": "2026-12-20T21:05:06+00:00",
+          "importanceScore": 10.4,
+          "sourceCount": 1,
+          "sourceQuality": "tier-2",
+          "verified": false,
+          "confidence": "low",
+          "lifecycle": "Continuing",
+          "changed": false,
+          "change": "No material change since the previous brief.",
           "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
         }
       ]
@@ -3618,9 +3582,22 @@
           "lifecycle": "Updated",
           "changed": true,
           "change": "Material details changed since the previous brief."
+        },
+        {
+          "at": "2026-12-21T08:58:52.865789+00:00",
+          "title": "US Senate passes new chip export controls",
+          "summary": "Senate has unanimously passed additional export controls, according to CNBC . The Senate bill includes text from the AI Overwatch Act, the Chip Security Act, and the Match Act, which had all previously been included in a defense spending bill that failed to pass .",
+          "importanceScore": 10.4,
+          "sourceCount": 1,
+          "sourceQuality": "tier-2",
+          "verified": false,
+          "confidence": "low",
+          "lifecycle": "Continuing",
+          "changed": false,
+          "change": "No material change since the previous brief."
         }
       ],
-      "lastSeen": "2026-12-21T02:10:32.969550+00:00",
+      "lastSeen": "2026-12-21T08:58:52.865789+00:00",
       "cat": "AI",
       "latestTitle": "US Senate passes new chip export controls",
       "latestSummary": "Senate has unanimously passed additional export controls, according to CNBC . The Senate bill includes text from the AI Overwatch Act, the Chip Security Act, and the Match Act, which had all previously been included in a defense spending bill that failed to pass .",
@@ -3676,7 +3653,57 @@
       "latestSummary": "Pernod Ricard’s Indian subsidiary has confidentially submitted draft IPO papers to India’s market regulator, a filing confirmed by a newspaper notice. Bloomberg earlier reported the listing could raise up to $1 billion, though the notice gave no further details. The business operates 32 brands, employs over 1,300 people and runs 20 production sites, amid recent legal and regulatory disputes.",
       "why": "The filing shows the company may raise up to $1 billion and could become a listed entity in the Indian spirits market.",
       "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/pernod-ricards-indian-subsidiary-confidentially-files-for-ipo-reports/articleshow/136907714.cms"
+    },
+    "167a817a2ac7c8": {
+      "id": "167a817a2ac7c8",
+      "firstSeen": "2026-12-21T07:03:23+00:00",
+      "snapshots": [
+        {
+          "at": "2026-12-21T08:58:52.865789+00:00",
+          "title": "Indian government bonds hold steady as oil prices stay above $90 and inflation pressures rise",
+          "summary": "Indian government bond yields stayed range‑bound on Monday, with the benchmark yield near 7.21%, as investors remained cautious amid elevated oil prices and central bank policy minutes. Brent crude stayed above $90 per barrel after regional attacks, prompting concerns about higher import costs, rupee pressure and inflation. November retail inflation rose to 6.17%, above the RBI’s target band for a second month.",
+          "importanceScore": 13.9,
+          "sourceCount": 1,
+          "sourceQuality": "tier-2",
+          "verified": false,
+          "confidence": "medium",
+          "lifecycle": "New",
+          "changed": true,
+          "change": "New high-signal event entered the brief."
+        }
+      ],
+      "lastSeen": "2026-12-21T08:58:52.865789+00:00",
+      "cat": "Indian Markets",
+      "latestTitle": "Indian government bonds hold steady as oil prices stay above $90 and inflation pressures rise",
+      "latestSummary": "Indian government bond yields stayed range‑bound on Monday, with the benchmark yield near 7.21%, as investors remained cautious amid elevated oil prices and central bank policy minutes. Brent crude stayed above $90 per barrel after regional attacks, prompting concerns about higher import costs, rupee pressure and inflation. November retail inflation rose to 6.17%, above the RBI’s target band for a second month.",
+      "why": "Inflation data can shift expectations for central-bank interest rates, bond yields, borrowing costs and household purchasing power.",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-tread-water-oil-rally-keeps-traders-wary/articleshow/136913797.cms"
+    },
+    "8848d16d1976d6": {
+      "id": "8848d16d1976d6",
+      "firstSeen": "2026-12-21T07:24:37+00:00",
+      "snapshots": [
+        {
+          "at": "2026-12-21T08:58:52.865789+00:00",
+          "title": "Jefferies adds HDFC Bank to its 2027 top stock picks",
+          "summary": "International brokerage Jefferies projects the Nifty 50 to reach 29,500 by December 2027 and maintains a large‑cap bias, especially toward financials. It named HDFC Bank among its ten top picks for 2027, noting the bank’s shares have fallen more than 11% in 2026 so far but gained around 8% in the past month and just over 1% in the last week. The list also includes Kotak Mahindra, Axis Bank, Zomato‑parent Eternal, Adani Energy Solutions and Max Healthcare.",
+          "importanceScore": 13.7,
+          "sourceCount": 1,
+          "sourceQuality": "tier-2",
+          "verified": false,
+          "confidence": "medium",
+          "lifecycle": "New",
+          "changed": true,
+          "change": "New high-signal event entered the brief."
+        }
+      ],
+      "lastSeen": "2026-12-21T08:58:52.865789+00:00",
+      "cat": "Indian Markets",
+      "latestTitle": "Jefferies adds HDFC Bank to its 2027 top stock picks",
+      "latestSummary": "International brokerage Jefferies projects the Nifty 50 to reach 29,500 by December 2027 and maintains a large‑cap bias, especially toward financials. It named HDFC Bank among its ten top picks for 2027, noting the bank’s shares have fallen more than 11% in 2026 so far but gained around 8% in the past month and just over 1% in the last week. The list also includes Kotak Mahindra, Axis Bank, Zomato‑parent Eternal, Adani Energy Solutions and Max Healthcare.",
+      "why": "The pick underscores a bullish view on India’s banking sector and could steer investor allocations toward large‑cap financials.",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-jefferies-lists-hdfc-bank-groww-among-its-10-top-stock-picks-for-2027/slideshow/136914992.cms"
     }
   },
-  "updated": "2026-12-21T02:10:32.969550+00:00"
+  "updated": "2026-12-21T08:58:52.865789+00:00"
 }
