@@ -1,40 +1,48 @@
 {
-  "updated": "2026-12-23T02:55:49.975939+00:00",
+  "updated": "2026-12-23T10:55:03.906641+00:00",
   "engine": "Briefly Markets Intelligence v1",
   "policy": "Index direction comes from market data; causal drivers are stated only when collected sources explicitly connect them to the same-direction final move. Otherwise items are labeled context.",
   "markets": {
     "Canada": {
       "label": "Canada",
-      "headline": "S&P/TSX Composite was little changed 0.01%",
-      "direction": "flat",
-      "move": "S&P/TSX Composite -0.01%",
-      "why": "No single verified causal driver for the final move was established in the collected sources; the items below are context rather than proven causes.",
+      "headline": "TSX rises 0.5% as energy and industrial stocks lead gains",
+      "direction": "up",
+      "move": "S&P/TSX Composite +0.51%",
+      "why": "Energy (oil) rally and strong industrial stocks lifted the index, according to market commentary.",
       "drivers": [
         {
-          "label": "Materials sector weakness",
-          "detail": "Materials stocks fell, pulling the index lower.",
-          "kind": "context"
+          "label": "Oil Rally Offsets Celestica and Bombardier Losses",
+          "detail": "BBN Times explicitly links the same-direction market move to this factor in its market headline.",
+          "kind": "driver"
         },
         {
-          "label": "Oil rally",
-          "detail": "Higher oil prices boosted energy stocks, offsetting some losses.",
-          "kind": "context"
+          "label": "Energy and Industrial Stocks Drive Gains",
+          "detail": "kalkine.ca explicitly links the same-direction market move to this factor in its market headline.",
+          "kind": "driver"
         },
         {
-          "label": "U.S. market negativity",
-          "detail": "U.S. markets were negative, adding pressure to Canadian equities.",
-          "kind": "context"
+          "label": "Gains In Energy, Losses In IT, Materials Sectors",
+          "detail": "Nasdaq explicitly links the same-direction market move to this factor in its market headline.",
+          "kind": "driver"
+        },
+        {
+          "label": "Energy stocks",
+          "detail": "Oil price rally boosted the energy sector, driving the index higher.",
+          "kind": "driver"
         }
       ],
-      "sectors": [],
-      "confidence": "low",
+      "sectors": [
+        "Energy",
+        "Industrial"
+      ],
+      "confidence": "high",
       "primaryIndex": {
         "symbol": "^GSPTSE",
         "name": "S&P/TSX Composite",
-        "price": 34952.24,
-        "previousClose": 34956.6,
-        "change": -4.36,
-        "changePct": -0.01,
+        "price": 34956.6,
+        "previousClose": 34779.3,
+        "change": 177.3,
+        "changePct": 0.51,
         "currency": "CAD",
         "exchange": "TSI",
         "timezone": "America/Toronto",
@@ -47,7 +55,7 @@
           "name": "BBN Times",
           "title": "Toronto Stock Exchange: S&P/TSX Composite Flat at 34,952.24 as Oil Rally Offsets Celestica and Bombardier Losses - BBN Times",
           "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQQ3JJOHpUcW05NUtCZDdRcmNSaXpuNld1Ui1Ta3JJc1BLWHhFSzJybXhpUTk3ZFBVcDZkcERvRDE1bFZ3MXNhRHd6M3FJNlVSdnNlX3A1SWdYd3M2a2xyekRRNzZHSGxGdUZiY3BYQ3ZqNTRlQXlfMHlmUlVwYThHdFgxN3o0V0ZGVXF5cmxWRC16enZlVEZ0NHJLSXZnU3U5Ty16Nlp2bDlmdWlhU2ZObXZWekNxejhSRHBOXzdKZDhuV2FFTWpnQm90dll0NVBwbk1YSXdCVkh3a0d5ZDM3TnNEeTJRZw?oc=5",
-          "publishedAt": "2026-12-22T23:50:04+00:00"
+          "publishedAt": "2026-12-22T23:50:49+00:00"
         },
         {
           "name": "Investing.com",
@@ -62,10 +70,10 @@
           "publishedAt": "2026-12-22T21:30:00+00:00"
         },
         {
-          "name": "Investing.com South Africa",
-          "title": "TSX swings between gains and losses as gold slides, oil rallies - Investing.com South Africa",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObzVsc3owdVVGTzFyWUJXZHJiMW1TUWlDSTVJS3YtNUFKT3QwY1lqX3JkdFRIbmtCZTIxNmhoYWhfT1d4bmRiUTVaVWJVV21STTBOR004TWswcDdWVng1cmwzaUs5OU91bXVFYXdiYUJHeS1scjZjeG01YmtzMlhKNlhZQ2RNXzJVSTIxTm1EWUxQdmVnM3p6clRNUHRLeGRackRja3llUWc?oc=5",
-          "publishedAt": "2026-12-22T19:47:16+00:00"
+          "name": "Investing.com",
+          "title": "TSX swings between gains and losses as gold slides, oil rallies - Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUHZVUTBwbEstY3h6SWl6Yy1jMmQ1RlkwUjNITkhJcFNtUGtxV0lodjNMQ2UtRVA1THZjcno0bXFwZ2xTRmpCbzZBTVoxTDlCMF9zZkVnZE8tdFdtRk0xZU5tOGxxZVlCY2NRRmt5YmZnTjZsVmFGZWwtSU5iTkdpSmNrZm84dUFEZ19EZWQwVFlJdlBSVEVsZzlUZFhZOUtzVjNWTU96ZURNZw?oc=5",
+          "publishedAt": "2026-12-22T19:23:54+00:00"
         },
         {
           "name": "kalkine.ca",
@@ -84,48 +92,53 @@
     },
     "India": {
       "label": "India",
-      "headline": "Nifty 50 fell 0.65%",
+      "headline": "Nifty 50 fell 0.14%",
       "direction": "down",
-      "move": "Nifty 50 -0.65%",
-      "why": "Same-day market coverage explicitly linked the final move to: Rising Oil Prices Weigh on Indian Markets; IT and Metal Stocks Slide.",
+      "move": "Nifty 50 -0.14%",
+      "why": "No single verified causal driver for the final move was established in the collected sources; the items below are context rather than proven causes.",
       "drivers": [
         {
-          "label": "Rising Oil Prices Weigh on Indian Markets",
-          "detail": "INDIA New England News explicitly links the same-direction market move to this factor in its market headline.",
-          "kind": "driver"
+          "label": "Bank Nifty closed shop after forming a Doji candlestick pattern on daily chart; what it me",
+          "detail": "Relevant same-day market context from the collected source.",
+          "kind": "context"
         },
         {
-          "label": "IT and Metal Stocks Slide",
-          "detail": "INDIA New England News explicitly links the same-direction market move to this factor in its market headline.",
-          "kind": "driver"
+          "label": "Sensex drops below 83,000 as financial shares retreat and oil rises",
+          "detail": "Relevant same-day market context from the collected source.",
+          "kind": "context"
+        },
+        {
+          "label": "Closing Bell: Nifty and Sensex End Higher; Realty Stocks Gain 1.02%, IT Falls 1.28%",
+          "detail": "Relevant same-day market context from the collected source.",
+          "kind": "context"
         }
       ],
       "sectors": [],
-      "confidence": "medium",
+      "confidence": "low",
       "primaryIndex": {
         "symbol": "^NSEI",
         "name": "Nifty 50",
-        "price": 25562.55,
-        "previousClose": 25728.55,
-        "change": -166.0,
-        "changePct": -0.65,
+        "price": 25526.0,
+        "previousClose": 25562.55,
+        "change": -36.55,
+        "changePct": -0.14,
         "currency": "INR",
         "exchange": "NSI",
         "timezone": "Asia/Kolkata",
-        "asOf": "2026-12-22T10:11:11+00:00",
+        "asOf": "2026-12-23T10:11:13+00:00",
         "source": "Yahoo Finance daily chart feed"
       },
       "secondaryIndex": {
         "symbol": "^BSESN",
         "name": "Sensex",
-        "price": 83277.82,
-        "previousClose": 83654.4,
-        "change": -376.58,
-        "changePct": -0.45,
+        "price": 82965.33,
+        "previousClose": 83277.82,
+        "change": -312.49,
+        "changePct": -0.38,
         "currency": "INR",
         "exchange": "BSE",
         "timezone": "Asia/Kolkata",
-        "asOf": "2026-12-22T10:12:27+00:00",
+        "asOf": "2026-12-23T10:12:24+00:00",
         "source": "Yahoo Finance daily chart feed"
       },
       "sources": [
@@ -136,34 +149,34 @@
           "publishedAt": "2026-12-22T11:26:42+00:00"
         },
         {
-          "name": "IndiaIPO",
-          "title": "Closing Bell: Markets recover from day’s low but Nifty still ends below 25,500, Sensex slips 446 pts - IndiaIPO",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNjZhVW9MUHVrcUdhUXplYTlsQXVkZld2cUZzd1RGTU1ZQUs1N08tRGtVODBfRUp4bVhWVEprVEoxMmI1QnZZYWdQMjUtbGswZzBIbHc0YXpuOVRIZHllTFRDdHBkbUZURmJNUUVCS2tHekxEQkVGZ09idm0wT1RBMGcwNWJ5WEVnV29xcl9xNnl0QmZObUdoRWlNbmQzRU9iMVhycGJKV3pBS2ljdzlnZlhjMmhsVUZrbjQ3N3NBUUFmV181Mm9pc0JFZE4?oc=5",
-          "publishedAt": "2026-12-22T23:50:50+00:00"
+          "name": "Goa Chronicle",
+          "title": "Sensex drops below 83,000 as financial shares retreat and oil rises - Goa Chronicle",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaEJJcjVFMWszU21FMHJ6RGpIQWlvUko1UW5sQjU2WnhrMGhqX2Q2bzczVTRvdEZwcURfbG4wQ2xUVmFfZWtCMER5WmpLN0liNDhKVjkzR09SRGFzQjB0ZGl4dXNvLTl5Z1gySzNlT3QxcDFPbE9ZakJ3TmVmNVlHTDhXclc1aXpocXROM0ZKTUpHWjFYUnZV?oc=5",
+          "publishedAt": "2026-12-23T05:28:19+00:00"
         },
         {
-          "name": "INDIA New England News",
-          "title": "Sensex Falls 538 Points as Rising Oil Prices Weigh on Indian Markets - INDIA New England News",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOS2dOeHhtVFVhNm5kdmRpUVRKei1oUXNRSW9jZW5LRklyVU1LMXRIMkxDcW9UMHFTaVdoeExyWm9NYnFqVGxKWGpJN0tiUTFqRXN1U1ZMQ0c3T3kzVHI5OTV4cW5fMk4xMTlmQno3ZXBjbmo0MEUzZXpZQ1Z1TGxuOElDN0g3aGV6TmQ4VjM3NGROcVkwSEhqTmpDQjh1Zw?oc=5",
-          "publishedAt": "2026-12-22T13:47:39+00:00"
+          "name": "Dalal Street Investment Journal",
+          "title": "Closing Bell: Nifty and Sensex End Higher; Realty Stocks Gain 1.02%, IT Falls 1.28% - Dalal Street Investment Journal",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQREt0UTFKR0RJTnRFeWRPS1kwX05SbWtqa3N2cXBTT1U0b2wzNTRiLWVNNGdGTFEzdUEzbXoyblFnRnNCemVIejk2THEwQkdjZFQwd0gzQVVpbHYzeExZY1NmQm9lQ1BOd01BUGE3WlBBMnBHVlNXeC1Rc3huamRGYTF3eUF0eFZsNEcyVXhtbEtuNG1hdXhjajNhMmtWSUNZTnlMTjYtUGd4S3pvNXllOHg4YXNSenA5c01CU1BRUTF2NkU?oc=5",
+          "publishedAt": "2026-12-23T10:39:30+00:00"
         },
         {
-          "name": "Kotak Neo",
-          "title": "Closing Bell: Sensex Drops 446 Points, Nifty Falls Below 25,500 as Oil Prices and Bond Yields Climb - Kotak Neo",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeWluZFdaY085MkhVSjR1d3V6YW5hVDZDSkJPYUJuWWg0al82SVVKSklUUzQ2cjdpNm9UQVo5dVZMM202a2RxWDk4dkkzalozUWVoZGlGcEo2bl82RWdRMnBDdEdhNFM3TWZ4VjVOc1U0S2VzQ1lOVldUcy13ZXFQbno4LUdkZlliY2xFOUpjNU1qV1BDTExfZW1ySFBqYnNyYWlUbUxucVRJX19KVjlZU0FMNWpEeWpnS3E3TTZGSzJVS0h5ZWFSNmlBNXJNdzhZWWYtcw?oc=5",
-          "publishedAt": "2026-12-22T12:36:13+00:00"
+          "name": "ANI News",
+          "title": "Indian markets erase opening losses; Sensex gains 134 points, Nifty rises 61 points by closing - ANI News",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQb0xad0ZRTVhPSzZXbVZ0ODlMbUlaWnlTdlhQakg5R2tyMnNmXzR2cGpZU1BkRnZwRFlCdHhKNGg1OVdzd2VSS0h2MDF3SkVlLTdybkhyemlGbnJucU05dVRnQ1o0a3JWallRTXF1bGdvemxZeS1qR0hzdmp6c1kyRURkNjFsVk1femk2WHZXSjVjWkZQb1lGWnc2NXB5QUhMUVdXc2djanY4NkpvNlFhbUQzeXdUSGVyRjIwR1cyR2VsOEpTQ2tBVU9RT0FuUXJXNFBOSVlQajg1bGlW?oc=5",
+          "publishedAt": "2026-12-23T10:24:00+00:00"
         },
         {
-          "name": "Univest",
-          "title": "Sensex Nifty Fall Today: 5 Reasons PSU Banks Led the Sell-Off - Univest",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVWtjeldoNHNiSkQ2djlUdF9rcm5WT1o4R0VKZm5pY2F6S3VUZVVOZGVMOWk1cVJSd0FDSlFwcWU0QXp4a25UNGE3WEVhWHFlejhTRUpLMDVseV90MGJMNkJZT3lzVE40Z056TVVNWXVBZ3hzYW5pR1NYY182VHNXMTVjbmM5VWVTaEZsNnViQmY2UENDQXJlM1NPczRCUjJzcmRxLVp3?oc=5",
-          "publishedAt": "2026-12-22T11:01:00+00:00"
+          "name": "NDTV Profit",
+          "title": "Stock Market Highlights: Nifty 50 Settles Above 25,500; Sensex Recovers 600 Points From Day's Low At Close - NDTV Profit",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNa2xOS05yTWZyY3dDQTYwMXIxY1dpV1Rram5zRXVfdXJRQ3J1cDJnMnh6dTRwLVotZXZoRWs1bDBTcTNTT3BVZERsNHVLelpCdWJqQTNRVzVxQ05kUTNmZ3QzMDVUdDlKa1JmZkFpRmtpYjM4LWdWRmpTUEI3aVk0cWIxSVFwRS0yUWJjT2Z6aTdLX2x5Rjh4ZlhqeXl2cV9pQ2JuNm5kOFRVNDF5U0o3SEgxTE5xcEZMdnBNSVd6VllWZ9IBygFBVV95cUxQTnFaaHQtbVNTVGJlNW80eFJZYmNLWnRqb2ZycFVJMVNreDdBckNYbU9keDJuazg2S204MDhGZ3hsYVIwcWRoLUl5UVV2allUc2RWNXFMVWNDRXZmU3Z5eEJaRzg5RXRDbExqcHM0QnRzNUo3TE1sYjM4eGJTSzdfQmZQUWU1azJndnAxbkJFYngzOTRKQy1sUHZkOW5jY3VMcmI4R3dqRm9aS3VPTVN2R3REMFA5QXZ5TlViZ2hvbC1ZNzJEM280OWpB?oc=5",
+          "publishedAt": "2026-12-23T10:23:07+00:00"
         },
         {
-          "name": "scanx.trade",
-          "title": "Trade Setup for Today: GIFT Nifty Dips as FIIs Offload ₹9,400 Crore; Wall Street Ends Higher as of December 22, 2026 - scanx.trade",
-          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQS0lIWXE5UjFPV3hFdzRVeUxuYXRiRlczN2Y1YUNKYmdLSjFMRnBpTEM1R2dvenhqQmJjM1Zmd3l0bXJUdlFES2o3TllEcDJTVU95X1VOeHBnYk9hSjJwQlJZbXVkaDdqS0RRSGRIMGpHcnRpTktZOW42SkJfSVlDbVdSeF9HM1daNEV4UlROYVkxQVdRTTNuc0VHUHZYVk1lN0JsaXozWUYwbEVWQktQMGxCWFdXdERUUk8yaVNwT05hdmJRQTVIVzlBSFNCUE9yODhSRS11bzFXTFV0bFpOUE5sTHFEcmxmYWZ6VENrY29JYm52Vngxc2NGVFhyQ3Qy?oc=5",
-          "publishedAt": "2026-12-22T10:41:52+00:00"
+          "name": "Upstox",
+          "title": "Market wrap, Dec 23: NIFTY50 ends at 25,526, SENSEX closes 130 points higher; Cipla, Eternal lead top gainers - Upstox",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOMkVaX3VERUZHaEo3WkFtLTRaQkF3RUtfZGMwVDlMM0IzVGgxeVQ5bTBWUEttbktWdklNeV9Hd0dBczcwMVVtVG56c0JvS09jb0FyT3BJNk9HcUplMlQyZmNIcEQxZ0JRbUI4QUhSR2FwZnE2U0pZclgyaG5xRWRKcHhtWHBfR0xQVzZmNFJSaTRHRFlSRFVtZmF1RTM5Vnczc1JybkItTzFTR053Q2hWdDRGUUszdVZfbVhoNHljbi1FV3F6c0xnazVjR1FzSkZjYU15dk1rYnZRS0FJZ3dEbldYTVFfWFEyaWNfaVRSOEo1cHowc0dF?oc=5",
+          "publishedAt": "2026-12-23T10:21:59+00:00"
         }
       ],
       "evidenceCount": 7
