@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T22:00:12.257590+00:00",
+  "updated": "2026-12-23T02:25:45.071649+00:00",
   "engine": "Briefly Intelligence v2",
   "editor": "Jarvis verified when evidence supports it; source-backed fallback otherwise",
   "windowHours": 24,
@@ -8,15 +8,106 @@
     "nonNoiseCandidates": 80,
     "officialOrPrimaryCandidates": 19,
     "enrichedCandidates": 75,
-    "readableCandidates": 46,
-    "eventClusters": 46,
-    "materialEvents": 25,
+    "readableCandidates": 53,
+    "eventClusters": 53,
+    "materialEvents": 28,
     "selectedEvents": 7,
-    "seededStories": 5,
+    "seededStories": 6,
     "corroboratedStories": 4,
-    "addedCorroboratingSources": 5
+    "addedCorroboratingSources": 7
   },
   "stories": [
+    {
+      "id": "af741d371605ca",
+      "cat": "Canada",
+      "icon": "🇨🇦",
+      "categories": [
+        "Canada"
+      ],
+      "title": "Bank branches in Canada face cash shortages after government cyber‑attack advisory",
+      "publishedAt": "2026-12-23T01:40:25+00:00",
+      "importanceScore": 16.4,
+      "sourceCount": 2,
+      "source": "globalnews.ca",
+      "url": "https://globalnews.ca/news/12203704/canada-bank-cash-shortages-emergency-adviceberattack-warning/",
+      "summary": "Following a federal recommendation that Canadians keep several days’ worth of cash on hand in case cyberattacks disrupt digital payment systems, multiple bank branches across the country reported cash shortages. Viewers and readers reported difficulty withdrawing cash, some branches ran out entirely or offered limited denominations. An Ottawa Royal Bank branch ran out of cash last week, then increased deliveries, and similar reports emerged in Kelowna, B.C.",
+      "why": "The shortage limits consumers’ ability to obtain cash for everyday needs during a potential cyber‑incident.",
+      "confidence": "high",
+      "verified": true,
+      "editor": "Jarvis",
+      "sources": [
+        {
+          "name": "globalnews.ca",
+          "url": "https://globalnews.ca/news/12203704/canada-bank-cash-shortages-emergency-adviceberattack-warning/",
+          "publishedAt": "2026-12-23T01:40:25+00:00"
+        },
+        {
+          "name": "unpublished.ca",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORy1ybUUzMzB1ZEd1aFF3ZTNwVEtBeVR4NExlR2hfT1NTNnM1Tzh5SDNYLWE1VHRPcy1TTTJHZ1BvdkNaNV91VnhSUFdIai1FQXRNTUk4TUZDNFRpMkJjLXJyWG00UHVuSFJvUHRtM0kwWXkxRG9hb29vcXNvRkxTMGtVVHplUnBTd0lpRGU1cVlqS0x3dk9xVmdDb1Z6cEtxWDFjQWVMZFMtbjBHWmJSM2pDb3dZQ1lnLTZIM0lraW0zWldjc2dyd29B?oc=5",
+          "publishedAt": "2026-12-23T02:06:36+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-23T01:40:25+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-23T02:25:45.071649+00:00",
+      "corroborated": true,
+      "corroboratingSourcesAdded": 1,
+      "sourceQuality": "tier-2",
+      "trustedSourceCount": 0,
+      "primarySourceCount": 0,
+      "verificationScope": "strong-source-or-corroborated",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
+    },
+    {
+      "id": "6333b040983e90",
+      "cat": "World",
+      "icon": "🌍",
+      "categories": [
+        "World"
+      ],
+      "title": "Russia and Ukraine step up bridge attacks ahead of first Christmas ceasefire",
+      "publishedAt": "2026-12-22T21:32:03+00:00",
+      "importanceScore": 15.9,
+      "sourceCount": 3,
+      "source": "feeds.bbci.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+      "summary": "In the days before the first of three 48‑hour ceasefires that begin Wednesday night, both sides increased strikes on bridges. Traffic was suspended on a bridge linking Russian‑occupied mainland Ukraine to Crimea after ten drones hit it, according to Moscow‑installed governor Vladimir Saldo. Repeated missile strikes have also partly cut off the larger Kerch bridge to the Russian mainland, and a Russian air attack on Zaporizhzhia killed six people, Ukrainian officials said.",
+      "why": "The attacks disrupt civilian movement and risk undermining the upcoming ceasefire.",
+      "confidence": "high",
+      "verified": true,
+      "editor": "Jarvis",
+      "sources": [
+        {
+          "name": "feeds.bbci.co.uk",
+          "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-22T21:32:03+00:00"
+        },
+        {
+          "name": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NT0JGOGQwWk9vWVk4S3RWNmJnempiUFFNOXVjdkpEWTBGdU04c0l1Q1pkZHFnY2pZWmI2Wnc1TlNBR1ZsS3JXXzZJeG96bUJJV0tERXJTaE5JRlU?oc=5",
+          "publishedAt": "2026-12-22T21:32:03+00:00"
+        },
+        {
+          "name": "Nieuwskoerier.nl",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRWdtOUdLdV9idW9YOV9zYnNHcnI0YnU0eEZvZFBHMnNzTnZycDRYLWNfcmN5MERWdzZtdlVQTno1LWRSTFkwYnFaNWxaaXRWUmJyU3ppTV9Ra1NTUlBnQTR1TWE0NV9EVmRmT2JDZDVaMU5DRW0ydW9FT0dQVnlXQjZPdjlhRExmeWU1T2xNU21ja0d5N2pKVjhKdzRvdEFXU2pKenB5NDRDaWFrRjlxMGF5UHBpdE5oSnZCT1FR?oc=5",
+          "publishedAt": "2026-12-22T15:18:27+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-22T21:32:03+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-23T02:25:45.071649+00:00",
+      "corroborated": true,
+      "corroboratingSourcesAdded": 2,
+      "sourceQuality": "tier-1",
+      "trustedSourceCount": 2,
+      "primarySourceCount": 0,
+      "verificationScope": "strong-source-or-corroborated",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
+    },
     {
       "id": "05eeeed5a3b2d3",
       "cat": "World",
@@ -24,17 +115,17 @@
       "categories": [
         "World"
       ],
-      "title": "China and EU criticize US AI chip export restrictions",
+      "title": "China and EU criticise US move to restrict AI chip exports",
       "publishedAt": "2026-12-22T14:38:28+00:00",
       "importanceScore": 14.9,
       "sourceCount": 3,
       "source": "feeds.bbci.co.uk",
       "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "summary": "The United States passed legislation that tightens export controls on its most advanced artificial‑intelligence chips, requiring firms to track shipments and limiting sales to certain foreign markets. China and the European Union publicly criticised the measures, saying they could disrupt trade and strain alliances. The bill was introduced after a reported scandal involving Nvidia CEO Jensen Huang and a suspected Chinese spy, which lawmakers said highlighted concerns about illicit chip diversion.",
+      "summary": "China and the European Union have criticised new US laws that will restrict overseas sales of America's most advanced AI chips following the Nvidia scandal. US lawmakers are concerned chips are being illegally diverted to China after Nvidia boss, Jensen Huang, said revealed he had an affair with a businesswoman suspected of being a Chinese spy.",
       "why": "Trade developments can affect currencies, business costs, market access and the external balance of the economies involved.",
-      "confidence": "medium",
-      "verified": true,
-      "editor": "Jarvis",
+      "confidence": "low",
+      "verified": false,
+      "editor": "Source-backed fallback",
       "sources": [
         {
           "name": "feeds.bbci.co.uk",
@@ -42,225 +133,50 @@
           "publishedAt": "2026-12-22T14:38:28+00:00"
         },
         {
-          "name": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Oa2JOa2JxVnlWRlU2eDF3R1VkOC01LUJ5em1xWF8xeENjOUp1a1NDZnJfeHFDM0lLYnNjNVBPWmsxOGZ3SjhGb3dsOW5GTXpiaEpiSzM0ZkZsNGs?oc=5",
-          "publishedAt": "2026-12-22T14:38:28+00:00"
-        },
-        {
           "name": "The Irish Times",
           "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVUQtSUcwU3dpZkl1bVk5YlZObFhFcG5JRTB0TDZoelVqMEtYMzl5TW9iOUM3bjdKNXI5WEpodWlsMjVWZS04ZUx6M1ZZZmlxVmZxUGNyZjhiYnRJNHk2SzYySFBMUFlSd0ZaZEU1RzNwX3BpOXZYamx3cDBxOWpSYjcyZkdTTkdDVGUxV2NqZDN3UnFRRHhZbjRHVGpqdUpXcXBWeVBfMDg2NV9pRzNvQkN3N3VsNzA2ZzRnbTVtRGVuVm5hV1E?oc=5",
           "publishedAt": "2026-12-22T18:04:03+00:00"
+        },
+        {
+          "name": "Vanguard News",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQb3JmMzBWdWgwYzIzT2RhWHI1emc3TjVxZng4bVpIaDU1LUJYYkU1Z052N0xReEVyQ3g3VUJ3ODNQWmZKTUwtWDRkd2xoZ3VvYjF1UmFtdDgwX21lYWx1dl9keGdnR096ZHd2UVJudC1QZlduUkNKMkU1YnVUV0lraGFLcTRqTFJyMzZtN3pmMmlQTTE1SndING5iTEtzMVnSAaQBQVVfeXFMTTY2UkREajBQRnp5LU9fSTZPTXpYUklDaUJNM3dyajV3S2hkSVVaaUlSbVB4aEE5ZTFSeG50bGR2LVNQb2o0X3dnU2NSY0J0YU1MaVFjUUpOcXRrNF8tNVBKdzc4Sm92R0c5cmd1X0Q4akJ1Ml82M3RWdkVJRS1VT1pQZGFfSXVjblhsNWljanVrV19nbGE1WVZDYzhGSnVCRGZqY20?oc=5",
+          "publishedAt": "2026-12-22T17:05:28+00:00"
         }
       ],
       "firstSeen": "2026-12-22T14:38:28+00:00",
       "status": "Updated",
-      "lastChecked": "2026-12-22T22:00:12.257590+00:00",
+      "lastChecked": "2026-12-23T02:25:45.071649+00:00",
       "corroborated": true,
       "corroboratingSourcesAdded": 2,
       "sourceQuality": "tier-1",
-      "trustedSourceCount": 2,
-      "primarySourceCount": 0,
-      "verificationScope": "strong-source-or-corroborated",
-      "previousTitle": "China and EU criticize US AI chip export controls",
-      "previousSummary": "The United States Congress passed legislation tightening export controls on its most advanced artificial‑intelligence chips, requiring firms to track shipments to stop smuggling to restricted countries. The action followed Nvidia CEO Jensen Huang’s admission of an affair with a woman suspected of being a Chinese intelligence operative. China and the European Union have publicly criticised the rules, warning they could heighten trade tensions and make it harder for allies to obtain U.S. chips.",
-      "previousPublishedAt": "2026-12-22T14:38:28+00:00",
-      "previousSourceCount": 3,
-      "previousImportanceScore": 15.9,
-      "changed": false,
-      "change": "No material change since the previous brief.",
-      "lifecycle": "Continuing"
-    },
-    {
-      "id": "6aa75d57dbb339",
-      "cat": "Indian Markets",
-      "icon": "IN",
-      "categories": [
-        "Indian Markets"
-      ],
-      "title": "Rupee slips to 92.79 per dollar, fifth straight loss",
-      "publishedAt": "2026-12-22T10:52:05+00:00",
-      "importanceScore": 12.7,
-      "sourceCount": 2,
-      "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-logs-5th-straight-session-of-loss-slips-39-paise-to-92-79-as-brent-spikes-firm-dollar-weighs/articleshow/136948753.cms",
-      "summary": "The Indian rupee fell 39 paise to 92.79 against the U.S. dollar, extending its losing streak to five trading sessions. It opened at 92.42, rose to 92.80 intraday, and closed provisionally at 92.79. The decline coincided with a firm dollar index of 106.11 and Brent crude at $91.62. Analysts note that foreign inflows could provide support, projecting USD‑INR in the 92.50‑93 range.",
-      "why": "RBI action or currency-market developments can affect rupee volatility, hedging costs and foreign-exchange conditions for businesses and investors.",
-      "confidence": "high",
-      "verified": true,
-      "editor": "Jarvis",
-      "sources": [
-        {
-          "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-logs-5th-straight-session-of-loss-slips-39-paise-to-92-79-as-brent-spikes-firm-dollar-weighs/articleshow/136948753.cms",
-          "publishedAt": "2026-12-22T10:52:05+00:00"
-        },
-        {
-          "name": "The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOdDdrVmhfRkNYT0hoRHFGUmxPUWwwVkhoSXRuamFTMjlsdXRhQTBZM2JaSFQ2c0FsNTZ4R3hRcmprc1BuamxuRGhCOUgybldQQm5JZXVnZ2c5NmRaalZxY0VYczY5eXNSRmpXUzU4b1dhVjcxU2RxNVM3dVEzcDlBUGxReDN5UmJVSW5KR3BmdHZNTzBjVnVqcHNxVXJWYVBRSE1ZUm1zR2NOSUwtb3RzTllIWmRwVUk1b2xEZTltd2ZCRm8zMnk0SVlDZ2YwdTBmRFNEa3pYZGlFeUFwOHZjTV9UcUh4VVJSUkRKNHZGVDZNNUFZVDBNYW5WcnB6TWlYMzNRNjRNdW3SAY4CQVVfeXFMTjR4enlpMV9STTlYQzBkN3hyak83Y0hRMjhVYmV4T0Rrb1BhWnB2QWtYbWlpWlMzRlJYZXNod0FENUN1OXlfWGRkbGVzT3lpWnE0cWNaVkJDM0JGaGxvZkFCMzZzNXdlR1FoNTBTb0hzVHBTVDRWbXFjR1RlOHVpUk1UdEhQZ25BT2p1UXNRSWlJV1RHY2lSSnZ4TFlhcWs3OVI4VzlzRmpVaFE0R3A5Q2swWlh2OWh3UmZUdVc5M3J6REhJR1c0X2xXNThobDkwNHJrM0J5am9TTWhhNXJyYUNsdGxvTEh6S2RfRzQ2eXg5YkM5ZTQxcFB3V0p2YmlxdGpXaS1MUUZyWE91RVlB?oc=5",
-          "publishedAt": "2026-12-22T10:52:05+00:00"
-        }
-      ],
-      "firstSeen": "2026-12-22T10:52:05+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-22T22:00:12.257590+00:00",
-      "corroborated": true,
-      "corroboratingSourcesAdded": 1,
-      "sourceQuality": "tier-2",
-      "trustedSourceCount": 0,
-      "primarySourceCount": 0,
-      "verificationScope": "strong-source-or-corroborated",
-      "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
-    },
-    {
-      "id": "db50cab583bbb1",
-      "cat": "Canada",
-      "icon": "🇨🇦",
-      "categories": [
-        "Canada"
-      ],
-      "title": "Double amputee in wheelchair attacked on Vancouver’s Robson Street",
-      "publishedAt": "2026-12-22T20:07:28+00:00",
-      "importanceScore": 12.5,
-      "sourceCount": 2,
-      "source": "globalnews.ca",
-      "url": "https://globalnews.ca/news/12203120/wheelchair-user-vancouver-attack-video/",
-      "summary": "Around 1:40 a.m. on Thursday, Max Horki, a double amputee who uses a wheelchair, was assaulted on Robson Street while on a break from his graveyard shift. A stranger kicked him, swung a bag at him, shouted “You f***ing cripple, I kill people,” and tried to reach for his chain and phone; the attack lasted about 30 seconds and was recorded on video.",
-      "why": "The incident highlights concerns about public safety and violence against people with disabilities in Vancouver.",
-      "confidence": "high",
-      "verified": true,
-      "editor": "Jarvis",
-      "sources": [
-        {
-          "name": "globalnews.ca",
-          "url": "https://globalnews.ca/news/12203120/wheelchair-user-vancouver-attack-video/",
-          "publishedAt": "2026-12-22T20:07:28+00:00"
-        },
-        {
-          "name": "Global News",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbGUxRnZ5bGgzYWtDS0ItVkJRcDB0eFpMTFZrekVfTTk3QlFWTFI5Tk5mX2FaalJadTR2VzZtZk9tWHNRZzFIcnJyRTQwcDFYVGtrdklDUFctbjNjZUZ2YVZaSjVScDBkVzY1ejJsUUllWUpoTzJJWldHUGsxc1ZvQQ?oc=5",
-          "publishedAt": "2026-12-22T20:07:28+00:00"
-        }
-      ],
-      "firstSeen": "2026-12-22T20:07:28+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-22T22:00:12.257590+00:00",
-      "corroborated": true,
-      "corroboratingSourcesAdded": 1,
-      "sourceQuality": "tier-2",
-      "trustedSourceCount": 0,
-      "primarySourceCount": 0,
-      "verificationScope": "strong-source-or-corroborated",
-      "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
-    },
-    {
-      "id": "c11b0535871276",
-      "cat": "Indian Markets",
-      "icon": "IN",
-      "categories": [
-        "Indian Markets"
-      ],
-      "title": "Acko is bringing its IPO to D-Street: 5 key things to know",
-      "publishedAt": "2026-12-22T08:51:56+00:00",
-      "importanceScore": 12.3,
-      "sourceCount": 2,
-      "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/acko-is-bringing-its-ipo-to-d-street-5-key-things-to-know/slideshow/136945605.cms",
-      "summary": "D2C Insurer Acko Technology & Services has filed its draft red herring prospectus (DRHP) with the Securities and Exchange Board of India (Sebi), setting the stage for an initial public offering (IPO) that is expected to raise around Rs 2,700-3,000 crore, according to media reports. Acko's proposed IPO comprises a fresh issue of shares worth Rs 1,250 crore and an offer for sale (OFS) of up to 1.9 crore shares by existing shareholders, according to the draft papers.",
-      "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
-      "confidence": "low",
-      "verified": false,
-      "editor": "Source-backed fallback",
-      "sources": [
-        {
-          "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/acko-is-bringing-its-ipo-to-d-street-5-key-things-to-know/slideshow/136945605.cms",
-          "publishedAt": "2026-12-22T08:51:56+00:00"
-        },
-        {
-          "name": "The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPT2xMZlo4b2pLcGZ0dHNNTXBzS3VvSm9yZ1p2UU0zRWFpUUFPdi1FVHRBeURMQlJPUU5WQS1KUlJ6SlEyaGM1dzIwLVJQb0xYdEVVbGkyZUpmblo5U1BSU3NnUlZwMWM2OEZjdUJUR1lMUWwxSUdlVUtMeU5wSjAxNUd6cWJpTlVnNDFUcFhDdm5nTGgzcnRCRXJFS0Rfc01RQTI2S2ZobUF5T2ktY1ZHbDZ5TWdpWUhlMHdaeklUZ0hBQThaaUdrSE5DbU5RdV85ai1IOEtB?oc=5",
-          "publishedAt": "2026-12-22T09:22:30+00:00"
-        }
-      ],
-      "firstSeen": "2026-12-22T08:51:56+00:00",
-      "status": "Updated",
-      "lastChecked": "2026-12-22T22:00:12.257590+00:00",
-      "corroborated": true,
-      "corroboratingSourcesAdded": 1,
-      "sourceQuality": "tier-2",
-      "trustedSourceCount": 0,
+      "trustedSourceCount": 1,
       "primarySourceCount": 0,
       "verificationScope": "source-backed",
-      "previousTitle": "Acko is bringing its IPO to D-Street: 5 key things to know",
-      "previousSummary": "D2C Insurer Acko Technology & Services has filed its draft red herring prospectus (DRHP) with the Securities and Exchange Board of India (Sebi), setting the stage for an initial public offering (IPO) that is expected to raise around Rs 2,700-3,000 crore, according to media reports. Acko's proposed IPO comprises a fresh issue of shares worth Rs 1,250 crore and an offer for sale (OFS) of up to 1.9 crore shares by existing shareholders, according to the draft papers.",
-      "previousPublishedAt": "2026-12-22T08:51:56+00:00",
-      "previousSourceCount": 2,
-      "previousImportanceScore": 13.3,
+      "previousTitle": "China and EU criticize US AI chip export restrictions",
+      "previousSummary": "The United States passed legislation that tightens export controls on its most advanced artificial‑intelligence chips, requiring firms to track shipments and limiting sales to certain foreign markets. China and the European Union publicly criticised the measures, saying they could disrupt trade and strain alliances. The bill was introduced after a reported scandal involving Nvidia CEO Jensen Huang and a suspected Chinese spy, which lawmakers said highlighted concerns about illicit chip diversion.",
+      "previousPublishedAt": "2026-12-22T14:38:28+00:00",
+      "previousSourceCount": 3,
+      "previousImportanceScore": 14.9,
       "changed": false,
       "change": "No material change since the previous brief.",
       "lifecycle": "Continuing"
-    },
-    {
-      "id": "62c53f784990b4",
-      "cat": "Indian Markets",
-      "icon": "IN",
-      "categories": [
-        "Indian Markets"
-      ],
-      "title": "US stocks fall, Nasdaq down 1.4% amid chip export restrictions and AI trade concerns",
-      "publishedAt": "2026-12-22T14:36:47+00:00",
-      "importanceScore": 11.4,
-      "sourceCount": 1,
-      "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/sp-500-nasdaq-open-lower-as-chip-export-control-bill-hits-ai-trade/articleshow/136955047.cms",
-      "summary": "Wall Street indices declined as fresh U.S. chip export restrictions revived worries about the artificial‑intelligence trade. Semiconductor companies Nvidia, AMD and Broadcom led the losses that pulled the Nasdaq Composite down 1.4%. Investors also noted weaker consumer‑confidence data and awaited Wednesday’s PCE inflation report for clues on the Federal Reserve’s interest‑rate outlook.",
-      "why": "Trade developments can affect currencies, business costs, market access and the external balance of the economies involved.",
-      "confidence": "medium",
-      "verified": false,
-      "editor": "Jarvis",
-      "sources": [
-        {
-          "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/sp-500-nasdaq-open-lower-as-chip-export-control-bill-hits-ai-trade/articleshow/136955047.cms",
-          "publishedAt": "2026-12-22T14:36:47+00:00"
-        }
-      ],
-      "firstSeen": "2026-12-22T13:06:47+00:00",
-      "status": "Updated",
-      "lastChecked": "2026-12-22T22:00:12.257590+00:00",
-      "sourceQuality": "tier-2",
-      "trustedSourceCount": 0,
-      "primarySourceCount": 0,
-      "verificationScope": "single-source-reviewed",
-      "previousTitle": "US stocks fall as fresh chip export restrictions hit AI‑related shares",
-      "previousSummary": "Wall Street’s main indexes declined after the United States announced fresh export restrictions on semiconductor technology to China, reviving concerns over AI‑related trade. Nvidia, AMD and Broadcom led semiconductor losses, pulling the Nasdaq down about 1.4%, while investors also weighed weaker consumer‑confidence data ahead of Wednesday’s PCE inflation report.",
-      "previousPublishedAt": "2026-12-22T13:06:47+00:00",
-      "previousSourceCount": 1,
-      "previousImportanceScore": 12.5,
-      "changed": true,
-      "change": "Material details changed since the previous brief.",
-      "lifecycle": "Updated"
     }
   ],
-  "jarvisEditedCount": 4,
-  "finalRejectedCount": 0,
-  "previousUpdated": "2026-12-22T16:50:24.670973+00:00",
+  "jarvisEditedCount": 2,
+  "finalRejectedCount": 3,
+  "previousUpdated": "2026-12-22T22:00:12.257590+00:00",
   "changeSummary": {
     "new": 2,
-    "updated": 1,
-    "continuing": 2
+    "updated": 0,
+    "continuing": 1
   },
   "sourceQualityModel": "primary / tier-1 / tier-2 / general",
   "verificationPolicy": "Verified requires tier-1/primary evidence or at least two distinct sources.",
   "history": {
-    "availableFrom": "2026-12-19T22:12:59.043256+00:00",
-    "updated": "2026-12-22T22:00:12.257590+00:00",
-    "snapshotCount": 13,
-    "eventCount": 71,
+    "availableFrom": "2026-12-20T06:24:21.146360+00:00",
+    "updated": "2026-12-23T02:25:45.071649+00:00",
+    "snapshotCount": 12,
+    "eventCount": 73,
     "retentionHours": 72
   }
 }
