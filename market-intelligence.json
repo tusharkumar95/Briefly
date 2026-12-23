@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T18:13:32.516756+00:00",
+  "updated": "2026-12-23T23:30:59.912331+00:00",
   "engine": "Briefly Markets Intelligence v1",
   "policy": "Index direction comes from market data; causal drivers are stated only when collected sources explicitly connect them to the same-direction final move. Otherwise items are labeled context.",
   "markets": {
@@ -7,64 +7,48 @@
       "label": "Canada",
       "headline": "TSX climbs as economic data tempers near‑term rate‑hike worries",
       "direction": "up",
-      "move": "S&P/TSX Composite +0.74%",
-      "why": "Domestic data showed GDP growth in line with expectations, tempering near‑term rate‑hike worries and reinforcing expectations that the Bank of Canada will hold rates steady, which lifted the index.",
+      "move": "S&P/TSX Composite +0.91%",
+      "why": "Economic data eased near‑term rate‑hike concerns for the Bank of Canada, supporting market sentiment.",
       "drivers": [
         {
           "label": "economic data tempers near-term rate hike worries",
-          "detail": "The Globe and Mail explicitly links the same-direction market move to this factor in its market headline.",
+          "detail": "Kitco explicitly links the same-direction market move to this factor in its market headline.",
           "kind": "driver"
         },
         {
-          "label": "Canada GDP meets estimates, gold limit gains",
-          "detail": "Investing.com Canada explicitly links the same-direction market move to this factor in its market headline.",
+          "label": "Economic data eases rate‑hike concerns",
+          "detail": "The Kitco article links the TSX rise directly to economic data that tempered near‑term rate‑hike worries.",
           "kind": "driver"
-        },
-        {
-          "label": "Oil Rally Offsets Celestica and Bombardier Losses",
-          "detail": "BBN Times explicitly links the same-direction market move to this factor in its market headline.",
-          "kind": "driver"
-        },
-        {
-          "label": "GDP growth meeting estimates",
-          "detail": "Investing.com Canada reported that Canada GDP met estimates, supporting the rally.",
-          "kind": "context"
         }
       ],
       "sectors": [],
-      "confidence": "medium",
+      "confidence": "high",
       "primaryIndex": {
         "symbol": "^GSPTSE",
         "name": "S&P/TSX Composite",
-        "price": 35214.89,
+        "price": 35274.84,
         "previousClose": 34956.6,
-        "change": 258.29,
-        "changePct": 0.74,
+        "change": 318.24,
+        "changePct": 0.91,
         "currency": "CAD",
         "exchange": "TSI",
         "timezone": "America/Toronto",
-        "asOf": "2026-12-23T18:13:31+00:00",
+        "asOf": "2026-12-23T21:20:01+00:00",
         "source": "Yahoo Finance daily chart feed"
       },
       "secondaryIndex": null,
       "sources": [
         {
-          "name": "The Globe and Mail",
-          "title": "TSX climbs as economic data tempers near-term rate hike worries - The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPeWtFSnZqVTlyQXVFX3RQbmxCM203NE0tZDhDR3llVlZRY1Zlb0FkMXFKODNuLUl6Vm1IVlFQWm15MG1FZU1Jdng4ZEk4SW55VkpsajhPc05CdkRKZ25uSy15dVNBQnVqNFNFSGpYcmdzUUJaOFd2bWFRWTdBcjZ4LVcxcm9hVTFnRHZxNUFaa2NCSzNlRnJvdUdHS25wRkZvVXdSdkxjS1NoZGlXTXYwQ3B2TnFpbXo3U0FoRGlib3FWMG5qVE1RWHBVbm9McVpoaldWUWtRM0p2Z1REOE5MRVV6blc3SEFjOU1rVlJULWE?oc=5",
-          "publishedAt": "2026-12-23T10:15:05+00:00"
+          "name": "Kitco",
+          "title": "TSX climbs as economic data tempers near-term rate hike worries - Kitco",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObTY1NjF1S0xBSkt0X1dyQ2d6eDFkWGdrSEE4MlpJUGR5TVhFSkNmMkdnTHJqTTRhQkxOeEdhWVBqaTBfX2hwaExMaThEeEVpSXk5WFBzaTVBdzRFS21mWDE3eUFKQWh4QmlxTGZxRzB3YzlxQ0p5dXJFaTBRUjU5em5hbjNfRFBBSkhqMFo2NmZpUEdVc2M5c2NEbG9RNHB4ZzJ0ZVhrV0k2MGNWM3dveg?oc=5",
+          "publishedAt": "2026-12-23T20:11:22+00:00"
         },
         {
-          "name": "The Globe and Mail",
-          "title": "TSX Today: Is a Santa Claus Rally Finally Taking Shape in Canada? - The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWllhbDZwTHN2SGlRdDhSSVRDQ2VWM3VwSzgyNzdBZnM0NGtBZjBiMmlXZGZTVlBzNlZOZGdsUTdxOHJGUVZBc1hOWndpVzJzQzhweEg4Vk82UUdDekJVcGw2djh5VmRpcGxOdTItdUh0b2pBYk9TNW1Lb1hPdWN6QUlHclN1ZlBiM3FuTmJWRzJfQy1TckhCUm00VUZ1Z2NQOTF3M3lUc3BGYlBTc2U2YkxZWWN5RXFNbkZIWmxEcGZJZV9KdDlPazJMdUNmRzZqNjlOV0k1a0Vrdw?oc=5",
-          "publishedAt": "2026-12-23T16:34:57+00:00"
-        },
-        {
-          "name": "Investing.com Canada",
-          "title": "TSX rises as Canada GDP meets estimates, gold limit gains - Investing.com Canada",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRlMtcHpSc1hDMG5GMlVXV29GNTc1V1RyQl9TV3JWc1RKX0lqRlZOMkJQN3FIXy1PTGhVMkVFbDVOOGx4bDFmVl9IamVqQmJNclB6MFNKQWhFQzk2OTJwVGxPOWFuTkxJekdET0ZjVGcxUl9ZcFByQzFsMUs1a3VuejAtcGlYU1VMd0hRQ3J3WExKZ00xaDVaaFJQLU1QeEp6ZFEyS0NDa3lrQ3Z1QXp3?oc=5",
-          "publishedAt": "2026-12-23T15:22:30+00:00"
+          "name": "Yahoo! Finance Canada",
+          "title": "TSX Today: Seabridge Gold Surges 14% and Still Loses Its Crown to This Red-Hot Stock - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVHlJNjJmNWN1dkZ6c3RkUm9IMDVSdUJYRElHTDRvb1g5M1RjVE15Q1lhWXI3djYzVEtTbFlZVk5KSndtdmhQLXhMeFluU0RyTEFwWDZCMVB1R2Rid3hzc21JTEhzMThsV3VVTEc4RzJraFJDellNazh0bGktN080U0llMDR4T2c?oc=5",
+          "publishedAt": "2026-12-23T19:15:00+00:00"
         },
         {
           "name": "kalkine.ca",
@@ -79,21 +63,32 @@
           "publishedAt": "2026-12-23T15:40:00+00:00"
         },
         {
-          "name": "BBN Times",
-          "title": "Toronto Stock Exchange: S&P/TSX Composite Flat at 34,952.24 as Oil Rally Offsets Celestica and Bombardier Losses - BBN Times",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQQ3JJOHpUcW05NUtCZDdRcmNSaXpuNld1Ui1Ta3JJc1BLWHhFSzJybXhpUTk3ZFBVcDZkcERvRDE1bFZ3MXNhRHd6M3FJNlVSdnNlX3A1SWdYd3M2a2xyekRRNzZHSGxGdUZiY3BYQ3ZqNTRlQXlfMHlmUlVwYThHdFgxN3o0V0ZGVXF5cmxWRC16enZlVEZ0NHJLSXZnU3U5Ty16Nlp2bDlmdWlhU2ZObXZWekNxejhSRHBOXzdKZDhuV2FFTWpnQm90dll0NVBwbk1YSXdCVkh3a0d5ZDM3TnNEeTJRZw?oc=5",
-          "publishedAt": "2026-12-22T23:50:50+00:00"
+          "name": "Kalkine Media",
+          "title": "S&P/TSX Composite Index Morning Wrap: Trade Tension, Utilities Deal, What Next? - Kalkine Media",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTmFxaGhDczYzUmFnc1pOSFNSMXlidTBkSDlNem1HeXQwb2daYUdZdklBaVBNZXdTTWJ1ZUdOalVESU1SdXpQRGpnNENOejFVN2h5MnVjNWdjVWEzVnE0dkRabmlkTFdlRlF5Q3FJMDkxUU1ucnNHMi1ocHg2RmQ4RUtHamF4WFlibF9DY1ZLV0xBVUtHVEFWVFBacG5icWRMRDM2YWtKcFU1STR0UmlsM1JSdG9DTnJnV2Q4?oc=5",
+          "publishedAt": "2026-12-23T13:24:00+00:00"
+        },
+        {
+          "name": "Forex Quebec",
+          "title": "Stock Market 2026: Winners and Losers (S&P 500, Nasdaq, TSX) - Forex Quebec",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lSTE5ek9jczZjd1VUaUFKUFFxdm0xblItSGVLcExjNjFNMVhpRHBiSnk4SlExZU9KN0RwdXR2cmFIOWR6Mzc0S1RKdWFZZ05aS0VIMFJ0LTNuZXM0U200US05S2c0TVRx?oc=5",
+          "publishedAt": "2026-12-23T18:53:26+00:00"
         }
       ],
       "evidenceCount": 7
     },
     "India": {
       "label": "India",
-      "headline": "Nifty 50 fell 0.14%",
+      "headline": "Nifty 50 fell 0.65%",
       "direction": "down",
-      "move": "Nifty 50 -0.14%",
-      "why": "Same-day market coverage explicitly linked the final move to: early decline; oil prices, global cues lift Sensex, Nifty marginally; Nifty closes below 25,500; Early Recovery Fizzles Out.",
+      "move": "Nifty 50 -0.65%",
+      "why": "Same-day market coverage explicitly linked the final move to: US–Iran war; early decline; oil prices, global cues lift Sensex, Nifty marginally; Nifty closes below 25,500.",
       "drivers": [
+        {
+          "label": "US–Iran war",
+          "detail": "DD News explicitly links the same-direction market move to this factor in its market headline.",
+          "kind": "driver"
+        },
         {
           "label": "early decline; oil prices, global cues lift Sensex, Nifty marginally",
           "detail": "The New Indian Express explicitly links the same-direction market move to this factor in its market headline.",
@@ -115,10 +110,10 @@
       "primaryIndex": {
         "symbol": "^NSEI",
         "name": "Nifty 50",
-        "price": 25526.0,
-        "previousClose": 25562.55,
-        "change": -36.55,
-        "changePct": -0.14,
+        "price": 25562.55,
+        "previousClose": 25728.55,
+        "change": -166.0,
+        "changePct": -0.65,
         "currency": "INR",
         "exchange": "NSI",
         "timezone": "Asia/Kolkata",
@@ -128,10 +123,10 @@
       "secondaryIndex": {
         "symbol": "^BSESN",
         "name": "Sensex",
-        "price": 82815.05,
-        "previousClose": 83277.82,
-        "change": -462.77,
-        "changePct": -0.56,
+        "price": 83277.82,
+        "previousClose": 83654.4,
+        "change": -376.58,
+        "changePct": -0.45,
         "currency": "INR",
         "exchange": "BSE",
         "timezone": "Asia/Kolkata",
@@ -140,10 +135,22 @@
       },
       "sources": [
         {
+          "name": "The Economic Times",
+          "title": "Sensex snaps 2-day losing streak, Nifty ends above 25,500 as bank, auto, FMCG stocks lift market mood - The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOT1pCem13ZEdESlB5NzMxVF9FOERZTUg3Mmp2dnNDNzUybVZGTkp2bTJDdWtOcFVjYjJfa3RhRmcyNjdoOUdCanktNUhyMmlFazg3ZHhWbVdHYXdpRWpocXdHUnBtYWlpZ2xEdVFEUElQQlVoNnJyRE90eW9YUXBaU2Q5alhfQ3E5eVdWVUlQSXdJX21rUHRxVERjN2xKM25nNXRxSUxHNThQRGlidkx2Y3RLeFk1eWFFSGV0SVdieFFOeE4tdUxXTTRTaGw5Zm5zWkpGdHRybGxnYlBFaVQzWUJxV3FjQdIB6wFBVV95cUxQbG5acWYtMHNoWDVJZDBVWUFFMjRWX1pMNkh0M29Nck1ZM2hBOGExcndNZ0kwd0I2Q0QwUWZiamdkUGFOVFpWZTVSZ0lvU0pyRXVQeWZiWGJ1OW8tZ1VMM2sxN3NQT2wteUZYb01Qc2FVUFpoY2M5dG1kYTdaOFQzMlQwYTQ1Q2tCM1NSNGJsZ1BHRjhyWFl3ZjBWUlVUazkyVFhqVTdXTVBBbmdIRjlhNml3eUxHcG1JekFNNGxBWnhwRm8yYnlhSzN2TWlnVTloSWxobG4taGFSVmpWSllfTTROaDg0bHVsbVlB?oc=5",
+          "publishedAt": "2026-12-23T04:12:19+00:00"
+        },
+        {
           "name": "INDIA New England News",
           "title": "Sensex Gains 134 Points as Indian Markets End Higher Amid Cautious Trading - INDIA New England News",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNVZHekoxclA1Nks3clVpMnNSZldCYUhlNXZ0SC14ek1RZmJMVEVfVEp1aHdjcTlvb0w1NWxhZ0JLU2dxM0RFMEU1VDdlQjNPWTc4TU9IaGl4aXVBWmlwTWZfTTk5MDF6c0xJX1FNd3NGUndtMjNCNWRIcFJMUlYxODZSb3VDTnIyLUNzNW1tMjRIVE5pNE5hOW1yN0lzb2k4THRpTERR?oc=5",
-          "publishedAt": "2026-12-23T17:34:09+00:00"
+          "publishedAt": "2026-12-23T17:33:57+00:00"
+        },
+        {
+          "name": "DD News",
+          "title": "Sensex, Nifty fall nearly 2 percent amid US–Iran war - DD News",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTWdyUGx3OUdGVnNSd0lzX1VyNS1FQ1ZrSXNIaVZySm1DYUwxQ0F5LUhGdHFSenJGbWhrZmZsZW1oTmV5UWhjdDRRMmxpX2hsMlM3aFNFeW96SzF3QzA5MUYxNVhOaEF4N0dzcTJpUHBrYUVKdlNmYk5aNzllYUU0b3dVRHM?oc=5",
+          "publishedAt": "2026-12-23T11:44:59+00:00"
         },
         {
           "name": "The New Indian Express",
@@ -152,28 +159,16 @@
           "publishedAt": "2026-12-23T11:32:27+00:00"
         },
         {
+          "name": "IndiaIPO",
+          "title": "Closing Bell: Markets rebound; Nifty reclaims 25,400, Sensex up 134 pts; IT stocks underperform - IndiaIPO",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcXRZVURSaXhfd1NsaEtGNV9JWmU1YWlXU284dVFZRS14OWRxcVpRRU5KcUpmYzh6NXVxUWJTUWhBd05DWmR3bUIyS0J2YUU1TURGdWdwUVUtQ3JFTnFRRXB1RngzV1FiTlg3WFd2dWpndE1IZnNWQm9OSngwWFdhd2lHLVJ2VE83THdWaGFucE8yNTFZS3ZaQW1OTUdsbFVPRjF2dDg1T1NqRzZlbVNVMmloVk9MUk81QTRiOVV0cVQ0LWVT?oc=5",
+          "publishedAt": "2026-12-23T23:19:12+00:00"
+        },
+        {
           "name": "Multibagg AI",
           "title": "Sensex falls 446 points as Nifty closes below 25,500 - Multibagg AI",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMVpUMUE4Q2ZObHpmTzZkaE1OU2FzeTUxNW9ydVpMa3R3YzNtVUFEVllsU0xOb1J2NGZEcE1Pbnc0eWlubkhPVU9pcXpEUWplTzdFTkFHblc0QU5OWE1Yc2pNV3Badlc2MmF2STdtSm43YjNGdjNXUVNHWElFZndWSmlyRlNYeVlV?oc=5",
           "publishedAt": "2026-12-23T11:00:29+00:00"
-        },
-        {
-          "name": "Hindusthan Samachar English",
-          "title": "Sensex Sheds 472 Points, Nifty Falls 0.46% as Early Recovery Fizzles Out - Hindusthan Samachar English",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZXRDZUlKQlYyN2JfRzdhc1JFNUtZWV9LQTBUNHRzSjF1bEhvZGM3RnZqWXMyUlJ5ZXlNSGZDNGRvc0RZRHJGSGZwMWNKWkFpaDE1RWIwci1hU2cyTmp3V1RzSFhRM01ZblhvWU10Y1haeC00d2g3amVRWEtweXRmQXQyUnI2QXVqTWZj?oc=5",
-          "publishedAt": "2026-12-23T05:44:01+00:00"
-        },
-        {
-          "name": "Livemint",
-          "title": "Nifty prediction for tomorrow, December 24: Bulls eye 26,000, but this crucial level could spoil the party; check levels - Livemint",
-          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNcjVYYlNkQUdLcDFnVndqWW1uUjBCZVJiMjhMYTk5ZzRZa1R5V0Fiam0tUkVaamc1NU9rY1dwY0ktOXdPektkYlBUbDFpdVhlaTViaDhBVnBoU3JTSDZ0aUVzaVlmbm85VTRjd19LbWx6N1lxcWYwN0VLcmxQc194eFFaRDRHTXJwMnE4OXdzWHN6WkI1azliRjJ3Tk1Mbmd1U0VEWVRVazRwaTJsX1RRLW1xUE96WVFrcWozbmFhbC1HUHF6SHJGRW1Oc3JJTV83dkVDVUNtaTNPWkZKM2EyX05zWmVqckE1V011ZXFPVnFPMVh4Z3NfY2ZESk95MDVWNGtJQU1hSjJlbVhmdkNIcVh2QdIBmAJBVV95cUxPa1UtemgtdFpidnZYRFIxQmF6QlMzSTF4MkdKVGd4MTNKUmRwbDZVUEwzeGhtRUVsQWppN0N1eExhbi1yajBEOVlkMEktdUQ2d0J2SUdSV3pyYVVLMmJUeUVOdTIwemxqdVM5dWc2cVZHaC15bFE2OEs0Rzg0LTNyUmh2WHNmYUtQUGVjSTVmeDJvR0xMZFZtQ0QweGZKcE1pQ1NfZzJfYTJJcHo3NVlCWU9UcjJnYjA4anZuclVGODcyTHNfUlN4TjNqVzVLSk1Mb3RLaUxWY0MtQ0w1ZGIwUzY4MHJwVTV2QU5RbkNGclVIanowQVRDel9wSkswckJEWjIxc3I0WTBycnh0X09JRXUwUWpXVFRT?oc=5",
-          "publishedAt": "2026-12-23T12:46:30+00:00"
-        },
-        {
-          "name": "Liquide Blog",
-          "title": "Share Market Today: Nifty 50, Bank Nifty | Dec 23, 2026 - Liquide Blog",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPcnhsN2x1TEtEdGtUMzVtSWc4OEFEY0I0eWhWNUVZQ3lnLVFpZEp3dmZWTTlkLUZmbEZLWmRmbkFXZllBcjV3akxDMG5ZR2o5ekR6ZW1oeF95UE4zY1hWUlkxQ1o1MzhhcTJ3anNIYzV0YXdydWxOVEZxSTVQamptX2JpeVlSNkRQaVl1dS1GWlJtM01oNVh0Q3ZXYmYtSXBJblZZZkZBNHVWQVQzNVBfTkRfc0FpbGxBVXR5RThHUkFmNEpvTi1vZlpsczVESnI3MWxCWVlrOEE1Njg0NEJaMUtHdw?oc=5",
-          "publishedAt": "2026-12-23T11:21:42+00:00"
         }
       ],
       "evidenceCount": 7
