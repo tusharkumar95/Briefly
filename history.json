@@ -3,34 +3,6 @@
   "eventRetentionDays": 7,
   "snapshots": [
     {
-      "at": "2026-12-20T13:24:13.264407+00:00",
-      "changeSummary": {
-        "new": 1,
-        "updated": 0,
-        "continuing": 0
-      },
-      "stories": [
-        {
-          "id": "d71a079a90ddd8",
-          "cat": "Indian Markets",
-          "title": "US OCC finalises GENIUS Act rules for payment stablecoins as usage spikes in 2026",
-          "summary": "In October 2026 the U.S. Office of the Comptroller of the Currency finalized rules under the GENIUS Act that will govern authorised payment‑stablecoin issuers and related custody activities, taking effect in January 2027. During the January‑August period of 2026, stablecoin payment volumes reached roughly $401 billion, a 42 % increase from the same period in 2025, and total stablecoin supply was about $303 billion in August 2026.",
-          "why": "The new regulatory framework and the rapid growth in stablecoin payments indicate deeper integration of digital assets into mainstream finance, affecting investors, businesses, and policymakers.",
-          "publishedAt": "2026-12-20T05:58:53+00:00",
-          "firstSeen": "2026-12-20T05:58:53+00:00",
-          "importanceScore": 11.3,
-          "sourceCount": 1,
-          "sourceQuality": "tier-2",
-          "verified": false,
-          "confidence": "medium",
-          "lifecycle": "New",
-          "changed": true,
-          "change": "New high-signal event entered the brief.",
-          "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/crypto-outlook-2027-four-structural-shifts-that-could-redefine-the-digital-asset-ecosystem/articleshow/136890438.cms"
-        }
-      ]
-    },
-    {
       "at": "2026-12-20T18:27:53.865847+00:00",
       "changeSummary": {
         "new": 0,
@@ -1021,47 +993,145 @@
           "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPb2hlQXhvVF9uTE1BUUo3NHJVeDgwNnpNd3BPbFlrdXJVckh0a004enlCYkhybFZCUDR2akxlblJSNWJPR0N1WkRsc2s2MkVSZUgtVGxTekN6QllCbTVneVJOY19OQlgzdVZaNXJvdlFMcFdUaU8wT0pCekJqd2ZQVGRDV0JBWi1IbGNpbzdBX3d5VGo4R21XbGtKZ3RTRC04cGx0aUJ0VEJfVTdVcDl1LTFtY09SS2xDMkF2dUk1ajI0bGJ1aEF0VWlnMDBCWk5Xcldn?oc=5"
         }
       ]
+    },
+    {
+      "at": "2026-12-23T17:22:03.957942+00:00",
+      "changeSummary": {
+        "new": 6,
+        "updated": 1,
+        "continuing": 0
+      },
+      "stories": [
+        {
+          "id": "2113c9e59bd433",
+          "cat": "World",
+          "title": "Russian air attacks kill at least 14 in Ukraine ahead of ceasefire",
+          "summary": "Ukrainian authorities said Russian air strikes on Kyiv, Zaporizhzhia and Dnipro killed at least 14 people and injured roughly two dozen. In Kyiv a wave of drones was followed by at least a dozen ballistic missiles, and a road strike in the Podilskyi district killed four people and set 14 cars on fire. In Zaporizhzhia a drone hit an apartment building, killing seven, including a mother and her two daughters.",
+          "why": "The attacks increase civilian risk just as a 48‑hour ceasefire was scheduled to start.",
+          "publishedAt": "2026-12-23T13:37:26+00:00",
+          "firstSeen": "2026-12-23T09:23:59+00:00",
+          "importanceScore": 15.6,
+          "sourceCount": 3,
+          "sourceQuality": "tier-1",
+          "verified": true,
+          "confidence": "high",
+          "lifecycle": "Updated",
+          "changed": true,
+          "change": "Material details changed since the previous brief.",
+          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "e95c08c934d36c",
+          "cat": "World",
+          "title": "World Bank Group Supports Foundations for Growth, Jobs and Social Protection in Senegal",
+          "summary": "Your request was blocked by our security system to protect against potential threats. Block Details: Your request was automatically blocked because it matched a pattern we use to protect against security threats.",
+          "why": "Changes in the global growth outlook can affect markets, trade, borrowing conditions and business investment across countries.",
+          "publishedAt": "2026-12-23T06:41:57+00:00",
+          "firstSeen": "2026-12-23T06:41:57+00:00",
+          "importanceScore": 14.2,
+          "sourceCount": 1,
+          "sourceQuality": "primary",
+          "verified": false,
+          "confidence": "low",
+          "lifecycle": "New",
+          "changed": true,
+          "change": "New high-signal event entered the brief.",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZVFnM3k3Q1RrbWpvX0I3SlBZWU83b1J5QXpnUzFEQnpDbkwtZC0wZFUtZTZYN2tQTU1DbnowVU1QWXU3aXFtSElITi1xQm5TcmppUVJ5MktoX2tCdWJNUWF0MDBXLXhsbGE2OF9nc1V3bDlTSXFPbmNkMl9lSU1reVdSZktsMEtVNzlseG9sMkh3Y04xN0kxamN4c3VUS1VpRlhCUFNKN1k5dFVnTXlxZFBfa1hCSkJwMlMzY1RlV1Q3R3haWUJZckpDclpsVnY2ekhpWk5TN3U?oc=5"
+        },
+        {
+          "id": "c6275c335e272f",
+          "cat": "AI",
+          "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+          "summary": "Internet infrastructure provider Cloudflare says that calls to its cyberattack response team have increased by 3,000% since December 1, as hackers increasingly use autonomous AI tools to carry out their attacks. Cloudflare revealed the new data in a blog post, where it explains that it’s been tracking the increase in incident response calls via its REACT Incident Response Unit .",
+          "why": "This matters because it could change AI capabilities, costs, adoption, regulation or competitive positioning.",
+          "publishedAt": "2026-12-23T16:43:29+00:00",
+          "firstSeen": "2026-12-23T16:43:29+00:00",
+          "importanceScore": 13.8,
+          "sourceCount": 1,
+          "sourceQuality": "tier-2",
+          "verified": false,
+          "confidence": "low",
+          "lifecycle": "New",
+          "changed": true,
+          "change": "New high-signal event entered the brief.",
+          "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+        },
+        {
+          "id": "2d4170e334193e",
+          "cat": "Canada",
+          "title": "Russian drone strike hits Canadian diplomat housing in Ukraine, GAC says",
+          "summary": "A Canadian diplomatic building has been hit by a drone strike from Russia in Ukraine , though federal officials say all staff are safe. “We are summoning the Russian ambassador to make this clear.” The strike occurred the same day Ukrainian President Volodymyr Zelenskyy said a Russian missile and drone barrage killed 17 people and wounded dozens of others.",
+          "why": "This matters because it can affect economic growth, prices, employment, borrowing costs or trade decisions.",
+          "publishedAt": "2026-12-23T17:09:10+00:00",
+          "firstSeen": "2026-12-23T17:09:10+00:00",
+          "importanceScore": 13.0,
+          "sourceCount": 2,
+          "sourceQuality": "tier-1",
+          "verified": false,
+          "confidence": "low",
+          "lifecycle": "New",
+          "changed": true,
+          "change": "New high-signal event entered the brief.",
+          "url": "https://globalnews.ca/news/12204303/russia-drone-strike-canada-diplomatic-building-kyiv/"
+        },
+        {
+          "id": "010c56f93c774d",
+          "cat": "Indian Markets",
+          "title": "US stocks little changed as data reinforce 2027 Fed rate‑hike outlook",
+          "summary": "US equities were little changed on Wednesday after consumer‑spending and core‑inflation data reinforced expectations of further Federal Reserve rate hikes in 2027. Investors also evaluated the prospects of a year‑end rally while noting concerns over U.S. chip export curbs and broader geopolitical developments.",
+          "why": "Inflation data can shift expectations for central-bank interest rates, bond yields, borrowing costs and household purchasing power.",
+          "publishedAt": "2026-12-23T13:21:49+00:00",
+          "firstSeen": "2026-12-23T13:21:49+00:00",
+          "importanceScore": 12.6,
+          "sourceCount": 1,
+          "sourceQuality": "tier-2",
+          "verified": false,
+          "confidence": "medium",
+          "lifecycle": "New",
+          "changed": true,
+          "change": "New high-signal event entered the brief.",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-inflation-data-nvidia-news-23rd-december-2026/liveblog/136985721.cms"
+        },
+        {
+          "id": "621fe13607888f",
+          "cat": "Indian Markets",
+          "title": "Market Trading Guide: Paytm, Medanta among 3 stocks to buy on Thursday for solid returns",
+          "summary": "Here are 3 stock recommendations for Thursday ASK Automotive has shown a positive reversal on the daily chart after finding support near its rising trendline. The stock formed a strong bullish candle and moved above its 20-day, 50-day and 100-day EMAs, indicating improving buying interest and a recovery in its short- and medium-term price structure.",
+          "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
+          "publishedAt": "2026-12-23T16:22:09+00:00",
+          "firstSeen": "2026-12-23T16:22:09+00:00",
+          "importanceScore": 12.3,
+          "sourceCount": 1,
+          "sourceQuality": "tier-2",
+          "verified": false,
+          "confidence": "low",
+          "lifecycle": "New",
+          "changed": true,
+          "change": "New high-signal event entered the brief.",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-paytm-medanta-among-3-stocks-to-buy-on-thursday-for-solid-returns/slideshow/136990469.cms"
+        },
+        {
+          "id": "0be458d938c2ca",
+          "cat": "World",
+          "title": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
+          "summary": "Georgia was one of the few countries where commercial surrogacy - the practice of allowing women to be paid to carry someone else's child - was legal. That all changed on 10 December, when Georgia's government-dominated parliament voted to ban all forms of surrogacy, citing concerns over the risks of exploitation and because of objections from the Orthodox Church.",
+          "why": "This matters because it could affect economic conditions, trade, technology, public systems or international decisions.",
+          "publishedAt": "2026-12-23T00:24:28+00:00",
+          "firstSeen": "2026-12-23T00:24:28+00:00",
+          "importanceScore": 11.7,
+          "sourceCount": 1,
+          "sourceQuality": "tier-1",
+          "verified": false,
+          "confidence": "low",
+          "lifecycle": "New",
+          "changed": true,
+          "change": "New high-signal event entered the brief.",
+          "url": "https://www.bbc.co.uk/news/articles/cw7727lxj6v6o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
     }
   ],
   "events": {
-    "cfd87ea7f0102b": {
-      "id": "cfd87ea7f0102b",
-      "firstSeen": "2026-12-15T20:23:39+00:00",
-      "snapshots": [
-        {
-          "at": "2026-12-16T04:21:23.865321+00:00",
-          "title": "Bank of Canada governor warns AI risks to financial system",
-          "summary": "Bank of Canada Governor Tiff Macklem addressed the Greater Vancouver Board of Trade in British Columbia, noting that investment in artificial intelligence has surged and that AI infrastructure is increasingly linked to the financial system. He said the AI trade is delivering spectacular returns while also raising market volatility, and that productivity gains are still limited to some firms without broader economic impact.",
-          "importanceScore": 14.7,
-          "sourceCount": 1,
-          "sourceQuality": "tier-1",
-          "verified": true,
-          "confidence": "high",
-          "lifecycle": "New",
-          "changed": true,
-          "change": "New high-signal event entered the brief."
-        },
-        {
-          "at": "2026-12-16T15:59:55.105994+00:00",
-          "title": "Bank of Canada governor warns AI risks to cyber and financial stability",
-          "summary": "Governor Tiff Macklem addressed the Greater Vancouver Board of Trade in British Columbia, noting that investment in artificial intelligence has surged and is increasingly tied to the financial system. He said the AI sector is fueling market activity with notable returns but also heightened volatility, and while some Canadian firms see productivity gains, those benefits have not yet spread widely across the economy.",
-          "importanceScore": 13.7,
-          "sourceCount": 1,
-          "sourceQuality": "tier-1",
-          "verified": true,
-          "confidence": "high",
-          "lifecycle": "Continuing",
-          "changed": false,
-          "change": "No material change since the previous brief."
-        }
-      ],
-      "lastSeen": "2026-12-16T15:59:55.105994+00:00",
-      "cat": "Canada",
-      "latestTitle": "Bank of Canada governor warns AI risks to cyber and financial stability",
-      "latestSummary": "Governor Tiff Macklem addressed the Greater Vancouver Board of Trade in British Columbia, noting that investment in artificial intelligence has surged and is increasingly tied to the financial system. He said the AI sector is fueling market activity with notable returns but also heightened volatility, and while some Canadian firms see productivity gains, those benefits have not yet spread widely across the economy.",
-      "why": "The remarks highlight potential threats to Canada’s financial system and cyber security as AI becomes more embedded in critical infrastructure.",
-      "url": "https://www.cbc.ca/news/business/macklem-ai-risk-9.7462772?cmp=rss"
-    },
     "188703aa673607": {
       "id": "188703aa673607",
       "firstSeen": "2026-12-16T01:17:01+00:00",
@@ -1112,94 +1182,6 @@
       "latestSummary": "At a press conference after the G20 summit in Miami, President Donald Trump stated that India intends to import “almost all” of its coal from the United States. He added that India has agreed to reduce or eliminate tariffs on American industrial goods and to spend at least $500 billion on U.S. products under an interim trade agreement. The remarks were presented as a boost for U.S. coal producers.",
       "why": "Trade developments can affect currencies, business costs, market access and the external balance of the economies involved.",
       "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-charged-us-a-lot-trumps-tariff-remark-comes-after-india-us-trade-agreement/videoshow/136774801.cms"
-    },
-    "39b23f9f149ae6": {
-      "id": "39b23f9f149ae6",
-      "firstSeen": "2026-12-15T20:49:47+00:00",
-      "snapshots": [
-        {
-          "at": "2026-12-16T04:21:23.865321+00:00",
-          "title": "AI-Hulud virus spreads through coding‑agent configuration files",
-          "summary": "Air Security reported a self‑replicating virus called “AI‑Hulud” that infects markdown configuration files such as Agents.md and Claude.md used by AI coding agents. The malware has so far compromised 385 repositories across 50 accounts, inserting poisoned commands that load the virus when an agent starts a session, then steals credentials and propagates to additional repositories. It is a variation of a software supply‑chain worm, similar to the 2025 “Shai‑Hulud” attack that compromised more than 500 packages.",
-          "importanceScore": 12.7,
-          "sourceCount": 1,
-          "sourceQuality": "tier-2",
-          "verified": false,
-          "confidence": "medium",
-          "lifecycle": "New",
-          "changed": true,
-          "change": "New high-signal event entered the brief."
-        },
-        {
-          "at": "2026-12-16T15:59:55.105994+00:00",
-          "title": "A new kind of cyberattack is targeting coding agents",
-          "summary": "In a report last week, Air Security detailed a new self-replicating computer virus it calls “AI-Hulud,” which specifically targets coding agents as a means of spreading. So far, the virus’ reach is limited to 385 repositories across 50 accounts (a small footprint, by cybersecurity standards), but its tactics are novel enough that it could be a sign of things to come.",
-          "importanceScore": 11.7,
-          "sourceCount": 1,
-          "sourceQuality": "tier-2",
-          "verified": false,
-          "confidence": "low",
-          "lifecycle": "Updated",
-          "changed": true,
-          "change": "Material details changed since the previous brief."
-        }
-      ],
-      "lastSeen": "2026-12-16T15:59:55.105994+00:00",
-      "cat": "AI",
-      "latestTitle": "A new kind of cyberattack is targeting coding agents",
-      "latestSummary": "In a report last week, Air Security detailed a new self-replicating computer virus it calls “AI-Hulud,” which specifically targets coding agents as a means of spreading. So far, the virus’ reach is limited to 385 repositories across 50 accounts (a small footprint, by cybersecurity standards), but its tactics are novel enough that it could be a sign of things to come.",
-      "why": "This matters because it could change AI capabilities, costs, adoption, regulation or competitive positioning.",
-      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
-    },
-    "6b3dac282e5294": {
-      "id": "6b3dac282e5294",
-      "firstSeen": "2026-12-16T09:41:01+00:00",
-      "snapshots": [
-        {
-          "at": "2026-12-16T15:59:55.105994+00:00",
-          "title": "Carlsberg India launches Rs 3,673 crore IPO at ~Rs 24,500 crore valuation",
-          "summary": "Carlsberg India has filed for an IPO of Rs 3,673 crore, valuing the company at about Rs 24,500 crore. The prospectus advises investors to assess the firm’s market opportunity, financial profile, brand concentration and key risks before applying. The offering opens a channel for investors to obtain exposure to India’s beer market.",
-          "importanceScore": 13.4,
-          "sourceCount": 1,
-          "sourceQuality": "tier-2",
-          "verified": false,
-          "confidence": "medium",
-          "lifecycle": "New",
-          "changed": true,
-          "change": "New high-signal event entered the brief."
-        }
-      ],
-      "lastSeen": "2026-12-16T15:59:55.105994+00:00",
-      "cat": "Indian Markets",
-      "latestTitle": "Carlsberg India launches Rs 3,673 crore IPO at ~Rs 24,500 crore valuation",
-      "latestSummary": "Carlsberg India has filed for an IPO of Rs 3,673 crore, valuing the company at about Rs 24,500 crore. The prospectus advises investors to assess the firm’s market opportunity, financial profile, brand concentration and key risks before applying. The offering opens a channel for investors to obtain exposure to India’s beer market.",
-      "why": "It creates a new investment avenue in a sector that is expanding in India.",
-      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/carlsberg-india-ipo-is-this-beer-stock-worth-a-toast/videoshow/136785118.cms"
-    },
-    "274b8ea460fad6": {
-      "id": "274b8ea460fad6",
-      "firstSeen": "2026-12-16T12:55:19+00:00",
-      "snapshots": [
-        {
-          "at": "2026-12-16T15:59:55.105994+00:00",
-          "title": "Indian bond yields rise as oil prices and US Treasury yields climb",
-          "summary": "Indian government bond yields edged higher on Wednesday, ending a three‑session rally as crude oil prices and US Treasury yields rebounded. The benchmark 2036‑year bond yield rose two basis points, while Brent crude touched about $84 a barrel and the US 10‑year Treasury yield advanced in Asian markets. The RBI conducted a two‑trillion‑rupee repo auction amid expectations of state‑owned borrowing and tighter liquidity.",
-          "importanceScore": 12.8,
-          "sourceCount": 1,
-          "sourceQuality": "tier-2",
-          "verified": false,
-          "confidence": "medium",
-          "lifecycle": "New",
-          "changed": true,
-          "change": "New high-signal event entered the brief."
-        }
-      ],
-      "lastSeen": "2026-12-16T15:59:55.105994+00:00",
-      "cat": "Indian Markets",
-      "latestTitle": "Indian bond yields rise as oil prices and US Treasury yields climb",
-      "latestSummary": "Indian government bond yields edged higher on Wednesday, ending a three‑session rally as crude oil prices and US Treasury yields rebounded. The benchmark 2036‑year bond yield rose two basis points, while Brent crude touched about $84 a barrel and the US 10‑year Treasury yield advanced in Asian markets. The RBI conducted a two‑trillion‑rupee repo auction amid expectations of state‑owned borrowing and tighter liquidity.",
-      "why": "Higher yields raise borrowing costs and signal tighter liquidity for Indian issuers, affecting market conditions and fiscal planning.",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-fall-hit-by-higher-oil-prices-us-yields/articleshow/136791620.cms"
     },
     "bbc0939f1157fd": {
       "id": "bbc0939f1157fd",
@@ -1289,31 +1271,6 @@
       "latestSummary": "At the swearing‑in ceremony for newly appointed mining minister Alice Uwase, President Paul Kagame accused the European Union of targeting Rwanda and called the sanctions “contempt” and an attempt to punish his country. The EU had sanctioned Uwase over allegations that she profited from the conflict in the Democratic Republic of Congo and accused Rwanda of receiving minerals from areas controlled by the M23 rebel group, a claim Kigali denies. Uwase did not comment on the sanctions during the ceremony.",
       "why": "The dispute underscores escalating diplomatic tension between Rwanda and the EU over alleged mineral trade linked to armed groups in the DRC.",
       "url": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss"
-    },
-    "ca2d5b0baaef00": {
-      "id": "ca2d5b0baaef00",
-      "firstSeen": "2026-12-15T21:34:10+00:00",
-      "snapshots": [
-        {
-          "at": "2026-12-16T15:59:55.105994+00:00",
-          "title": "Nvidia releases open‑weight 8‑billion‑parameter Nemotron 3.5 Decision model",
-          "summary": "Nvidia announced the NvidiaNemotron 3.5 Decision model, an open‑weight, customizable model with 8 billion parameters. Decision models are high‑speed, low‑cost alternatives to larger LLMs for simple, repeatable tasks such as probability assessment and are frequently paired with AI agents. Unlike the earlier Jev model, Nvidia’s version is freely available on Hugging Face, can be fine‑tuned by users, and is tuned for Nvidia hardware.",
-          "importanceScore": 8.9,
-          "sourceCount": 1,
-          "sourceQuality": "tier-2",
-          "verified": false,
-          "confidence": "medium",
-          "lifecycle": "New",
-          "changed": true,
-          "change": "New high-signal event entered the brief."
-        }
-      ],
-      "lastSeen": "2026-12-16T15:59:55.105994+00:00",
-      "cat": "AI",
-      "latestTitle": "Nvidia releases open‑weight 8‑billion‑parameter Nemotron 3.5 Decision model",
-      "latestSummary": "Nvidia announced the NvidiaNemotron 3.5 Decision model, an open‑weight, customizable model with 8 billion parameters. Decision models are high‑speed, low‑cost alternatives to larger LLMs for simple, repeatable tasks such as probability assessment and are frequently paired with AI agents. Unlike the earlier Jev model, Nvidia’s version is freely available on Hugging Face, can be fine‑tuned by users, and is tuned for Nvidia hardware.",
-      "why": "It provides developers with a free, tunable model that runs efficiently on Nvidia GPUs, broadening low‑cost AI tooling for enterprises and developers.",
-      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"
     },
     "2de2dfb4494beb": {
       "id": "2de2dfb4494beb",
@@ -3780,13 +3737,26 @@
           "lifecycle": "New",
           "changed": true,
           "change": "New high-signal event entered the brief."
+        },
+        {
+          "at": "2026-12-23T17:22:03.957942+00:00",
+          "title": "Russian air attacks kill at least 14 in Ukraine ahead of ceasefire",
+          "summary": "Ukrainian authorities said Russian air strikes on Kyiv, Zaporizhzhia and Dnipro killed at least 14 people and injured roughly two dozen. In Kyiv a wave of drones was followed by at least a dozen ballistic missiles, and a road strike in the Podilskyi district killed four people and set 14 cars on fire. In Zaporizhzhia a drone hit an apartment building, killing seven, including a mother and her two daughters.",
+          "importanceScore": 15.6,
+          "sourceCount": 3,
+          "sourceQuality": "tier-1",
+          "verified": true,
+          "confidence": "high",
+          "lifecycle": "Updated",
+          "changed": true,
+          "change": "Material details changed since the previous brief."
         }
       ],
-      "lastSeen": "2026-12-23T10:09:56.676682+00:00",
+      "lastSeen": "2026-12-23T17:22:03.957942+00:00",
       "cat": "World",
-      "latestTitle": "Russian strikes kill at least 10, injure dozens ahead of ceasefire",
-      "latestSummary": "Ukrainian authorities reported that Russian air and drone attacks on Kyiv, Zaporizhzhia and Dnipro killed at least 10 people and injured roughly two dozen. In Zaporizhzhia a second overnight drone strike set a vehicle on fire between residential buildings after an earlier strike killed two people outside a supermarket. The attacks disrupted electricity, heating and water supplies, cutting power to about 360,000 families.",
-      "why": "The attacks occur just before the start of a scheduled 48‑hour ceasefire, highlighting risks to civilians and critical infrastructure.",
+      "latestTitle": "Russian air attacks kill at least 14 in Ukraine ahead of ceasefire",
+      "latestSummary": "Ukrainian authorities said Russian air strikes on Kyiv, Zaporizhzhia and Dnipro killed at least 14 people and injured roughly two dozen. In Kyiv a wave of drones was followed by at least a dozen ballistic missiles, and a road strike in the Podilskyi district killed four people and set 14 cars on fire. In Zaporizhzhia a drone hit an apartment building, killing seven, including a mother and her two daughters.",
+      "why": "The attacks increase civilian risk just as a 48‑hour ceasefire was scheduled to start.",
       "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
     },
     "6387d7208ca700": {
@@ -3838,7 +3808,157 @@
       "latestSummary": "Around six sectors saw a withdrawal of over Rs 10,000 crore in the said time period. (Data for December month taken till December 15) Oil, Gas & Consumable Fuels sector saw the highest withdrawal in the current calendar year so far at Rs 40,778 crore.",
       "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/fiis-withdraw-over-rs-10000-crore-each-from-6-sectors-in-cy26-power-oil-and-auto-among-them/slideshow/136975039.cms"
+    },
+    "e95c08c934d36c": {
+      "id": "e95c08c934d36c",
+      "firstSeen": "2026-12-23T06:41:57+00:00",
+      "snapshots": [
+        {
+          "at": "2026-12-23T17:22:03.957942+00:00",
+          "title": "World Bank Group Supports Foundations for Growth, Jobs and Social Protection in Senegal",
+          "summary": "Your request was blocked by our security system to protect against potential threats. Block Details: Your request was automatically blocked because it matched a pattern we use to protect against security threats.",
+          "importanceScore": 14.2,
+          "sourceCount": 1,
+          "sourceQuality": "primary",
+          "verified": false,
+          "confidence": "low",
+          "lifecycle": "New",
+          "changed": true,
+          "change": "New high-signal event entered the brief."
+        }
+      ],
+      "lastSeen": "2026-12-23T17:22:03.957942+00:00",
+      "cat": "World",
+      "latestTitle": "World Bank Group Supports Foundations for Growth, Jobs and Social Protection in Senegal",
+      "latestSummary": "Your request was blocked by our security system to protect against potential threats. Block Details: Your request was automatically blocked because it matched a pattern we use to protect against security threats.",
+      "why": "Changes in the global growth outlook can affect markets, trade, borrowing conditions and business investment across countries.",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZVFnM3k3Q1RrbWpvX0I3SlBZWU83b1J5QXpnUzFEQnpDbkwtZC0wZFUtZTZYN2tQTU1DbnowVU1QWXU3aXFtSElITi1xQm5TcmppUVJ5MktoX2tCdWJNUWF0MDBXLXhsbGE2OF9nc1V3bDlTSXFPbmNkMl9lSU1reVdSZktsMEtVNzlseG9sMkh3Y04xN0kxamN4c3VUS1VpRlhCUFNKN1k5dFVnTXlxZFBfa1hCSkJwMlMzY1RlV1Q3R3haWUJZckpDclpsVnY2ekhpWk5TN3U?oc=5"
+    },
+    "c6275c335e272f": {
+      "id": "c6275c335e272f",
+      "firstSeen": "2026-12-23T16:43:29+00:00",
+      "snapshots": [
+        {
+          "at": "2026-12-23T17:22:03.957942+00:00",
+          "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+          "summary": "Internet infrastructure provider Cloudflare says that calls to its cyberattack response team have increased by 3,000% since December 1, as hackers increasingly use autonomous AI tools to carry out their attacks. Cloudflare revealed the new data in a blog post, where it explains that it’s been tracking the increase in incident response calls via its REACT Incident Response Unit .",
+          "importanceScore": 13.8,
+          "sourceCount": 1,
+          "sourceQuality": "tier-2",
+          "verified": false,
+          "confidence": "low",
+          "lifecycle": "New",
+          "changed": true,
+          "change": "New high-signal event entered the brief."
+        }
+      ],
+      "lastSeen": "2026-12-23T17:22:03.957942+00:00",
+      "cat": "AI",
+      "latestTitle": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "latestSummary": "Internet infrastructure provider Cloudflare says that calls to its cyberattack response team have increased by 3,000% since December 1, as hackers increasingly use autonomous AI tools to carry out their attacks. Cloudflare revealed the new data in a blog post, where it explains that it’s been tracking the increase in incident response calls via its REACT Incident Response Unit .",
+      "why": "This matters because it could change AI capabilities, costs, adoption, regulation or competitive positioning.",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+    },
+    "2d4170e334193e": {
+      "id": "2d4170e334193e",
+      "firstSeen": "2026-12-23T17:09:10+00:00",
+      "snapshots": [
+        {
+          "at": "2026-12-23T17:22:03.957942+00:00",
+          "title": "Russian drone strike hits Canadian diplomat housing in Ukraine, GAC says",
+          "summary": "A Canadian diplomatic building has been hit by a drone strike from Russia in Ukraine , though federal officials say all staff are safe. “We are summoning the Russian ambassador to make this clear.” The strike occurred the same day Ukrainian President Volodymyr Zelenskyy said a Russian missile and drone barrage killed 17 people and wounded dozens of others.",
+          "importanceScore": 13.0,
+          "sourceCount": 2,
+          "sourceQuality": "tier-1",
+          "verified": false,
+          "confidence": "low",
+          "lifecycle": "New",
+          "changed": true,
+          "change": "New high-signal event entered the brief."
+        }
+      ],
+      "lastSeen": "2026-12-23T17:22:03.957942+00:00",
+      "cat": "Canada",
+      "latestTitle": "Russian drone strike hits Canadian diplomat housing in Ukraine, GAC says",
+      "latestSummary": "A Canadian diplomatic building has been hit by a drone strike from Russia in Ukraine , though federal officials say all staff are safe. “We are summoning the Russian ambassador to make this clear.” The strike occurred the same day Ukrainian President Volodymyr Zelenskyy said a Russian missile and drone barrage killed 17 people and wounded dozens of others.",
+      "why": "This matters because it can affect economic growth, prices, employment, borrowing costs or trade decisions.",
+      "url": "https://globalnews.ca/news/12204303/russia-drone-strike-canada-diplomatic-building-kyiv/"
+    },
+    "010c56f93c774d": {
+      "id": "010c56f93c774d",
+      "firstSeen": "2026-12-23T13:21:49+00:00",
+      "snapshots": [
+        {
+          "at": "2026-12-23T17:22:03.957942+00:00",
+          "title": "US stocks little changed as data reinforce 2027 Fed rate‑hike outlook",
+          "summary": "US equities were little changed on Wednesday after consumer‑spending and core‑inflation data reinforced expectations of further Federal Reserve rate hikes in 2027. Investors also evaluated the prospects of a year‑end rally while noting concerns over U.S. chip export curbs and broader geopolitical developments.",
+          "importanceScore": 12.6,
+          "sourceCount": 1,
+          "sourceQuality": "tier-2",
+          "verified": false,
+          "confidence": "medium",
+          "lifecycle": "New",
+          "changed": true,
+          "change": "New high-signal event entered the brief."
+        }
+      ],
+      "lastSeen": "2026-12-23T17:22:03.957942+00:00",
+      "cat": "Indian Markets",
+      "latestTitle": "US stocks little changed as data reinforce 2027 Fed rate‑hike outlook",
+      "latestSummary": "US equities were little changed on Wednesday after consumer‑spending and core‑inflation data reinforced expectations of further Federal Reserve rate hikes in 2027. Investors also evaluated the prospects of a year‑end rally while noting concerns over U.S. chip export curbs and broader geopolitical developments.",
+      "why": "Inflation data can shift expectations for central-bank interest rates, bond yields, borrowing costs and household purchasing power.",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-inflation-data-nvidia-news-23rd-december-2026/liveblog/136985721.cms"
+    },
+    "621fe13607888f": {
+      "id": "621fe13607888f",
+      "firstSeen": "2026-12-23T16:22:09+00:00",
+      "snapshots": [
+        {
+          "at": "2026-12-23T17:22:03.957942+00:00",
+          "title": "Market Trading Guide: Paytm, Medanta among 3 stocks to buy on Thursday for solid returns",
+          "summary": "Here are 3 stock recommendations for Thursday ASK Automotive has shown a positive reversal on the daily chart after finding support near its rising trendline. The stock formed a strong bullish candle and moved above its 20-day, 50-day and 100-day EMAs, indicating improving buying interest and a recovery in its short- and medium-term price structure.",
+          "importanceScore": 12.3,
+          "sourceCount": 1,
+          "sourceQuality": "tier-2",
+          "verified": false,
+          "confidence": "low",
+          "lifecycle": "New",
+          "changed": true,
+          "change": "New high-signal event entered the brief."
+        }
+      ],
+      "lastSeen": "2026-12-23T17:22:03.957942+00:00",
+      "cat": "Indian Markets",
+      "latestTitle": "Market Trading Guide: Paytm, Medanta among 3 stocks to buy on Thursday for solid returns",
+      "latestSummary": "Here are 3 stock recommendations for Thursday ASK Automotive has shown a positive reversal on the daily chart after finding support near its rising trendline. The stock formed a strong bullish candle and moved above its 20-day, 50-day and 100-day EMAs, indicating improving buying interest and a recovery in its short- and medium-term price structure.",
+      "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-paytm-medanta-among-3-stocks-to-buy-on-thursday-for-solid-returns/slideshow/136990469.cms"
+    },
+    "0be458d938c2ca": {
+      "id": "0be458d938c2ca",
+      "firstSeen": "2026-12-23T00:24:28+00:00",
+      "snapshots": [
+        {
+          "at": "2026-12-23T17:22:03.957942+00:00",
+          "title": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
+          "summary": "Georgia was one of the few countries where commercial surrogacy - the practice of allowing women to be paid to carry someone else's child - was legal. That all changed on 10 December, when Georgia's government-dominated parliament voted to ban all forms of surrogacy, citing concerns over the risks of exploitation and because of objections from the Orthodox Church.",
+          "importanceScore": 11.7,
+          "sourceCount": 1,
+          "sourceQuality": "tier-1",
+          "verified": false,
+          "confidence": "low",
+          "lifecycle": "New",
+          "changed": true,
+          "change": "New high-signal event entered the brief."
+        }
+      ],
+      "lastSeen": "2026-12-23T17:22:03.957942+00:00",
+      "cat": "World",
+      "latestTitle": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
+      "latestSummary": "Georgia was one of the few countries where commercial surrogacy - the practice of allowing women to be paid to carry someone else's child - was legal. That all changed on 10 December, when Georgia's government-dominated parliament voted to ban all forms of surrogacy, citing concerns over the risks of exploitation and because of objections from the Orthodox Church.",
+      "why": "This matters because it could affect economic conditions, trade, technology, public systems or international decisions.",
+      "url": "https://www.bbc.co.uk/news/articles/cw7727lxj6v6o?at_medium=RSS&at_campaign=rss"
     }
   },
-  "updated": "2026-12-23T10:09:56.676682+00:00"
+  "updated": "2026-12-23T17:22:03.957942+00:00"
 }
