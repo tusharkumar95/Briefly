@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-23T02:25:45.071649+00:00",
+  "updated": "2026-12-23T10:09:56.676682+00:00",
   "engine": "Briefly Intelligence v2",
   "editor": "Jarvis verified when evidence supports it; source-backed fallback otherwise",
   "windowHours": 24,
   "coverage": {
     "rawCandidates": 80,
     "nonNoiseCandidates": 80,
-    "officialOrPrimaryCandidates": 19,
+    "officialOrPrimaryCandidates": 22,
     "enrichedCandidates": 75,
-    "readableCandidates": 53,
-    "eventClusters": 53,
-    "materialEvents": 28,
+    "readableCandidates": 51,
+    "eventClusters": 51,
+    "materialEvents": 25,
     "selectedEvents": 7,
-    "seededStories": 6,
-    "corroboratedStories": 4,
-    "addedCorroboratingSources": 7
+    "seededStories": 7,
+    "corroboratedStories": 6,
+    "addedCorroboratingSources": 10
   },
   "stories": [
     {
@@ -24,14 +24,14 @@
       "categories": [
         "Canada"
       ],
-      "title": "Bank branches in Canada face cash shortages after government cyber‑attack advisory",
+      "title": "Bank branches run out of cash after government cyber‑attack advisory",
       "publishedAt": "2026-12-23T01:40:25+00:00",
-      "importanceScore": 16.4,
-      "sourceCount": 2,
+      "importanceScore": 16.2,
+      "sourceCount": 3,
       "source": "globalnews.ca",
       "url": "https://globalnews.ca/news/12203704/canada-bank-cash-shortages-emergency-adviceberattack-warning/",
-      "summary": "Following a federal recommendation that Canadians keep several days’ worth of cash on hand in case cyberattacks disrupt digital payment systems, multiple bank branches across the country reported cash shortages. Viewers and readers reported difficulty withdrawing cash, some branches ran out entirely or offered limited denominations. An Ottawa Royal Bank branch ran out of cash last week, then increased deliveries, and similar reports emerged in Kelowna, B.C.",
-      "why": "The shortage limits consumers’ ability to obtain cash for everyday needs during a potential cyber‑incident.",
+      "summary": "Following a federal advisory urging Canadians to keep several days’ worth of cash on hand in case cyber‑attacks disrupt digital payments, a number of bank branches across Canada reported cash shortages. A Royal Bank teller in Ottawa confirmed his branch ran out of cash last week after a surge in withdrawals, but later received additional cash deliveries to restore service, and similar reports emerged in Kelowna, B.C.",
+      "why": "The shortage shows how sudden spikes in cash demand can strain bank operations and limit consumers’ ability to meet everyday expenses.",
       "confidence": "high",
       "verified": true,
       "editor": "Jarvis",
@@ -42,62 +42,72 @@
           "publishedAt": "2026-12-23T01:40:25+00:00"
         },
         {
-          "name": "unpublished.ca",
+          "name": "Global News",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNb2RhdDJ3d0V1MGdMM002eE5pTkJTU2pEYlJDTXY1SlNnS2kzRDNFTzB6N2ZGLTVFa3N0UElydEVqWEJ0WWtmQ29iTTVjUHRBMXNfZnNOUXhDTlVOWjlPaEpmdlVwNGNZcVRDZEc0SGNKUDRFbkdPLV9XTmNnRzB2MGtjQ3JSN1QwMjUzYlA5eEk3SHVsUXU2eml4RDV6QQ?oc=5",
+          "publishedAt": "2026-12-23T01:40:25+00:00"
+        },
+        {
+          "name": "https://unpublished.ca/",
           "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORy1ybUUzMzB1ZEd1aFF3ZTNwVEtBeVR4NExlR2hfT1NTNnM1Tzh5SDNYLWE1VHRPcy1TTTJHZ1BvdkNaNV91VnhSUFdIai1FQXRNTUk4TUZDNFRpMkJjLXJyWG00UHVuSFJvUHRtM0kwWXkxRG9hb29vcXNvRkxTMGtVVHplUnBTd0lpRGU1cVlqS0x3dk9xVmdDb1Z6cEtxWDFjQWVMZFMtbjBHWmJSM2pDb3dZQ1lnLTZIM0lraW0zWldjc2dyd29B?oc=5",
           "publishedAt": "2026-12-23T02:06:36+00:00"
         }
       ],
       "firstSeen": "2026-12-23T01:40:25+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-23T02:25:45.071649+00:00",
+      "status": "Updated",
+      "lastChecked": "2026-12-23T10:09:56.676682+00:00",
       "corroborated": true,
-      "corroboratingSourcesAdded": 1,
+      "corroboratingSourcesAdded": 2,
       "sourceQuality": "tier-2",
       "trustedSourceCount": 0,
       "primarySourceCount": 0,
       "verificationScope": "strong-source-or-corroborated",
+      "previousTitle": "Bank branches in Canada face cash shortages after government cyber‑attack advisory",
+      "previousSummary": "Following a federal recommendation that Canadians keep several days’ worth of cash on hand in case cyberattacks disrupt digital payment systems, multiple bank branches across the country reported cash shortages. Viewers and readers reported difficulty withdrawing cash, some branches ran out entirely or offered limited denominations. An Ottawa Royal Bank branch ran out of cash last week, then increased deliveries, and similar reports emerged in Kelowna, B.C.",
+      "previousPublishedAt": "2026-12-23T01:40:25+00:00",
+      "previousSourceCount": 2,
+      "previousImportanceScore": 16.4,
       "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
+      "change": "1 additional source now support this event.",
+      "lifecycle": "Updated"
     },
     {
-      "id": "6333b040983e90",
+      "id": "2113c9e59bd433",
       "cat": "World",
       "icon": "🌍",
       "categories": [
         "World"
       ],
-      "title": "Russia and Ukraine step up bridge attacks ahead of first Christmas ceasefire",
-      "publishedAt": "2026-12-22T21:32:03+00:00",
-      "importanceScore": 15.9,
+      "title": "Russian strikes kill at least 10, injure dozens ahead of ceasefire",
+      "publishedAt": "2026-12-23T09:23:59+00:00",
+      "importanceScore": 15.6,
       "sourceCount": 3,
       "source": "feeds.bbci.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-      "summary": "In the days before the first of three 48‑hour ceasefires that begin Wednesday night, both sides increased strikes on bridges. Traffic was suspended on a bridge linking Russian‑occupied mainland Ukraine to Crimea after ten drones hit it, according to Moscow‑installed governor Vladimir Saldo. Repeated missile strikes have also partly cut off the larger Kerch bridge to the Russian mainland, and a Russian air attack on Zaporizhzhia killed six people, Ukrainian officials said.",
-      "why": "The attacks disrupt civilian movement and risk undermining the upcoming ceasefire.",
+      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "summary": "Ukrainian authorities reported that Russian air and drone attacks on Kyiv, Zaporizhzhia and Dnipro killed at least 10 people and injured roughly two dozen. In Zaporizhzhia a second overnight drone strike set a vehicle on fire between residential buildings after an earlier strike killed two people outside a supermarket. The attacks disrupted electricity, heating and water supplies, cutting power to about 360,000 families.",
+      "why": "The attacks occur just before the start of a scheduled 48‑hour ceasefire, highlighting risks to civilians and critical infrastructure.",
       "confidence": "high",
       "verified": true,
       "editor": "Jarvis",
       "sources": [
         {
           "name": "feeds.bbci.co.uk",
-          "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-22T21:32:03+00:00"
+          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-23T09:23:59+00:00"
         },
         {
           "name": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NT0JGOGQwWk9vWVk4S3RWNmJnempiUFFNOXVjdkpEWTBGdU04c0l1Q1pkZHFnY2pZWmI2Wnc1TlNBR1ZsS3JXXzZJeG96bUJJV0tERXJTaE5JRlU?oc=5",
-          "publishedAt": "2026-12-22T21:32:03+00:00"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03QklpT2dhR2JGa3JHLUdjSEQxaFkzNVFJeHZCRE1QejUtUDhkSnZGejFDRFNSeGtNaDRVTTFkZFFweFQ1S2tHNW1XMU0xMEdleWdqVzBXZkNHSXM?oc=5",
+          "publishedAt": "2026-12-23T07:21:26+00:00"
         },
         {
-          "name": "Nieuwskoerier.nl",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRWdtOUdLdV9idW9YOV9zYnNHcnI0YnU0eEZvZFBHMnNzTnZycDRYLWNfcmN5MERWdzZtdlVQTno1LWRSTFkwYnFaNWxaaXRWUmJyU3ppTV9Ra1NTUlBnQTR1TWE0NV9EVmRmT2JDZDVaMU5DRW0ydW9FT0dQVnlXQjZPdjlhRExmeWU1T2xNU21ja0d5N2pKVjhKdzRvdEFXU2pKenB5NDRDaWFrRjlxMGF5UHBpdE5oSnZCT1FR?oc=5",
-          "publishedAt": "2026-12-22T15:18:27+00:00"
+          "name": "Yahoo",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWEltcHhSN2JxQ01DUWlQckV0RVE5dEgxRHdGYU9WT20yZDJ5dXNmX3M4TmtsdkIyY2RuMHdIR2YyVDFkOThKTXlfZ3Q5cjU3cXFLaDJYdFpxVF9VX0xkMm42aGx0QXVDNm9HamkyTEt1TmxIQlNPUVkzb0F5RmRGVHdtZ1BIUGljeDhuYVBRdU4?oc=5",
+          "publishedAt": "2026-12-23T09:31:51+00:00"
         }
       ],
-      "firstSeen": "2026-12-22T21:32:03+00:00",
+      "firstSeen": "2026-12-23T09:23:59+00:00",
       "status": "New",
-      "lastChecked": "2026-12-23T02:25:45.071649+00:00",
+      "lastChecked": "2026-12-23T10:09:56.676682+00:00",
       "corroborated": true,
       "corroboratingSourcesAdded": 2,
       "sourceQuality": "tier-1",
@@ -109,74 +119,143 @@
       "lifecycle": "New"
     },
     {
-      "id": "05eeeed5a3b2d3",
+      "id": "6387d7208ca700",
       "cat": "World",
       "icon": "🌍",
       "categories": [
         "World"
       ],
-      "title": "China and EU criticise US move to restrict AI chip exports",
-      "publishedAt": "2026-12-22T14:38:28+00:00",
-      "importanceScore": 14.9,
-      "sourceCount": 3,
-      "source": "feeds.bbci.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "summary": "China and the European Union have criticised new US laws that will restrict overseas sales of America's most advanced AI chips following the Nvidia scandal. US lawmakers are concerned chips are being illegally diverted to China after Nvidia boss, Jensen Huang, said revealed he had an affair with a businesswoman suspected of being a Chinese spy.",
-      "why": "Trade developments can affect currencies, business costs, market access and the external balance of the economies involved.",
+      "title": "Lebanon Faces Deeper Contraction as Conflict Persists without Policy Buffers",
+      "publishedAt": "2026-12-22T10:39:12+00:00",
+      "importanceScore": 15.3,
+      "sourceCount": 2,
+      "source": "World Bank Group",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQX2l3QS1tV25aSVF1dVZfaDhYdjdmTS15SEZjTHMtVWRpYTNwN2NZMzNiTVJVSmtmbUM2WDhvdk10UzZDdFBxSEFYR29UeHZhMDd3bEt2WmFDdmt2Y1UwWHR2SUhxZVNzOFNQb1NUb0ZBQm5HS2IzQzZ3Qll5V2d3Rk9aN3hxekYyMkVhdnpnb3RabHo0NmRTWEVGZ19odEFyaXluTG1KcFBrTHJDbGljTFBOZVJ3UVpfNVhVUFJSQm8zVGl4TGNxSVpzSThxRmFv?oc=5",
+      "summary": "Your request was blocked by our security system to protect against potential threats. Block Details: Your request was automatically blocked because it matched a pattern we use to protect against security threats.",
+      "why": "This matters because it could affect economic conditions, trade, technology, public systems or international decisions.",
       "confidence": "low",
       "verified": false,
       "editor": "Source-backed fallback",
       "sources": [
         {
-          "name": "feeds.bbci.co.uk",
-          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-22T14:38:28+00:00"
+          "name": "World Bank Group",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQX2l3QS1tV25aSVF1dVZfaDhYdjdmTS15SEZjTHMtVWRpYTNwN2NZMzNiTVJVSmtmbUM2WDhvdk10UzZDdFBxSEFYR29UeHZhMDd3bEt2WmFDdmt2Y1UwWHR2SUhxZVNzOFNQb1NUb0ZBQm5HS2IzQzZ3Qll5V2d3Rk9aN3hxekYyMkVhdnpnb3RabHo0NmRTWEVGZ19odEFyaXluTG1KcFBrTHJDbGljTFBOZVJ3UVpfNVhVUFJSQm8zVGl4TGNxSVpzSThxRmFv?oc=5",
+          "publishedAt": "2026-12-22T10:39:12+00:00"
         },
         {
-          "name": "The Irish Times",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVUQtSUcwU3dpZkl1bVk5YlZObFhFcG5JRTB0TDZoelVqMEtYMzl5TW9iOUM3bjdKNXI5WEpodWlsMjVWZS04ZUx6M1ZZZmlxVmZxUGNyZjhiYnRJNHk2SzYySFBMUFlSd0ZaZEU1RzNwX3BpOXZYamx3cDBxOWpSYjcyZkdTTkdDVGUxV2NqZDN3UnFRRHhZbjRHVGpqdUpXcXBWeVBfMDg2NV9pRzNvQkN3N3VsNzA2ZzRnbTVtRGVuVm5hV1E?oc=5",
-          "publishedAt": "2026-12-22T18:04:03+00:00"
-        },
-        {
-          "name": "Vanguard News",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQb3JmMzBWdWgwYzIzT2RhWHI1emc3TjVxZng4bVpIaDU1LUJYYkU1Z052N0xReEVyQ3g3VUJ3ODNQWmZKTUwtWDRkd2xoZ3VvYjF1UmFtdDgwX21lYWx1dl9keGdnR096ZHd2UVJudC1QZlduUkNKMkU1YnVUV0lraGFLcTRqTFJyMzZtN3pmMmlQTTE1SndING5iTEtzMVnSAaQBQVVfeXFMTTY2UkREajBQRnp5LU9fSTZPTXpYUklDaUJNM3dyajV3S2hkSVVaaUlSbVB4aEE5ZTFSeG50bGR2LVNQb2o0X3dnU2NSY0J0YU1MaVFjUUpOcXRrNF8tNVBKdzc4Sm92R0c5cmd1X0Q4akJ1Ml82M3RWdkVJRS1VT1pQZGFfSXVjblhsNWljanVrV19nbGE1WVZDYzhGSnVCRGZqY20?oc=5",
-          "publishedAt": "2026-12-22T17:05:28+00:00"
+          "name": "Traders Union",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSnZwVXZRdVA3UHBnU0xCMExpOEFoSmljYmpnemgxNTRnN2MxQUpJU3ZOSGhSVTB4ejR0OGkzY3RWQ1NCYWpsX1BJbFU1Nm9RdVR3cWwzZWM0RlN5VXNxbnQyczc4eUFBWmcyMnV4VnVBVlhYcEx0a1pKVFNJWFczanVCcWhLSFpPRDdIQTlNcFNZaV9CWjI2TE5n?oc=5",
+          "publishedAt": "2026-12-22T10:23:59+00:00"
         }
       ],
-      "firstSeen": "2026-12-22T14:38:28+00:00",
-      "status": "Updated",
-      "lastChecked": "2026-12-23T02:25:45.071649+00:00",
+      "firstSeen": "2026-12-22T10:39:12+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-23T10:09:56.676682+00:00",
       "corroborated": true,
-      "corroboratingSourcesAdded": 2,
-      "sourceQuality": "tier-1",
+      "corroboratingSourcesAdded": 1,
+      "sourceQuality": "primary",
       "trustedSourceCount": 1,
+      "primarySourceCount": 1,
+      "verificationScope": "source-backed",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
+    },
+    {
+      "id": "4b30cb21a98c3f",
+      "cat": "Indian Markets",
+      "icon": "IN",
+      "categories": [
+        "Indian Markets"
+      ],
+      "title": "FIIs withdraw over Rs 10,000 crore each from 6 sectors in CY26; power, oil and auto among them",
+      "publishedAt": "2026-12-23T08:01:50+00:00",
+      "importanceScore": 13.9,
+      "sourceCount": 2,
+      "source": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/fiis-withdraw-over-rs-10000-crore-each-from-6-sectors-in-cy26-power-oil-and-auto-among-them/slideshow/136975039.cms",
+      "summary": "Around six sectors saw a withdrawal of over Rs 10,000 crore in the said time period. (Data for December month taken till December 15) Oil, Gas & Consumable Fuels sector saw the highest withdrawal in the current calendar year so far at Rs 40,778 crore.",
+      "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
+      "confidence": "low",
+      "verified": false,
+      "editor": "Source-backed fallback",
+      "sources": [
+        {
+          "name": "economictimes.indiatimes.com",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/fiis-withdraw-over-rs-10000-crore-each-from-6-sectors-in-cy26-power-oil-and-auto-among-them/slideshow/136975039.cms",
+          "publishedAt": "2026-12-23T08:01:50+00:00"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOY01COXJwbDZuWVUzTmxQVlZiVXhjNkRwLWl2VTEzdk9XRWZMbnBBMlk4RVpSQnRhVUNaakQ4ZFNfV0ZwRjhvRTNuUi1pM3RIRDQ1c3dFRktDeXBwZ3pCR1BGNG9pelJydVFKUWswN0V5bjdSRTA4ak5KQl9ZNmVDWHVsaGNpczVVaFdSNEJGRW9PV3ZvMUdaMHo3TVQtR0prLUw3MlBsM3FQalBQbWY1cFlQVGxHTGlEOGdQNnJhckNWNlc2NDN0RDNrSkx0QmRvN09pTEIzMTBpaUFUTV9TY2I0el9GMmdpdE9jMkozUURKdFNveVZMRERTVlF3NzZlMlZ6ZkRBdGVuZVk?oc=5",
+          "publishedAt": "2026-12-23T08:26:15+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-23T08:01:50+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-23T10:09:56.676682+00:00",
+      "corroborated": true,
+      "corroboratingSourcesAdded": 1,
+      "sourceQuality": "tier-2",
+      "trustedSourceCount": 0,
       "primarySourceCount": 0,
       "verificationScope": "source-backed",
-      "previousTitle": "China and EU criticize US AI chip export restrictions",
-      "previousSummary": "The United States passed legislation that tightens export controls on its most advanced artificial‑intelligence chips, requiring firms to track shipments and limiting sales to certain foreign markets. China and the European Union publicly criticised the measures, saying they could disrupt trade and strain alliances. The bill was introduced after a reported scandal involving Nvidia CEO Jensen Huang and a suspected Chinese spy, which lawmakers said highlighted concerns about illicit chip diversion.",
-      "previousPublishedAt": "2026-12-22T14:38:28+00:00",
-      "previousSourceCount": 3,
-      "previousImportanceScore": 14.9,
-      "changed": false,
-      "change": "No material change since the previous brief.",
-      "lifecycle": "Continuing"
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
+    },
+    {
+      "id": "5e9997a5f28886",
+      "cat": "World",
+      "icon": "🌍",
+      "categories": [
+        "World"
+      ],
+      "title": "More Food, More Jobs, More Hope: World Bank Expands Support for Sudanese Families",
+      "publishedAt": "2026-12-22T11:36:11+00:00",
+      "importanceScore": 13.2,
+      "sourceCount": 1,
+      "source": "World Bank Group",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPb2hlQXhvVF9uTE1BUUo3NHJVeDgwNnpNd3BPbFlrdXJVckh0a004enlCYkhybFZCUDR2akxlblJSNWJPR0N1WkRsc2s2MkVSZUgtVGxTekN6QllCbTVneVJOY19OQlgzdVZaNXJvdlFMcFdUaU8wT0pCekJqd2ZQVGRDV0JBWi1IbGNpbzdBX3d5VGo4R21XbGtKZ3RTRC04cGx0aUJ0VEJfVTdVcDl1LTFtY09SS2xDMkF2dUk1ajI0bGJ1aEF0VWlnMDBCWk5Xcldn?oc=5",
+      "summary": "Your request was blocked by our security system to protect against potential threats. Block Details: Your request was automatically blocked because it matched a pattern we use to protect against security threats.",
+      "why": "Changes in the global growth outlook can affect markets, trade, borrowing conditions and business investment across countries.",
+      "confidence": "low",
+      "verified": false,
+      "editor": "Source-backed fallback",
+      "sources": [
+        {
+          "name": "World Bank Group",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPb2hlQXhvVF9uTE1BUUo3NHJVeDgwNnpNd3BPbFlrdXJVckh0a004enlCYkhybFZCUDR2akxlblJSNWJPR0N1WkRsc2s2MkVSZUgtVGxTekN6QllCbTVneVJOY19OQlgzdVZaNXJvdlFMcFdUaU8wT0pCekJqd2ZQVGRDV0JBWi1IbGNpbzdBX3d5VGo4R21XbGtKZ3RTRC04cGx0aUJ0VEJfVTdVcDl1LTFtY09SS2xDMkF2dUk1ajI0bGJ1aEF0VWlnMDBCWk5Xcldn?oc=5",
+          "publishedAt": "2026-12-22T11:36:11+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-22T11:36:11+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-23T10:09:56.676682+00:00",
+      "sourceQuality": "primary",
+      "trustedSourceCount": 1,
+      "primarySourceCount": 1,
+      "verificationScope": "source-backed",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
     }
   ],
   "jarvisEditedCount": 2,
-  "finalRejectedCount": 3,
-  "previousUpdated": "2026-12-22T22:00:12.257590+00:00",
+  "finalRejectedCount": 2,
+  "previousUpdated": "2026-12-23T02:25:45.071649+00:00",
   "changeSummary": {
-    "new": 2,
-    "updated": 0,
-    "continuing": 1
+    "new": 4,
+    "updated": 1,
+    "continuing": 0
   },
   "sourceQualityModel": "primary / tier-1 / tier-2 / general",
   "verificationPolicy": "Verified requires tier-1/primary evidence or at least two distinct sources.",
   "history": {
-    "availableFrom": "2026-12-20T06:24:21.146360+00:00",
-    "updated": "2026-12-23T02:25:45.071649+00:00",
+    "availableFrom": "2026-12-20T13:24:13.264407+00:00",
+    "updated": "2026-12-23T10:09:56.676682+00:00",
     "snapshotCount": 12,
-    "eventCount": 73,
+    "eventCount": 71,
     "retentionHours": 72
   }
 }
