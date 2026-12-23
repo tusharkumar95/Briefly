@@ -1,22 +1,65 @@
 {
-  "updated": "2026-12-23T17:22:03.957942+00:00",
+  "updated": "2026-12-23T23:00:45.768001+00:00",
   "engine": "Briefly Intelligence v2",
   "editor": "Jarvis verified when evidence supports it; source-backed fallback otherwise",
   "windowHours": 24,
   "coverage": {
     "rawCandidates": 80,
     "nonNoiseCandidates": 80,
-    "officialOrPrimaryCandidates": 16,
+    "officialOrPrimaryCandidates": 15,
     "enrichedCandidates": 76,
-    "readableCandidates": 52,
-    "eventClusters": 52,
-    "materialEvents": 30,
+    "readableCandidates": 48,
+    "eventClusters": 48,
+    "materialEvents": 29,
     "selectedEvents": 9,
     "seededStories": 8,
-    "corroboratedStories": 3,
-    "addedCorroboratingSources": 5
+    "corroboratedStories": 5,
+    "addedCorroboratingSources": 7
   },
   "stories": [
+    {
+      "id": "d8665e0331a910",
+      "cat": "Canada",
+      "icon": "🇨🇦",
+      "categories": [
+        "Canada"
+      ],
+      "title": "Canadian GDP rises 0.2% in October, driven by resource extraction rebound",
+      "publishedAt": "2026-12-23T14:10:23+00:00",
+      "importanceScore": 15.8,
+      "sourceCount": 2,
+      "source": "cbc.ca",
+      "url": "https://www.cbc.ca/news/business/gdp-october-statcan-9.7472883?cmp=rss",
+      "summary": "Statistics Canada reported that real gross domestic product grew 0.2 % in October, reversing a 0.3 % decline in September. The gain was led by the mining, quarry and oil‑and‑gas sector, which posted a 3.2 % monthly increase—the strongest since December 2020—after maintenance at oilsands facilities ended. Forecasters say the slowing momentum may keep the Bank of Canada from raising rates in early 2027.",
+      "why": "The data shape expectations for monetary policy and highlight the resource sector’s role in short‑term growth.",
+      "confidence": "high",
+      "verified": true,
+      "editor": "Jarvis",
+      "sources": [
+        {
+          "name": "cbc.ca",
+          "url": "https://www.cbc.ca/news/business/gdp-october-statcan-9.7472883?cmp=rss",
+          "publishedAt": "2026-12-23T14:10:23+00:00"
+        },
+        {
+          "name": "CBC",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE11RHZMUFk2VGlKR0NSU19hRkdCVVFwTHNBaXVodHFuVEpjRml5YnZZUTJpVk9JNGg3T3czRm40NW9EQjB5NElCY0xISW84S21yWVdvM1R6MUY1X0UzVzFLWlFLbWtsYVE0eWxPbjVpUQ?oc=5",
+          "publishedAt": "2026-12-23T20:13:33+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-23T14:10:23+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-23T23:00:45.768001+00:00",
+      "corroborated": true,
+      "corroboratingSourcesAdded": 1,
+      "sourceQuality": "tier-1",
+      "trustedSourceCount": 2,
+      "primarySourceCount": 0,
+      "verificationScope": "strong-source-or-corroborated",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
+    },
     {
       "id": "2113c9e59bd433",
       "cat": "World",
@@ -24,51 +67,147 @@
       "categories": [
         "World"
       ],
-      "title": "Russian air attacks kill at least 14 in Ukraine ahead of ceasefire",
-      "publishedAt": "2026-12-23T13:37:26+00:00",
-      "importanceScore": 15.6,
+      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+      "publishedAt": "2026-12-23T18:43:15+00:00",
+      "importanceScore": 14.6,
       "sourceCount": 3,
       "source": "feeds.bbci.co.uk",
       "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-      "summary": "Ukrainian authorities said Russian air strikes on Kyiv, Zaporizhzhia and Dnipro killed at least 14 people and injured roughly two dozen. In Kyiv a wave of drones was followed by at least a dozen ballistic missiles, and a road strike in the Podilskyi district killed four people and set 14 cars on fire. In Zaporizhzhia a drone hit an apartment building, killing seven, including a mother and her two daughters.",
-      "why": "The attacks increase civilian risk just as a 48‑hour ceasefire was scheduled to start.",
-      "confidence": "high",
-      "verified": true,
-      "editor": "Jarvis",
+      "summary": "At least 14 people have been killed and two dozen injured in Russian air attacks on Kyiv, Zaporizhzhia and Dnipro, according to Ukrainian authorities, ahead of the first of three 48-hour ceasefires set to begin on Wednesday night. \"It is important that the world not remain silent about yet another Russian war crime – killings and destruction ahead of Christmas,\" Ukrainian President Volodymyr Zelensky said.",
+      "why": "This matters because it could affect economic conditions, trade, technology, public systems or international decisions.",
+      "confidence": "low",
+      "verified": false,
+      "editor": "Source-backed fallback",
       "sources": [
         {
           "name": "feeds.bbci.co.uk",
           "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-23T13:37:26+00:00"
+          "publishedAt": "2026-12-23T18:43:15+00:00"
         },
         {
           "name": "BBC",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03QklpT2dhR2JGa3JHLUdjSEQxaFkzNVFJeHZCRE1QejUtUDhkSnZGejFDRFNSeGtNaDRVTTFkZFFweFQ1S2tHNW1XMU0xMEdleWdqVzBXZkNHSXM?oc=5",
-          "publishedAt": "2026-12-23T13:37:26+00:00"
+          "publishedAt": "2026-12-23T18:43:15+00:00"
         },
         {
-          "name": "RFI",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMUFwYkR2TXJaYmpHdjJpTlBXTEV1ZUdGQ1hXMDBEWFAwUDRyLTZHN3ktdjFVQlNRWlpobEFhOHphRGJQaDNMNHROQ2NnV0xxX25kVXJnVHpqbWhuc3VPb2RVV3JvbkdJSjc4TWpGUDRMUEMtYU9NWTdjTjg1VF9rZmVHOVg3M1pHTVBqWTdqVEhUT0UyeHhMN29WMjBFcFc0NnR3cUVWcHNsMHBvTm5RUjh4V1dCb3VuQ1I4?oc=5",
-          "publishedAt": "2026-12-23T15:55:53+00:00"
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
+          "publishedAt": "2026-12-23T21:18:44+00:00"
         }
       ],
       "firstSeen": "2026-12-23T09:23:59+00:00",
       "status": "Updated",
-      "lastChecked": "2026-12-23T17:22:03.957942+00:00",
+      "lastChecked": "2026-12-23T23:00:45.768001+00:00",
       "corroborated": true,
       "corroboratingSourcesAdded": 2,
       "sourceQuality": "tier-1",
-      "trustedSourceCount": 2,
+      "trustedSourceCount": 3,
       "primarySourceCount": 0,
-      "verificationScope": "strong-source-or-corroborated",
-      "previousTitle": "Russian strikes kill at least 10, injure dozens ahead of ceasefire",
-      "previousSummary": "Ukrainian authorities reported that Russian air and drone attacks on Kyiv, Zaporizhzhia and Dnipro killed at least 10 people and injured roughly two dozen. In Zaporizhzhia a second overnight drone strike set a vehicle on fire between residential buildings after an earlier strike killed two people outside a supermarket. The attacks disrupted electricity, heating and water supplies, cutting power to about 360,000 families.",
-      "previousPublishedAt": "2026-12-23T09:23:59+00:00",
+      "verificationScope": "source-backed",
+      "previousTitle": "Russian air attacks kill at least 14 in Ukraine ahead of ceasefire",
+      "previousSummary": "Ukrainian authorities said Russian air strikes on Kyiv, Zaporizhzhia and Dnipro killed at least 14 people and injured roughly two dozen. In Kyiv a wave of drones was followed by at least a dozen ballistic missiles, and a road strike in the Podilskyi district killed four people and set 14 cars on fire. In Zaporizhzhia a drone hit an apartment building, killing seven, including a mother and her two daughters.",
+      "previousPublishedAt": "2026-12-23T13:37:26+00:00",
       "previousSourceCount": 3,
       "previousImportanceScore": 15.6,
       "changed": true,
       "change": "Material details changed since the previous brief.",
       "lifecycle": "Updated"
+    },
+    {
+      "id": "c6275c335e272f",
+      "cat": "AI",
+      "icon": "✦",
+      "categories": [
+        "AI"
+      ],
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "publishedAt": "2026-12-23T16:43:29+00:00",
+      "importanceScore": 14.4,
+      "sourceCount": 3,
+      "source": "techcrunch.com",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "summary": "Internet infrastructure provider Cloudflare says that calls to its cyberattack response team have increased by 3,000% since December 1, as hackers increasingly use autonomous AI tools to carry out their attacks. Cloudflare revealed the new data in a blog post, where it explains that it’s been tracking the increase in incident response calls via its REACT Incident Response Unit .",
+      "why": "This matters because it could change AI capabilities, costs, adoption, regulation or competitive positioning.",
+      "confidence": "low",
+      "verified": false,
+      "editor": "Source-backed fallback",
+      "sources": [
+        {
+          "name": "techcrunch.com",
+          "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+          "publishedAt": "2026-12-23T16:43:29+00:00"
+        },
+        {
+          "name": "news.lavx.hu",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNejROdlVoaUJOeTRyTDhJMkdaU0Z5UjUzUHljQUdGREhRejE3V3dIMDM4WVRfS0JnUksyN1ZjRFZ2WkNPLUtvOTd0NWdWckRrRVJ2Z1JrUThoMVpFWWktZlNwVlVwTnhiOGV1UzBZWWFTeG02QWtMUVpQc0lpS3RWQ3ZBeDJpQjU4dmhjWFB3ekdBRTFsRHJSWUM4eFRaOGlSb2UwbE1QQkY2clJJVGtJb3dLWTBsWVhZ?oc=5",
+          "publishedAt": "2026-12-23T22:00:51+00:00"
+        },
+        {
+          "name": "AI Weekly",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYTl6dFVTZ28wRVRSR1FsV1dBSU5kTnVHTUtUaktlX0tlRkdsdVk5SjNockdRSkdaMk9wd2NqMmxHZ2xVcXZlZll1RUtHTUp6YVBETzBCM0NzM2dTQ2FWYjQwWkFjckt1cF9xeUVYYmE4Zzh1eDZ4MWN2RmEyalJzZlVlNkN1dE5pRjRZQ3JNYw?oc=5",
+          "publishedAt": "2026-12-23T21:28:37+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-23T16:43:29+00:00",
+      "status": "Updated",
+      "lastChecked": "2026-12-23T23:00:45.768001+00:00",
+      "corroborated": true,
+      "corroboratingSourcesAdded": 2,
+      "sourceQuality": "tier-2",
+      "trustedSourceCount": 0,
+      "primarySourceCount": 0,
+      "verificationScope": "source-backed",
+      "previousTitle": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "previousSummary": "Internet infrastructure provider Cloudflare says that calls to its cyberattack response team have increased by 3,000% since December 1, as hackers increasingly use autonomous AI tools to carry out their attacks. Cloudflare revealed the new data in a blog post, where it explains that it’s been tracking the increase in incident response calls via its REACT Incident Response Unit .",
+      "previousPublishedAt": "2026-12-23T16:43:29+00:00",
+      "previousSourceCount": 1,
+      "previousImportanceScore": 13.8,
+      "changed": true,
+      "change": "2 additional sources now support this event.",
+      "lifecycle": "Updated"
+    },
+    {
+      "id": "e69fd4846aa693",
+      "cat": "Indian Markets",
+      "icon": "IN",
+      "categories": [
+        "Indian Markets"
+      ],
+      "title": "US stocks end higher on Nvidia gains, market choppy after inflation data",
+      "publishedAt": "2026-12-23T21:06:28+00:00",
+      "importanceScore": 13.8,
+      "sourceCount": 2,
+      "source": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-end-higher-on-nvidia-but-trade-choppy-as-inflation-data-spurs-caution/articleshow/136996086.cms",
+      "summary": "Wall Street’s main indexes finished higher on Wednesday, driven by a 4.4% rise in Nvidia and gains across chipmakers that lifted the broader chips index 1.7%. The market was volatile, with the latest inflation reading prompting expectations that the Federal Reserve will tighten monetary policy further next year. Technology stocks on the S&P 500 rose about 1.35% after a prior sell‑off, while other megacaps were mixed.",
+      "why": "Inflation data can shift expectations for central-bank interest rates, bond yields, borrowing costs and household purchasing power.",
+      "confidence": "high",
+      "verified": true,
+      "editor": "Jarvis",
+      "sources": [
+        {
+          "name": "economictimes.indiatimes.com",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-end-higher-on-nvidia-but-trade-choppy-as-inflation-data-spurs-caution/articleshow/136996086.cms",
+          "publishedAt": "2026-12-23T21:06:28+00:00"
+        },
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZEVSREpmN2pLSVV2VVdkWGNYaENtMWVKeHMycGNhYWp0SGtvUWduWEM0WVhkYzNuazJmc1JBZlMtaXhuSU5jZWNPaFNtNkhwN1JtV3B5cm5sTU1mZ1A1UHU1eHB1NFl3alJJU2tSWVJCM2FOS3pfcFpHVEtlQi04MWZOdExQVWotSDd3dEMtRUw5TjZWMGJqUDl1a2hyNWY5VWt5a0JLd2F2QXpkRU9kOG5aYlN6YW4wZ0N5QlJMRy1vSWFvc0xQaQ?oc=5",
+          "publishedAt": "2026-12-23T11:45:01+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-23T21:06:28+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-23T23:00:45.768001+00:00",
+      "corroborated": true,
+      "corroboratingSourcesAdded": 1,
+      "sourceQuality": "tier-2",
+      "trustedSourceCount": 0,
+      "primarySourceCount": 0,
+      "verificationScope": "strong-source-or-corroborated",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
     },
     {
       "id": "e95c08c934d36c",
@@ -79,7 +218,7 @@
       ],
       "title": "World Bank Group Supports Foundations for Growth, Jobs and Social Protection in Senegal",
       "publishedAt": "2026-12-23T06:41:57+00:00",
-      "importanceScore": 14.2,
+      "importanceScore": 13.2,
       "sourceCount": 1,
       "source": "World Bank Group",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZVFnM3k3Q1RrbWpvX0I3SlBZWU83b1J5QXpnUzFEQnpDbkwtZC0wZFUtZTZYN2tQTU1DbnowVU1QWXU3aXFtSElITi1xQm5TcmppUVJ5MktoX2tCdWJNUWF0MDBXLXhsbGE2OF9nc1V3bDlTSXFPbmNkMl9lSU1reVdSZktsMEtVNzlseG9sMkh3Y04xN0kxamN4c3VUS1VpRlhCUFNKN1k5dFVnTXlxZFBfa1hCSkJwMlMzY1RlV1Q3R3haWUJZckpDclpsVnY2ekhpWk5TN3U?oc=5",
@@ -96,113 +235,39 @@
         }
       ],
       "firstSeen": "2026-12-23T06:41:57+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-23T17:22:03.957942+00:00",
+      "status": "Updated",
+      "lastChecked": "2026-12-23T23:00:45.768001+00:00",
       "sourceQuality": "primary",
       "trustedSourceCount": 1,
       "primarySourceCount": 1,
       "verificationScope": "source-backed",
-      "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
+      "previousTitle": "World Bank Group Supports Foundations for Growth, Jobs and Social Protection in Senegal",
+      "previousSummary": "Your request was blocked by our security system to protect against potential threats. Block Details: Your request was automatically blocked because it matched a pattern we use to protect against security threats.",
+      "previousPublishedAt": "2026-12-23T06:41:57+00:00",
+      "previousSourceCount": 1,
+      "previousImportanceScore": 14.2,
+      "changed": false,
+      "change": "No material change since the previous brief.",
+      "lifecycle": "Continuing"
     },
     {
-      "id": "c6275c335e272f",
-      "cat": "AI",
-      "icon": "✦",
-      "categories": [
-        "AI"
-      ],
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "publishedAt": "2026-12-23T16:43:29+00:00",
-      "importanceScore": 13.8,
-      "sourceCount": 1,
-      "source": "techcrunch.com",
-      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "summary": "Internet infrastructure provider Cloudflare says that calls to its cyberattack response team have increased by 3,000% since December 1, as hackers increasingly use autonomous AI tools to carry out their attacks. Cloudflare revealed the new data in a blog post, where it explains that it’s been tracking the increase in incident response calls via its REACT Incident Response Unit .",
-      "why": "This matters because it could change AI capabilities, costs, adoption, regulation or competitive positioning.",
-      "confidence": "low",
-      "verified": false,
-      "editor": "Source-backed fallback",
-      "sources": [
-        {
-          "name": "techcrunch.com",
-          "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-          "publishedAt": "2026-12-23T16:43:29+00:00"
-        }
-      ],
-      "firstSeen": "2026-12-23T16:43:29+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-23T17:22:03.957942+00:00",
-      "sourceQuality": "tier-2",
-      "trustedSourceCount": 0,
-      "primarySourceCount": 0,
-      "verificationScope": "source-backed",
-      "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
-    },
-    {
-      "id": "2d4170e334193e",
-      "cat": "Canada",
-      "icon": "🇨🇦",
-      "categories": [
-        "Canada"
-      ],
-      "title": "Russian drone strike hits Canadian diplomat housing in Ukraine, GAC says",
-      "publishedAt": "2026-12-23T17:09:10+00:00",
-      "importanceScore": 13.0,
-      "sourceCount": 2,
-      "source": "globalnews.ca",
-      "url": "https://globalnews.ca/news/12204303/russia-drone-strike-canada-diplomatic-building-kyiv/",
-      "summary": "A Canadian diplomatic building has been hit by a drone strike from Russia in Ukraine , though federal officials say all staff are safe. “We are summoning the Russian ambassador to make this clear.” The strike occurred the same day Ukrainian President Volodymyr Zelenskyy said a Russian missile and drone barrage killed 17 people and wounded dozens of others.",
-      "why": "This matters because it can affect economic growth, prices, employment, borrowing costs or trade decisions.",
-      "confidence": "low",
-      "verified": false,
-      "editor": "Source-backed fallback",
-      "sources": [
-        {
-          "name": "globalnews.ca",
-          "url": "https://globalnews.ca/news/12204303/russia-drone-strike-canada-diplomatic-building-kyiv/",
-          "publishedAt": "2026-12-23T17:09:10+00:00"
-        },
-        {
-          "name": "CBC",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVWpHR1gyRmswbXBvWnJBTTVPSmNyTy14Q0Ewbkdvb0JqZGVReFhrOHpLUUM3WHVlRVRiRU1GRm90d0ZlYTRJa0Q3em9MaVlpemRmMDVjM1hFOTIwYl9RR2ItQTJxRnZ6SU43d3NNUk1hOXdsUFFHS05qS0lGNEQyZmp1U1RWZmJMaXV3OGp0cUZDQQ?oc=5",
-          "publishedAt": "2026-12-23T16:41:15+00:00"
-        }
-      ],
-      "firstSeen": "2026-12-23T17:09:10+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-23T17:22:03.957942+00:00",
-      "corroborated": true,
-      "corroboratingSourcesAdded": 1,
-      "sourceQuality": "tier-1",
-      "trustedSourceCount": 1,
-      "primarySourceCount": 0,
-      "verificationScope": "source-backed",
-      "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
-    },
-    {
-      "id": "010c56f93c774d",
+      "id": "b5435f3f6bac01",
       "cat": "Indian Markets",
       "icon": "IN",
       "categories": [
         "Indian Markets"
       ],
-      "title": "US stocks little changed as data reinforce 2027 Fed rate‑hike outlook",
+      "title": "US Market Highlights: US stocks end higher as Nvidia leads chip rally, inflation concerns keep markets choppy",
       "publishedAt": "2026-12-23T13:21:49+00:00",
       "importanceScore": 12.6,
       "sourceCount": 1,
       "source": "economictimes.indiatimes.com",
       "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-inflation-data-nvidia-news-23rd-december-2026/liveblog/136985721.cms",
-      "summary": "US equities were little changed on Wednesday after consumer‑spending and core‑inflation data reinforced expectations of further Federal Reserve rate hikes in 2027. Investors also evaluated the prospects of a year‑end rally while noting concerns over U.S. chip export curbs and broader geopolitical developments.",
+      "summary": "US Market Highlights: Wall Street ends higher as Nvidia and Broadcom lead a recovery in chip stocks. Rare earth stocks also rally as China weighs fresh export restrictions.",
       "why": "Inflation data can shift expectations for central-bank interest rates, bond yields, borrowing costs and household purchasing power.",
-      "confidence": "medium",
+      "confidence": "low",
       "verified": false,
-      "editor": "Jarvis",
+      "editor": "Source-backed fallback",
       "sources": [
         {
           "name": "economictimes.indiatimes.com",
@@ -212,43 +277,7 @@
       ],
       "firstSeen": "2026-12-23T13:21:49+00:00",
       "status": "New",
-      "lastChecked": "2026-12-23T17:22:03.957942+00:00",
-      "sourceQuality": "tier-2",
-      "trustedSourceCount": 0,
-      "primarySourceCount": 0,
-      "verificationScope": "single-source-reviewed",
-      "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
-    },
-    {
-      "id": "621fe13607888f",
-      "cat": "Indian Markets",
-      "icon": "IN",
-      "categories": [
-        "Indian Markets"
-      ],
-      "title": "Market Trading Guide: Paytm, Medanta among 3 stocks to buy on Thursday for solid returns",
-      "publishedAt": "2026-12-23T16:22:09+00:00",
-      "importanceScore": 12.3,
-      "sourceCount": 1,
-      "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-paytm-medanta-among-3-stocks-to-buy-on-thursday-for-solid-returns/slideshow/136990469.cms",
-      "summary": "Here are 3 stock recommendations for Thursday ASK Automotive has shown a positive reversal on the daily chart after finding support near its rising trendline. The stock formed a strong bullish candle and moved above its 20-day, 50-day and 100-day EMAs, indicating improving buying interest and a recovery in its short- and medium-term price structure.",
-      "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
-      "confidence": "low",
-      "verified": false,
-      "editor": "Source-backed fallback",
-      "sources": [
-        {
-          "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-paytm-medanta-among-3-stocks-to-buy-on-thursday-for-solid-returns/slideshow/136990469.cms",
-          "publishedAt": "2026-12-23T16:22:09+00:00"
-        }
-      ],
-      "firstSeen": "2026-12-23T16:22:09+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-23T17:22:03.957942+00:00",
+      "lastChecked": "2026-12-23T23:00:45.768001+00:00",
       "sourceQuality": "tier-2",
       "trustedSourceCount": 0,
       "primarySourceCount": 0,
@@ -258,35 +287,35 @@
       "lifecycle": "New"
     },
     {
-      "id": "0be458d938c2ca",
-      "cat": "World",
-      "icon": "🌍",
+      "id": "1e1ea451521685",
+      "cat": "Canada",
+      "icon": "🇨🇦",
       "categories": [
-        "World"
+        "Canada"
       ],
-      "title": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
-      "publishedAt": "2026-12-23T00:24:28+00:00",
-      "importanceScore": 11.7,
+      "title": "Moe says Sask. using its relationships to help Ottawa ‘find way’ to U.S. trade deal",
+      "publishedAt": "2026-12-23T22:51:13+00:00",
+      "importanceScore": 11.0,
       "sourceCount": 1,
-      "source": "feeds.bbci.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/cw7727lxj6v6o?at_medium=RSS&at_campaign=rss",
-      "summary": "Georgia was one of the few countries where commercial surrogacy - the practice of allowing women to be paid to carry someone else's child - was legal. That all changed on 10 December, when Georgia's government-dominated parliament voted to ban all forms of surrogacy, citing concerns over the risks of exploitation and because of objections from the Orthodox Church.",
-      "why": "This matters because it could affect economic conditions, trade, technology, public systems or international decisions.",
+      "source": "globalnews.ca",
+      "url": "https://globalnews.ca/news/12201426/moe-says-sask-using-its-relationships-to-help-ottawa-find-way-to-u-s-trade-deal/",
+      "summary": "Saskatchewan Premier Scott Moe says the province is using the relationships it has built to help Ottawa reach a trade agreement with the United States, as steep tariffs continue to hit a slice of the province’s exports. “We’re just trying to find our way to some trade certainty in that reviewed and renewed CUSMA agreement,” Moe said in a year-end interview with Global News’ Vanessa Tiberio.",
+      "why": "Trade developments can affect currencies, business costs, market access and the external balance of the economies involved.",
       "confidence": "low",
       "verified": false,
       "editor": "Source-backed fallback",
       "sources": [
         {
-          "name": "feeds.bbci.co.uk",
-          "url": "https://www.bbc.co.uk/news/articles/cw7727lxj6v6o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-23T00:24:28+00:00"
+          "name": "globalnews.ca",
+          "url": "https://globalnews.ca/news/12201426/moe-says-sask-using-its-relationships-to-help-ottawa-find-way-to-u-s-trade-deal/",
+          "publishedAt": "2026-12-23T22:51:13+00:00"
         }
       ],
-      "firstSeen": "2026-12-23T00:24:28+00:00",
+      "firstSeen": "2026-12-23T22:51:13+00:00",
       "status": "New",
-      "lastChecked": "2026-12-23T17:22:03.957942+00:00",
-      "sourceQuality": "tier-1",
-      "trustedSourceCount": 1,
+      "lastChecked": "2026-12-23T23:00:45.768001+00:00",
+      "sourceQuality": "tier-2",
+      "trustedSourceCount": 0,
       "primarySourceCount": 0,
       "verificationScope": "source-backed",
       "changed": true,
@@ -296,19 +325,19 @@
   ],
   "jarvisEditedCount": 2,
   "finalRejectedCount": 1,
-  "previousUpdated": "2026-12-23T10:09:56.676682+00:00",
+  "previousUpdated": "2026-12-23T17:22:03.957942+00:00",
   "changeSummary": {
-    "new": 6,
-    "updated": 1,
-    "continuing": 0
+    "new": 4,
+    "updated": 2,
+    "continuing": 1
   },
   "sourceQualityModel": "primary / tier-1 / tier-2 / general",
   "verificationPolicy": "Verified requires tier-1/primary evidence or at least two distinct sources.",
   "history": {
-    "availableFrom": "2026-12-20T18:27:53.865847+00:00",
-    "updated": "2026-12-23T17:22:03.957942+00:00",
-    "snapshotCount": 12,
-    "eventCount": 72,
+    "availableFrom": "2026-12-21T02:10:32.969550+00:00",
+    "updated": "2026-12-23T23:00:45.768001+00:00",
+    "snapshotCount": 11,
+    "eventCount": 76,
     "retentionHours": 72
   }
 }
