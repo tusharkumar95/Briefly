@@ -1,32 +1,38 @@
 {
-  "updated": "2026-12-24T03:42:24.806367+00:00",
+  "updated": "2026-12-24T11:57:11.384870+00:00",
   "engine": "Briefly Markets Intelligence v1",
   "policy": "Index direction comes from market data; causal drivers are stated only when collected sources explicitly connect them to the same-direction final move. Otherwise items are labeled context.",
   "markets": {
     "Canada": {
       "label": "Canada",
-      "headline": "TSX climbs to two‑week high as BoC minutes and GDP data boost market",
+      "headline": "TSX rises as Bank of Canada signals pause on rate hikes",
       "direction": "up",
       "move": "S&P/TSX Composite +0.92%",
-      "why": "Bank of Canada minutes signaled a move to the sidelines and Canadian GDP met estimates, both explicitly linked to the market rise.",
+      "why": "BoC minutes indicated the central bank may move to the sidelines, suggesting a pause in rate hikes and easing near‑term rate‑hike worries, which lifted equities.",
       "drivers": [
         {
-          "label": "Canada GDP meets estimates",
-          "detail": "Investing.com Canada explicitly links the same-direction market move to this factor in its market headline.",
+          "label": "the Bank of Canada hinted at a pause",
+          "detail": "kalkine.ca explicitly links the same-direction market move to this factor in its market headline.",
           "kind": "driver"
         },
         {
-          "label": "Bank of Canada minutes",
-          "detail": "BoC minutes signaled a move to the sidelines, supporting equity valuations.",
+          "label": "economic data tempers near-term rate hike worries",
+          "detail": "Kitco explicitly links the same-direction market move to this factor in its market headline.",
+          "kind": "driver"
+        },
+        {
+          "label": "Bank of Canada policy signal",
+          "detail": "Minutes showed the BoC likely to pause rate hikes, prompting equity buying.",
+          "kind": "driver"
+        },
+        {
+          "label": "Big‑bank stocks rally",
+          "detail": "TSX:TD, TSX:BNS and TSX:BMO gained after the BoC hint, supporting the broader index.",
           "kind": "context"
-        },
-        {
-          "label": "GDP meeting estimates",
-          "detail": "Canada GDP came in line with forecasts, reinforcing confidence in the economy.",
-          "kind": "driver"
         }
       ],
       "sectors": [
+        "Financials",
         "Materials",
         "Energy"
       ],
@@ -34,9 +40,9 @@
       "primaryIndex": {
         "symbol": "^GSPTSE",
         "name": "S&P/TSX Composite",
-        "price": 35274.84,
+        "price": 35274.8,
         "previousClose": 34952.2,
-        "change": 322.64,
+        "change": 322.6,
         "changePct": 0.92,
         "currency": "CAD",
         "exchange": "TSI",
@@ -46,6 +52,12 @@
       },
       "secondaryIndex": null,
       "sources": [
+        {
+          "name": "kalkine.ca",
+          "title": "Why Canada's big banks TSX:TD, TSX:BNS and TSX:BMO gained on the S&P/TSX Composite after the Bank of Canada hinted at a pause - kalkine.ca",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNYnd6Vi13Y2w2MjR3UWdMOE5xQ3ZhUkNvX2pxdzRKdGhxeExGSXp1ZG5PcENkeFJyMDdXQU95NGpDNlhpU0RxZzVLa3dzOW9paTF0SWZfOUxNbGIya01wYXpkTTkyZFEwY0h3NHRndF9HeWozNkl3Ym5pU045eDBGQXN6aWRaQmRzcVZIQlJLQWtiLXgxVDNscm9XRDRSSjY1YUp5RTJZcjZQSnpFRi1US29MLVd2emo2aEplOTVXOHdwcHN4UUNDZkJDQmEyTHJYdkpyLTRqV1BBZ0NMQm9QN2hadzNsUWM?oc=5",
+          "publishedAt": "2026-12-24T08:10:00+00:00"
+        },
         {
           "name": "The Globe and Mail",
           "title": "TSX Today: Seabridge Gold Surges 14% and Still Loses Its Crown to This Red-Hot Stock - The Globe and Mail",
@@ -59,16 +71,10 @@
           "publishedAt": "2026-12-23T21:19:21+00:00"
         },
         {
-          "name": "The Globe and Mail",
-          "title": "TSX Today: Is a Santa Claus Rally Finally Taking Shape in Canada? - The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZ3RYVDBlYTU5bmVaYjc4WW83ZVRCTUN4S0lhY3p4Mm5jdzlmc3lHeTlTU2p5aTVYWjRYSXg1Y0FLejFOeGxLTzVWQmE4d1V6bG1PUFhhQ290aEpzSmEtN3FEUDkxQ1pILWpJQXdPRlhESDZCQzRYUE16dWZzdVJ1VVFZRlhhb0h6ZkJrWEtNTVZlcUIyQUdVa2tmNDFUUXhuSlRra2ZRbF9VeFRTMkZmYzNRaFljck1YY25RTnJwQWdqalMyWW9JQm5ybFl5RG8waUYxRDNXdldpT0M1V0Qwb3RGRQ?oc=5",
-          "publishedAt": "2026-12-23T16:37:40+00:00"
-        },
-        {
-          "name": "Investing.com Canada",
-          "title": "TSX ends higher as Canada GDP meets estimates - Investing.com Canada",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRlMtcHpSc1hDMG5GMlVXV29GNTc1V1RyQl9TV3JWc1RKX0lqRlZOMkJQN3FIXy1PTGhVMkVFbDVOOGx4bDFmVl9IamVqQmJNclB6MFNKQWhFQzk2OTJwVGxPOWFuTkxJekdET0ZjVGcxUl9ZcFByQzFsMUs1a3VuejAtcGlYU1VMd0hRQ3J3WExKZ00xaDVaaFJQLU1QeEp6ZFEyS0NDa3lrQ3Z1QXp3?oc=5",
-          "publishedAt": "2026-12-23T22:02:44+00:00"
+          "name": "kalkine.ca",
+          "title": "HOW Did the TSX Climb Back Above 35,000 Ahead of the Christmas Break? - kalkine.ca",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRUNmVzQ1WGZnMHhJX3lYZDRrTzE1dGRWYWtXOTBHRjdsalcxajdoY0dDblVzUjJsaUFjVEJ1eHNSVUNJUXJyQjI3cWhHWU1XcUN4WmxIUWpZM3pOUll5c2JkOVlGMDZ4R3dFQmlqQzlHZ0lQTTNwZkZOTUoyUzNNaW1HXzRrWTNOdTNOUmFJSHZ1RnVoMVpsTnE1MzdJQzZ2UGp3?oc=5",
+          "publishedAt": "2026-12-24T08:10:00+00:00"
         },
         {
           "name": "Kalkine Media",
@@ -77,91 +83,101 @@
           "publishedAt": "2026-12-23T21:48:00+00:00"
         },
         {
-          "name": "Investing.com",
-          "title": "Canada stocks higher at close of trade; S&P/TSX Composite up 0.92% - Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVTNfTHFuRVF0b1hWZ0RkV3RGM0FnUTdpRG1iM2t1TFJ1Rm41UkgtY01CeDBYNk5XRkVkbno4TWVzYnJ0d0MzSzRFdmZnVjFLTWlxem9oTWRkR3NFVjM4OUJQejhNNldWN3MySHR1Y0hGWTJrU2l1TEczSE5qQXE4VmZMakJaeUZpQkFhLUtzWkd2cEN5MUszS2pDbkU1a3BXbjlkNURqbmVkc0JFQVppdnFISFZnUko1Z0E?oc=5",
-          "publishedAt": "2026-12-23T21:34:55+00:00"
+          "name": "Kitco",
+          "title": "TSX climbs as economic data tempers near-term rate hike worries - Kitco",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObTY1NjF1S0xBSkt0X1dyQ2d6eDFkWGdrSEE4MlpJUGR5TVhFSkNmMkdnTHJqTTRhQkxOeEdhWVBqaTBfX2hwaExMaThEeEVpSXk5WFBzaTVBdzRFS21mWDE3eUFKQWh4QmlxTGZxRzB3YzlxQ0p5dXJFaTBRUjU5em5hbjNfRFBBSkhqMFo2NmZpUEdVc2M5c2NEbG9RNHB4ZzJ0ZVhrV0k2MGNWM3dveg?oc=5",
+          "publishedAt": "2026-12-23T20:11:22+00:00"
         }
       ],
       "evidenceCount": 7
     },
     "India": {
       "label": "India",
-      "headline": "Nifty 50 fell 0.14%",
+      "headline": "Nifty 50 fell 0.96%",
       "direction": "down",
-      "move": "Nifty 50 -0.14%",
-      "why": "Same-day market coverage explicitly linked the final move to: US–Iran war.",
+      "move": "Nifty 50 -0.96%",
+      "why": "Same-day market coverage explicitly linked the final move to: Nifty falls 0.96% on rate fears; IT, FMCG stocks lead sell-off; Sensex falls 780 points; IT, FMCG Drag; Bank Nifty Holds Steady.",
       "drivers": [
         {
-          "label": "US–Iran war",
-          "detail": "DD News explicitly links the same-direction market move to this factor in its market headline.",
+          "label": "Nifty falls 0.96% on rate fears",
+          "detail": "Multibagg AI explicitly links the same-direction market move to this factor in its market headline.",
+          "kind": "driver"
+        },
+        {
+          "label": "IT, FMCG stocks lead sell-off; Sensex falls 780 points",
+          "detail": "ANI News explicitly links the same-direction market move to this factor in its market headline.",
+          "kind": "driver"
+        },
+        {
+          "label": "IT, FMCG Drag; Bank Nifty Holds Steady",
+          "detail": "scanx.trade explicitly links the same-direction market move to this factor in its market headline.",
           "kind": "driver"
         }
       ],
       "sectors": [],
-      "confidence": "low",
+      "confidence": "medium",
       "primaryIndex": {
         "symbol": "^NSEI",
         "name": "Nifty 50",
-        "price": 25490.45,
+        "price": 25280.4,
         "previousClose": 25526.0,
-        "change": -35.55,
-        "changePct": -0.14,
+        "change": -245.6,
+        "changePct": -0.96,
         "currency": "INR",
         "exchange": "NSI",
         "timezone": "Asia/Kolkata",
-        "asOf": "2026-12-24T03:43:09+00:00",
+        "asOf": "2026-12-24T10:11:08+00:00",
         "source": "Yahoo Finance daily chart feed"
       },
       "secondaryIndex": {
         "symbol": "^BSESN",
         "name": "Sensex",
-        "price": 82965.33,
-        "previousClose": 82831.56,
-        "change": 133.77,
-        "changePct": 0.16,
+        "price": 82141.19,
+        "previousClose": 82965.33,
+        "change": -824.14,
+        "changePct": -0.99,
         "currency": "INR",
         "exchange": "BSE",
         "timezone": "Asia/Kolkata",
-        "asOf": "2026-12-23T10:12:24+00:00",
+        "asOf": "2026-12-24T10:12:25+00:00",
         "source": "Yahoo Finance daily chart feed"
       },
       "sources": [
         {
-          "name": "Trade Brains",
-          "title": "Sensex & Nifty 50 | Stock Market Live Updates Today: GIFT Nifty Signals Flat Opening; BEL, Coforge and Eicher Motors in Focus - Trade Brains",
-          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNOVVpc2hvYm16RE04SDJfaXFNNGxXT2l1V3hBOG4xc0lwVHZjZTVMSHhwdHhaa3FJQldWR1k4VWY3Vlg2X0xLbHM5TGQ5dFFaazkzdlNiRjlKcVotVWY2V1BqeWt4YkltS1ctTi1qMGJCU2NSTDJrMlZMaEo3NjQ3aGxIS3FhZ3Fyb01tU09aX1N4cXozYWlEQkxBWkk3R3FxMlNSeGFnaXMwXzRRUGhESVhTbzljYnNsMElYUW85bVhvd0s5MU1OQ19uYnRpX21oSFVnNUtUWUJNb3p2UHppSVEwT0lQbUpsbUVUdDFISkxvNkdKcFNiUlpQSnJ6X0hMeWN1cnpXRUc?oc=5",
-          "publishedAt": "2026-12-24T03:35:32+00:00"
+          "name": "Multibagg AI",
+          "title": "BSE Sensex drops 786 points as Nifty falls 0.96% on rate fears - Multibagg AI",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9RSFBSTThiNFF5clJaZzFFVW1EZURITWdTaURCN19TV0FlU3lSdFlHTmdSLUVQUGVjNFdpSGNwb2hGRnlGUXg5N2pjdVg3X2l4WjV3aGxKbzNUV1k0cW5ieVJyTW5OU0RRQnhmUW80OXNnR3dId1pXc2lB?oc=5",
+          "publishedAt": "2026-12-24T11:00:27+00:00"
         },
         {
-          "name": "INDIA New England News",
-          "title": "Sensex Gains 134 Points as Indian Markets End Higher Amid Cautious Trading - INDIA New England News",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNVZHekoxclA1Nks3clVpMnNSZldCYUhlNXZ0SC14ek1RZmJMVEVfVEp1aHdjcTlvb0w1NWxhZ0JLU2dxM0RFMEU1VDdlQjNPWTc4TU9IaGl4aXVBWmlwTWZfTTk5MDF6c0xJX1FNd3NGUndtMjNCNWRIcFJMUlYxODZSb3VDTnIyLUNzNW1tMjRIVE5pNE5hOW1yN0lzb2k4THRpTERR?oc=5",
-          "publishedAt": "2026-12-23T17:34:32+00:00"
+          "name": "ANI News",
+          "title": "Markets slide nearly 1% as IT, FMCG stocks lead sell-off; Sensex falls 780 points - ANI News",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcE05bVdwYlE2X01kcGZCWXZnUWdpNUowS1hkTEEyRTF1UEdKNTVPRjJtSS1vam04UWJ1TjI4RUI5ZXFhNUtMX3ZLdWdrYUM3dEU0MGZrLW1zZmJVcGQ0cG5FTW42SDlHTEUzczU0SHdxWnFlTWxDSW1manFuS05sQUZqUUg5SHdNVEdUd2pVcktrT3VZdTZCem5NSFR2VUFCUUlpQnd2OC1tSFpKTkNzWllza29YdWhzZFF6VUM2LVUwN2otYk9odWNB?oc=5",
+          "publishedAt": "2026-12-24T10:29:00+00:00"
+        },
+        {
+          "name": "scanx.trade",
+          "title": "Nifty Slips 245 Points as IT, FMCG Drag; Bank Nifty Holds Steady - scanx.trade",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNU3p0Vy1FVktxU3RMRlZybXI5M2lJRWppQjUtcEJlZktkOU9Nb0FQZGNkNWxZTUtoSzE1OHJiNk5hb3Z2bVE3V0ZybmQteEtwQWV4SjVIbjhjcXlvRktrZml2bVFKaHdrSU82NW5fRE82QlJOOHNaZzNpUW0wLVo3RFJnZVpiRW1abmFmVndIaDNkQklSS2xuSFdpLWlJdVk3YklSdFRWYURDLUh0dWtUQVBlLTFpQVgwYXNHRXptRTEtUmkzVDhqQUpfaUNFU01rTFhIYlBobmozLUd1NkszaWh0SEZNUVFhTGFvREE5T05xSDlDNkRkOXJfWkdMSXF4?oc=5",
+          "publishedAt": "2026-12-24T10:24:06+00:00"
         },
         {
           "name": "Kotak Neo",
-          "title": "Pre-Market 24 December 2026: GIFT Nifty Signals Weak Start; Global Cues, Crude Oil and US Inflation in Focus - Kotak Neo",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSUZScTQ4Q0hyTnRwSVNWSERhU2tWX3cyTy1qOG5aN2Y2TU1PZUh1ejJmV1pBMGtINVpFQXR2cTlDVTRYamlBWTFpYTR5MGttenlkWEUybDlZWEVSRl96b0d2eWRYc3JobGNqc2Rid09Uajl5R3VuUXZwLU5hcGRSaEpZQVdRT2p0cWtEZWhzbVB5S2xreDRZYzlhbzNvQ0pEUDY3eDBNTzJoQXlyanVqRXhvVTdmenRRYnl0MXRtbUtZdnlCbWQyVFN2U2k5UU5CX21OVGRCSVo4SF94WGxKRQ?oc=5",
-          "publishedAt": "2026-12-24T02:31:06+00:00"
+          "title": "Nifty IT Falls Over 2% as Coforge, Tech Mahindra and Persistent Systems Lead Selloff Despite Global Tech Rally - Kotak Neo",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1FUzM0QTBDUUlqaXF0VDNCOXZfVjFGbnB2Tl9KdFN3R3hlQVI4U3U1YVRGWUhUdl9fdFNmVi0zWklmYWJXUFhONHV0SVJwM250WGVYWHVXVjVOSUZ0WUZ4OHhhUXphLVVFYlZQN0RYaHRHX0dXOWxhQw?oc=5",
+          "publishedAt": "2026-12-24T08:40:51+00:00"
         },
         {
-          "name": "NDTV Profit",
-          "title": "Stock Market Today: Gift Nifty, FPI Inflows To Gold Rates; Five Key Factors That May Drive Sensex, Nifty 50 On Dec 24 - NDTV Profit",
-          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNaER4MlBUMWN2T0ViM3JiRktINmVhajI4VWRDdTVhV2hDTmhrejVlZmZmQ1cxRWc5YWE4ZHBfLWhDTnBqWHkwTXVqc1R5MGZrRWNPaDAxN0pZN290YzhNVUZweXRBeWdQUHJDOGJ2SkZhNFRwT2FmTG5GQTRQRHNlSk9YcHQtTWRLYmYxSjk0Q3puNUVWNl9aZ3JwVXJqNEtoRWhJZGotajBzejBLUW9DcHlfSGpmUmZ0NXdhM1FscjRTRlJjQmVlT0tUMElyNm9ZQmQzSi0tNm5WeGM2VXFxaHVlRmdnUWoxQm5leGRJdlJyc1U0Yl9ERmxteC01TXBh0gGIAkFVX3lxTE9VRTJHM0taWlZ1cHF2T0UtcDJtWG9jY1IyZ3R4Zl9LVWZiaUlfMFl3cl9yLWItRkMwQXB4d0hrTVFOUm5RMi1jMnlXVUlkNVJlUDY2ZjRnQ3BOZ2pyTE9vTDVNcUVOcWxpNXo0YW0yTVF6aWsxclhRMDBMblg2UnhkU3hJc1l5UlkxQVhsNDB5X1JwMkJQV0RWTU90d3NISXhxZzdmcDA2czJSUTlRZjE4LTlfYWMtS3JkalZFU1FFa3dGb2w3WGZNMURKS25ZamR0bWNKSVY4enpTRnVyMDhOTUlnUEVtdGNMSkhNaEJkWTV1NjBKN1A0SkttZnpmM1NVLWtRLVZjYw?oc=5",
-          "publishedAt": "2026-12-24T02:08:27+00:00"
+          "name": "Business Standard",
+          "title": "Sensex crashes 860 pts intraday: What's withholding Santa rally on D-St? - Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPelIzcjRwc1g1eUhGWDJKVGlzcmREVk5iOGJaamx3SE00M2hyTVBFMnM5QXVfMmR0WGdET00zbkxzMklidHlGYkh2ZWZJNzFXS29LdE9ZY2JoQzM3ZVJVZU16NWE2SWZVak5teDUxc3ZjczlHZkVseFI4eGphYTNfZTB4TTJYZ3NjZ1kxNG9ZVVBQcU5NNi1veWFFOU9mN2RwamZTVHJnN1QwSGJZUnl4SnU0WHBIVmNLNk5PazZYOUU3RXRQS2pUbThicUN4Q2dnMHJIMkRhQ3VyNTBjQzVfZndpcmJWOHBQMXlMWdIB8gFBVV95cUxOT2hwVjI3SjQ4R1pjaFBUTXJWQTdGamNQVTlhc3R0TEF4RVh4ay11YlUtdXJBc01aRTJoMXBNMFYxZW9IbGJ3S3l4dnJ5QTRjS0FVb203X0s0UXlsSV9kM2dpZnVYeEtua1pRYWJuNGxobmV6aW1STzhUVlJqSGRVMmNKQkg4UzAxQ0JDVm5WdE5NdU5DUkFneFIzV1BzRE9uV01OUW5sWmFfUzFCLUZlUnZRS0ZSUmRpYkthdjR1YXlmWHV1NFlvNnhYdTVfUnp1LVFRajZmM0RCRDZzbDdqaWR2U2Z4Y3o0U1g1QXdHN3IxUQ?oc=5",
+          "publishedAt": "2026-12-24T07:13:06+00:00"
         },
         {
-          "name": "Livemint",
-          "title": "Stock market outlook today, Dec 24: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
-          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQM2Y2MkNZcC1lcDVLUkc2dE5Ocy1xcXRYb0EzdHVxenphS0tXa1NuUDdCbk1KbUduUGdoOUdlUDVMYUNnQ3U5eEd6Y2t0U0RDRnFvUHlFLWdZdmdwTUNfMXBRUkhJeGNyOTVJd3B0dVR3bXJxbS1VSGd2c1hQRGJidHptbkhybGRuaF8zWTRBckQ4dnI0SnlmZFN0VnFBLVFVcEFPVHVtOG5xWU1IbjlzbUdiWWNYbk1Pcnhta2VyV0RRVU04V0JRQ3JENmc2MjV5c3JaeEtXWDBLYVpCUG9tZmxGNERvLVpGOC1xSV9YVXVDWnQ3c1ZxN3Nya29iQmJOaW1lYdIBigJBVV95cUxNVmlRZmdSZG9wSGp5LVhZRU1fblh5SV94c0pxRWk5YUs5a0hqLTdoSlpUNmFPUzJxYm44N2F1MkVSbkZtNFBsUEZGMjlMVGpySi1vdGZDYUZRYjhDU1paY3RPWFVEODRtaFJZLWFFWC14SExQdmxoMWl5UkFfeWgtbkZZcjBKc05xMVlwemtldUUtaU0tX3k3S2tjVEthc2kzdVpDZ05icGRKekRwSjRqREJCd3Z5R3JyTFlLdUo2Vm5ycGUtMWlqNzNXZ0NjYlh4LUpDSnBjOGRWcmxBV3N2OTJ5TXNUSjJKY1A4VjBvRTFyN0NYakZSUnFFYkVBS3NLMWhIS1FXNW9Ddw?oc=5",
-          "publishedAt": "2026-12-24T01:12:05+00:00"
-        },
-        {
-          "name": "The Economic Times",
-          "title": "Sensex and Nifty pre-opening: Trading setup for the day - The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSWhKeldscUxIU3BqMnpHeFVNRVVFXzczT2NEclVpMUl0RlJPZnZYSHBzWTJsX3VPcmpoSE0zRG9XQlNmXy1lUXZ2eDBIS2tUTFF0SFFxR0JGbUZsUDg5T1FSOW1sSldBak5qU2ktaHdoSUFxbTY4NnJWR1BFWUZUZmdubzVXbW9FcHdtNHNNRTdwZ1VwRTNCM2NNNV9KbW13Z0UtaTAxYktnTkc3M0VHY19RSzRZdTdlMEgwVm44WEI0TkZiZ2lJ0gHMAUFVX3lxTE5GUV8zNHhYRndtMGJEWDZmSkJqbktjZ2tOTlpXUHlqMkxpZnpra0xyQzdHMFdJckVPVjBHc0V1ODdKLWZMZU5qMXpGSzZMSHNlUTlvQ2F0YUYwLVV2emR5ZjlQc0RXd25WUjJBcW43aDhFcmFxMEtfQkwwa01UbjVmeHlJRVpxYmR1bEZjbXJRdUFlSWFGaktEdU5jOE1FOXYtSVkzTmdUT1ZiSmtKM3VVQkV0VXlyN19qa2JUSUh5SWxkWXpDWU5HUVVraQ?oc=5",
-          "publishedAt": "2026-12-24T00:30:00+00:00"
+          "name": "scanx.trade",
+          "title": "GIFT Nifty today, 24 December: Nifty, Sensex set for lower open - scanx.trade",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQSUVQLURzQ3N0MUh3NFlYcUZrc0pOU2JPS3JjeGZuS1B3OGJ2Y21VRlhqZWQ4UWhZR2xrWU5ON1ZwaXlWQmxCRWxyZTlVRGhqMzdBWnRsaVJQdzVaWmlMZTIxSnFEN2lYbGtGYVFBS1BZc0thQ3JvaWlxQ3pnRUZxblRqTXJadjFCLTM1WGt3Y3VTcWtKUnFYZGNNVXlCWVZ6QXR5ZU9nWlVUb3lXRFJ6aEFISkRLQjNqZTZaV1U2ejFLbUdIMFppeEVwY0g1TjJHOTc1aXB4NFRjQUMwQVg5NWRhUnRUWWxpYWtrbWUzbFBiVXNVRFhGNWtrVnNwdGNK?oc=5",
+          "publishedAt": "2026-12-24T04:32:22+00:00"
         }
       ],
       "evidenceCount": 7
