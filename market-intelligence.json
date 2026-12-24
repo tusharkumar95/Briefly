@@ -1,15 +1,25 @@
 {
-  "updated": "2026-12-24T19:14:54.451493+00:00",
+  "updated": "2026-12-24T23:46:39.464122+00:00",
   "engine": "Briefly Markets Intelligence v1",
   "policy": "Index direction comes from market data; causal drivers are stated only when collected sources explicitly connect them to the same-direction final move. Otherwise items are labeled context.",
   "markets": {
     "Canada": {
       "label": "Canada",
-      "headline": "S&P/TSX Composite rose 0.53%",
+      "headline": "TSX climbs 0.53% as technology, big banks and grain news lift market",
       "direction": "up",
       "move": "S&P/TSX Composite +0.53%",
-      "why": "Same-day market coverage explicitly linked the final move to: technology leads shortened Christmas Eve session | Reuters; technology leads shortened Christmas Eve session; a regulator confirmed record grain hauls.",
+      "why": "All ten large‑cap stocks rose, a US‑China truce improved market mood, technology shares led the session, the Bank of Canada’s pause hint lifted banks, and record grain hauls boosted agricultural stocks.",
       "drivers": [
+        {
+          "label": "Brookfield, Shopify and Banks Advance",
+          "detail": "BBN Times explicitly links the same-direction market move to this factor in its market headline.",
+          "kind": "driver"
+        },
+        {
+          "label": "precious metals rally lifts holiday sentiment",
+          "detail": "Investing.com Canada explicitly links the same-direction market move to this factor in its market headline.",
+          "kind": "driver"
+        },
         {
           "label": "technology leads shortened Christmas Eve session | Reuters",
           "detail": "Howl.link explicitly links the same-direction market move to this factor in its market headline.",
@@ -19,20 +29,17 @@
           "label": "technology leads shortened Christmas Eve session",
           "detail": "The Globe and Mail explicitly links the same-direction market move to this factor in its market headline.",
           "kind": "driver"
-        },
-        {
-          "label": "a regulator confirmed record grain hauls",
-          "detail": "kalkine.ca explicitly links the same-direction market move to this factor in its market headline.",
-          "kind": "driver"
-        },
-        {
-          "label": "the Bank of Canada hinted at a pause",
-          "detail": "kalkine.ca explicitly links the same-direction market move to this factor in its market headline.",
-          "kind": "driver"
         }
       ],
-      "sectors": [],
-      "confidence": "medium",
+      "sectors": [
+        "Technology",
+        "Financials",
+        "Consumer Staples",
+        "Industrial",
+        "Agriculture",
+        "Energy"
+      ],
+      "confidence": "high",
       "primaryIndex": {
         "symbol": "^GSPTSE",
         "name": "S&P/TSX Composite",
@@ -49,16 +56,28 @@
       "secondaryIndex": null,
       "sources": [
         {
+          "name": "BBN Times",
+          "title": "Toronto Stock Exchange: S&P/TSX Composite Climbs 0.53% to 35,460.25 as Brookfield, Shopify and Banks Advance - BBN Times",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVmtRUWJuRGxIVUhnVDlRY0xFSk9wZFhKUXVma3Q1QkVRaUk3YkFhRWg2a21XQ21ENjVkdHFvZDc1QjJISzU0M2VCbGNybkh5cV9xSURGanBfWDkyM1ZrWGU4dDgxc0dfd2ZDS0V2dzVjeFoweWRnSkxabXIzeEwyOE1UYmxZbVgyUVhFRDFreDBRUDZZLVd2N1hYQTFLZG5FZWpReXRxOUR1Y0VUX0pFX1NMYUhOamZKQ3lJM2JTd3gxc2pQNFU1czgyYUxDZHRJRGFGS01hYjZEUEFOREE?oc=5",
+          "publishedAt": "2026-12-24T22:17:21+00:00"
+        },
+        {
+          "name": "Investing.com Canada",
+          "title": "TSX ends higher on Christmas eve as precious metals rally lifts holiday sentiment - Investing.com Canada",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQckd4NlNaa0VGZE9mT2JzOHhWcmxqeHlGY2dKa216TnJORXBYaGl1TEdJMGZ0UU1XbUFhenNFWUdiQkhLTE5QbnhtRFZkc2xJNnVKVjNWeGVBQ3VZWUNWNGY4c0JBTFVwNThnVzhIbU9MRk42S3NvUXFMOWlweFVfQkk4ZDU5bmJnV2I3REtwMGxfLTlxazlNbmN3U0F3RnYxSGlqVlQ0cGRYMkN4YUhnTGQ4VUtRZWJyRXRjYmloeC01OVhqb04yNkg3MlpORUE?oc=5",
+          "publishedAt": "2026-12-24T18:44:36+00:00"
+        },
+        {
           "name": "Howl.link",
           "title": "TSX rises as technology leads shortened Christmas Eve session | Reuters - Howl.link",
           "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE94MVR5M04xR25RQzRnWE5YQzdBM0xfTUxRUFdqSUpTYnEyTE1raUxHNUt3NDhwR3VuM2VB?oc=5",
           "publishedAt": "2026-12-24T15:19:43+00:00"
         },
         {
-          "name": "The Globe and Mail",
-          "title": "TSX Today: Seabridge Gold Surges 14% and Still Loses Its Crown to This Red-Hot Stock - The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOU2hPTTlYLTgyOVRIOU1Xd19EZ016UFhUMUFQY0p0MkZ4QTZrRWV4LWdua2VTMkpGY1haRmtKZFhPMFgwSldVY2F6N0hRYW4xM0tBd2IzMnZnX1JGZWkwQUFySVo4LUJOcEM1UjlaQWN5aVFqX00yTmRsazFxaGl3cF9UTTZJUFVJQk1MNnFMU0NIM1RDOU9QeXdXZzdJU1ZXSUJPUUNSWUFGb0V6SXZfSTh3TUprT1VTSmJrQU5rSFM1dWRud2NFMHBjVGpsS2VRSXJEZHFsb3hwXzVqX3E4dnV3V2l1Qjl1QjF1VFVqSWdqVmYxdjAzaDQ0Y0c?oc=5",
-          "publishedAt": "2026-12-23T19:24:36+00:00"
+          "name": "AD HOC NEWS",
+          "title": "S&P/ TSX Composite Closes 0.53% Higher at 35,460.25 - AD HOC NEWS",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaEd1eDV3bnJaT0xpMERvSWk0ald5VzZvSm9janRVOG5QRDRfWFFfXzJHaGg3WjA3VzlZUzBSdkdOektvaERQWEpZZXFVZ1Q5QkY3UHNCV2I3VVRVTFNDWmxPX3oyNUpVQm5aQTFoUGVKR3o5WDUyZmp0bEtVbHNWT2Zmbk9FU1Z0NG5tUmZZRlZFVTJSQ0ZmYWM0MGhfWmJ0RFNpa2VOeFd3N0FmakNjVjNBNEt1MFhWQVdPMHM3N3Q?oc=5",
+          "publishedAt": "2026-12-24T21:45:35+00:00"
         },
         {
           "name": "The Globe and Mail",
@@ -71,18 +90,6 @@
           "title": "Why TSX:CP and TSX:CNR both chugged higher on the S&P/TSX Composite after a regulator confirmed record grain hauls - kalkine.ca",
           "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcjhrbTJRa2hBV3hqOHR3UHNiZ0t0ejMtZVdkX1YxdklaQmh3UWVWZXVUR2l2X3lFbUhrMWk0QkJMbFc4eXBidGtSdWZwdDdiend2QjJoczlhX1pvUmhvU01UaEZSVHp4VjUyWUFBNVNtdDUweGFHd3hMYUFVeFVRQW1oMkdVUEFRQ0ZBMjJuMTZaUHRnUzlEY3pCMlJvOFdGU3g0YjZURnhQMjRUZU1aLXRYQkRuSUNhcXdCbmdVQW9GaTM0ZnhvQnBxU0NLWXZSdnNTbEE5NTN2QU0tMk5v?oc=5",
           "publishedAt": "2026-12-24T08:10:00+00:00"
-        },
-        {
-          "name": "kalkine.ca",
-          "title": "Why Canada's big banks TSX:TD, TSX:BNS and TSX:BMO gained on the S&P/TSX Composite after the Bank of Canada hinted at a pause - kalkine.ca",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNYnd6Vi13Y2w2MjR3UWdMOE5xQ3ZhUkNvX2pxdzRKdGhxeExGSXp1ZG5PcENkeFJyMDdXQU95NGpDNlhpU0RxZzVLa3dzOW9paTF0SWZfOUxNbGIya01wYXpkTTkyZFEwY0h3NHRndF9HeWozNkl3Ym5pU045eDBGQXN6aWRaQmRzcVZIQlJLQWtiLXgxVDNscm9XRDRSSjY1YUp5RTJZcjZQSnpFRi1US29MLVd2emo2aEplOTVXOHdwcHN4UUNDZkJDQmEyTHJYdkpyLTRqV1BBZ0NMQm9QN2hadzNsUWM?oc=5",
-          "publishedAt": "2026-12-24T08:10:00+00:00"
-        },
-        {
-          "name": "Reuters",
-          "title": "TSX hits two-week high as BoC minutes signal move to the sidelines - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNR0g4RWpaaXl2Qk4yVFhISXQwNVNLZEdGV2gyeUJnUWVFMVVQZVBBdThxYkFDbEJVenY2WE04bUFONjEzb1lYdzhfeGltaHZVbG9keVBCcE80VEZDd1BSOGxBRGp6am1Gb2hqOUdmWVpSM1dzR2JpN3VyVi1YUXpZZnU4OU02VWJValNEYjFOcTVnZzBrY2EzZlFkZEE2YWl2aHRwcjVn?oc=5",
-          "publishedAt": "2026-12-23T21:19:21+00:00"
         }
       ],
       "evidenceCount": 7
@@ -100,12 +107,12 @@
           "kind": "context"
         },
         {
-          "label": "Nifty IT Falls Over 2% as Coforge, Tech Mahindra and Persistent Systems Lead Selloff Despi",
+          "label": "Markets slide nearly 1% as IT, FMCG stocks lead sell-off; Sensex falls 780 points",
           "detail": "Relevant same-day market context from the collected source.",
           "kind": "context"
         },
         {
-          "label": "BSE Sensex drops 786 points as Nifty falls 0.96% on rate fears",
+          "label": "Nifty IT Falls Over 2% as Coforge, Tech Mahindra and Persistent Systems Lead Selloff Despi",
           "detail": "Relevant same-day market context from the collected source.",
           "kind": "context"
         }
@@ -146,6 +153,12 @@
           "publishedAt": "2026-12-24T05:25:11+00:00"
         },
         {
+          "name": "ANI News",
+          "title": "Markets slide nearly 1% as IT, FMCG stocks lead sell-off; Sensex falls 780 points - ANI News",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcE05bVdwYlE2X01kcGZCWXZnUWdpNUowS1hkTEEyRTF1UEdKNTVPRjJtSS1vam04UWJ1TjI4RUI5ZXFhNUtMX3ZLdWdrYUM3dEU0MGZrLW1zZmJVcGQ0cG5FTW42SDlHTEUzczU0SHdxWnFlTWxDSW1manFuS05sQUZqUUg5SHdNVEdUd2pVcktrT3VZdTZCem5NSFR2VUFCUUlpQnd2OC1tSFpKTkNzWllza29YdWhzZFF6VUM2LVUwN2otYk9odWNB?oc=5",
+          "publishedAt": "2026-12-24T16:00:00+00:00"
+        },
+        {
           "name": "Kotak Neo",
           "title": "Nifty IT Falls Over 2% as Coforge, Tech Mahindra and Persistent Systems Lead Selloff Despite Global Tech Rally - Kotak Neo",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1KVkU0U0ZwNmZ1SEJBcGEtQ3RhaExRUGxrTWhpcjE0Y3BwYXVHc0hZMmR3LV9qOFptbm9rdVBpQ0tveFRKYld4Z3F0bm4xMEFSNHk0WS1OQnJJbDFBQm96cmhGaWtUUzVkNGl4TUxMbE1UcjlIMGxMUWR3?oc=5",
@@ -165,15 +178,9 @@
         },
         {
           "name": "INDIA New England News",
-          "title": "Sensex Plunges 786 Points as Interest Rate Concerns Weigh on Indian Markets - INDIA New England News",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWG9Bb0R4WW12UWtYQ2RQdkZqU2U3b2pmanRjVmtqUnNtclhSNlF5eVZVb21DLVRnckEzZnFOR0t5NVJXcU12dm9yRHFmeHRxTlVpanVPWXVoRW1LYjljZ2NrbDBBVFltS0k0OXRqbW5PbUZBOU5OQTQ3cUxoUkd0QkhUSk1lYXJFci1rUkdTSTZDbFR4QjZPT0NNNF8yemhyd3lUeHJ2TQ?oc=5",
-          "publishedAt": "2026-12-24T16:32:44+00:00"
-        },
-        {
-          "name": "Business Standard",
-          "title": "Sensex crashes 860 pts intraday: What's withholding Santa rally on D-St? - Business Standard",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPelIzcjRwc1g1eUhGWDJKVGlzcmREVk5iOGJaamx3SE00M2hyTVBFMnM5QXVfMmR0WGdET00zbkxzMklidHlGYkh2ZWZJNzFXS29LdE9ZY2JoQzM3ZVJVZU16NWE2SWZVak5teDUxc3ZjczlHZkVseFI4eGphYTNfZTB4TTJYZ3NjZ1kxNG9ZVVBQcU5NNi1veWFFOU9mN2RwamZTVHJnN1QwSGJZUnl4SnU0WHBIVmNLNk5PazZYOUU3RXRQS2pUbThicUN4Q2dnMHJIMkRhQ3VyNTBjQzVfZndpcmJWOHBQMXlMWdIB8gFBVV95cUxOT2hwVjI3SjQ4R1pjaFBUTXJWQTdGamNQVTlhc3R0TEF4RVh4ay11YlUtdXJBc01aRTJoMXBNMFYxZW9IbGJ3S3l4dnJ5QTRjS0FVb203X0s0UXlsSV9kM2dpZnVYeEtua1pRYWJuNGxobmV6aW1STzhUVlJqSGRVMmNKQkg4UzAxQ0JDVm5WdE5NdU5DUkFneFIzV1BzRE9uV01OUW5sWmFfUzFCLUZlUnZRS0ZSUmRpYkthdjR1YXlmWHV1NFlvNnhYdTVfUnp1LVFRajZmM0RCRDZzbDdqaWR2U2Z4Y3o0U1g1QXdHN3IxUQ?oc=5",
-          "publishedAt": "2026-12-24T07:13:06+00:00"
+          "title": "Sensex Falls 538 Points as Rising Oil Prices Weigh on Indian Markets - INDIA New England News",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOS2dOeHhtVFVhNm5kdmRpUVRKei1oUXNRSW9jZW5LRklyVU1LMXRIMkxDcW9UMHFTaVdoeExyWm9NYnFqVGxKWGpJN0tiUTFqRXN1U1ZMQ0c3T3kzVHI5OTV4cW5fMk4xMTlmQno3ZXBjbmo0MEUzZXpZQ1Z1TGxuOElDN0g3aGV6TmQ4VjM3NGROcVkwSEhqTmpDQjh1Zw?oc=5",
+          "publishedAt": "2026-12-24T06:12:38+00:00"
         }
       ],
       "evidenceCount": 7
