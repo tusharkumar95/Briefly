@@ -1,248 +1,118 @@
 {
-  "updated": "2026-12-24T11:32:09.499364+00:00",
+  "updated": "2026-12-24T18:47:39.867249+00:00",
   "engine": "Briefly Intelligence v2",
   "editor": "Jarvis verified when evidence supports it; source-backed fallback otherwise",
   "windowHours": 24,
   "coverage": {
-    "rawCandidates": 80,
-    "nonNoiseCandidates": 80,
-    "officialOrPrimaryCandidates": 19,
-    "enrichedCandidates": 80,
-    "readableCandidates": 49,
+    "rawCandidates": 51,
+    "nonNoiseCandidates": 51,
+    "officialOrPrimaryCandidates": 0,
+    "enrichedCandidates": 51,
+    "readableCandidates": 51,
     "eventClusters": 49,
-    "materialEvents": 28,
-    "selectedEvents": 8,
-    "seededStories": 8,
-    "corroboratedStories": 6,
-    "addedCorroboratingSources": 11
+    "materialEvents": 22,
+    "selectedEvents": 4,
+    "seededStories": 4,
+    "corroboratedStories": 0,
+    "addedCorroboratingSources": 0
   },
   "stories": [
     {
-      "id": "89d79aeadfc7a2",
+      "id": "cab9f3154bbbfb",
       "cat": "Indian Markets",
       "icon": "IN",
       "categories": [
         "Indian Markets"
       ],
-      "title": "Gold prices dip as US inflation data heightens Fed rate‑hike expectations",
-      "publishedAt": "2026-12-24T02:09:37+00:00",
-      "importanceScore": 16.5,
-      "sourceCount": 3,
+      "title": "US stocks climb on Christmas Eve as trade truce fuels megacap rally",
+      "publishedAt": "2026-12-24T18:10:53+00:00",
+      "importanceScore": 14.1,
+      "sourceCount": 1,
       "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-subdued-as-us-inflation-data-fuels-fed-rate-hike-bets/articleshow/137000720.cms",
-      "summary": "Spot gold slipped 0.2% to $3,615.88 an ounce, while February US futures rose 0.4% to $3,630.90, after November PCE inflation eased to 3.8% but remained above the Fed’s 2% target. Traders lifted the odds of a January Fed hike to 86%, pressuring bullion. The move adds to a year‑to‑date decline of over 16%, the steepest annual drop since 2013.",
-      "why": "Inflation data can shift expectations for central-bank interest rates, bond yields, borrowing costs and household purchasing power.",
-      "confidence": "high",
-      "verified": true,
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-end-higher-on-christmas-eve-on-trade-optimism-megacap-gains/articleshow/137025192.cms",
+      "summary": "In a shortened trading session on Christmas Eve, the Dow Jones, S&P 500 and Nasdaq each rose between 0.53% and 0.70%. Gains were supported by an extension of the US‑China trade truce and strong performance in megacap stocks. All S&P 500 sectors advanced, led by communication services, while semiconductor stocks were mixed and chip‑export restrictions remained a concern.",
+      "why": "The rally shows how trade‑policy developments can quickly lift market sentiment near year‑end.",
+      "confidence": "medium",
+      "verified": false,
       "editor": "Jarvis",
       "sources": [
         {
           "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-subdued-as-us-inflation-data-fuels-fed-rate-hike-bets/articleshow/137000720.cms",
-          "publishedAt": "2026-12-24T02:09:37+00:00"
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-end-higher-on-christmas-eve-on-trade-optimism-megacap-gains/articleshow/137025192.cms",
+          "publishedAt": "2026-12-24T18:10:53+00:00"
         },
         {
-          "name": "The Business Times",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPV1Nvei00ZWRuOUNxRFM2enMxWWdKRHh4WkRzSXN3Uy1mQnotQXYtS1pUUlRDVDJPMzFkUFBfX1JXak02ekxQaW1hLVhvdThpQUZ6Nk5wWnNlNHJmOUdDTnF5ZklPS1gzX0dmQWVYc0xOcEd5NklSRy1IQkNWTmdRYzdPUlNvcElhdG81dTNpYmZSNWJKV1dVYnN0ejUxQzJmdkI3ODhQLWU5UF9uVkRnMDhmamlBc1hVb2JuU3JodkQ3ek91X3RIamlWdG0?oc=5",
-          "publishedAt": "2026-12-24T04:13:00+00:00"
+          "name": "economictimes.indiatimes.com",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-open-higher-as-us-china-trade-truce-brings-christmas-cheer/articleshow/137019335.cms",
+          "publishedAt": "2026-12-24T14:50:57+00:00"
         },
         {
-          "name": "The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQMnhRWTFtblpOU1kySWdzU1d3Qnh4TmNtOW9lLXVYUUNJaklOcHB1T3ZxQzVncVlXdlJlVmdvWVF4S2lHanNHbHdtUUp0aGxvLXRhSjhBdnZwazEzc1VGNTZkUGJYM19ZQTJlZ0tmanRZcDN1Tko5Y3FhT2pOa0VzRGlKS2h6MTRGTkE4TUpHTk0tQjMtcVdoaWJLaVNYOUJwc0Q4cmZEb2JlcUs1QVRxZGZlMW9BeEdKNHNSdnZSQWY5a2QyNFpQdDhrbFdnVy1LaTF6MG0zaEdFRGRBemU5bzFXdHJveEhYYWU3TGY0OERXdzh6RzVOOHVrTXV1WUtnWV9RTHRBTWl1b19iUjJVbDI5dGNDSFNwM3YxazZjNnViRnhEckd4bdIBrgJBVV95cUxOQ1o0OUtkUUt6Szc5T3FSSmFVVGotdWtZTU83TURJLVhWMEVfdjhIWmNfRGoyUGtPeVloVHJhNWttV1ZxcVVCbndPc3FVWUs1M0diNFRsQ3Y3N3BpRFFzU3pvQU5zeHN5cDRnMm9GRGZHMENHUVpXRVFGTjM1Ui1GeXFlSXg4MUg2VjY1VV9mcUFTbWZRZkZoWDBxQWtIZDFER3M2OXBGcWVvYTRVVHpZXy01OGw3djRwUzhrODJvbExScnZId3ZUOGNQMDNCdUQ4NVRFU1pRaVNLbGRSdk9UM2Y0cUZUNnhEYnlTUVlKRVJfdGZ6c1RhaUZQX0FKc1huRVJURHhqcDVhLTJiYUd2azg2UU1qc2s2N3NhamIwLXAwVzVFWmtJdEhOSGhuUQ?oc=5",
-          "publishedAt": "2026-12-24T05:12:17+00:00"
+          "name": "economictimes.indiatimes.com",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-us-stock-market-futures-us-china-trade-truce-santa-claus-rally-nvidia-micron-intel-ai-stocks-treasury-yields-inflation-news-24th-december-2026/liveblog/137018010.cms",
+          "publishedAt": "2026-12-24T13:40:23+00:00"
         }
       ],
-      "firstSeen": "2026-12-24T02:09:37+00:00",
-      "status": "Updated",
-      "lastChecked": "2026-12-24T11:32:09.499364+00:00",
-      "corroborated": true,
-      "corroboratingSourcesAdded": 2,
+      "firstSeen": "2026-12-24T18:10:53+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-24T18:47:39.867249+00:00",
       "sourceQuality": "tier-2",
       "trustedSourceCount": 0,
       "primarySourceCount": 0,
-      "verificationScope": "strong-source-or-corroborated",
-      "previousTitle": "Gold Prices Dip as US Inflation Data Boosts Fed Rate‑Hike Expectations",
-      "previousSummary": "Spot gold slipped 0.2% to $3,615.88 an ounce while February US futures rose 0.4% to $3,630.90, as the latest inflation figures kept pressure on the metal. November PCE inflation eased to 3.8% from 3.9% but stayed above the Federal Reserve’s 2% target, prompting traders to raise the probability of a January rate hike to 86%. The higher rate‑hike odds weighed on bullion, leaving gold subdued.",
-      "previousPublishedAt": "2026-12-24T02:09:37+00:00",
-      "previousSourceCount": 3,
-      "previousImportanceScore": 17.5,
+      "verificationScope": "single-source-reviewed",
       "changed": true,
-      "change": "Material facts or figures changed since the previous brief.",
-      "lifecycle": "Updated"
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
     },
     {
-      "id": "d8665e0331a910",
-      "cat": "Canada",
-      "icon": "🇨🇦",
-      "categories": [
-        "Canada"
-      ],
-      "title": "Canada’s GDP rises 0.2% in October, driven by resource extraction rebound",
-      "publishedAt": "2026-12-23T14:10:23+00:00",
-      "importanceScore": 16.0,
-      "sourceCount": 3,
-      "source": "cbc.ca",
-      "url": "https://www.cbc.ca/news/business/gdp-october-statcan-9.7472883?cmp=rss",
-      "summary": "Statistics Canada reported real GDP grew 0.2 % in October, reversing a 0.3 % decline in September. Growth was led by the mining, quarry and oil‑and‑gas sector, which posted a 3.2 % monthly gain – the strongest since December 2020 – after oilsands maintenance ended. Forecasters note the slowing momentum could keep the Bank of Canada from raising rates at the start of 2027.",
-      "why": "The data indicate a tentative recovery and influence expectations for monetary‑policy decisions.",
-      "confidence": "high",
-      "verified": true,
-      "editor": "Jarvis",
-      "sources": [
-        {
-          "name": "cbc.ca",
-          "url": "https://www.cbc.ca/news/business/gdp-october-statcan-9.7472883?cmp=rss",
-          "publishedAt": "2026-12-23T14:10:23+00:00"
-        },
-        {
-          "name": "CBC",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE11RHZMUFk2VGlKR0NSU19hRkdCVVFwTHNBaXVodHFuVEpjRml5YnZZUTJpVk9JNGg3T3czRm40NW9EQjB5NElCY0xISW84S21yWVdvM1R6MUY1X0UzVzFLWlFLbWtsYVE0eWxPbjVpUQ?oc=5",
-          "publishedAt": "2026-12-24T05:25:46+00:00"
-        },
-        {
-          "name": "The Spec",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNSzRYS2J4ODU3R3hpZUdNbjNGYU5QUWFIYXRHXzJPM1FEVEkwLTE1d2pMaF9ZdEMyekduNWJ0UDZtQzB2Qkczdk9yRkhJd3RSQmRFUFVwSGpabUktVmVzUV9PUjJtR1lsQVhxRmdJS3ZzRGRuaGhMTHdYdTBxLW9DY2h2ZEpYQUJYc3BQOXZhSUJoQzVBRUd0ZTlxQ05aNG9qU0VkaWdVY29ZcXdKVnBTenUtbE1yNWFCek44eUp4NngzZ0JwaDNVU3p5VWtTN0tHZTdfMUFZMnBNaUtJV1M0dG9uclIwZ0ZvR1J6Yg?oc=5",
-          "publishedAt": "2026-12-23T13:46:42+00:00"
-        }
-      ],
-      "firstSeen": "2026-12-23T14:10:23+00:00",
-      "status": "Updated",
-      "lastChecked": "2026-12-24T11:32:09.499364+00:00",
-      "corroborated": true,
-      "corroboratingSourcesAdded": 2,
-      "sourceQuality": "tier-1",
-      "trustedSourceCount": 2,
-      "primarySourceCount": 0,
-      "verificationScope": "strong-source-or-corroborated",
-      "previousTitle": "Economy rebounds in October but Q4 is tracking below Bank of Canada's forecast",
-      "previousSummary": "The agency says real gross domestic product rose 0.2 per cent in October, bouncing back from a contraction of 0.3 per cent in September. The Canadian economy bounced back in October but forecasters say signs that momentum is slowing to close out the year might keep the Bank of Canada from hiking interest rates to start 2027.",
-      "previousPublishedAt": "2026-12-23T14:10:23+00:00",
-      "previousSourceCount": 3,
-      "previousImportanceScore": 16.0,
-      "changed": true,
-      "change": "Material details changed since the previous brief.",
-      "lifecycle": "Updated"
-    },
-    {
-      "id": "37b253b5d49948",
-      "cat": "Canada",
-      "icon": "🇨🇦",
-      "categories": [
-        "Canada"
-      ],
-      "title": "Bank of Canada says cash withdrawals ‘over and above regular holiday demand’",
-      "publishedAt": "2026-12-24T02:11:24+00:00",
-      "importanceScore": 14.0,
-      "sourceCount": 3,
-      "source": "globalnews.ca",
-      "url": "https://globalnews.ca/news/12205141/canada-bank-withdrawal-advice/",
-      "summary": "GlobalNews home Watch World Canada Local Politics Money Health Entertainment Lifestyle Perspectives Sports Shopping Commentary Contests Podcasts U.S.",
-      "why": "This matters because it could expand treatment options or demonstrate a clinically meaningful new medical technology.",
-      "confidence": "low",
-      "verified": false,
-      "editor": "Source-backed fallback",
-      "sources": [
-        {
-          "name": "globalnews.ca",
-          "url": "https://globalnews.ca/news/12205141/canada-bank-withdrawal-advice/",
-          "publishedAt": "2026-12-24T02:11:24+00:00"
-        },
-        {
-          "name": "cwibc.co.id",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9qY1NVRGh6bE5QcDdnOUZXTU1pSmtlWUlvTzFVb2NjRDF3THFQaHp3aHNyM3ZuLXZVMVV3bE5Ua1J6UWJ0WnNYeER5NEZTeHdRMURneTEzb1hmNl9aZnZ4ZzdxY0JjMThXVFE?oc=5",
-          "publishedAt": "2026-12-24T08:36:00+00:00"
-        },
-        {
-          "name": "BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JS3NsWXZkRGRQTXAzMUVJTHB1ZFo4N3BNSVlxM0NjTjBfVkg2U1UwV3VOaVA2SUg5ZnNseTFWd25VVl9LdE02NXQxWG8yX0F3UWk1NDJOMjFMMThPTEsweWFZNldndWxjN3FOQXFFVVhSZXNhclE?oc=5",
-          "publishedAt": "2026-12-24T02:05:00+00:00"
-        }
-      ],
-      "firstSeen": "2026-12-24T02:11:24+00:00",
-      "status": "Updated",
-      "lastChecked": "2026-12-24T11:32:09.499364+00:00",
-      "corroborated": true,
-      "corroboratingSourcesAdded": 2,
-      "sourceQuality": "tier-2",
-      "trustedSourceCount": 0,
-      "primarySourceCount": 0,
-      "verificationScope": "source-backed",
-      "previousTitle": "Bank of Canada says cash withdrawals ‘over and above regular holiday demand’",
-      "previousSummary": "The Bank of Canada says demand to withdraw cash from Canadian banks has surged “over and above regular holiday demand,” which had led some bank branches to run short on physical currency after Ottawa advised Canadians to have three days’ worth of cash on hand to deal with a potential cyberattack. “The Bank of Canada has adequate cash on hand to meet this increased demand, and we are actively doing so,” the Bank said in a statement on Wednesday, adding that they are working with Canadian financial institutions to facilitate the delivery of more bills.",
-      "previousPublishedAt": "2026-12-24T02:11:24+00:00",
-      "previousSourceCount": 1,
-      "previousImportanceScore": 12.7,
-      "changed": true,
-      "change": "Material details changed since the previous brief.",
-      "lifecycle": "Updated"
-    },
-    {
-      "id": "c6275c335e272f",
-      "cat": "AI",
-      "icon": "✦",
-      "categories": [
-        "AI"
-      ],
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking grows",
-      "publishedAt": "2026-12-23T16:43:29+00:00",
-      "importanceScore": 13.4,
-      "sourceCount": 3,
-      "source": "techcrunch.com",
-      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "summary": "Cloudflare said calls to its REACT Incident Response Unit rose 3,000% since Dec. 1, driven by attackers using autonomous AI tools, including nation‑state actors targeting government systems. The REACT team, launched in Oct 2025, pairs organizations with security veterans, and the company noted its infrastructure stopped an average of 190 billion suspicious or potentially malicious network requests per day in Q2 2025. Cloudflare also warned that staging, development and test environments are becoming prime targets.",
-      "why": "The spike highlights the accelerating use of AI in cyberattacks and the need for dedicated response services.",
-      "confidence": "high",
-      "verified": true,
-      "editor": "Jarvis",
-      "sources": [
-        {
-          "name": "techcrunch.com",
-          "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-          "publishedAt": "2026-12-23T16:43:29+00:00"
-        },
-        {
-          "name": "news.lavx.hu",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNejROdlVoaUJOeTRyTDhJMkdaU0Z5UjUzUHljQUdGREhRejE3V3dIMDM4WVRfS0JnUksyN1ZjRFZ2WkNPLUtvOTd0NWdWckRrRVJ2Z1JrUThoMVpFWWktZlNwVlVwTnhiOGV1UzBZWWFTeG02QWtMUVpQc0lpS3RWQ3ZBeDJpQjU4dmhjWFB3ekdBRTFsRHJSWUM4eFRaOGlSb2UwbE1QQkY2clJJVGtJb3dLWTBsWVhZ?oc=5",
-          "publishedAt": "2026-12-23T22:00:51+00:00"
-        },
-        {
-          "name": "India Today",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQOVNVbE9jbm1wS0F0OTE3a0tSOFdsRDhrU0lXd01Mc0c1ZEY3SlM3Vy04SXFLMEZTWkxkMFNmVzZPNnZlclNPTUJvTHo0ZS01RldWbFdRVmFiZDgxQV9yUng2Q1RLVkdrVFNBMjJ0TkMtek0xQU1La0dLUFMwMTVnVWNNLWlDVGZNRFVvbHhKTVJtWnhTclVoajZpUkYzdUgwUDJScGRhUDVoMlY4ajJSNElyQVFLQzVETFduRGYyR29Od3hJN3B1TjVkNXFlMXMwQmZlQmFFNjlHY1dfemVEaVZNUmhhUQ?oc=5",
-          "publishedAt": "2026-12-24T03:48:22+00:00"
-        }
-      ],
-      "firstSeen": "2026-12-23T16:43:29+00:00",
-      "status": "Updated",
-      "lastChecked": "2026-12-24T11:32:09.499364+00:00",
-      "corroborated": true,
-      "corroboratingSourcesAdded": 2,
-      "sourceQuality": "tier-2",
-      "trustedSourceCount": 0,
-      "primarySourceCount": 0,
-      "verificationScope": "strong-source-or-corroborated",
-      "previousTitle": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "previousSummary": "Internet infrastructure provider Cloudflare says that calls to its cyberattack response team have increased by 3,000% since December 1, as hackers increasingly use autonomous AI tools to carry out their attacks. Cloudflare revealed the new data in a blog post, where it explains that it’s been tracking the increase in incident response calls via its REACT Incident Response Unit .",
-      "previousPublishedAt": "2026-12-23T16:43:29+00:00",
-      "previousSourceCount": 3,
-      "previousImportanceScore": 14.4,
-      "changed": true,
-      "change": "Material details changed since the previous brief.",
-      "lifecycle": "Updated"
-    },
-    {
-      "id": "2abd032f71007a",
+      "id": "0e6c08609e020b",
       "cat": "Indian Markets",
       "icon": "IN",
       "categories": [
         "Indian Markets"
       ],
-      "title": "Tube Investments of India among 4 stocks hitting 52-week lows; slipped up to 10% in a month",
-      "publishedAt": "2026-12-24T10:51:46+00:00",
+      "title": "AI cyber‑attack concerns drive rally in global and Indian paper stocks",
+      "publishedAt": "2026-12-24T12:08:54+00:00",
       "importanceScore": 13.0,
       "sourceCount": 1,
       "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/tube-investments-of-india-among-4-stocks-hitting-52-week-lows-slipped-up-to-10-in-a-month/slideshow/137012742.cms",
-      "summary": "Amid the market decline, 4 stocks from the BSE 200 touched fresh 52-week lows, hitting their lowest price levels in the past year. A 52-week low refers to the lowest price at which a stock has traded over the past year and is commonly used as an indicator of its recent price performance.",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/from-wall-street-to-india-how-ai-cyberattack-fears-sparked-a-rally-in-paper-stocks/slideshow/137015396.cms",
+      "summary": "Some global companies are advising employees to keep printed copies of key information in case cyberattacks disrupt digital systems. Xerox shares more than doubled over four sessions and Kodak rose about 43% after re‑launching microfilm, reflecting renewed investor interest in physical records. In India, Emami Paper Mills, West Coast Paper Mills, Seshasayee Paper, JK Paper and Andhra Paper attracted strong buying on expectations of revived demand after years of steep declines.",
+      "why": "Investors view physical paper records as a hedge against potential digital system failures, boosting paper‑sector valuations.",
+      "confidence": "medium",
+      "verified": false,
+      "editor": "Jarvis",
+      "sources": [
+        {
+          "name": "economictimes.indiatimes.com",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/from-wall-street-to-india-how-ai-cyberattack-fears-sparked-a-rally-in-paper-stocks/slideshow/137015396.cms",
+          "publishedAt": "2026-12-24T12:08:54+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-24T12:08:54+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-24T18:47:39.867249+00:00",
+      "sourceQuality": "tier-2",
+      "trustedSourceCount": 0,
+      "primarySourceCount": 0,
+      "verificationScope": "single-source-reviewed",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
+    },
+    {
+      "id": "6a16bb672df3e4",
+      "cat": "Indian Markets",
+      "icon": "IN",
+      "categories": [
+        "Indian Markets"
+      ],
+      "title": "India bonds post first weekly loss in three on oil spike",
+      "publishedAt": "2026-12-24T12:25:00+00:00",
+      "importanceScore": 12.8,
+      "sourceCount": 1,
+      "source": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-post-first-weekly-loss-in-three-on-oil-spike/articleshow/137015550.cms",
+      "summary": "India’s green bond market has topped $10 billion in under four years since its first issuance. The government recently raised 30 billion rupees through 30-year bonds, taking total issuance to 997 billion rupees.",
       "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
       "confidence": "low",
       "verified": false,
@@ -250,13 +120,13 @@
       "sources": [
         {
           "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/tube-investments-of-india-among-4-stocks-hitting-52-week-lows-slipped-up-to-10-in-a-month/slideshow/137012742.cms",
-          "publishedAt": "2026-12-24T10:51:46+00:00"
+          "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-post-first-weekly-loss-in-three-on-oil-spike/articleshow/137015550.cms",
+          "publishedAt": "2026-12-24T12:25:00+00:00"
         }
       ],
-      "firstSeen": "2026-12-24T10:51:46+00:00",
+      "firstSeen": "2026-12-24T12:25:00+00:00",
       "status": "New",
-      "lastChecked": "2026-12-24T11:32:09.499364+00:00",
+      "lastChecked": "2026-12-24T18:47:39.867249+00:00",
       "sourceQuality": "tier-2",
       "trustedSourceCount": 0,
       "primarySourceCount": 0,
@@ -266,117 +136,57 @@
       "lifecycle": "New"
     },
     {
-      "id": "0a0a7178f5df93",
-      "cat": "AI",
-      "icon": "✦",
-      "categories": [
-        "AI"
-      ],
-      "title": "Sam Altman Proposes Five Principles for AI Regulation: A Federal Agency and a Cap on AI Intelligence",
-      "publishedAt": "2026-12-23T23:55:00+00:00",
-      "importanceScore": 12.7,
-      "sourceCount": 3,
-      "source": "BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE13QVdsZExQcnFBSjNNOFpzNDNaNEtpbW5iajkwNGJMRVFOT3RsUk9HcGhCMjluSy1qUG1CbGxaTlY0VWhic1FFazBtalQ5MHdHSGQwaDNyUGw4YUhXc2t4dVJuaDEtQmZ6c1JBTWZWaVJUdHFWZEE?oc=5",
-      "summary": "OpenAI CEO Sam Altman has once again thrust the issue of artificial intelligence regulation into the spotlight. On December 23, US Eastern Time, he published a long post on X proposing five principles for a dedicated federal regulatory agency and, for the first time, explicitly arguing that regulators should ultimately set limits on AI intelligence relative to humans.",
-      "why": "This matters because it could change AI capabilities, costs, adoption, regulation or competitive positioning.",
-      "confidence": "low",
-      "verified": false,
-      "editor": "Source-backed fallback",
-      "sources": [
-        {
-          "name": "BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE13QVdsZExQcnFBSjNNOFpzNDNaNEtpbW5iajkwNGJMRVFOT3RsUk9HcGhCMjluSy1qUG1CbGxaTlY0VWhic1FFazBtalQ5MHdHSGQwaDNyUGw4YUhXc2t4dVJuaDEtQmZ6c1JBTWZWaVJUdHFWZEE?oc=5",
-          "publishedAt": "2026-12-23T23:55:00+00:00"
-        },
-        {
-          "name": "ForkLog",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWlpWUUVjN0pFczhzZm9ESmU1bkFpRVdVWnBhMjMwaTAySlV2dl9nTVB1Sm15Ym1kWngycHBRQjdSTHlUbzNLbl9hTXJ6V0Nidm1ZYmVMSW9EMzA4V0ZtbGZSVzhjR3hBRzF1RmN4QjhXaXQ0Q2ROU0hPbVY0eFNTQTRwYXFXeDM0c2ZNTXc5Tzk?oc=5",
-          "publishedAt": "2026-12-24T06:11:13+00:00"
-        },
-        {
-          "name": "MLQ.ai",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaDdaR0pWLWJIX1pzQzJDR0lqOW5iMlEzeDZZWTdremxiMkk4djBIc1g3R0E5N0IyVy0yeXFYNTNVajFuRDNaVTRFb2ZWaWdrei1BZGNadV90dXhGcDJhVGczNUhLUUt0NTBDek1ZYWFHUHVid2phZEtNRG04MUZBZXBBbmNPSXhWQVAzWjZudFl6cmhXWWlrMGlyU3gzRXBYY2lOM20xaW9WUWYweFNZ?oc=5",
-          "publishedAt": "2026-12-23T21:39:19+00:00"
-        }
-      ],
-      "firstSeen": "2026-12-23T23:55:00+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-24T11:32:09.499364+00:00",
-      "corroborated": true,
-      "corroboratingSourcesAdded": 2,
-      "sourceQuality": "general",
-      "trustedSourceCount": 0,
-      "primarySourceCount": 0,
-      "verificationScope": "source-backed",
-      "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
-    },
-    {
-      "id": "15fe6ae60c2f61",
+      "id": "650ad691c6178f",
       "cat": "World",
       "icon": "🌍",
       "categories": [
         "World"
       ],
-      "title": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
-      "publishedAt": "2026-12-23T14:08:12+00:00",
+      "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
+      "publishedAt": "2026-12-24T12:35:23+00:00",
       "importanceScore": 12.7,
-      "sourceCount": 2,
+      "sourceCount": 1,
       "source": "feeds.bbci.co.uk",
-      "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
-      "summary": "Sign In Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live Documentaries At least 14 people have been killed and two dozen injured in Russian air attacks in Ukraine, authorities say, ahead of the first of three 48-hour ceasefires set to begin on Wednesday night. The barrage, one of the most sustained on Kyiv in recent weeks, began with a wave of drones, before at least a dozen ballistic missiles hit the city.",
-      "why": "This matters because it could expand treatment options or demonstrate a clinically meaningful new medical technology.",
+      "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
+      "summary": "South African police have launched a double murder inquiry after prominent Zimbabwean political activist Rutendo Matinyarare was shot dead alongside another man near the capital, Pretoria. Matinyarare, 40, made his career as a vocal supporter of Zimbabwe's ruling Zanu-PF party and campaigned for the lifting of US and EU sanctions, though he had become more critical of the government of late.",
+      "why": "This matters because it could affect economic conditions, trade, technology, public systems or international decisions.",
       "confidence": "low",
       "verified": false,
       "editor": "Source-backed fallback",
       "sources": [
         {
           "name": "feeds.bbci.co.uk",
-          "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-23T14:08:12+00:00"
-        },
-        {
-          "name": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE15WlJKRDQzSzZMbWF3ZVd5SGFWSlpNUDJpTlcwX3NNb2g0aC1xR0hQcnFlODRjQUtBbjc2STZiTW9xNkdhU0U1R1ZKRjN4c2xIaVdwZi1IVFk?oc=5",
-          "publishedAt": "2026-12-23T14:08:12+00:00"
+          "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-24T12:35:23+00:00"
         }
       ],
-      "firstSeen": "2026-12-23T14:08:12+00:00",
-      "status": "Updated",
-      "lastChecked": "2026-12-24T11:32:09.499364+00:00",
-      "corroborated": true,
-      "corroboratingSourcesAdded": 1,
+      "firstSeen": "2026-12-24T12:35:23+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-24T18:47:39.867249+00:00",
       "sourceQuality": "tier-1",
-      "trustedSourceCount": 2,
+      "trustedSourceCount": 1,
       "primarySourceCount": 0,
       "verificationScope": "source-backed",
-      "previousTitle": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
-      "previousSummary": "Sign In Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live Documentaries At least 14 people have been killed and two dozen injured in Russian air attacks in Ukraine, authorities say, ahead of the first of three 48-hour ceasefires set to begin on Wednesday night. The barrage, one of the most sustained on Kyiv in recent weeks, began with a wave of drones, before at least a dozen ballistic missiles hit the city.",
-      "previousPublishedAt": "2026-12-23T14:08:12+00:00",
-      "previousSourceCount": 2,
-      "previousImportanceScore": 12.7,
-      "changed": false,
-      "change": "No material change since the previous brief.",
-      "lifecycle": "Continuing"
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
     }
   ],
-  "jarvisEditedCount": 3,
-  "finalRejectedCount": 1,
-  "previousUpdated": "2026-12-24T03:18:49.872938+00:00",
+  "jarvisEditedCount": 2,
+  "finalRejectedCount": 0,
+  "previousUpdated": "2026-12-24T11:32:09.499364+00:00",
   "changeSummary": {
-    "new": 2,
-    "updated": 4,
-    "continuing": 1
+    "new": 4,
+    "updated": 0,
+    "continuing": 0
   },
   "sourceQualityModel": "primary / tier-1 / tier-2 / general",
   "verificationPolicy": "Verified requires tier-1/primary evidence or at least two distinct sources.",
   "history": {
     "availableFrom": "2026-12-21T19:01:18.180083+00:00",
-    "updated": "2026-12-24T11:32:09.499364+00:00",
-    "snapshotCount": 11,
-    "eventCount": 73,
+    "updated": "2026-12-24T18:47:39.867249+00:00",
+    "snapshotCount": 12,
+    "eventCount": 75,
     "retentionHours": 72
   }
 }
