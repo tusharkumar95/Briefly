@@ -1,22 +1,70 @@
 {
-  "updated": "2026-12-23T23:00:45.768001+00:00",
+  "updated": "2026-12-24T03:18:49.872938+00:00",
   "engine": "Briefly Intelligence v2",
   "editor": "Jarvis verified when evidence supports it; source-backed fallback otherwise",
   "windowHours": 24,
   "coverage": {
     "rawCandidates": 80,
     "nonNoiseCandidates": 80,
-    "officialOrPrimaryCandidates": 15,
-    "enrichedCandidates": 76,
-    "readableCandidates": 48,
-    "eventClusters": 48,
-    "materialEvents": 29,
-    "selectedEvents": 9,
-    "seededStories": 8,
-    "corroboratedStories": 5,
-    "addedCorroboratingSources": 7
+    "officialOrPrimaryCandidates": 22,
+    "enrichedCandidates": 77,
+    "readableCandidates": 52,
+    "eventClusters": 52,
+    "materialEvents": 30,
+    "selectedEvents": 10,
+    "seededStories": 10,
+    "corroboratedStories": 6,
+    "addedCorroboratingSources": 11
   },
   "stories": [
+    {
+      "id": "89d79aeadfc7a2",
+      "cat": "Indian Markets",
+      "icon": "IN",
+      "categories": [
+        "Indian Markets"
+      ],
+      "title": "Gold Prices Dip as US Inflation Data Boosts Fed Rate‑Hike Expectations",
+      "publishedAt": "2026-12-24T02:09:37+00:00",
+      "importanceScore": 17.5,
+      "sourceCount": 3,
+      "source": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-subdued-as-us-inflation-data-fuels-fed-rate-hike-bets/articleshow/137000720.cms",
+      "summary": "Spot gold slipped 0.2% to $3,615.88 an ounce while February US futures rose 0.4% to $3,630.90, as the latest inflation figures kept pressure on the metal. November PCE inflation eased to 3.8% from 3.9% but stayed above the Federal Reserve’s 2% target, prompting traders to raise the probability of a January rate hike to 86%. The higher rate‑hike odds weighed on bullion, leaving gold subdued.",
+      "why": "Inflation data can shift expectations for central-bank interest rates, bond yields, borrowing costs and household purchasing power.",
+      "confidence": "high",
+      "verified": true,
+      "editor": "Jarvis",
+      "sources": [
+        {
+          "name": "economictimes.indiatimes.com",
+          "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-subdued-as-us-inflation-data-fuels-fed-rate-hike-bets/articleshow/137000720.cms",
+          "publishedAt": "2026-12-24T02:09:37+00:00"
+        },
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOS1ZmX0R5Q3Rfbm1CVGxlcHlyRmJpa1MyRUpSQVAtNVZ6b1JQLUh1RzZsdXFIN1lIUUtMbHZyWnh4YjQxbGJvRDZ5ZHNQaDJPdFpNakpycXpDT3RRSVl1Rk5KZ2UxQlpueG8tcW5vWUEwamtxYUZBQ25wVDg2aUhxMC01UnIzOEFCd3kwT0dTdlhBajJpUnR1MEh6WmMxQVNVSnE5LTRMM0JteFpxenR0Zl9XbmE1bTZwYVBrbzFqenpuaW9SSTh3?oc=5",
+          "publishedAt": "2026-12-24T00:40:00+00:00"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPaTNfcVR1T2JTWVE2aGdFbGNFdmhoZVQwZFd1NlE0dXNUT3NZazF4dE16NVBrNFd2ZDJXMld3TzZDakpzWU0xLWRmalF6MG40TXYwSmZ0d282MEJEdldJbmt5aW9sNTRWUWVPaGlmcHhkclZyaTExVkkyUENjUlZsZ01YNkJhZHpoWG1vRU44LWk4TmRKRDlZbEZNVjBXeUYtaG5uTlllbWs5a1JjVW90aGNFNFUxc3YtS3ROU2xTRTlaQURnSFdvOFdFZHMyc1FCNHdB0gHYAUFVX3lxTE9hMjBJbXNTdUVIQkhHbE8tVklNU1ZrTGpJM3ZlUDFrYXpMVVprRFNuMkUwUFNnVUE2RW9kMV9qUU1EY0YzNXEwa3VvUTFnclh3d013LTE5MV9TcG15VkZJaEhGNlRGRUFSa3pLREhBWmZELWpIZEhSeWJVbWRVUGQwNHdISVY5Yml2VWlKWGtVZV9rZGtuOFZXcS13M0xIazZDVDl6eUQ4clpQdVFodl9SRXotRjRhWFJ1bUVqRm1zWkdwUWNpdC1IZ0paaTVPZ1hpUWtUQUt2Vw?oc=5",
+          "publishedAt": "2026-12-24T02:09:37+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-24T02:09:37+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-24T03:18:49.872938+00:00",
+      "corroborated": true,
+      "corroboratingSourcesAdded": 2,
+      "sourceQuality": "tier-2",
+      "trustedSourceCount": 0,
+      "primarySourceCount": 0,
+      "verificationScope": "strong-source-or-corroborated",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
+    },
     {
       "id": "d8665e0331a910",
       "cat": "Canada",
@@ -24,17 +72,17 @@
       "categories": [
         "Canada"
       ],
-      "title": "Canadian GDP rises 0.2% in October, driven by resource extraction rebound",
+      "title": "Economy rebounds in October but Q4 is tracking below Bank of Canada's forecast",
       "publishedAt": "2026-12-23T14:10:23+00:00",
-      "importanceScore": 15.8,
-      "sourceCount": 2,
+      "importanceScore": 16.0,
+      "sourceCount": 3,
       "source": "cbc.ca",
       "url": "https://www.cbc.ca/news/business/gdp-october-statcan-9.7472883?cmp=rss",
-      "summary": "Statistics Canada reported that real gross domestic product grew 0.2 % in October, reversing a 0.3 % decline in September. The gain was led by the mining, quarry and oil‑and‑gas sector, which posted a 3.2 % monthly increase—the strongest since December 2020—after maintenance at oilsands facilities ended. Forecasters say the slowing momentum may keep the Bank of Canada from raising rates in early 2027.",
-      "why": "The data shape expectations for monetary policy and highlight the resource sector’s role in short‑term growth.",
-      "confidence": "high",
-      "verified": true,
-      "editor": "Jarvis",
+      "summary": "The agency says real gross domestic product rose 0.2 per cent in October, bouncing back from a contraction of 0.3 per cent in September. The Canadian economy bounced back in October but forecasters say signs that momentum is slowing to close out the year might keep the Bank of Canada from hiking interest rates to start 2027.",
+      "why": "This matters because it could affect Canada’s economy, major industries, investment, jobs or household costs.",
+      "confidence": "low",
+      "verified": false,
+      "editor": "Source-backed fallback",
       "sources": [
         {
           "name": "cbc.ca",
@@ -45,20 +93,30 @@
           "name": "CBC",
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE11RHZMUFk2VGlKR0NSU19hRkdCVVFwTHNBaXVodHFuVEpjRml5YnZZUTJpVk9JNGg3T3czRm40NW9EQjB5NElCY0xISW84S21yWVdvM1R6MUY1X0UzVzFLWlFLbWtsYVE0eWxPbjVpUQ?oc=5",
           "publishedAt": "2026-12-23T20:13:33+00:00"
+        },
+        {
+          "name": "The Spec",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNSzRYS2J4ODU3R3hpZUdNbjNGYU5QUWFIYXRHXzJPM1FEVEkwLTE1d2pMaF9ZdEMyekduNWJ0UDZtQzB2Qkczdk9yRkhJd3RSQmRFUFVwSGpabUktVmVzUV9PUjJtR1lsQVhxRmdJS3ZzRGRuaGhMTHdYdTBxLW9DY2h2ZEpYQUJYc3BQOXZhSUJoQzVBRUd0ZTlxQ05aNG9qU0VkaWdVY29ZcXdKVnBTenUtbE1yNWFCek44eUp4NngzZ0JwaDNVU3p5VWtTN0tHZTdfMUFZMnBNaUtJV1M0dG9uclIwZ0ZvR1J6Yg?oc=5",
+          "publishedAt": "2026-12-23T13:46:42+00:00"
         }
       ],
       "firstSeen": "2026-12-23T14:10:23+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-23T23:00:45.768001+00:00",
+      "status": "Updated",
+      "lastChecked": "2026-12-24T03:18:49.872938+00:00",
       "corroborated": true,
-      "corroboratingSourcesAdded": 1,
+      "corroboratingSourcesAdded": 2,
       "sourceQuality": "tier-1",
       "trustedSourceCount": 2,
       "primarySourceCount": 0,
-      "verificationScope": "strong-source-or-corroborated",
+      "verificationScope": "source-backed",
+      "previousTitle": "Canadian GDP rises 0.2% in October, driven by resource extraction rebound",
+      "previousSummary": "Statistics Canada reported that real gross domestic product grew 0.2 % in October, reversing a 0.3 % decline in September. The gain was led by the mining, quarry and oil‑and‑gas sector, which posted a 3.2 % monthly increase—the strongest since December 2020—after maintenance at oilsands facilities ended. Forecasters say the slowing momentum may keep the Bank of Canada from raising rates in early 2027.",
+      "previousPublishedAt": "2026-12-23T14:10:23+00:00",
+      "previousSourceCount": 2,
+      "previousImportanceScore": 15.8,
       "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
+      "change": "Material details changed since the previous brief.",
+      "lifecycle": "Updated"
     },
     {
       "id": "2113c9e59bd433",
@@ -92,26 +150,26 @@
         {
           "name": "Reuters",
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
-          "publishedAt": "2026-12-23T21:18:44+00:00"
+          "publishedAt": "2026-12-24T03:08:34+00:00"
         }
       ],
       "firstSeen": "2026-12-23T09:23:59+00:00",
       "status": "Updated",
-      "lastChecked": "2026-12-23T23:00:45.768001+00:00",
+      "lastChecked": "2026-12-24T03:18:49.872938+00:00",
       "corroborated": true,
       "corroboratingSourcesAdded": 2,
       "sourceQuality": "tier-1",
       "trustedSourceCount": 3,
       "primarySourceCount": 0,
       "verificationScope": "source-backed",
-      "previousTitle": "Russian air attacks kill at least 14 in Ukraine ahead of ceasefire",
-      "previousSummary": "Ukrainian authorities said Russian air strikes on Kyiv, Zaporizhzhia and Dnipro killed at least 14 people and injured roughly two dozen. In Kyiv a wave of drones was followed by at least a dozen ballistic missiles, and a road strike in the Podilskyi district killed four people and set 14 cars on fire. In Zaporizhzhia a drone hit an apartment building, killing seven, including a mother and her two daughters.",
-      "previousPublishedAt": "2026-12-23T13:37:26+00:00",
+      "previousTitle": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+      "previousSummary": "At least 14 people have been killed and two dozen injured in Russian air attacks on Kyiv, Zaporizhzhia and Dnipro, according to Ukrainian authorities, ahead of the first of three 48-hour ceasefires set to begin on Wednesday night. \"It is important that the world not remain silent about yet another Russian war crime – killings and destruction ahead of Christmas,\" Ukrainian President Volodymyr Zelensky said.",
+      "previousPublishedAt": "2026-12-23T18:43:15+00:00",
       "previousSourceCount": 3,
-      "previousImportanceScore": 15.6,
-      "changed": true,
-      "change": "Material details changed since the previous brief.",
-      "lifecycle": "Updated"
+      "previousImportanceScore": 14.6,
+      "changed": false,
+      "change": "No material change since the previous brief.",
+      "lifecycle": "Continuing"
     },
     {
       "id": "c6275c335e272f",
@@ -138,19 +196,19 @@
           "publishedAt": "2026-12-23T16:43:29+00:00"
         },
         {
-          "name": "news.lavx.hu",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNejROdlVoaUJOeTRyTDhJMkdaU0Z5UjUzUHljQUdGREhRejE3V3dIMDM4WVRfS0JnUksyN1ZjRFZ2WkNPLUtvOTd0NWdWckRrRVJ2Z1JrUThoMVpFWWktZlNwVlVwTnhiOGV1UzBZWWFTeG02QWtMUVpQc0lpS3RWQ3ZBeDJpQjU4dmhjWFB3ekdBRTFsRHJSWUM4eFRaOGlSb2UwbE1QQkY2clJJVGtJb3dLWTBsWVhZ?oc=5",
-          "publishedAt": "2026-12-23T22:00:51+00:00"
-        },
-        {
           "name": "AI Weekly",
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYTl6dFVTZ28wRVRSR1FsV1dBSU5kTnVHTUtUaktlX0tlRkdsdVk5SjNockdRSkdaMk9wd2NqMmxHZ2xVcXZlZll1RUtHTUp6YVBETzBCM0NzM2dTQ2FWYjQwWkFjckt1cF9xeUVYYmE4Zzh1eDZ4MWN2RmEyalJzZlVlNkN1dE5pRjRZQ3JNYw?oc=5",
           "publishedAt": "2026-12-23T21:28:37+00:00"
+        },
+        {
+          "name": "Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBBSmN4NmhaOUUyMldsU09aT0J3OWxHTkh5a3Z3d0wwVVR3S0JZM2otYVNESGw3eUt0bFR4dGVtbTI2bUJoNzRZVGhOeF82N0I1NndwWEVhZ3pabU1hczRfTFp0VTg1WUhqR2RxNlgzWGZQeFJDODJYZVdhU2Y?oc=5",
+          "publishedAt": "2026-12-23T16:47:15+00:00"
         }
       ],
       "firstSeen": "2026-12-23T16:43:29+00:00",
       "status": "Updated",
-      "lastChecked": "2026-12-23T23:00:45.768001+00:00",
+      "lastChecked": "2026-12-24T03:18:49.872938+00:00",
       "corroborated": true,
       "corroboratingSourcesAdded": 2,
       "sourceQuality": "tier-2",
@@ -160,51 +218,44 @@
       "previousTitle": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
       "previousSummary": "Internet infrastructure provider Cloudflare says that calls to its cyberattack response team have increased by 3,000% since December 1, as hackers increasingly use autonomous AI tools to carry out their attacks. Cloudflare revealed the new data in a blog post, where it explains that it’s been tracking the increase in incident response calls via its REACT Incident Response Unit .",
       "previousPublishedAt": "2026-12-23T16:43:29+00:00",
-      "previousSourceCount": 1,
-      "previousImportanceScore": 13.8,
-      "changed": true,
-      "change": "2 additional sources now support this event.",
-      "lifecycle": "Updated"
+      "previousSourceCount": 3,
+      "previousImportanceScore": 14.4,
+      "changed": false,
+      "change": "No material change since the previous brief.",
+      "lifecycle": "Continuing"
     },
     {
-      "id": "e69fd4846aa693",
-      "cat": "Indian Markets",
-      "icon": "IN",
+      "id": "7e517a27fafd61",
+      "cat": "India",
+      "icon": "🇮🇳",
       "categories": [
-        "Indian Markets"
+        "India"
       ],
-      "title": "US stocks end higher on Nvidia gains, market choppy after inflation data",
-      "publishedAt": "2026-12-23T21:06:28+00:00",
-      "importanceScore": 13.8,
-      "sourceCount": 2,
-      "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-end-higher-on-nvidia-but-trade-choppy-as-inflation-data-spurs-caution/articleshow/136996086.cms",
-      "summary": "Wall Street’s main indexes finished higher on Wednesday, driven by a 4.4% rise in Nvidia and gains across chipmakers that lifted the broader chips index 1.7%. The market was volatile, with the latest inflation reading prompting expectations that the Federal Reserve will tighten monetary policy further next year. Technology stocks on the S&P 500 rose about 1.35% after a prior sell‑off, while other megacaps were mixed.",
-      "why": "Inflation data can shift expectations for central-bank interest rates, bond yields, borrowing costs and household purchasing power.",
-      "confidence": "high",
-      "verified": true,
-      "editor": "Jarvis",
+      "title": "India’s GDP Performance",
+      "publishedAt": "2026-12-24T01:20:34+00:00",
+      "importanceScore": 13.7,
+      "sourceCount": 1,
+      "source": "Press Information Bureau",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB2NkZFUndkakxwZ3plemJjbGh6bExzWTF5Q2p5ZG1ZeDRUTE1LOW04WkswT01TVjhXWHZYdEs0Nk1DRUlobHd1WlM3Smx4U09GSWlIcmx2UmpuUjlSOUFaZjhKQ3N0MEVFVlUtUE1WRDZEYmplWW93?oc=5",
+      "summary": "প্রকাশিত: 01 SEP 2026 14:53 PM **A Strong Start to 2026-27 with 7.8% Real GDP Growth** _India’s economy began 2026-27 on a strong note, with real GDP growth accelerating to **7.8% in Q1**, riding on manufacturing and services, while real GVA rose **8.2%**. Credit to industry and services grew **20.0% and 22.9%**, respectively, in July._ India entered 2026-27 amid persistent geopolitical tensions and uncertainty around global trade.",
+      "why": "This matters because it can affect economic growth, prices, employment, borrowing costs or trade decisions.",
+      "confidence": "low",
+      "verified": false,
+      "editor": "Source-backed fallback",
       "sources": [
         {
-          "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-end-higher-on-nvidia-but-trade-choppy-as-inflation-data-spurs-caution/articleshow/136996086.cms",
-          "publishedAt": "2026-12-23T21:06:28+00:00"
-        },
-        {
-          "name": "NewsBreak: Local News & Alerts",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZEVSREpmN2pLSVV2VVdkWGNYaENtMWVKeHMycGNhYWp0SGtvUWduWEM0WVhkYzNuazJmc1JBZlMtaXhuSU5jZWNPaFNtNkhwN1JtV3B5cm5sTU1mZ1A1UHU1eHB1NFl3alJJU2tSWVJCM2FOS3pfcFpHVEtlQi04MWZOdExQVWotSDd3dEMtRUw5TjZWMGJqUDl1a2hyNWY5VWt5a0JLd2F2QXpkRU9kOG5aYlN6YW4wZ0N5QlJMRy1vSWFvc0xQaQ?oc=5",
-          "publishedAt": "2026-12-23T11:45:01+00:00"
+          "name": "Press Information Bureau",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB2NkZFUndkakxwZ3plemJjbGh6bExzWTF5Q2p5ZG1ZeDRUTE1LOW04WkswT01TVjhXWHZYdEs0Nk1DRUlobHd1WlM3Smx4U09GSWlIcmx2UmpuUjlSOUFaZjhKQ3N0MEVFVlUtUE1WRDZEYmplWW93?oc=5",
+          "publishedAt": "2026-12-24T01:20:34+00:00"
         }
       ],
-      "firstSeen": "2026-12-23T21:06:28+00:00",
+      "firstSeen": "2026-12-24T01:20:34+00:00",
       "status": "New",
-      "lastChecked": "2026-12-23T23:00:45.768001+00:00",
-      "corroborated": true,
-      "corroboratingSourcesAdded": 1,
-      "sourceQuality": "tier-2",
+      "lastChecked": "2026-12-24T03:18:49.872938+00:00",
+      "sourceQuality": "general",
       "trustedSourceCount": 0,
       "primarySourceCount": 0,
-      "verificationScope": "strong-source-or-corroborated",
+      "verificationScope": "source-backed",
       "changed": true,
       "change": "New high-signal event entered the brief.",
       "lifecycle": "New"
@@ -236,7 +287,7 @@
       ],
       "firstSeen": "2026-12-23T06:41:57+00:00",
       "status": "Updated",
-      "lastChecked": "2026-12-23T23:00:45.768001+00:00",
+      "lastChecked": "2026-12-24T03:18:49.872938+00:00",
       "sourceQuality": "primary",
       "trustedSourceCount": 1,
       "primarySourceCount": 1,
@@ -245,39 +296,39 @@
       "previousSummary": "Your request was blocked by our security system to protect against potential threats. Block Details: Your request was automatically blocked because it matched a pattern we use to protect against security threats.",
       "previousPublishedAt": "2026-12-23T06:41:57+00:00",
       "previousSourceCount": 1,
-      "previousImportanceScore": 14.2,
+      "previousImportanceScore": 13.2,
       "changed": false,
       "change": "No material change since the previous brief.",
       "lifecycle": "Continuing"
     },
     {
-      "id": "b5435f3f6bac01",
-      "cat": "Indian Markets",
-      "icon": "IN",
+      "id": "37b253b5d49948",
+      "cat": "Canada",
+      "icon": "🇨🇦",
       "categories": [
-        "Indian Markets"
+        "Canada"
       ],
-      "title": "US Market Highlights: US stocks end higher as Nvidia leads chip rally, inflation concerns keep markets choppy",
-      "publishedAt": "2026-12-23T13:21:49+00:00",
-      "importanceScore": 12.6,
+      "title": "Bank of Canada says cash withdrawals ‘over and above regular holiday demand’",
+      "publishedAt": "2026-12-24T02:11:24+00:00",
+      "importanceScore": 12.7,
       "sourceCount": 1,
-      "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-inflation-data-nvidia-news-23rd-december-2026/liveblog/136985721.cms",
-      "summary": "US Market Highlights: Wall Street ends higher as Nvidia and Broadcom lead a recovery in chip stocks. Rare earth stocks also rally as China weighs fresh export restrictions.",
-      "why": "Inflation data can shift expectations for central-bank interest rates, bond yields, borrowing costs and household purchasing power.",
+      "source": "globalnews.ca",
+      "url": "https://globalnews.ca/news/12205141/canada-bank-withdrawal-advice/",
+      "summary": "The Bank of Canada says demand to withdraw cash from Canadian banks has surged “over and above regular holiday demand,” which had led some bank branches to run short on physical currency after Ottawa advised Canadians to have three days’ worth of cash on hand to deal with a potential cyberattack. “The Bank of Canada has adequate cash on hand to meet this increased demand, and we are actively doing so,” the Bank said in a statement on Wednesday, adding that they are working with Canadian financial institutions to facilitate the delivery of more bills.",
+      "why": "This matters because it could affect Canada’s economy, major industries, investment, jobs or household costs.",
       "confidence": "low",
       "verified": false,
       "editor": "Source-backed fallback",
       "sources": [
         {
-          "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-inflation-data-nvidia-news-23rd-december-2026/liveblog/136985721.cms",
-          "publishedAt": "2026-12-23T13:21:49+00:00"
+          "name": "globalnews.ca",
+          "url": "https://globalnews.ca/news/12205141/canada-bank-withdrawal-advice/",
+          "publishedAt": "2026-12-24T02:11:24+00:00"
         }
       ],
-      "firstSeen": "2026-12-23T13:21:49+00:00",
+      "firstSeen": "2026-12-24T02:11:24+00:00",
       "status": "New",
-      "lastChecked": "2026-12-23T23:00:45.768001+00:00",
+      "lastChecked": "2026-12-24T03:18:49.872938+00:00",
       "sourceQuality": "tier-2",
       "trustedSourceCount": 0,
       "primarySourceCount": 0,
@@ -287,35 +338,42 @@
       "lifecycle": "New"
     },
     {
-      "id": "1e1ea451521685",
-      "cat": "Canada",
-      "icon": "🇨🇦",
+      "id": "15fe6ae60c2f61",
+      "cat": "World",
+      "icon": "🌍",
       "categories": [
-        "Canada"
+        "World"
       ],
-      "title": "Moe says Sask. using its relationships to help Ottawa ‘find way’ to U.S. trade deal",
-      "publishedAt": "2026-12-23T22:51:13+00:00",
-      "importanceScore": 11.0,
-      "sourceCount": 1,
-      "source": "globalnews.ca",
-      "url": "https://globalnews.ca/news/12201426/moe-says-sask-using-its-relationships-to-help-ottawa-find-way-to-u-s-trade-deal/",
-      "summary": "Saskatchewan Premier Scott Moe says the province is using the relationships it has built to help Ottawa reach a trade agreement with the United States, as steep tariffs continue to hit a slice of the province’s exports. “We’re just trying to find our way to some trade certainty in that reviewed and renewed CUSMA agreement,” Moe said in a year-end interview with Global News’ Vanessa Tiberio.",
-      "why": "Trade developments can affect currencies, business costs, market access and the external balance of the economies involved.",
+      "title": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
+      "publishedAt": "2026-12-23T14:08:12+00:00",
+      "importanceScore": 12.7,
+      "sourceCount": 2,
+      "source": "feeds.bbci.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
+      "summary": "Sign In Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live Documentaries At least 14 people have been killed and two dozen injured in Russian air attacks in Ukraine, authorities say, ahead of the first of three 48-hour ceasefires set to begin on Wednesday night. The barrage, one of the most sustained on Kyiv in recent weeks, began with a wave of drones, before at least a dozen ballistic missiles hit the city.",
+      "why": "This matters because it could expand treatment options or demonstrate a clinically meaningful new medical technology.",
       "confidence": "low",
       "verified": false,
       "editor": "Source-backed fallback",
       "sources": [
         {
-          "name": "globalnews.ca",
-          "url": "https://globalnews.ca/news/12201426/moe-says-sask-using-its-relationships-to-help-ottawa-find-way-to-u-s-trade-deal/",
-          "publishedAt": "2026-12-23T22:51:13+00:00"
+          "name": "feeds.bbci.co.uk",
+          "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-23T14:08:12+00:00"
+        },
+        {
+          "name": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lZk9kYUNEYnlhbjU1UVUtcW9YRVpGUlhVekZ6elVFOVN4UndCZFhkTFlBS3dZSTNzU2tzUlpTRFlQNE1ublloSmJ0a1JhR090b1JsdExLbXhnZG8?oc=5",
+          "publishedAt": "2026-12-23T14:09:02+00:00"
         }
       ],
-      "firstSeen": "2026-12-23T22:51:13+00:00",
+      "firstSeen": "2026-12-23T14:08:12+00:00",
       "status": "New",
-      "lastChecked": "2026-12-23T23:00:45.768001+00:00",
-      "sourceQuality": "tier-2",
-      "trustedSourceCount": 0,
+      "lastChecked": "2026-12-24T03:18:49.872938+00:00",
+      "corroborated": true,
+      "corroboratingSourcesAdded": 1,
+      "sourceQuality": "tier-1",
+      "trustedSourceCount": 2,
       "primarySourceCount": 0,
       "verificationScope": "source-backed",
       "changed": true,
@@ -323,21 +381,21 @@
       "lifecycle": "New"
     }
   ],
-  "jarvisEditedCount": 2,
-  "finalRejectedCount": 1,
-  "previousUpdated": "2026-12-23T17:22:03.957942+00:00",
+  "jarvisEditedCount": 1,
+  "finalRejectedCount": 2,
+  "previousUpdated": "2026-12-23T23:00:45.768001+00:00",
   "changeSummary": {
     "new": 4,
-    "updated": 2,
-    "continuing": 1
+    "updated": 1,
+    "continuing": 3
   },
   "sourceQualityModel": "primary / tier-1 / tier-2 / general",
   "verificationPolicy": "Verified requires tier-1/primary evidence or at least two distinct sources.",
   "history": {
-    "availableFrom": "2026-12-21T02:10:32.969550+00:00",
-    "updated": "2026-12-23T23:00:45.768001+00:00",
+    "availableFrom": "2026-12-21T08:58:52.865789+00:00",
+    "updated": "2026-12-24T03:18:49.872938+00:00",
     "snapshotCount": 11,
-    "eventCount": 76,
+    "eventCount": 75,
     "retentionHours": 72
   }
 }
