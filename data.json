@@ -1,64 +1,104 @@
 {
-  "updated": "2026-12-24T18:47:39.867249+00:00",
+  "updated": "2026-12-24T23:28:52.062508+00:00",
   "engine": "Briefly Intelligence v2",
   "editor": "Jarvis verified when evidence supports it; source-backed fallback otherwise",
   "windowHours": 24,
   "coverage": {
-    "rawCandidates": 51,
-    "nonNoiseCandidates": 51,
-    "officialOrPrimaryCandidates": 0,
-    "enrichedCandidates": 51,
-    "readableCandidates": 51,
-    "eventClusters": 49,
-    "materialEvents": 22,
-    "selectedEvents": 4,
-    "seededStories": 4,
-    "corroboratedStories": 0,
-    "addedCorroboratingSources": 0
+    "rawCandidates": 80,
+    "nonNoiseCandidates": 80,
+    "officialOrPrimaryCandidates": 12,
+    "enrichedCandidates": 79,
+    "readableCandidates": 54,
+    "eventClusters": 53,
+    "materialEvents": 28,
+    "selectedEvents": 6,
+    "seededStories": 5,
+    "corroboratedStories": 3,
+    "addedCorroboratingSources": 4
   },
   "stories": [
     {
-      "id": "cab9f3154bbbfb",
-      "cat": "Indian Markets",
-      "icon": "IN",
+      "id": "75ee28f3ec24a4",
+      "cat": "World",
+      "icon": "🌍",
       "categories": [
-        "Indian Markets"
+        "World"
       ],
-      "title": "US stocks climb on Christmas Eve as trade truce fuels megacap rally",
-      "publishedAt": "2026-12-24T18:10:53+00:00",
-      "importanceScore": 14.1,
-      "sourceCount": 1,
-      "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-end-higher-on-christmas-eve-on-trade-optimism-megacap-gains/articleshow/137025192.cms",
-      "summary": "In a shortened trading session on Christmas Eve, the Dow Jones, S&P 500 and Nasdaq each rose between 0.53% and 0.70%. Gains were supported by an extension of the US‑China trade truce and strong performance in megacap stocks. All S&P 500 sectors advanced, led by communication services, while semiconductor stocks were mixed and chip‑export restrictions remained a concern.",
-      "why": "The rally shows how trade‑policy developments can quickly lift market sentiment near year‑end.",
-      "confidence": "medium",
-      "verified": false,
+      "title": "Canadian banks respond to cash‑withdrawal issues after cyber‑attack warning",
+      "publishedAt": "2026-12-24T19:16:27+00:00",
+      "importanceScore": 16.1,
+      "sourceCount": 2,
+      "source": "feeds.bbci.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+      "summary": "Following a government advisory urging Canadians to keep a modest amount of cash on hand in case a cyber‑attack disrupts online banking, some customers reported difficulty withdrawing funds this week. The Bank of Canada confirmed that cash demand has risen, and several major banks have told customers they are equipped to handle any fluctuations in withdrawals. Recent cyber‑attacks and service outages have heightened concerns about the security of financial assets.",
+      "why": "Cash‑withdrawal problems can disrupt daily transactions and undermine public confidence in the banking system.",
+      "confidence": "high",
+      "verified": true,
       "editor": "Jarvis",
       "sources": [
         {
-          "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-end-higher-on-christmas-eve-on-trade-optimism-megacap-gains/articleshow/137025192.cms",
-          "publishedAt": "2026-12-24T18:10:53+00:00"
+          "name": "feeds.bbci.co.uk",
+          "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-24T19:16:27+00:00"
         },
         {
-          "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-open-higher-as-us-china-trade-truce-brings-christmas-cheer/articleshow/137019335.cms",
-          "publishedAt": "2026-12-24T14:50:57+00:00"
-        },
-        {
-          "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-us-stock-market-futures-us-china-trade-truce-santa-claus-rally-nvidia-micron-intel-ai-stocks-treasury-yields-inflation-news-24th-december-2026/liveblog/137018010.cms",
-          "publishedAt": "2026-12-24T13:40:23+00:00"
+          "name": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11Qm9wbnlvVzAtVlhkUi1mZ1pqN21ya0VVaHJYQWJyekNpMVlneVNUMWJOa3lIYjlMbk1yWGpSYU9KWnlBY0lYWGlCTnRVQ25kZUZLNWk5dnpzOXc?oc=5",
+          "publishedAt": "2026-12-24T19:16:27+00:00"
         }
       ],
-      "firstSeen": "2026-12-24T18:10:53+00:00",
+      "firstSeen": "2026-12-24T19:16:27+00:00",
       "status": "New",
-      "lastChecked": "2026-12-24T18:47:39.867249+00:00",
-      "sourceQuality": "tier-2",
-      "trustedSourceCount": 0,
+      "lastChecked": "2026-12-24T23:28:52.062508+00:00",
+      "corroborated": true,
+      "corroboratingSourcesAdded": 1,
+      "sourceQuality": "tier-1",
+      "trustedSourceCount": 2,
       "primarySourceCount": 0,
-      "verificationScope": "single-source-reviewed",
+      "verificationScope": "strong-source-or-corroborated",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
+    },
+    {
+      "id": "e7ef95c42bf93a",
+      "cat": "World",
+      "icon": "🌍",
+      "categories": [
+        "World"
+      ],
+      "title": "Ukrainian troops monitor ceasefire near Sumy on Christmas Eve",
+      "publishedAt": "2026-12-24T20:56:02+00:00",
+      "importanceScore": 14.3,
+      "sourceCount": 2,
+      "source": "feeds.bbci.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+      "summary": "On the morning of Christmas Eve, a two‑day ceasefire between Russia and Ukraine began. In a forest bunker outside the northeastern city of Sumy, soldiers of Ukraine’s 68th Airmobile Brigade were scanning screens for any violations, and residents near the front line said the sudden silence was unsettling.",
+      "why": "It shows that tension and uncertainty persist for both soldiers and civilians even during a formally declared cease‑fire.",
+      "confidence": "high",
+      "verified": true,
+      "editor": "Jarvis",
+      "sources": [
+        {
+          "name": "feeds.bbci.co.uk",
+          "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-24T20:56:02+00:00"
+        },
+        {
+          "name": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFZ0kxbG5TM3Y1WUFDUks1WHdhcVpPZDNqTkpQSWdRU1laNmtNdFo3VndtMWJ2T1dDWVRTanRra1ZDTGxhZktIbEJ0NXNWYm1heFZpUDVFSVhQMkU?oc=5",
+          "publishedAt": "2026-12-24T20:56:02+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-24T20:56:02+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-24T23:28:52.062508+00:00",
+      "corroborated": true,
+      "corroboratingSourcesAdded": 1,
+      "sourceQuality": "tier-1",
+      "trustedSourceCount": 2,
+      "primarySourceCount": 0,
+      "verificationScope": "strong-source-or-corroborated",
       "changed": true,
       "change": "New high-signal event entered the brief.",
       "lifecycle": "New"
@@ -70,17 +110,17 @@
       "categories": [
         "Indian Markets"
       ],
-      "title": "AI cyber‑attack concerns drive rally in global and Indian paper stocks",
+      "title": "From Wall Street to India: How AI cyberattack fears sparked a rally in paper stocks",
       "publishedAt": "2026-12-24T12:08:54+00:00",
       "importanceScore": 13.0,
       "sourceCount": 1,
       "source": "economictimes.indiatimes.com",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/from-wall-street-to-india-how-ai-cyberattack-fears-sparked-a-rally-in-paper-stocks/slideshow/137015396.cms",
-      "summary": "Some global companies are advising employees to keep printed copies of key information in case cyberattacks disrupt digital systems. Xerox shares more than doubled over four sessions and Kodak rose about 43% after re‑launching microfilm, reflecting renewed investor interest in physical records. In India, Emami Paper Mills, West Coast Paper Mills, Seshasayee Paper, JK Paper and Andhra Paper attracted strong buying on expectations of revived demand after years of steep declines.",
-      "why": "Investors view physical paper records as a hedge against potential digital system failures, boosting paper‑sector valuations.",
-      "confidence": "medium",
+      "summary": "Kodak shares have climbed around 43% in two weeks following its decision to reintroduce microfilm after a 15-year gap. The renewed enthusiasm comes after years of disappointing returns, with some Indian paper stocks shedding up to 48% in three years.",
+      "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
+      "confidence": "low",
       "verified": false,
-      "editor": "Jarvis",
+      "editor": "Source-backed fallback",
       "sources": [
         {
           "name": "economictimes.indiatimes.com",
@@ -89,15 +129,20 @@
         }
       ],
       "firstSeen": "2026-12-24T12:08:54+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-24T18:47:39.867249+00:00",
+      "status": "Updated",
+      "lastChecked": "2026-12-24T23:28:52.062508+00:00",
       "sourceQuality": "tier-2",
       "trustedSourceCount": 0,
       "primarySourceCount": 0,
-      "verificationScope": "single-source-reviewed",
+      "verificationScope": "source-backed",
+      "previousTitle": "AI cyber‑attack concerns drive rally in global and Indian paper stocks",
+      "previousSummary": "Some global companies are advising employees to keep printed copies of key information in case cyberattacks disrupt digital systems. Xerox shares more than doubled over four sessions and Kodak rose about 43% after re‑launching microfilm, reflecting renewed investor interest in physical records. In India, Emami Paper Mills, West Coast Paper Mills, Seshasayee Paper, JK Paper and Andhra Paper attracted strong buying on expectations of revived demand after years of steep declines.",
+      "previousPublishedAt": "2026-12-24T12:08:54+00:00",
+      "previousSourceCount": 1,
+      "previousImportanceScore": 13.0,
       "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
+      "change": "Material details changed since the previous brief.",
+      "lifecycle": "Updated"
     },
     {
       "id": "6a16bb672df3e4",
@@ -125,66 +170,35 @@
         }
       ],
       "firstSeen": "2026-12-24T12:25:00+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-24T18:47:39.867249+00:00",
+      "status": "Updated",
+      "lastChecked": "2026-12-24T23:28:52.062508+00:00",
       "sourceQuality": "tier-2",
       "trustedSourceCount": 0,
       "primarySourceCount": 0,
       "verificationScope": "source-backed",
-      "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
-    },
-    {
-      "id": "650ad691c6178f",
-      "cat": "World",
-      "icon": "🌍",
-      "categories": [
-        "World"
-      ],
-      "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
-      "publishedAt": "2026-12-24T12:35:23+00:00",
-      "importanceScore": 12.7,
-      "sourceCount": 1,
-      "source": "feeds.bbci.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
-      "summary": "South African police have launched a double murder inquiry after prominent Zimbabwean political activist Rutendo Matinyarare was shot dead alongside another man near the capital, Pretoria. Matinyarare, 40, made his career as a vocal supporter of Zimbabwe's ruling Zanu-PF party and campaigned for the lifting of US and EU sanctions, though he had become more critical of the government of late.",
-      "why": "This matters because it could affect economic conditions, trade, technology, public systems or international decisions.",
-      "confidence": "low",
-      "verified": false,
-      "editor": "Source-backed fallback",
-      "sources": [
-        {
-          "name": "feeds.bbci.co.uk",
-          "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-24T12:35:23+00:00"
-        }
-      ],
-      "firstSeen": "2026-12-24T12:35:23+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-24T18:47:39.867249+00:00",
-      "sourceQuality": "tier-1",
-      "trustedSourceCount": 1,
-      "primarySourceCount": 0,
-      "verificationScope": "source-backed",
-      "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
+      "previousTitle": "India bonds post first weekly loss in three on oil spike",
+      "previousSummary": "India’s green bond market has topped $10 billion in under four years since its first issuance. The government recently raised 30 billion rupees through 30-year bonds, taking total issuance to 997 billion rupees.",
+      "previousPublishedAt": "2026-12-24T12:25:00+00:00",
+      "previousSourceCount": 1,
+      "previousImportanceScore": 12.8,
+      "changed": false,
+      "change": "No material change since the previous brief.",
+      "lifecycle": "Continuing"
     }
   ],
   "jarvisEditedCount": 2,
-  "finalRejectedCount": 0,
-  "previousUpdated": "2026-12-24T11:32:09.499364+00:00",
+  "finalRejectedCount": 1,
+  "previousUpdated": "2026-12-24T18:47:39.867249+00:00",
   "changeSummary": {
-    "new": 4,
-    "updated": 0,
-    "continuing": 0
+    "new": 2,
+    "updated": 1,
+    "continuing": 1
   },
   "sourceQualityModel": "primary / tier-1 / tier-2 / general",
   "verificationPolicy": "Verified requires tier-1/primary evidence or at least two distinct sources.",
   "history": {
-    "availableFrom": "2026-12-21T19:01:18.180083+00:00",
-    "updated": "2026-12-24T18:47:39.867249+00:00",
+    "availableFrom": "2026-12-22T01:28:38.401547+00:00",
+    "updated": "2026-12-24T23:28:52.062508+00:00",
     "snapshotCount": 12,
     "eventCount": 75,
     "retentionHours": 72
