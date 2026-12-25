@@ -1,22 +1,58 @@
 {
-  "updated": "2026-12-25T13:53:43.265865+00:00",
+  "updated": "2026-12-25T19:52:44.534805+00:00",
   "engine": "Briefly Intelligence v2",
   "editor": "Jarvis verified when evidence supports it; source-backed fallback otherwise",
   "windowHours": 24,
   "coverage": {
-    "rawCandidates": 59,
-    "nonNoiseCandidates": 58,
-    "officialOrPrimaryCandidates": 10,
-    "enrichedCandidates": 55,
-    "readableCandidates": 33,
-    "eventClusters": 32,
-    "materialEvents": 13,
-    "selectedEvents": 6,
-    "seededStories": 6,
+    "rawCandidates": 54,
+    "nonNoiseCandidates": 53,
+    "officialOrPrimaryCandidates": 12,
+    "enrichedCandidates": 50,
+    "readableCandidates": 22,
+    "eventClusters": 22,
+    "materialEvents": 10,
+    "selectedEvents": 7,
+    "seededStories": 7,
     "corroboratedStories": 0,
     "addedCorroboratingSources": 0
   },
   "stories": [
+    {
+      "id": "63a2cfa2bcbe49",
+      "cat": "World",
+      "icon": "🌍",
+      "categories": [
+        "World"
+      ],
+      "title": "China warns US chip export controls could cause global supply‑chain chaos",
+      "publishedAt": "2026-12-25T14:01:20+00:00",
+      "importanceScore": 14.7,
+      "sourceCount": 1,
+      "source": "feeds.bbci.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "summary": "China’s Commerce Ministry warned that the U.S. legislation tightening licensing, location‑tracking and equipment controls on semiconductor exports could cause “massive disruption and chaos” in international supply chains if it becomes law. President Trump said he will sign the bill after Congress passed it earlier in the week. The ministry said the measure interferes with other countries’ sovereignty and undermines the international economic and trade order.",
+      "why": "Trade developments can affect currencies, business costs, market access and the external balance of the economies involved.",
+      "confidence": "high",
+      "verified": true,
+      "editor": "Jarvis",
+      "sources": [
+        {
+          "name": "feeds.bbci.co.uk",
+          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-25T14:01:20+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-25T14:01:20+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-25T19:52:44.534805+00:00",
+      "sourceQuality": "tier-1",
+      "trustedSourceCount": 1,
+      "primarySourceCount": 0,
+      "verificationScope": "strong-source-or-corroborated",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
+    },
     {
       "id": "c58e07f8ff38b7",
       "cat": "Indian Markets",
@@ -24,14 +60,14 @@
       "categories": [
         "Indian Markets"
       ],
-      "title": "Indian cybersecurity stocks post gains of up to 72% in a month",
+      "title": "Cyberattack wave lifts Indian cybersecurity stocks 45‑72% in a month",
       "publishedAt": "2026-12-25T05:52:47+00:00",
-      "importanceScore": 13.4,
+      "importanceScore": 12.4,
       "sourceCount": 1,
       "source": "economictimes.indiatimes.com",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/up-to-72-gains-in-1-month-cyberattack-wave-puts-these-7-cybersecurity-stocks-on-a-tear-own-any/slideshow/137033825.cms",
-      "summary": "Over the past month, several Indian cybersecurity companies saw strong share‑price appreciation. A Bengaluru‑based digital identity firm rose more than 61%, another unnamed stock surged 72%, Quick Heal gained 23%, a Chennai IT‑services firm climbed over 45%, and an Ahmedabad‑based testing company recorded notable gains. The rally coincides with heightened investor concern over AI‑driven vulnerabilities and a global shift toward quantum‑resistant encryption, which are expected to sustain technology spending.",
-      "why": "The price moves signal growing market focus on cybersecurity amid emerging technology risks, which may influence future allocation decisions.",
+      "summary": "Investor interest in Indian cybersecurity stocks has risen as AI‑driven threats and a shift toward quantum‑resistant encryption spur demand for security solutions. In the past month a Bengaluru‑based digital‑identity firm gained more than 61%, Quick Heal rose 23%, and a Chennai‑based IT services company climbed over 45%; an Ahmedabad‑based firm was highlighted for providing cybersecurity testing and monitoring services. The rally reflects heightened market focus on cyber‑defense.",
+      "why": "The price jumps signal growing investor confidence that Indian cyber‑security firms will benefit from expanding security spending.",
       "confidence": "medium",
       "verified": false,
       "editor": "Jarvis",
@@ -43,96 +79,19 @@
         }
       ],
       "firstSeen": "2026-12-25T05:52:47+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-25T13:53:43.265865+00:00",
+      "status": "Updated",
+      "lastChecked": "2026-12-25T19:52:44.534805+00:00",
       "sourceQuality": "tier-2",
       "trustedSourceCount": 0,
       "primarySourceCount": 0,
       "verificationScope": "single-source-reviewed",
+      "previousTitle": "Indian cybersecurity stocks post gains of up to 72% in a month",
+      "previousSummary": "Over the past month, several Indian cybersecurity companies saw strong share‑price appreciation. A Bengaluru‑based digital identity firm rose more than 61%, another unnamed stock surged 72%, Quick Heal gained 23%, a Chennai IT‑services firm climbed over 45%, and an Ahmedabad‑based testing company recorded notable gains. The rally coincides with heightened investor concern over AI‑driven vulnerabilities and a global shift toward quantum‑resistant encryption, which are expected to sustain technology spending.",
+      "previousPublishedAt": "2026-12-25T05:52:47+00:00",
+      "previousSourceCount": 1,
+      "previousImportanceScore": 13.4,
       "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
-    },
-    {
-      "id": "6b23f103e075ef",
-      "cat": "World",
-      "icon": "🌍",
-      "categories": [
-        "World"
-      ],
-      "title": "Winter storms trigger US flight cancellations and Connecticut flood warnings",
-      "publishedAt": "2026-12-25T01:21:15+00:00",
-      "importanceScore": 13.3,
-      "sourceCount": 1,
-      "source": "feeds.bbci.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-      "summary": "Winter storms across the United States disrupted holiday travel on Thursday, leading FlightAware to record more than 1,200 flight cancellations and over 6,800 delays nationwide. High winds caused ground stops at major East Coast airports, including New York’s JFK and Newark Liberty. The National Weather Service issued flood advisories and a flash‑flood warning for parts of Connecticut, where drivers reported flooded streets.",
-      "why": "The disruptions affect thousands of travelers and create safety hazards from flooding during a peak holiday travel period.",
-      "confidence": "high",
-      "verified": true,
-      "editor": "Jarvis",
-      "sources": [
-        {
-          "name": "feeds.bbci.co.uk",
-          "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-25T01:21:15+00:00"
-        }
-      ],
-      "firstSeen": "2026-12-25T01:21:15+00:00",
-      "status": "Updated",
-      "lastChecked": "2026-12-25T13:53:43.265865+00:00",
-      "sourceQuality": "tier-1",
-      "trustedSourceCount": 1,
-      "primarySourceCount": 0,
-      "verificationScope": "strong-source-or-corroborated",
-      "previousTitle": "Winter storms cause US holiday travel delays, cancellations and flood warnings",
-      "previousSummary": "Winter storms across the United States disrupted holiday travel on Thursday, leading to thousands of travelers facing delays, cancellations and ground stops. Flight tracking data showed more than 1,200 flights cancelled and over 6,800 delayed nationwide, with ground stops at major East Coast airports such as JFK and Newark due to high winds. The National Weather Service issued flood advisories and a flash‑flood warning for southwestern and coastal Connecticut, where drivers reported flooded streets.",
-      "previousPublishedAt": "2026-12-25T01:21:15+00:00",
-      "previousSourceCount": 2,
-      "previousImportanceScore": 15.1,
-      "changed": false,
-      "change": "No material change since the previous brief.",
-      "lifecycle": "Continuing"
-    },
-    {
-      "id": "62f478d835f634",
-      "cat": "World",
-      "icon": "🌍",
-      "categories": [
-        "World"
-      ],
-      "title": "Demand for cash jumps in Canada after cyber-attack warning",
-      "publishedAt": "2026-12-24T19:16:27+00:00",
-      "importanceScore": 12.9,
-      "sourceCount": 1,
-      "source": "feeds.bbci.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-      "summary": "Some Canadians have reported trouble withdrawing funds this week after Ottawa told people to keep a \"modest\" amount of cash on hand in case a cyber-attack disrupted online banking. Canada's central bank has confirmed an increase in cash demand, while several banks are reassuring customers they can manage any demand fluctuations.",
-      "why": "This matters because it could affect economic conditions, trade, technology, public systems or international decisions.",
-      "confidence": "low",
-      "verified": false,
-      "editor": "Source-backed fallback",
-      "sources": [
-        {
-          "name": "feeds.bbci.co.uk",
-          "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-24T19:16:27+00:00"
-        }
-      ],
-      "firstSeen": "2026-12-24T19:16:27+00:00",
-      "status": "Updated",
-      "lastChecked": "2026-12-25T13:53:43.265865+00:00",
-      "sourceQuality": "tier-1",
-      "trustedSourceCount": 1,
-      "primarySourceCount": 0,
-      "verificationScope": "source-backed",
-      "previousTitle": "Cash withdrawals rise in Canada after government warning of cyber‑attack",
-      "previousSummary": "After Ottawa advised Canadians to keep a modest amount of cash on hand in case a cyber‑attack disrupted online banking, the Bank of Canada reported a rise in demand for physical currency. Several banks said they could meet the higher demand, but some customers said they could not withdraw the exact amounts they wanted or were told cash supplies were low at branches.",
-      "previousPublishedAt": "2026-12-24T19:16:27+00:00",
-      "previousSourceCount": 3,
-      "previousImportanceScore": 15.5,
-      "changed": true,
-      "change": "Its significance score fell as the evidence changed.",
+      "change": "Material facts or figures changed since the previous brief.",
       "lifecycle": "Updated"
     },
     {
@@ -142,17 +101,17 @@
       "categories": [
         "World"
       ],
-      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+      "title": "Ukrainian troops monitor cease‑fire near Sumy on Christmas Eve",
       "publishedAt": "2026-12-24T20:56:02+00:00",
       "importanceScore": 12.0,
       "sourceCount": 1,
       "source": "feeds.bbci.co.uk",
       "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
-      "summary": "'The silence frightens us': Ceasefire calm unsettles residents of front-line Ukrainian city It's the morning of Christmas Eve, hours after the start of a two-day ceasefire between Russia and Ukraine. Their Russian opponents are moving around in the so-called \"kill zone\" - 25-30km (16-19 miles) of contested ground where troops spend up to months living in small pits known as foxholes, in constant danger of being hunted down by drones.",
-      "why": "This matters because it could affect economic conditions, trade, technology, public systems or international decisions.",
-      "confidence": "low",
-      "verified": false,
-      "editor": "Source-backed fallback",
+      "summary": "On the morning of Christmas Eve, hours after a two‑day cease‑fire between Russia and Ukraine began, soldiers of Ukraine’s 68th Airmobile Brigade were in an underground bunker outside the north‑eastern city of Sumy, watching screens for any violations. Russian forces were reported to be moving within a 25‑30 km “kill zone” where troops live in foxholes and face constant drone threats, making any movement potentially a breach.",
+      "why": "The uneasy calm shows how fragile the cease‑fire is and how a small incident could reignite fighting.",
+      "confidence": "high",
+      "verified": true,
+      "editor": "Jarvis",
       "sources": [
         {
           "name": "feeds.bbci.co.uk",
@@ -162,19 +121,91 @@
       ],
       "firstSeen": "2026-12-24T20:56:02+00:00",
       "status": "Updated",
-      "lastChecked": "2026-12-25T13:53:43.265865+00:00",
+      "lastChecked": "2026-12-25T19:52:44.534805+00:00",
+      "sourceQuality": "tier-1",
+      "trustedSourceCount": 1,
+      "primarySourceCount": 0,
+      "verificationScope": "strong-source-or-corroborated",
+      "previousTitle": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+      "previousSummary": "'The silence frightens us': Ceasefire calm unsettles residents of front-line Ukrainian city It's the morning of Christmas Eve, hours after the start of a two-day ceasefire between Russia and Ukraine. Their Russian opponents are moving around in the so-called \"kill zone\" - 25-30km (16-19 miles) of contested ground where troops spend up to months living in small pits known as foxholes, in constant danger of being hunted down by drones.",
+      "previousPublishedAt": "2026-12-24T20:56:02+00:00",
+      "previousSourceCount": 1,
+      "previousImportanceScore": 12.0,
+      "changed": true,
+      "change": "Material details changed since the previous brief.",
+      "lifecycle": "Updated"
+    },
+    {
+      "id": "9d68480d192122",
+      "cat": "World",
+      "icon": "🌍",
+      "categories": [
+        "World"
+      ],
+      "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+      "publishedAt": "2026-12-24T19:53:56+00:00",
+      "importanceScore": 11.7,
+      "sourceCount": 1,
+      "source": "feeds.bbci.co.uk",
+      "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
+      "summary": "The BBC has visited the city of Sumy as an uneasy calm settles over Ukraine on the first day of a two-day Christmas truce. The leaders of Ukraine and Russia say the current 48-hour Christmas ceasefire appears to be holding despite reports of some violations.",
+      "why": "This matters because it could affect economic conditions, trade, technology, public systems or international decisions.",
+      "confidence": "low",
+      "verified": false,
+      "editor": "Source-backed fallback",
+      "sources": [
+        {
+          "name": "feeds.bbci.co.uk",
+          "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-24T19:53:56+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-24T19:53:56+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-25T19:52:44.534805+00:00",
       "sourceQuality": "tier-1",
       "trustedSourceCount": 1,
       "primarySourceCount": 0,
       "verificationScope": "source-backed",
-      "previousTitle": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-      "previousSummary": "In a cramped but tidy underground bunker in the forest outside the north-eastern Ukrainian city of Sumy, soldiers of the country's 68th Airmobile Brigade are hunched over computers and scanning wall-mounted screens for any ceasefire violations.",
-      "previousPublishedAt": "2026-12-24T20:56:02+00:00",
-      "previousSourceCount": 2,
-      "previousImportanceScore": 13.3,
       "changed": true,
-      "change": "Material details changed since the previous brief.",
-      "lifecycle": "Updated"
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
+    },
+    {
+      "id": "d61c9834e3f52f",
+      "cat": "Canada",
+      "icon": "🇨🇦",
+      "categories": [
+        "Canada"
+      ],
+      "title": "Advocate calls for Canada to adopt German volunteer disaster‑response model",
+      "publishedAt": "2026-12-25T16:20:38+00:00",
+      "importanceScore": 11.6,
+      "sourceCount": 1,
+      "source": "globalnews.ca",
+      "url": "https://globalnews.ca/news/12206839/canada-crisis-response-volunteer/",
+      "summary": "Eva Cohen, founder of Civil Protection Youth Canada, demonstrated disaster‑response training on her property north of Ottawa, using fallen trees, a creek and boulders to illustrate floods, erosion and landslide rescues. She urged Canadians to look to Germany’s Federal Agency for Technical Relief, which operates under the public‑safety ministry and supports about 88,000 unpaid volunteers across 669 local branches. Her comments come amid broader discussions about improving national preparedness for climate and security risks.",
+      "why": "The story highlights a proven volunteer framework that could expand Canada’s capacity to handle emergencies.",
+      "confidence": "medium",
+      "verified": false,
+      "editor": "Jarvis",
+      "sources": [
+        {
+          "name": "globalnews.ca",
+          "url": "https://globalnews.ca/news/12206839/canada-crisis-response-volunteer/",
+          "publishedAt": "2026-12-25T16:20:38+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-25T16:20:38+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-25T19:52:44.534805+00:00",
+      "sourceQuality": "tier-2",
+      "trustedSourceCount": 0,
+      "primarySourceCount": 0,
+      "verificationScope": "single-source-reviewed",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
     },
     {
       "id": "52e6669ff6203e",
@@ -202,32 +233,37 @@
         }
       ],
       "firstSeen": "2026-12-25T08:43:18+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-25T13:53:43.265865+00:00",
+      "status": "Updated",
+      "lastChecked": "2026-12-25T19:52:44.534805+00:00",
       "sourceQuality": "tier-2",
       "trustedSourceCount": 0,
       "primarySourceCount": 0,
       "verificationScope": "source-backed",
-      "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
+      "previousTitle": "Top Nifty stocks of 2026: Eternal, Adani Ports, 8 others defy weakness as Nifty dips almost 4%",
+      "previousSummary": "Despite the weakness, as many as 10 stocks bucked the trend and rose up to 47% in 2026. Eternal tops the list of Nifty stocks with a 46.27% gain so far in 2026.",
+      "previousPublishedAt": "2026-12-25T08:43:18+00:00",
+      "previousSourceCount": 1,
+      "previousImportanceScore": 11.3,
+      "changed": false,
+      "change": "No material change since the previous brief.",
+      "lifecycle": "Continuing"
     }
   ],
-  "jarvisEditedCount": 2,
+  "jarvisEditedCount": 4,
   "finalRejectedCount": 1,
-  "previousUpdated": "2026-12-25T06:07:48.835081+00:00",
+  "previousUpdated": "2026-12-25T13:53:43.265865+00:00",
   "changeSummary": {
-    "new": 2,
+    "new": 3,
     "updated": 2,
     "continuing": 1
   },
   "sourceQualityModel": "primary / tier-1 / tier-2 / general",
   "verificationPolicy": "Verified requires tier-1/primary evidence or at least two distinct sources.",
   "history": {
-    "availableFrom": "2026-12-22T16:50:24.670973+00:00",
-    "updated": "2026-12-25T13:53:43.265865+00:00",
+    "availableFrom": "2026-12-22T22:00:12.257590+00:00",
+    "updated": "2026-12-25T19:52:44.534805+00:00",
     "snapshotCount": 12,
-    "eventCount": 74,
+    "eventCount": 71,
     "retentionHours": 72
   }
 }
