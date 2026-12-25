@@ -1,66 +1,54 @@
 {
-  "updated": "2026-12-25T06:07:48.835081+00:00",
+  "updated": "2026-12-25T13:53:43.265865+00:00",
   "engine": "Briefly Intelligence v2",
   "editor": "Jarvis verified when evidence supports it; source-backed fallback otherwise",
   "windowHours": 24,
   "coverage": {
-    "rawCandidates": 73,
-    "nonNoiseCandidates": 72,
-    "officialOrPrimaryCandidates": 7,
-    "enrichedCandidates": 70,
-    "readableCandidates": 47,
-    "eventClusters": 43,
-    "materialEvents": 19,
+    "rawCandidates": 59,
+    "nonNoiseCandidates": 58,
+    "officialOrPrimaryCandidates": 10,
+    "enrichedCandidates": 55,
+    "readableCandidates": 33,
+    "eventClusters": 32,
+    "materialEvents": 13,
     "selectedEvents": 6,
     "seededStories": 6,
-    "corroboratedStories": 5,
-    "addedCorroboratingSources": 7
+    "corroboratedStories": 0,
+    "addedCorroboratingSources": 0
   },
   "stories": [
     {
-      "id": "62f478d835f634",
-      "cat": "World",
-      "icon": "🌍",
+      "id": "c58e07f8ff38b7",
+      "cat": "Indian Markets",
+      "icon": "IN",
       "categories": [
-        "World"
+        "Indian Markets"
       ],
-      "title": "Cash withdrawals rise in Canada after government warning of cyber‑attack",
-      "publishedAt": "2026-12-24T19:16:27+00:00",
-      "importanceScore": 15.5,
-      "sourceCount": 3,
-      "source": "feeds.bbci.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-      "summary": "After Ottawa advised Canadians to keep a modest amount of cash on hand in case a cyber‑attack disrupted online banking, the Bank of Canada reported a rise in demand for physical currency. Several banks said they could meet the higher demand, but some customers said they could not withdraw the exact amounts they wanted or were told cash supplies were low at branches.",
-      "why": "The surge shows how cyber‑threats can strain cash availability for consumers.",
-      "confidence": "high",
-      "verified": true,
+      "title": "Indian cybersecurity stocks post gains of up to 72% in a month",
+      "publishedAt": "2026-12-25T05:52:47+00:00",
+      "importanceScore": 13.4,
+      "sourceCount": 1,
+      "source": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/up-to-72-gains-in-1-month-cyberattack-wave-puts-these-7-cybersecurity-stocks-on-a-tear-own-any/slideshow/137033825.cms",
+      "summary": "Over the past month, several Indian cybersecurity companies saw strong share‑price appreciation. A Bengaluru‑based digital identity firm rose more than 61%, another unnamed stock surged 72%, Quick Heal gained 23%, a Chennai IT‑services firm climbed over 45%, and an Ahmedabad‑based testing company recorded notable gains. The rally coincides with heightened investor concern over AI‑driven vulnerabilities and a global shift toward quantum‑resistant encryption, which are expected to sustain technology spending.",
+      "why": "The price moves signal growing market focus on cybersecurity amid emerging technology risks, which may influence future allocation decisions.",
+      "confidence": "medium",
+      "verified": false,
       "editor": "Jarvis",
       "sources": [
         {
-          "name": "feeds.bbci.co.uk",
-          "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-24T19:16:27+00:00"
-        },
-        {
-          "name": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11Qm9wbnlvVzAtVlhkUi1mZ1pqN21ya0VVaHJYQWJyekNpMVlneVNUMWJOa3lIYjlMbk1yWGpSYU9KWnlBY0lYWGlCTnRVQ25kZUZLNWk5dnpzOXc?oc=5",
-          "publishedAt": "2026-12-24T19:16:27+00:00"
-        },
-        {
-          "name": "The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTHFLS3p0ekJFUjIwbmxYaHN3Wm90d0czSUVnckVLMzdlbC1ZQ1hybTlLOXhIUXhfeC16dlB6WWEwalhFQWZ4OE5uYmhLczBVeE1XdTdibEE4RkhrWHBqWmV4M2Z2dW9jVWpjem85SzVSUGEtdW1DZ1JPYkwyZjhCX2dJdzVpcHJWaWgzYWZGS0lqZHRBRkdLV0hSNS1uaGY4NDlBSWdn?oc=5",
-          "publishedAt": "2026-12-24T18:44:50+00:00"
+          "name": "economictimes.indiatimes.com",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/up-to-72-gains-in-1-month-cyberattack-wave-puts-these-7-cybersecurity-stocks-on-a-tear-own-any/slideshow/137033825.cms",
+          "publishedAt": "2026-12-25T05:52:47+00:00"
         }
       ],
-      "firstSeen": "2026-12-24T19:16:27+00:00",
+      "firstSeen": "2026-12-25T05:52:47+00:00",
       "status": "New",
-      "lastChecked": "2026-12-25T06:07:48.835081+00:00",
-      "corroborated": true,
-      "corroboratingSourcesAdded": 2,
-      "sourceQuality": "tier-1",
-      "trustedSourceCount": 3,
+      "lastChecked": "2026-12-25T13:53:43.265865+00:00",
+      "sourceQuality": "tier-2",
+      "trustedSourceCount": 0,
       "primarySourceCount": 0,
-      "verificationScope": "strong-source-or-corroborated",
+      "verificationScope": "single-source-reviewed",
       "changed": true,
       "change": "New high-signal event entered the brief.",
       "lifecycle": "New"
@@ -72,14 +60,14 @@
       "categories": [
         "World"
       ],
-      "title": "Winter storms cause US holiday travel delays, cancellations and flood warnings",
+      "title": "Winter storms trigger US flight cancellations and Connecticut flood warnings",
       "publishedAt": "2026-12-25T01:21:15+00:00",
-      "importanceScore": 15.1,
-      "sourceCount": 2,
+      "importanceScore": 13.3,
+      "sourceCount": 1,
       "source": "feeds.bbci.co.uk",
       "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-      "summary": "Winter storms across the United States disrupted holiday travel on Thursday, leading to thousands of travelers facing delays, cancellations and ground stops. Flight tracking data showed more than 1,200 flights cancelled and over 6,800 delayed nationwide, with ground stops at major East Coast airports such as JFK and Newark due to high winds. The National Weather Service issued flood advisories and a flash‑flood warning for southwestern and coastal Connecticut, where drivers reported flooded streets.",
-      "why": "The disruptions affect holiday travel plans and create safety hazards from flooding and severe weather.",
+      "summary": "Winter storms across the United States disrupted holiday travel on Thursday, leading FlightAware to record more than 1,200 flight cancellations and over 6,800 delays nationwide. High winds caused ground stops at major East Coast airports, including New York’s JFK and Newark Liberty. The National Weather Service issued flood advisories and a flash‑flood warning for parts of Connecticut, where drivers reported flooded streets.",
+      "why": "The disruptions affect thousands of travelers and create safety hazards from flooding during a peak holiday travel period.",
       "confidence": "high",
       "verified": true,
       "editor": "Jarvis",
@@ -88,83 +76,64 @@
           "name": "feeds.bbci.co.uk",
           "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
           "publishedAt": "2026-12-25T01:21:15+00:00"
-        },
-        {
-          "name": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wcm5uUFpBb2dMbXZGa2dxTEt4UW9tT0oyZ280Tms3TEhsbUpOemxrZmxpSS1PVkUxVEtqNHhpaERvLXBLVmRsckUwbGFmM3REQkYyTjB4ZU9vX1U?oc=5",
-          "publishedAt": "2026-12-25T01:21:15+00:00"
         }
       ],
       "firstSeen": "2026-12-25T01:21:15+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-25T06:07:48.835081+00:00",
-      "corroborated": true,
-      "corroboratingSourcesAdded": 1,
+      "status": "Updated",
+      "lastChecked": "2026-12-25T13:53:43.265865+00:00",
       "sourceQuality": "tier-1",
-      "trustedSourceCount": 2,
+      "trustedSourceCount": 1,
       "primarySourceCount": 0,
       "verificationScope": "strong-source-or-corroborated",
-      "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
+      "previousTitle": "Winter storms cause US holiday travel delays, cancellations and flood warnings",
+      "previousSummary": "Winter storms across the United States disrupted holiday travel on Thursday, leading to thousands of travelers facing delays, cancellations and ground stops. Flight tracking data showed more than 1,200 flights cancelled and over 6,800 delayed nationwide, with ground stops at major East Coast airports such as JFK and Newark due to high winds. The National Weather Service issued flood advisories and a flash‑flood warning for southwestern and coastal Connecticut, where drivers reported flooded streets.",
+      "previousPublishedAt": "2026-12-25T01:21:15+00:00",
+      "previousSourceCount": 2,
+      "previousImportanceScore": 15.1,
+      "changed": false,
+      "change": "No material change since the previous brief.",
+      "lifecycle": "Continuing"
     },
     {
-      "id": "02224cc6c3c545",
-      "cat": "Indian Markets",
-      "icon": "IN",
+      "id": "62f478d835f634",
+      "cat": "World",
+      "icon": "🌍",
       "categories": [
-        "Indian Markets"
+        "World"
       ],
-      "title": "US stocks rise on Christmas Eve as trade truce and megacap gains lift indexes",
-      "publishedAt": "2026-12-24T18:10:53+00:00",
-      "importanceScore": 13.8,
-      "sourceCount": 3,
-      "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-end-higher-on-christmas-eve-on-trade-optimism-megacap-gains/articleshow/137025192.cms",
-      "summary": "In a shortened trading session on December 24, the Dow Jones, S&P 500 and Nasdaq each gained between 0.53% and 0.70%. The rally was driven by megacap stocks and buoyed by an extension of the US‑China trade truce, while investors kept an eye on AI chip volatility, inflation concerns and mixed semiconductor performance. All S&P 500 sectors posted gains, with communication services leading.",
-      "why": "Inflation data can shift expectations for central-bank interest rates, bond yields, borrowing costs and household purchasing power.",
-      "confidence": "high",
-      "verified": true,
-      "editor": "Jarvis",
+      "title": "Demand for cash jumps in Canada after cyber-attack warning",
+      "publishedAt": "2026-12-24T19:16:27+00:00",
+      "importanceScore": 12.9,
+      "sourceCount": 1,
+      "source": "feeds.bbci.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+      "summary": "Some Canadians have reported trouble withdrawing funds this week after Ottawa told people to keep a \"modest\" amount of cash on hand in case a cyber-attack disrupted online banking. Canada's central bank has confirmed an increase in cash demand, while several banks are reassuring customers they can manage any demand fluctuations.",
+      "why": "This matters because it could affect economic conditions, trade, technology, public systems or international decisions.",
+      "confidence": "low",
+      "verified": false,
+      "editor": "Source-backed fallback",
       "sources": [
         {
-          "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-end-higher-on-christmas-eve-on-trade-optimism-megacap-gains/articleshow/137025192.cms",
-          "publishedAt": "2026-12-24T18:10:53+00:00"
-        },
-        {
-          "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-open-higher-as-us-china-trade-truce-brings-christmas-cheer/articleshow/137019335.cms",
-          "publishedAt": "2026-12-24T14:50:57+00:00"
-        },
-        {
-          "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-us-stock-market-futures-us-china-trade-truce-santa-claus-rally-nvidia-micron-intel-ai-stocks-treasury-yields-inflation-news-24th-december-2026/liveblog/137018010.cms",
-          "publishedAt": "2026-12-24T13:40:23+00:00"
-        },
-        {
-          "name": "CNA",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQR242ZVVONlJ5TzNMLWRqYVROa0MtOGN3Qi1GXzdtaHlGTkItSGZ6Y3JlTWFMLTRBVFZNQU9WWnJFc1RFWFZ2TzhsZDhmdDFfN2hlajVvRk9vN0RNREZYV0NWTVlNeDJjRnlkXzlMbmwwRGdyMUlaRUdkVW9CcWdsMldocWZTOExDOFdvX2RJbTkyXzVvNDRaUkNQWU1LcjBzU0oyZFJtb1NRck45U045eXlKYWkxQQ?oc=5",
-          "publishedAt": "2026-12-24T21:43:49+00:00"
-        },
-        {
-          "name": "The Lufkin Daily News",
-          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPdFRFTDhhTU5LVEZ6MlI3cVJ6bXJkLVlfRGtEV0E3WjgzZUdUMUk2UWhycUpjTmVLOFF0ekl5MTI3NFRrU0xSR29RTUJ4RXV4V01KRl9iVjgzNlUzdFh2VVJtN1Z4d21VVjVaN29jSkFvRkx1c21GbW9mQ3dUZXlBWGJRVUJ3cTVxXzByN1BnMnlfSV9VenRvUzgtSDNtbWMzVWFnZERXUzZXY3BUMHRiRXdYVGZmN3hrdFBJSHVGcVRNM2FjYjEtRkNaWDZpQWpIZm5tSUN6cjlLODZXbEdXbm83WmVKelRxd3NvRE90NE1tWXpSeG1rdExES3pLU1hfaXc?oc=5",
-          "publishedAt": "2026-12-24T18:13:55+00:00"
+          "name": "feeds.bbci.co.uk",
+          "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-24T19:16:27+00:00"
         }
       ],
-      "firstSeen": "2026-12-24T18:10:53+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-25T06:07:48.835081+00:00",
-      "corroborated": true,
-      "corroboratingSourcesAdded": 2,
-      "sourceQuality": "tier-2",
-      "trustedSourceCount": 0,
+      "firstSeen": "2026-12-24T19:16:27+00:00",
+      "status": "Updated",
+      "lastChecked": "2026-12-25T13:53:43.265865+00:00",
+      "sourceQuality": "tier-1",
+      "trustedSourceCount": 1,
       "primarySourceCount": 0,
-      "verificationScope": "strong-source-or-corroborated",
+      "verificationScope": "source-backed",
+      "previousTitle": "Cash withdrawals rise in Canada after government warning of cyber‑attack",
+      "previousSummary": "After Ottawa advised Canadians to keep a modest amount of cash on hand in case a cyber‑attack disrupted online banking, the Bank of Canada reported a rise in demand for physical currency. Several banks said they could meet the higher demand, but some customers said they could not withdraw the exact amounts they wanted or were told cash supplies were low at branches.",
+      "previousPublishedAt": "2026-12-24T19:16:27+00:00",
+      "previousSourceCount": 3,
+      "previousImportanceScore": 15.5,
       "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
+      "change": "Its significance score fell as the evidence changed.",
+      "lifecycle": "Updated"
     },
     {
       "id": "e7ef95c42bf93a",
@@ -175,11 +144,11 @@
       ],
       "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
       "publishedAt": "2026-12-24T20:56:02+00:00",
-      "importanceScore": 13.3,
-      "sourceCount": 2,
+      "importanceScore": 12.0,
+      "sourceCount": 1,
       "source": "feeds.bbci.co.uk",
       "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
-      "summary": "In a cramped but tidy underground bunker in the forest outside the north-eastern Ukrainian city of Sumy, soldiers of the country's 68th Airmobile Brigade are hunched over computers and scanning wall-mounted screens for any ceasefire violations.",
+      "summary": "'The silence frightens us': Ceasefire calm unsettles residents of front-line Ukrainian city It's the morning of Christmas Eve, hours after the start of a two-day ceasefire between Russia and Ukraine. Their Russian opponents are moving around in the so-called \"kill zone\" - 25-30km (16-19 miles) of contested ground where troops spend up to months living in small pits known as foxholes, in constant danger of being hunted down by drones.",
       "why": "This matters because it could affect economic conditions, trade, technology, public systems or international decisions.",
       "confidence": "low",
       "verified": false,
@@ -189,47 +158,76 @@
           "name": "feeds.bbci.co.uk",
           "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
           "publishedAt": "2026-12-24T20:56:02+00:00"
-        },
-        {
-          "name": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFZ0kxbG5TM3Y1WUFDUks1WHdhcVpPZDNqTkpQSWdRU1laNmtNdFo3VndtMWJ2T1dDWVRTanRra1ZDTGxhZktIbEJ0NXNWYm1heFZpUDVFSVhQMkU?oc=5",
-          "publishedAt": "2026-12-24T20:56:02+00:00"
         }
       ],
       "firstSeen": "2026-12-24T20:56:02+00:00",
       "status": "Updated",
-      "lastChecked": "2026-12-25T06:07:48.835081+00:00",
-      "corroborated": true,
-      "corroboratingSourcesAdded": 1,
+      "lastChecked": "2026-12-25T13:53:43.265865+00:00",
       "sourceQuality": "tier-1",
-      "trustedSourceCount": 2,
+      "trustedSourceCount": 1,
       "primarySourceCount": 0,
       "verificationScope": "source-backed",
-      "previousTitle": "Ukrainian troops monitor ceasefire near Sumy on Christmas Eve",
-      "previousSummary": "On the morning of Christmas Eve, a two‑day ceasefire between Russia and Ukraine began. In a forest bunker outside the northeastern city of Sumy, soldiers of Ukraine’s 68th Airmobile Brigade were scanning screens for any violations, and residents near the front line said the sudden silence was unsettling.",
+      "previousTitle": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+      "previousSummary": "In a cramped but tidy underground bunker in the forest outside the north-eastern Ukrainian city of Sumy, soldiers of the country's 68th Airmobile Brigade are hunched over computers and scanning wall-mounted screens for any ceasefire violations.",
       "previousPublishedAt": "2026-12-24T20:56:02+00:00",
       "previousSourceCount": 2,
-      "previousImportanceScore": 14.3,
-      "changed": false,
-      "change": "No material change since the previous brief.",
-      "lifecycle": "Continuing"
+      "previousImportanceScore": 13.3,
+      "changed": true,
+      "change": "Material details changed since the previous brief.",
+      "lifecycle": "Updated"
+    },
+    {
+      "id": "52e6669ff6203e",
+      "cat": "Indian Markets",
+      "icon": "IN",
+      "categories": [
+        "Indian Markets"
+      ],
+      "title": "Top Nifty stocks of 2026: Eternal, Adani Ports, 8 others defy weakness as Nifty dips almost 4%",
+      "publishedAt": "2026-12-25T08:43:18+00:00",
+      "importanceScore": 11.3,
+      "sourceCount": 1,
+      "source": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/top-nifty-stocks-of-2026-eternal-adani-ports-8-others-defy-weakness-as-nifty-dips-almost-4/slideshow/137036594.cms",
+      "summary": "Despite the weakness, as many as 10 stocks bucked the trend and rose up to 47% in 2026. Eternal tops the list of Nifty stocks with a 46.27% gain so far in 2026.",
+      "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
+      "confidence": "low",
+      "verified": false,
+      "editor": "Source-backed fallback",
+      "sources": [
+        {
+          "name": "economictimes.indiatimes.com",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/top-nifty-stocks-of-2026-eternal-adani-ports-8-others-defy-weakness-as-nifty-dips-almost-4/slideshow/137036594.cms",
+          "publishedAt": "2026-12-25T08:43:18+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-25T08:43:18+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-25T13:53:43.265865+00:00",
+      "sourceQuality": "tier-2",
+      "trustedSourceCount": 0,
+      "primarySourceCount": 0,
+      "verificationScope": "source-backed",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
     }
   ],
-  "jarvisEditedCount": 3,
-  "finalRejectedCount": 2,
-  "previousUpdated": "2026-12-24T23:28:52.062508+00:00",
+  "jarvisEditedCount": 2,
+  "finalRejectedCount": 1,
+  "previousUpdated": "2026-12-25T06:07:48.835081+00:00",
   "changeSummary": {
-    "new": 3,
-    "updated": 0,
+    "new": 2,
+    "updated": 2,
     "continuing": 1
   },
   "sourceQualityModel": "primary / tier-1 / tier-2 / general",
   "verificationPolicy": "Verified requires tier-1/primary evidence or at least two distinct sources.",
   "history": {
-    "availableFrom": "2026-12-22T08:58:13.193180+00:00",
-    "updated": "2026-12-25T06:07:48.835081+00:00",
+    "availableFrom": "2026-12-22T16:50:24.670973+00:00",
+    "updated": "2026-12-25T13:53:43.265865+00:00",
     "snapshotCount": 12,
-    "eventCount": 75,
+    "eventCount": 74,
     "retentionHours": 72
   }
 }
