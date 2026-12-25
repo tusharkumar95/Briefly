@@ -1,20 +1,15 @@
 {
-  "updated": "2026-12-25T15:12:08.487738+00:00",
+  "updated": "2026-12-25T20:52:20.727469+00:00",
   "engine": "Briefly Markets Intelligence v1",
   "policy": "Index direction comes from market data; causal drivers are stated only when collected sources explicitly connect them to the same-direction final move. Otherwise items are labeled context.",
   "markets": {
     "Canada": {
       "label": "Canada",
-      "headline": "TSX climbs as technology, banks and precious metals rally lifts market",
+      "headline": "TSX Composite climbs 0.53% to 35,460 as banks, technology, Brookfield and Shopify lead",
       "direction": "up",
       "move": "S&P/TSX Composite +0.53%",
-      "why": "Multiple sources explicitly link the day's gain to strong performance in technology stocks, financial (bank) stocks, and a rally in precious metals, with additional support from energy shares and a trade‑truce sentiment boost.",
+      "why": "Sources explicitly connect the gain to advances in banking stocks, technology shares, and the notable rises of Brookfield and Shopify.",
       "drivers": [
-        {
-          "label": "tech contributes to broad-based advance",
-          "detail": "Reuters explicitly links the same-direction market move to this factor in its market headline.",
-          "kind": "driver"
-        },
         {
           "label": "Banks and Energy Lead",
           "detail": "BBN Times explicitly links the same-direction market move to this factor in its market headline.",
@@ -29,15 +24,18 @@
           "label": "Brookfield, Shopify and Banks Advance",
           "detail": "BBN Times explicitly links the same-direction market move to this factor in its market headline.",
           "kind": "driver"
+        },
+        {
+          "label": "Banks",
+          "detail": "Banking stocks advanced and were cited as a primary contributor to the index rise (BBN Times, Tekedia).",
+          "kind": "driver"
         }
       ],
       "sectors": [
-        "Technology",
-        "Financials (Banks)",
-        "Materials (Precious Metals)",
-        "Energy"
+        "Financials",
+        "Technology"
       ],
-      "confidence": "high",
+      "confidence": "medium",
       "primaryIndex": {
         "symbol": "^GSPTSE",
         "name": "S&P/TSX Composite",
@@ -53,12 +51,6 @@
       },
       "secondaryIndex": null,
       "sources": [
-        {
-          "name": "Reuters",
-          "title": "TSX extends weekly gain as tech contributes to broad-based advance - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNejJ1S1NkVHBSV1JWSmdqNTFyR1I5N2x6TEFvS2dnYzhsZDZubjJFckJfMTJ6Z0FUMmJ2SWZqYTFTeV9qN0J2ZHV5RG9PYlZ3TzlNMkIyQl9CQk9pYXNZOUxyRkxodDFDeXFiMGpsZVJwZ1pTc3pKTTQzRFlEY29nNGthYXBuNGpxTHhkZjRna1NaQ25BbEduZjhEN2NWdEdOZXh6a1p0aElwTVJKTHZPMl9lNU1jaUFCNnlmT0twck4yN19wOUd5RmpR?oc=5",
-          "publishedAt": "2026-12-24T18:38:40+00:00"
-        },
         {
           "name": "BBN Times",
           "title": "Toronto Stock Exchange Today: S&P/TSX Composite Rises 0.72% to 34,779.31 for a Third Straight Gain as Banks and Energy Lead - BBN Times",
@@ -78,30 +70,34 @@
           "publishedAt": "2026-12-24T22:17:15+00:00"
         },
         {
-          "name": "Investing.com Canada",
-          "title": "TSX ends higher on Christmas eve as precious metals rally lifts holiday sentiment - Investing.com Canada",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQckd4NlNaa0VGZE9mT2JzOHhWcmxqeHlGY2dKa216TnJORXBYaGl1TEdJMGZ0UU1XbUFhenNFWUdiQkhLTE5QbnhtRFZkc2xJNnVKVjNWeGVBQ3VZWUNWNGY4c0JBTFVwNThnVzhIbU9MRk42S3NvUXFMOWlweFVfQkk4ZDU5bmJnV2I3REtwMGxfLTlxazlNbmN3U0F3RnYxSGlqVlQ0cGRYMkN4YUhnTGQ4VUtRZWJyRXRjYmloeC01OVhqb04yNkg3MlpORUE?oc=5",
-          "publishedAt": "2026-12-24T18:44:36+00:00"
-        },
-        {
-          "name": "PrimeXBT",
-          "title": "Canada’s TSX rises on Christmas Eve as precious metals and trade truce lift mood - PrimeXBT",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOWU3YmNBU0JMWGFxSUNYYkJuX241bGJyM0pfa3BSYVR2akFlRndlcTJXN01KYjcwVWZBclprN3JGRDluck9zcUFnWmZBU3RDM2g3Z0xZYk85amhkSlFRTkl6dVF4RU1YR2Q1RHQ3ekRnbnhjeGxxQUluOGpWbmF1LXF6eW0yeGhEdzRzNE5XbUg3SEZMenBta2w2cGtrUDE5MVhxZXNzemtIZw?oc=5",
-          "publishedAt": "2026-12-24T17:02:05+00:00"
+          "name": "AD HOC NEWS",
+          "title": "S&P/ TSX Composite Closes 0.53% Higher at 35,460.25 - AD HOC NEWS",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaEd1eDV3bnJaT0xpMERvSWk0ald5VzZvSm9janRVOG5QRDRfWFFfXzJHaGg3WjA3VzlZUzBSdkdOektvaERQWEpZZXFVZ1Q5QkY3UHNCV2I3VVRVTFNDWmxPX3oyNUpVQm5aQTFoUGVKR3o5WDUyZmp0bEtVbHNWT2Zmbk9FU1Z0NG5tUmZZRlZFVTJSQ0ZmYWM0MGhfWmJ0RFNpa2VOeFd3N0FmakNjVjNBNEt1MFhWQVdPMHM3N3Q?oc=5",
+          "publishedAt": "2026-12-24T21:45:35+00:00"
         }
       ],
-      "evidenceCount": 7
+      "evidenceCount": 4
     },
     "India": {
       "label": "India",
       "headline": "Nifty 50 fell 0.96%",
       "direction": "down",
       "move": "Nifty 50 -0.96%",
-      "why": "Same-day market coverage explicitly linked the final move to: IT and Metal Stocks Slide; US–Iran war.",
+      "why": "Same-day market coverage explicitly linked the final move to: negative cues; IT and Metal Stocks Slide; Nifty Falls 0.96% Dec 24.",
       "drivers": [
+        {
+          "label": "negative cues",
+          "detail": "DD India explicitly links the same-direction market move to this factor in its market headline.",
+          "kind": "driver"
+        },
         {
           "label": "IT and Metal Stocks Slide",
           "detail": "INDIA New England News explicitly links the same-direction market move to this factor in its market headline.",
+          "kind": "driver"
+        },
+        {
+          "label": "Nifty Falls 0.96% Dec 24",
+          "detail": "Multibagg AI explicitly links the same-direction market move to this factor in its market headline.",
           "kind": "driver"
         },
         {
@@ -140,10 +136,22 @@
       },
       "sources": [
         {
+          "name": "DD India",
+          "title": "Sensex drops in early trade, Nifty below 25,400 amid negative cues - DD India",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZlZVMFpxWWpSWi1VNHlzUUpHZURtYUdoWlRlbF9UTXY1azJRSGptZ0ZFZnJ2VE5Sa21XVjBxZndlRUhUem9lWjF0NXJtb3RIWm5lUDloTlZUb08zcUkxbWpETlNTMV9TYmhOWVNKcWt5aUtfNjBjOTcyY0tXX0ZqbDFQWDEtUm56akQ3bGxycXFET1lScnlsLTJvTQ?oc=5",
+          "publishedAt": "2026-12-25T18:27:58+00:00"
+        },
+        {
           "name": "INDIA New England News",
           "title": "Sensex Falls 673 Points, Nifty Slips Below 25,750 as IT and Metal Stocks Slide - INDIA New England News",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbno5SVZsWVJMaW5ON0NXN3R4SzdGOUsyajRqRkFKOEZxTjJTTkk1eFdKd3gxelJmS0R1eVYzbzFyWmJNVFhpR2FvSkEwNkxMT0w3ckhianRobVJWZTVPNWN0Tk9zLUV3ajQyRzhkN0RWc3RqeWZwdGhFMFJ3NFh2dkVFYnVmOWFZcTNINGxFRm9td2NvRFlOM01pcGk2UmtmVW1YTlRBcEg?oc=5",
-          "publishedAt": "2026-12-25T12:43:58+00:00"
+          "publishedAt": "2026-12-25T16:27:27+00:00"
+        },
+        {
+          "name": "Multibagg AI",
+          "title": "Indian Stock Market Ends Lower as Nifty Falls 0.96% Dec 24 - Multibagg AI",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOE1TMTEyREhTcXRmLVl3WnZ0RWRvaEpJbVBZWXFwSDU5cjE0LUwzSWJiaGlzSXpNSkpOXzRzYmY0azhpRkI0Q09EZlpzV2V6ZGJtRmU4ZkNZWnAzTzVVWFpfY19UT25SUXdwOGRMNm5VLWh1U2w5RTZkM2tyMW8tSFhHemRBZHM?oc=5",
+          "publishedAt": "2026-12-25T11:01:10+00:00"
         },
         {
           "name": "The Economic Times",
@@ -152,28 +160,16 @@
           "publishedAt": "2026-12-25T09:09:06+00:00"
         },
         {
+          "name": "MarketsMojo",
+          "title": "Sensex and Nifty Slip as IT Sector Drags Market; Yes Bank and Jubilant Ingrev. Lead Gains - MarketsMojo",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUzVmOW1DVTZPUk1TMjdRNk1pYTVVR1ZzVF9iWllQOTI1X3o0RkZlTUpfN1RwNWk0RzRBTlo1RjQxZld1R05veXZNX3RKRDhkM2R0aHAzdTVpcFBrdFFyRUdFNDdIc1BFUXdLZWYxZGpFZ2FEWEYwemNWTEhfbmc4NTVDbnA5UEsyVm95RWdMUVJKYVFTRTROYkhybnNKWVluWXg4NWdLM05JN21sNHVzVlZmY2xXQnZlaWNDNE5feF8yMkp1N2VOZGxYMDllZko5V3o1SGJWZTEteWctOVA0?oc=5",
+          "publishedAt": "2026-12-25T07:30:07+00:00"
+        },
+        {
           "name": "DD News",
           "title": "Sensex, Nifty fall nearly 2 percent amid US–Iran war - DD News",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTWdyUGx3OUdGVnNSd0lzX1VyNS1FQ1ZrSXNIaVZySm1DYUwxQ0F5LUhGdHFSenJGbWhrZmZsZW1oTmV5UWhjdDRRMmxpX2hsMlM3aFNFeW96SzF3QzA5MUYxNVhOaEF4N0dzcTJpUHBrYUVKdlNmYk5aNzllYUU0b3dVRHM?oc=5",
           "publishedAt": "2026-12-25T05:28:00+00:00"
-        },
-        {
-          "name": "DD News",
-          "title": "Sensex falls, snaps 2-day rally as RBI policy stance, high crude prices dent sentiment - DD News",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRVVzOWRUTExHTmJOUFhzX0tmWDdhWm8ycVpaZ0FrR1FIMElpOHhua2gxWHdJWnpDRHRhVWowY0lUdk1BakVGMVlBZHpqR3BtamRiS1FXWUptWW5sdVp1MGFWQzFFanBhTUJVdWxicVRQN1ZZV3hKa2VLNHNvTExKMklwaTN3TWVjdWRHQ3hjRzVUSEhvSzk2UjI5LVRHX0JFOEs3d1Ewb2MwOWt2UHIw?oc=5",
-          "publishedAt": "2026-12-25T05:08:47+00:00"
-        },
-        {
-          "name": "DD News",
-          "title": "Sensex surges 1,109 points, Nifty closes above 22,700 as IT stocks lead market recovery - DD News",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQU5lZUF0cDJFdWtHTGRiN1JDak1IMnNiMnJXVmdlaHJ0ODRSSDVWcDk2SlMydTNFTDhvWmJLOFFMZnM3Mkd2R1RvSnBxeFJzV2tjZEJfYnhHbDhwRk0yNWNMajZBcjZValVMZ2NydlRMQ3pvTDg4bXByV3RfNGhlM19Gd19NWEtsOFJaUlhZZ2FObS1qNG1uTGJwYmp4a0pROExJaF83NThLUURnTHRj?oc=5",
-          "publishedAt": "2026-12-25T04:32:40+00:00"
-        },
-        {
-          "name": "The Times of India",
-          "title": "Sensex falls 786 pts on US inflation data - The Times of India",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYzdfWGtlaHE4U2ZUTmFTNWU2Nkg5VkR3bzZxNkVWYXN1ZGZ1OXR1M3hRdDJhamJjU0tEU3NINERfOUZRTUtrZWtpNFJGTVVfVW9CeEdMc3ZWOUR6dkRCbTQxUWgwZzVCLWduSjEtN1J0cGNQYUc0UmFWQUhJcWprT1ZhMkZtcXROSFYzQldLbUlhM3BCZUtxOWpxVWo5Y1JrSEhtclhVWTRaZXpfazZjTlYxWFp0bDNHVGJVSE43bGk1Zy1FUHfSAcsBQVVfeXFMT1lVVE1WNExLdWc0OUdGcGdEbzR2MlJGZEI3ODdPel82bkhqckRRVnpiMjA2Z0Y0enFWY3NlYVc4S0Vld2pJakVpNUhheVFhaEtMcGVXT3dfaURqczY2NDVaMFZyalYzLTA1MjRuSVBDTDRkckJkb3U3dWJWVUhHUGYxRzFndE9YeFR1NHFvVEgwSGhld3BjY3lzNTVvZ1pYUlZQenpQbEpqYTFsVmxndHg4SjZzYWJMVHphQm45dFBxeWV1ODhDQndKMFE?oc=5",
-          "publishedAt": "2026-12-25T02:55:00+00:00"
         }
       ],
       "evidenceCount": 7
