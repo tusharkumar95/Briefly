@@ -1,37 +1,37 @@
 {
-  "updated": "2026-12-24T23:28:52.062508+00:00",
+  "updated": "2026-12-25T06:07:48.835081+00:00",
   "engine": "Briefly Intelligence v2",
   "editor": "Jarvis verified when evidence supports it; source-backed fallback otherwise",
   "windowHours": 24,
   "coverage": {
-    "rawCandidates": 80,
-    "nonNoiseCandidates": 80,
-    "officialOrPrimaryCandidates": 12,
-    "enrichedCandidates": 79,
-    "readableCandidates": 54,
-    "eventClusters": 53,
-    "materialEvents": 28,
+    "rawCandidates": 73,
+    "nonNoiseCandidates": 72,
+    "officialOrPrimaryCandidates": 7,
+    "enrichedCandidates": 70,
+    "readableCandidates": 47,
+    "eventClusters": 43,
+    "materialEvents": 19,
     "selectedEvents": 6,
-    "seededStories": 5,
-    "corroboratedStories": 3,
-    "addedCorroboratingSources": 4
+    "seededStories": 6,
+    "corroboratedStories": 5,
+    "addedCorroboratingSources": 7
   },
   "stories": [
     {
-      "id": "75ee28f3ec24a4",
+      "id": "62f478d835f634",
       "cat": "World",
       "icon": "🌍",
       "categories": [
         "World"
       ],
-      "title": "Canadian banks respond to cash‑withdrawal issues after cyber‑attack warning",
+      "title": "Cash withdrawals rise in Canada after government warning of cyber‑attack",
       "publishedAt": "2026-12-24T19:16:27+00:00",
-      "importanceScore": 16.1,
-      "sourceCount": 2,
+      "importanceScore": 15.5,
+      "sourceCount": 3,
       "source": "feeds.bbci.co.uk",
       "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-      "summary": "Following a government advisory urging Canadians to keep a modest amount of cash on hand in case a cyber‑attack disrupts online banking, some customers reported difficulty withdrawing funds this week. The Bank of Canada confirmed that cash demand has risen, and several major banks have told customers they are equipped to handle any fluctuations in withdrawals. Recent cyber‑attacks and service outages have heightened concerns about the security of financial assets.",
-      "why": "Cash‑withdrawal problems can disrupt daily transactions and undermine public confidence in the banking system.",
+      "summary": "After Ottawa advised Canadians to keep a modest amount of cash on hand in case a cyber‑attack disrupted online banking, the Bank of Canada reported a rise in demand for physical currency. Several banks said they could meet the higher demand, but some customers said they could not withdraw the exact amounts they wanted or were told cash supplies were low at branches.",
+      "why": "The surge shows how cyber‑threats can strain cash availability for consumers.",
       "confidence": "high",
       "verified": true,
       "editor": "Jarvis",
@@ -45,15 +45,121 @@
           "name": "BBC",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11Qm9wbnlvVzAtVlhkUi1mZ1pqN21ya0VVaHJYQWJyekNpMVlneVNUMWJOa3lIYjlMbk1yWGpSYU9KWnlBY0lYWGlCTnRVQ25kZUZLNWk5dnpzOXc?oc=5",
           "publishedAt": "2026-12-24T19:16:27+00:00"
+        },
+        {
+          "name": "The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTHFLS3p0ekJFUjIwbmxYaHN3Wm90d0czSUVnckVLMzdlbC1ZQ1hybTlLOXhIUXhfeC16dlB6WWEwalhFQWZ4OE5uYmhLczBVeE1XdTdibEE4RkhrWHBqWmV4M2Z2dW9jVWpjem85SzVSUGEtdW1DZ1JPYkwyZjhCX2dJdzVpcHJWaWgzYWZGS0lqZHRBRkdLV0hSNS1uaGY4NDlBSWdn?oc=5",
+          "publishedAt": "2026-12-24T18:44:50+00:00"
         }
       ],
       "firstSeen": "2026-12-24T19:16:27+00:00",
       "status": "New",
-      "lastChecked": "2026-12-24T23:28:52.062508+00:00",
+      "lastChecked": "2026-12-25T06:07:48.835081+00:00",
+      "corroborated": true,
+      "corroboratingSourcesAdded": 2,
+      "sourceQuality": "tier-1",
+      "trustedSourceCount": 3,
+      "primarySourceCount": 0,
+      "verificationScope": "strong-source-or-corroborated",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
+    },
+    {
+      "id": "6b23f103e075ef",
+      "cat": "World",
+      "icon": "🌍",
+      "categories": [
+        "World"
+      ],
+      "title": "Winter storms cause US holiday travel delays, cancellations and flood warnings",
+      "publishedAt": "2026-12-25T01:21:15+00:00",
+      "importanceScore": 15.1,
+      "sourceCount": 2,
+      "source": "feeds.bbci.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+      "summary": "Winter storms across the United States disrupted holiday travel on Thursday, leading to thousands of travelers facing delays, cancellations and ground stops. Flight tracking data showed more than 1,200 flights cancelled and over 6,800 delayed nationwide, with ground stops at major East Coast airports such as JFK and Newark due to high winds. The National Weather Service issued flood advisories and a flash‑flood warning for southwestern and coastal Connecticut, where drivers reported flooded streets.",
+      "why": "The disruptions affect holiday travel plans and create safety hazards from flooding and severe weather.",
+      "confidence": "high",
+      "verified": true,
+      "editor": "Jarvis",
+      "sources": [
+        {
+          "name": "feeds.bbci.co.uk",
+          "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-25T01:21:15+00:00"
+        },
+        {
+          "name": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wcm5uUFpBb2dMbXZGa2dxTEt4UW9tT0oyZ280Tms3TEhsbUpOemxrZmxpSS1PVkUxVEtqNHhpaERvLXBLVmRsckUwbGFmM3REQkYyTjB4ZU9vX1U?oc=5",
+          "publishedAt": "2026-12-25T01:21:15+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-25T01:21:15+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-25T06:07:48.835081+00:00",
       "corroborated": true,
       "corroboratingSourcesAdded": 1,
       "sourceQuality": "tier-1",
       "trustedSourceCount": 2,
+      "primarySourceCount": 0,
+      "verificationScope": "strong-source-or-corroborated",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
+    },
+    {
+      "id": "02224cc6c3c545",
+      "cat": "Indian Markets",
+      "icon": "IN",
+      "categories": [
+        "Indian Markets"
+      ],
+      "title": "US stocks rise on Christmas Eve as trade truce and megacap gains lift indexes",
+      "publishedAt": "2026-12-24T18:10:53+00:00",
+      "importanceScore": 13.8,
+      "sourceCount": 3,
+      "source": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-end-higher-on-christmas-eve-on-trade-optimism-megacap-gains/articleshow/137025192.cms",
+      "summary": "In a shortened trading session on December 24, the Dow Jones, S&P 500 and Nasdaq each gained between 0.53% and 0.70%. The rally was driven by megacap stocks and buoyed by an extension of the US‑China trade truce, while investors kept an eye on AI chip volatility, inflation concerns and mixed semiconductor performance. All S&P 500 sectors posted gains, with communication services leading.",
+      "why": "Inflation data can shift expectations for central-bank interest rates, bond yields, borrowing costs and household purchasing power.",
+      "confidence": "high",
+      "verified": true,
+      "editor": "Jarvis",
+      "sources": [
+        {
+          "name": "economictimes.indiatimes.com",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-end-higher-on-christmas-eve-on-trade-optimism-megacap-gains/articleshow/137025192.cms",
+          "publishedAt": "2026-12-24T18:10:53+00:00"
+        },
+        {
+          "name": "economictimes.indiatimes.com",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-open-higher-as-us-china-trade-truce-brings-christmas-cheer/articleshow/137019335.cms",
+          "publishedAt": "2026-12-24T14:50:57+00:00"
+        },
+        {
+          "name": "economictimes.indiatimes.com",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-us-stock-market-futures-us-china-trade-truce-santa-claus-rally-nvidia-micron-intel-ai-stocks-treasury-yields-inflation-news-24th-december-2026/liveblog/137018010.cms",
+          "publishedAt": "2026-12-24T13:40:23+00:00"
+        },
+        {
+          "name": "CNA",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQR242ZVVONlJ5TzNMLWRqYVROa0MtOGN3Qi1GXzdtaHlGTkItSGZ6Y3JlTWFMLTRBVFZNQU9WWnJFc1RFWFZ2TzhsZDhmdDFfN2hlajVvRk9vN0RNREZYV0NWTVlNeDJjRnlkXzlMbmwwRGdyMUlaRUdkVW9CcWdsMldocWZTOExDOFdvX2RJbTkyXzVvNDRaUkNQWU1LcjBzU0oyZFJtb1NRck45U045eXlKYWkxQQ?oc=5",
+          "publishedAt": "2026-12-24T21:43:49+00:00"
+        },
+        {
+          "name": "The Lufkin Daily News",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPdFRFTDhhTU5LVEZ6MlI3cVJ6bXJkLVlfRGtEV0E3WjgzZUdUMUk2UWhycUpjTmVLOFF0ekl5MTI3NFRrU0xSR29RTUJ4RXV4V01KRl9iVjgzNlUzdFh2VVJtN1Z4d21VVjVaN29jSkFvRkx1c21GbW9mQ3dUZXlBWGJRVUJ3cTVxXzByN1BnMnlfSV9VenRvUzgtSDNtbWMzVWFnZERXUzZXY3BUMHRiRXdYVGZmN3hrdFBJSHVGcVRNM2FjYjEtRkNaWDZpQWpIZm5tSUN6cjlLODZXbEdXbm83WmVKelRxd3NvRE90NE1tWXpSeG1rdExES3pLU1hfaXc?oc=5",
+          "publishedAt": "2026-12-24T18:13:55+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-24T18:10:53+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-25T06:07:48.835081+00:00",
+      "corroborated": true,
+      "corroboratingSourcesAdded": 2,
+      "sourceQuality": "tier-2",
+      "trustedSourceCount": 0,
       "primarySourceCount": 0,
       "verificationScope": "strong-source-or-corroborated",
       "changed": true,
@@ -67,17 +173,17 @@
       "categories": [
         "World"
       ],
-      "title": "Ukrainian troops monitor ceasefire near Sumy on Christmas Eve",
+      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
       "publishedAt": "2026-12-24T20:56:02+00:00",
-      "importanceScore": 14.3,
+      "importanceScore": 13.3,
       "sourceCount": 2,
       "source": "feeds.bbci.co.uk",
       "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
-      "summary": "On the morning of Christmas Eve, a two‑day ceasefire between Russia and Ukraine began. In a forest bunker outside the northeastern city of Sumy, soldiers of Ukraine’s 68th Airmobile Brigade were scanning screens for any violations, and residents near the front line said the sudden silence was unsettling.",
-      "why": "It shows that tension and uncertainty persist for both soldiers and civilians even during a formally declared cease‑fire.",
-      "confidence": "high",
-      "verified": true,
-      "editor": "Jarvis",
+      "summary": "In a cramped but tidy underground bunker in the forest outside the north-eastern Ukrainian city of Sumy, soldiers of the country's 68th Airmobile Brigade are hunched over computers and scanning wall-mounted screens for any ceasefire violations.",
+      "why": "This matters because it could affect economic conditions, trade, technology, public systems or international decisions.",
+      "confidence": "low",
+      "verified": false,
+      "editor": "Source-backed fallback",
       "sources": [
         {
           "name": "feeds.bbci.co.uk",
@@ -91,114 +197,37 @@
         }
       ],
       "firstSeen": "2026-12-24T20:56:02+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-24T23:28:52.062508+00:00",
+      "status": "Updated",
+      "lastChecked": "2026-12-25T06:07:48.835081+00:00",
       "corroborated": true,
       "corroboratingSourcesAdded": 1,
       "sourceQuality": "tier-1",
       "trustedSourceCount": 2,
       "primarySourceCount": 0,
-      "verificationScope": "strong-source-or-corroborated",
-      "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
-    },
-    {
-      "id": "0e6c08609e020b",
-      "cat": "Indian Markets",
-      "icon": "IN",
-      "categories": [
-        "Indian Markets"
-      ],
-      "title": "From Wall Street to India: How AI cyberattack fears sparked a rally in paper stocks",
-      "publishedAt": "2026-12-24T12:08:54+00:00",
-      "importanceScore": 13.0,
-      "sourceCount": 1,
-      "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/from-wall-street-to-india-how-ai-cyberattack-fears-sparked-a-rally-in-paper-stocks/slideshow/137015396.cms",
-      "summary": "Kodak shares have climbed around 43% in two weeks following its decision to reintroduce microfilm after a 15-year gap. The renewed enthusiasm comes after years of disappointing returns, with some Indian paper stocks shedding up to 48% in three years.",
-      "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
-      "confidence": "low",
-      "verified": false,
-      "editor": "Source-backed fallback",
-      "sources": [
-        {
-          "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/from-wall-street-to-india-how-ai-cyberattack-fears-sparked-a-rally-in-paper-stocks/slideshow/137015396.cms",
-          "publishedAt": "2026-12-24T12:08:54+00:00"
-        }
-      ],
-      "firstSeen": "2026-12-24T12:08:54+00:00",
-      "status": "Updated",
-      "lastChecked": "2026-12-24T23:28:52.062508+00:00",
-      "sourceQuality": "tier-2",
-      "trustedSourceCount": 0,
-      "primarySourceCount": 0,
       "verificationScope": "source-backed",
-      "previousTitle": "AI cyber‑attack concerns drive rally in global and Indian paper stocks",
-      "previousSummary": "Some global companies are advising employees to keep printed copies of key information in case cyberattacks disrupt digital systems. Xerox shares more than doubled over four sessions and Kodak rose about 43% after re‑launching microfilm, reflecting renewed investor interest in physical records. In India, Emami Paper Mills, West Coast Paper Mills, Seshasayee Paper, JK Paper and Andhra Paper attracted strong buying on expectations of revived demand after years of steep declines.",
-      "previousPublishedAt": "2026-12-24T12:08:54+00:00",
-      "previousSourceCount": 1,
-      "previousImportanceScore": 13.0,
-      "changed": true,
-      "change": "Material details changed since the previous brief.",
-      "lifecycle": "Updated"
-    },
-    {
-      "id": "6a16bb672df3e4",
-      "cat": "Indian Markets",
-      "icon": "IN",
-      "categories": [
-        "Indian Markets"
-      ],
-      "title": "India bonds post first weekly loss in three on oil spike",
-      "publishedAt": "2026-12-24T12:25:00+00:00",
-      "importanceScore": 12.8,
-      "sourceCount": 1,
-      "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-post-first-weekly-loss-in-three-on-oil-spike/articleshow/137015550.cms",
-      "summary": "India’s green bond market has topped $10 billion in under four years since its first issuance. The government recently raised 30 billion rupees through 30-year bonds, taking total issuance to 997 billion rupees.",
-      "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
-      "confidence": "low",
-      "verified": false,
-      "editor": "Source-backed fallback",
-      "sources": [
-        {
-          "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-post-first-weekly-loss-in-three-on-oil-spike/articleshow/137015550.cms",
-          "publishedAt": "2026-12-24T12:25:00+00:00"
-        }
-      ],
-      "firstSeen": "2026-12-24T12:25:00+00:00",
-      "status": "Updated",
-      "lastChecked": "2026-12-24T23:28:52.062508+00:00",
-      "sourceQuality": "tier-2",
-      "trustedSourceCount": 0,
-      "primarySourceCount": 0,
-      "verificationScope": "source-backed",
-      "previousTitle": "India bonds post first weekly loss in three on oil spike",
-      "previousSummary": "India’s green bond market has topped $10 billion in under four years since its first issuance. The government recently raised 30 billion rupees through 30-year bonds, taking total issuance to 997 billion rupees.",
-      "previousPublishedAt": "2026-12-24T12:25:00+00:00",
-      "previousSourceCount": 1,
-      "previousImportanceScore": 12.8,
+      "previousTitle": "Ukrainian troops monitor ceasefire near Sumy on Christmas Eve",
+      "previousSummary": "On the morning of Christmas Eve, a two‑day ceasefire between Russia and Ukraine began. In a forest bunker outside the northeastern city of Sumy, soldiers of Ukraine’s 68th Airmobile Brigade were scanning screens for any violations, and residents near the front line said the sudden silence was unsettling.",
+      "previousPublishedAt": "2026-12-24T20:56:02+00:00",
+      "previousSourceCount": 2,
+      "previousImportanceScore": 14.3,
       "changed": false,
       "change": "No material change since the previous brief.",
       "lifecycle": "Continuing"
     }
   ],
-  "jarvisEditedCount": 2,
-  "finalRejectedCount": 1,
-  "previousUpdated": "2026-12-24T18:47:39.867249+00:00",
+  "jarvisEditedCount": 3,
+  "finalRejectedCount": 2,
+  "previousUpdated": "2026-12-24T23:28:52.062508+00:00",
   "changeSummary": {
-    "new": 2,
-    "updated": 1,
+    "new": 3,
+    "updated": 0,
     "continuing": 1
   },
   "sourceQualityModel": "primary / tier-1 / tier-2 / general",
   "verificationPolicy": "Verified requires tier-1/primary evidence or at least two distinct sources.",
   "history": {
-    "availableFrom": "2026-12-22T01:28:38.401547+00:00",
-    "updated": "2026-12-24T23:28:52.062508+00:00",
+    "availableFrom": "2026-12-22T08:58:13.193180+00:00",
+    "updated": "2026-12-25T06:07:48.835081+00:00",
     "snapshotCount": 12,
     "eventCount": 75,
     "retentionHours": 72
