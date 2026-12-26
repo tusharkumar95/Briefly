@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T09:04:43.966891+00:00",
+  "updated": "2026-12-26T15:54:11.831150+00:00",
   "engine": "Briefly Markets Intelligence v1",
   "policy": "Index direction comes from market data; causal drivers are stated only when collected sources explicitly connect them to the same-direction final move. Otherwise items are labeled context.",
   "markets": {
@@ -31,37 +31,29 @@
     },
     "India": {
       "label": "India",
-      "headline": "Nifty and Sensex slip ~1% as IT and metal stocks drag the market",
+      "headline": "Nifty 50 fell 0.96%",
       "direction": "down",
       "move": "Nifty 50 -0.96%",
-      "why": "IT and metal stocks slid, pulling the broader indices lower.",
+      "why": "Same-day market coverage explicitly linked the final move to: FIIs Sell ₹13,805 Crore; IT and Metal Stocks Slide; negative cues.",
       "drivers": [
+        {
+          "label": "FIIs Sell ₹13,805 Crore",
+          "detail": "Multibagg AI explicitly links the same-direction market move to this factor in its market headline.",
+          "kind": "driver"
+        },
         {
           "label": "IT and Metal Stocks Slide",
           "detail": "INDIA New England News explicitly links the same-direction market move to this factor in its market headline.",
           "kind": "driver"
         },
         {
-          "label": "Nifty Falls 0.96% Dec 24",
-          "detail": "Multibagg AI explicitly links the same-direction market move to this factor in its market headline.",
-          "kind": "driver"
-        },
-        {
-          "label": "IT sector",
-          "detail": "IT stocks slid, dragging the market lower.",
-          "kind": "context"
-        },
-        {
-          "label": "Metal sector",
-          "detail": "Metal stocks slid, contributing to the market decline.",
+          "label": "negative cues",
+          "detail": "DD India explicitly links the same-direction market move to this factor in its market headline.",
           "kind": "driver"
         }
       ],
-      "sectors": [
-        "Information Technology",
-        "Metals"
-      ],
-      "confidence": "high",
+      "sectors": [],
+      "confidence": "medium",
       "primaryIndex": {
         "symbol": "^NSEI",
         "name": "Nifty 50",
@@ -90,40 +82,40 @@
       },
       "sources": [
         {
+          "name": "Multibagg AI",
+          "title": "Nifty 50 and BSE Sensex Fall 1.74% as FIIs Sell ₹13,805 Crore - Multibagg AI",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObWptV0ZndUNTZHd1bzR4U09rQlF6NjNBeGg3djVfNmU2RUF1VDFzQ3pRQlhVQlMzelNiUjdoZ1dwak9ya3V0WTZmWUhrRUVTNnZtU2d5WndfSnc1Um50N1ZGckEwcE1JOE94SFdQYy1idDZPVEhUVHBwdG1SRkNnbG9n?oc=5",
+          "publishedAt": "2026-12-26T13:00:37+00:00"
+        },
+        {
+          "name": "INDIA New England News",
+          "title": "Sensex Falls 673 Points, Nifty Slips Below 25,750 as IT and Metal Stocks Slide - INDIA New England News",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbno5SVZsWVJMaW5ON0NXN3R4SzdGOUsyajRqRkFKOEZxTjJTTkk1eFdKd3gxelJmS0R1eVYzbzFyWmJNVFhpR2FvSkEwNkxMT0w3ckhianRobVJWZTVPNWN0Tk9zLUV3ajQyRzhkN0RWc3RqeWZwdGhFMFJ3NFh2dkVFYnVmOWFZcTNINGxFRm9td2NvRFlOM01pcGk2UmtmVW1YTlRBcEg?oc=5",
+          "publishedAt": "2026-12-26T12:47:22+00:00"
+        },
+        {
+          "name": "Ommcom News",
+          "title": "Nifty In 2026: A Look At The 5 Biggest Crashes And Rallies Of The Year - Ommcom News",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaEhTeXRJVjRsYkxSMUktWUNjLTE4RjhyZ1duVUpoT0wxM1NpTmRzVExQWk5ncTQ1NUtVekZlVzFnU2lDei1HcU9Gd1Q5bjI4eGZrR2ZXOXFJRUw0ZWxLcU9JM0h5WlR0YVFFUEZjQ01GZjNkYlRTSGtod0pjczlOVnFyQ0s3WFJYdnlCNmtJUi13dmplYWhlWnBwVVpiS1FRUTFhbHRJYWtSSG8?oc=5",
+          "publishedAt": "2026-12-26T13:03:03+00:00"
+        },
+        {
           "name": "DD News",
           "title": "Sensex, Nifty trade flat in early deals amid mixed sectoral trends - DD News",
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaC1lLV9TU2F6Q2xaZXlZYWZlbHJaVWg5WVF6UmJEZXpQTTY2ejZjZ2FGc19LRHZzekVHN0JYdHl2eHpYbDB4bVRPRktYMFY4MUdHeFQ1cVc2aFpVZnBORzQtODQyLTN0UEdCbUhXMDZxMTZTTXRLMFg2RlhwNXZkVXRnSVlJdWp6Q0Iwak5pcGZ1Nk9tRmc?oc=5",
           "publishedAt": "2026-12-26T03:53:27+00:00"
         },
         {
+          "name": "DD India",
+          "title": "Sensex drops in early trade, Nifty below 25,400 amid negative cues - DD India",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZlZVMFpxWWpSWi1VNHlzUUpHZURtYUdoWlRlbF9UTXY1azJRSGptZ0ZFZnJ2VE5Sa21XVjBxZndlRUhUem9lWjF0NXJtb3RIWm5lUDloTlZUb08zcUkxbWpETlNTMV9TYmhOWVNKcWt5aUtfNjBjOTcyY0tXX0ZqbDFQWDEtUm56akQ3bGxycXFET1lScnlsLTJvTQ?oc=5",
+          "publishedAt": "2026-12-25T18:27:58+00:00"
+        },
+        {
           "name": "The Economic Times",
           "title": "F&O Talk: 25,600 is the immediate resistance for Nifty, says Sudeep Shah; gives 5 stocks for final week of - The Economic Times",
           "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQTjdvQ1Fna3lYMHREbUlRNzNzb2Zpd0lTb3ZCNzJPMDRNTDkwTlR0RmdnLWw0dlhWVUVmODNVVkVDd1VpaVdmU1hZYU1BaVFoSW1VOVJDOFR5RVVSUVYxV3J3c0VxM0lTck1TaGZFUllrMzF2T21XT0tnNEptQ19GX2l1ZWdSUUNEMGs1MjBJS055SnlzQWpnUjB4ZVg5bnp0Y1Q5a1FZdDVwVzUtQTE5LUtIVmkwSzc0cGs1eHRfREVFaDdxQW9xTS11eC1QZFdJX0RvTDVGMWRhZDROQU5UYW5sVUtjV0N6d0swX05QV2RFdmd0MUloNW9sV0pWN1cxckdENGRweGxyZUhj0gGSAkFVX3lxTE4tVjdPWTloZ1MxX0dyUlFiaFF5dDZoWFNxcHJfT3daY3hZdzhNbi1mYmpBdGtWU0JqNGduNnVGY1JiN2pxTVpocWtCNFdUSVJUYU5rR0ZzZ1cxcDhtQkN1S1l1V1FHazBxeGluYWU4eDNmOGVXdVI1aTJFR2x3SGdJS29COV9OdW9jTHFpdUcyV1lxQXRScHBHdzRkRHljcGNDMUJMMTZXWUdieTB1V1BmYkN2aHNMSmZPSmFlU1ZUMkRCLVBIUXVLUndYVVV2ajM3ZTNDanBrekYzSWhMZE9HUlE4bHBST1RMRm5nYnoxdWNzYjRaMmd2WHN4U2NiNFcyNUhOSklpX0xZenduZWVNaWc?oc=5",
           "publishedAt": "2026-12-26T07:16:33+00:00"
-        },
-        {
-          "name": "NDTV Profit",
-          "title": "Sensex, Nifty Pre-Market Cues: All You Need To Know Going Into Trade On Feb. 13 - NDTV Profit",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbmltekVJUG44dWhwUExCYUU4dV9KT21tazVnUDc3dHBRTjI4d2k5RVF3ODg5b1did3VrXzFPSGl4ak5td3NSZldNQTVFc1d0ZUNsWDNjNkFreERqbU1iNHRfV3g0QlY4c3dSUFd6YXhNNklqaTVUbXAyMTFzZjBxTHVwMG1ub0RudUpzS1NZUnJKOVV0SWZCcQ?oc=5",
-          "publishedAt": "2026-12-26T06:44:28+00:00"
-        },
-        {
-          "name": "HDFC Sky",
-          "title": "Stock Market Weekly: Sensex Falls 1,475 Points, Nifty Slips - HDFC Sky",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPLVpYWHJDcUV5SGpZWnhNb0gzcG44YnR4cDFWUFpIaUVLNEJEUnc1dGxGN0hHV3BuRnlud3VScDJrbmstbDdaUk1kRmdlNjBxV2dIYjM1b1p6Y1pnOEM2OG05MkM3aG5tWThFOF9tdldMVk5wcE1SY0tOUHYzd3BiRFVvQXNRVElFSVBFV2ZKRjJXLVZWbUN6OXJaU21xUGVGRWdlMXVn?oc=5",
-          "publishedAt": "2026-12-26T05:24:48+00:00"
-        },
-        {
-          "name": "INDIA New England News",
-          "title": "Sensex Falls 673 Points, Nifty Slips Below 25,750 as IT and Metal Stocks Slide - INDIA New England News",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbno5SVZsWVJMaW5ON0NXN3R4SzdGOUsyajRqRkFKOEZxTjJTTkk1eFdKd3gxelJmS0R1eVYzbzFyWmJNVFhpR2FvSkEwNkxMT0w3ckhianRobVJWZTVPNWN0Tk9zLUV3ajQyRzhkN0RWc3RqeWZwdGhFMFJ3NFh2dkVFYnVmOWFZcTNINGxFRm9td2NvRFlOM01pcGk2UmtmVW1YTlRBcEg?oc=5",
-          "publishedAt": "2026-12-25T16:27:27+00:00"
-        },
-        {
-          "name": "Multibagg AI",
-          "title": "Indian Stock Market Ends Lower as Nifty Falls 0.96% Dec 24 - Multibagg AI",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOE1TMTEyREhTcXRmLVl3WnZ0RWRvaEpJbVBZWXFwSDU5cjE0LUwzSWJiaGlzSXpNSkpOXzRzYmY0azhpRkI0Q09EZlpzV2V6ZGJtRmU4ZkNZWnAzTzVVWFpfY19UT25SUXdwOGRMNm5VLWh1U2w5RTZkM2tyMW8tSFhHemRBZHM?oc=5",
-          "publishedAt": "2026-12-25T11:01:10+00:00"
         }
       ],
       "evidenceCount": 7
