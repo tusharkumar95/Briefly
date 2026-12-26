@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T15:54:11.831150+00:00",
+  "updated": "2026-12-26T20:28:03.157665+00:00",
   "engine": "Briefly Markets Intelligence v1",
   "policy": "Index direction comes from market data; causal drivers are stated only when collected sources explicitly connect them to the same-direction final move. Otherwise items are labeled context.",
   "markets": {
@@ -34,7 +34,7 @@
       "headline": "Nifty 50 fell 0.96%",
       "direction": "down",
       "move": "Nifty 50 -0.96%",
-      "why": "Same-day market coverage explicitly linked the final move to: FIIs Sell ₹13,805 Crore; IT and Metal Stocks Slide; negative cues.",
+      "why": "Same-day market coverage explicitly linked the final move to: FIIs Sell ₹13,805 Crore; IT and Metal Stocks Slide.",
       "drivers": [
         {
           "label": "FIIs Sell ₹13,805 Crore",
@@ -44,11 +44,6 @@
         {
           "label": "IT and Metal Stocks Slide",
           "detail": "INDIA New England News explicitly links the same-direction market move to this factor in its market headline.",
-          "kind": "driver"
-        },
-        {
-          "label": "negative cues",
-          "detail": "DD India explicitly links the same-direction market move to this factor in its market headline.",
           "kind": "driver"
         }
       ],
@@ -94,10 +89,10 @@
           "publishedAt": "2026-12-26T12:47:22+00:00"
         },
         {
-          "name": "Ommcom News",
-          "title": "Nifty In 2026: A Look At The 5 Biggest Crashes And Rallies Of The Year - Ommcom News",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaEhTeXRJVjRsYkxSMUktWUNjLTE4RjhyZ1duVUpoT0wxM1NpTmRzVExQWk5ncTQ1NUtVekZlVzFnU2lDei1HcU9Gd1Q5bjI4eGZrR2ZXOXFJRUw0ZWxLcU9JM0h5WlR0YVFFUEZjQ01GZjNkYlRTSGtod0pjczlOVnFyQ0s3WFJYdnlCNmtJUi13dmplYWhlWnBwVVpiS1FRUTFhbHRJYWtSSG8?oc=5",
-          "publishedAt": "2026-12-26T13:03:03+00:00"
+          "name": "DD News",
+          "title": "Markets extend gains for 3rd day; Sensex ends above 81,900 on FII inflows, lower crude oil - DD News",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMDVSQ0M3dDQtOUs3Y0QtTHVHbzBtVjlCMjBIRU1URi1UX0tTZWk4VVM2cWZjbkpzUjQ2TDh3UFdDV2hDNFFLQU51YVVKanRPdWd5ei11c2gxSGVvdFlPMkJtaTc1REowcE4xZzFnd0FvcUhZbjU1dnhEaXhSOE1IckNoelYxNmI0MVpJVU94VjUxcElYSE8tRDFjTEVTMGV3MzdGbk5zeWtNYWJaMUhkbzM3aw?oc=5",
+          "publishedAt": "2026-12-26T04:11:15+00:00"
         },
         {
           "name": "DD News",
@@ -106,16 +101,16 @@
           "publishedAt": "2026-12-26T03:53:27+00:00"
         },
         {
-          "name": "DD India",
-          "title": "Sensex drops in early trade, Nifty below 25,400 amid negative cues - DD India",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZlZVMFpxWWpSWi1VNHlzUUpHZURtYUdoWlRlbF9UTXY1azJRSGptZ0ZFZnJ2VE5Sa21XVjBxZndlRUhUem9lWjF0NXJtb3RIWm5lUDloTlZUb08zcUkxbWpETlNTMV9TYmhOWVNKcWt5aUtfNjBjOTcyY0tXX0ZqbDFQWDEtUm56akQ3bGxycXFET1lScnlsLTJvTQ?oc=5",
-          "publishedAt": "2026-12-25T18:27:58+00:00"
+          "name": "DD News",
+          "title": "Sensex surges over 1,200 points, Nifty reclaims 23,800 as earnings optimism lifts markets - DD News",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNemFlU2ZJdEF3NmRmVDZQd2E3MnBfQ2I2OUJXVDAtOEZzRXVDcy1YRDYwaTBQRGtXUFhTNnBxSktxZWJYcHNyaE9HeWw2bHJiOWp5cXFWcWtkdWx4dTNLUjdoNks3SDNNY1IxcW93cFdBLXdnMUlQRU1xWmh6UGVwWVVHV1lvUEZPNEZFTWN0UVFHajg5aHNWRGluUFh4S2o2eDRNQ2QxbG1yQjlYSFRfYVV3?oc=5",
+          "publishedAt": "2026-12-26T03:46:17+00:00"
         },
         {
-          "name": "The Economic Times",
-          "title": "F&O Talk: 25,600 is the immediate resistance for Nifty, says Sudeep Shah; gives 5 stocks for final week of - The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQTjdvQ1Fna3lYMHREbUlRNzNzb2Zpd0lTb3ZCNzJPMDRNTDkwTlR0RmdnLWw0dlhWVUVmODNVVkVDd1VpaVdmU1hZYU1BaVFoSW1VOVJDOFR5RVVSUVYxV3J3c0VxM0lTck1TaGZFUllrMzF2T21XT0tnNEptQ19GX2l1ZWdSUUNEMGs1MjBJS055SnlzQWpnUjB4ZVg5bnp0Y1Q5a1FZdDVwVzUtQTE5LUtIVmkwSzc0cGs1eHRfREVFaDdxQW9xTS11eC1QZFdJX0RvTDVGMWRhZDROQU5UYW5sVUtjV0N6d0swX05QV2RFdmd0MUloNW9sV0pWN1cxckdENGRweGxyZUhj0gGSAkFVX3lxTE4tVjdPWTloZ1MxX0dyUlFiaFF5dDZoWFNxcHJfT3daY3hZdzhNbi1mYmpBdGtWU0JqNGduNnVGY1JiN2pxTVpocWtCNFdUSVJUYU5rR0ZzZ1cxcDhtQkN1S1l1V1FHazBxeGluYWU4eDNmOGVXdVI1aTJFR2x3SGdJS29COV9OdW9jTHFpdUcyV1lxQXRScHBHdzRkRHljcGNDMUJMMTZXWUdieTB1V1BmYkN2aHNMSmZPSmFlU1ZUMkRCLVBIUXVLUndYVVV2ajM3ZTNDanBrekYzSWhMZE9HUlE4bHBST1RMRm5nYnoxdWNzYjRaMmd2WHN4U2NiNFcyNUhOSklpX0xZenduZWVNaWc?oc=5",
-          "publishedAt": "2026-12-26T07:16:33+00:00"
+          "name": "Ommcom News",
+          "title": "Nifty In 2026: A Look At The 5 Biggest Crashes And Rallies Of The Year - Ommcom News",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaEhTeXRJVjRsYkxSMUktWUNjLTE4RjhyZ1duVUpoT0wxM1NpTmRzVExQWk5ncTQ1NUtVekZlVzFnU2lDei1HcU9Gd1Q5bjI4eGZrR2ZXOXFJRUw0ZWxLcU9JM0h5WlR0YVFFUEZjQ01GZjNkYlRTSGtod0pjczlOVnFyQ0s3WFJYdnlCNmtJUi13dmplYWhlWnBwVVpiS1FRUTFhbHRJYWtSSG8?oc=5",
+          "publishedAt": "2026-12-26T13:03:03+00:00"
         }
       ],
       "evidenceCount": 7
