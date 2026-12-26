@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-26T18:07:38.151548+00:00",
+  "updated": "2026-12-26T21:53:57.686803+00:00",
   "engine": "Briefly Intelligence v2",
   "editor": "Jarvis verified when evidence supports it; source-backed fallback otherwise",
   "windowHours": 24,
   "coverage": {
-    "rawCandidates": 48,
-    "nonNoiseCandidates": 46,
+    "rawCandidates": 49,
+    "nonNoiseCandidates": 48,
     "officialOrPrimaryCandidates": 5,
-    "enrichedCandidates": 43,
-    "readableCandidates": 31,
-    "eventClusters": 30,
-    "materialEvents": 13,
+    "enrichedCandidates": 46,
+    "readableCandidates": 33,
+    "eventClusters": 31,
+    "materialEvents": 11,
     "selectedEvents": 6,
-    "seededStories": 5,
-    "corroboratedStories": 1,
-    "addedCorroboratingSources": 2
+    "seededStories": 6,
+    "corroboratedStories": 3,
+    "addedCorroboratingSources": 4
   },
   "stories": [
     {
@@ -24,14 +24,14 @@
       "categories": [
         "World"
       ],
-      "title": "Zelensky warns of possible massive Russian strikes before next ceasefire",
+      "title": "Zelensky warns of possible massive Russian strikes ahead of New Year ceasefire",
       "publishedAt": "2026-12-26T13:05:14+00:00",
-      "importanceScore": 14.8,
-      "sourceCount": 1,
+      "importanceScore": 16.4,
+      "sourceCount": 3,
       "source": "feeds.bbci.co.uk",
       "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "summary": "Ukrainian President Volodymyr Zelensky said Ukrainian intelligence had clear information that Russia is preparing new large‑scale strikes ahead of the second of three short ceasefires scheduled for the new year. The warning came after the two‑day Christmas truce ended, when ballistic missiles struck Kyiv, killing at least one person and disrupting water supplies, while additional attacks were reported in Sloviansk, Zaporizhzhia and Odesa. Russia’s defence ministry said it had intercepted 87 Ukrainian drones.",
-      "why": "The warning signals a heightened risk of civilian casualties and could undermine the upcoming ceasefire negotiations.",
+      "summary": "Ukrainian President Volodymyr Zelensky warned that Ukrainian intelligence had clear information Russia was preparing new large‑scale attacks ahead of the second of three short ceasefires planned for the New Year. The warning followed Moscow’s resumption of strikes after the Christmas truce, including ballistic missiles that hit Kyiv, killing at least one person and cutting water to part of the city, plus attacks that killed a person in Sloviansk and struck Zaporizhzhia and Odesa.",
+      "why": "The alert indicates an elevated risk of intensified fighting and civilian casualties just before a negotiated pause.",
       "confidence": "high",
       "verified": true,
       "editor": "Jarvis",
@@ -40,34 +40,51 @@
           "name": "feeds.bbci.co.uk",
           "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
           "publishedAt": "2026-12-26T13:05:14+00:00"
+        },
+        {
+          "name": "Daily Finland",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM29HamdERWJGay1QNFlibUlRSF9jWFM1ZWU0VC1aUF9kUEoxSGg4Y29iX1c5MjAwY1I2LUpqaXVraUcxc1c1WDVRYk9EZHBpV3MyWmhBb0J3Nm1XcWQzU3NCbnJHS0Y1Ujd5bzNwOHhfaFhIa3ltbFdrc1EzOWdrR2h0TE1KX3hhekF4WnpHcWFFOUVKZjhEZzFRM2Y1SHB2VlV2SEpCd1BFOXM2TnZV?oc=5",
+          "publishedAt": "2026-12-26T21:27:08+00:00"
+        },
+        {
+          "name": "Roya News English",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5sRS05WmFmWUdtSk9CaWVDRGllRFVJYjB4RnlTU3Z6ZEhSc1BfY1JzMlYtTzdVSER0N3dzeDRjMnBrZmpaT2VscDhB?oc=5",
+          "publishedAt": "2026-12-26T17:04:35+00:00"
         }
       ],
       "firstSeen": "2026-12-26T13:05:14+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-26T18:07:38.151548+00:00",
+      "status": "Updated",
+      "lastChecked": "2026-12-26T21:53:57.686803+00:00",
+      "corroborated": true,
+      "corroboratingSourcesAdded": 2,
       "sourceQuality": "tier-1",
       "trustedSourceCount": 1,
       "primarySourceCount": 0,
       "verificationScope": "strong-source-or-corroborated",
+      "previousTitle": "Zelensky warns of possible massive Russian strikes before next ceasefire",
+      "previousSummary": "Ukrainian President Volodymyr Zelensky said Ukrainian intelligence had clear information that Russia is preparing new large‑scale strikes ahead of the second of three short ceasefires scheduled for the new year. The warning came after the two‑day Christmas truce ended, when ballistic missiles struck Kyiv, killing at least one person and disrupting water supplies, while additional attacks were reported in Sloviansk, Zaporizhzhia and Odesa. Russia’s defence ministry said it had intercepted 87 Ukrainian drones.",
+      "previousPublishedAt": "2026-12-26T13:05:14+00:00",
+      "previousSourceCount": 1,
+      "previousImportanceScore": 14.8,
       "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
+      "change": "2 additional sources now support this event.",
+      "lifecycle": "Updated"
     },
     {
-      "id": "1aab71f2a6815c",
+      "id": "4ea14058815077",
       "cat": "World",
       "icon": "🌍",
       "categories": [
         "World"
       ],
-      "title": "14 dead, 8 injured in fire at Brazil retirement home",
+      "title": "Fire at Brazilian retirement home kills at least 14, injures eight",
       "publishedAt": "2026-12-26T12:10:29+00:00",
-      "importanceScore": 14.4,
-      "sourceCount": 3,
+      "importanceScore": 14.7,
+      "sourceCount": 2,
       "source": "feeds.bbci.co.uk",
       "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-      "summary": "A fire broke out at the Lírio do Campo retirement home in Porto Belo, Santa Catarina, Brazil, on Friday evening, killing at least 14 residents and injuring eight others. Firefighters arrived at about 7:24 pm local time, brought the blaze under control and continued searching for missing persons. The cause of the fire has not yet been determined.",
-      "why": "The incident highlights safety vulnerabilities in aged‑care facilities and the need for fire‑prevention measures.",
+      "summary": "A fire erupted at a retirement home in southern Brazil, resulting in the deaths of at least 14 elderly residents and injuring eight others, local officials said. The BBC reported the casualties and noted the incident occurred in the region, prompting concern over safety in such facilities.",
+      "why": "It underscores the importance of fire‑safety measures in elder‑care facilities.",
       "confidence": "high",
       "verified": true,
       "editor": "Jarvis",
@@ -78,25 +95,109 @@
           "publishedAt": "2026-12-26T12:10:29+00:00"
         },
         {
-          "name": "The Guardian",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbmpHandOUndmaUNmNXd3MmgtMjlYbnI1VHU5ajExTlJuSGU5R1pibDZHVU1mQzNTTVItM2gtR2Nta3JVaWtFaG52TTVjcTJUR2I2UnlmbVlCTVBtNk44RllhNnBhM0gtRmp5cUpQS3pwbEJ0NF9SMXY1Q3pSNHJCZWtVRk93b0U?oc=5",
-          "publishedAt": "2026-12-26T05:27:00+00:00"
-        },
-        {
-          "name": "The Times of India",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVVJfVUNVX3pJNXotNk5PaVl6bWc5YXUtTDRzTDFTWHN1S0g3c1RQR0hpcTd4ZDk2RGhNcFJ0anVxUDYxdmNfQ3JjVGh4c1QwU2xIV1NCV2ZmLXEwZ0tVVlg4SjFVQk84VmFpYnQ1RGQ0dDJ3Yl9ER25sZWVrUDc3UlJlbDBEamVHNllwSEhHTnRUOUpPd2Q2Y2hfanZGZUhpQjA3Y3NMSmNPSFUxaF9pbTRocTVUWkYxWlhzek1fT2tkczA3QXdsSTJEOHpyR0lZUHJmZUhHeDY2cDNyZDRrb3hGbFozeTJ0SE8wbTV30gHzAUFVX3lxTFBVTDBqZlpqdkZQRTVhZjdkRV9ZdUNPQnFYZVE3bEE2Q0p0YmF2UUhWWGt4NHYwcEdrTUF4VkVnVU9YVlFObVlRdkMzQTJieU4tdVFMbGFHVkxhWE00NXNHMFRTWmZlUDRFY1B2bUpVTGtpb0xJaW5WbFRWUzBCZ1c1N0JncWpGZ2FLRGdxTjdDaDhKYk9raTR4RXBGMXNTcC1pb0NHUEF6c3hYanBxNjFSekN5a1NqQ3JPcktVbHBNS3BpSEF4a0dMVDZxaGZLU3hRV3Y1SFFVUTFjNXFBOTdTV1I2aVJyVEFnVEVoMXJYSFFHaw?oc=5",
-          "publishedAt": "2026-12-26T16:07:00+00:00"
+          "name": "World Health Organization (WHO)",
+          "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxOdVBVZ2ZJMHVDcG5yR3JISHRKSUVaZDJ5aTdaYXViR29XVHNlbTZTX3RwU3JoYllqNVZibVQxTDljT09MR1RPMTRmNzhscHRTSnhraENUSG9SeHdCc2lrTVBvWGlqR1VJdnhKdXlBTU9aLTdLS0JSaG1JS3NhNVRUVUsxT1hBTk8tamk2Nk5KYXJJQm1tQWtHVFNhUHo4Mi1vSkxBLUltOVIzX2JTNzgzb2FJUkVOVHZpWVE1X0lrdFRwVGJVRXI1VjhiNl9Xc0xuQTNCV19jWXp0dUtSX3NHVlpPZ2dzNXdhWUlYajd1c1dqeUQ4Vy1BQzVYMzFmd2pHOTNOLUlmZ1cweDA3QUdya1R0RDFRQ3MtbjJ4MTk1eXpYSFI4UUhGQjVfMWNJTWc2b0xILWozR0VBX0poY1VaakxlcHdtblFTRk1QbVBRNDZyZW1lREJGQVNsQk5KdkhHSjRVOFJHWUV4dFNlLS1CRGlEZDJhRC1ZS1NQM1dDVWVFWjNtU3JaZ0VVaw?oc=5",
+          "publishedAt": "2026-12-26T08:38:01+00:00"
         }
       ],
       "firstSeen": "2026-12-26T12:10:29+00:00",
       "status": "New",
-      "lastChecked": "2026-12-26T18:07:38.151548+00:00",
-      "corroborated": true,
-      "corroboratingSourcesAdded": 2,
-      "sourceQuality": "tier-1",
-      "trustedSourceCount": 1,
-      "primarySourceCount": 0,
+      "lastChecked": "2026-12-26T21:53:57.686803+00:00",
+      "sourceQuality": "primary",
+      "trustedSourceCount": 2,
+      "primarySourceCount": 1,
       "verificationScope": "strong-source-or-corroborated",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
+    },
+    {
+      "id": "4f95bf509fdd56",
+      "cat": "World",
+      "icon": "🌍",
+      "categories": [
+        "World"
+      ],
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "publishedAt": "2026-12-26T16:48:08+00:00",
+      "importanceScore": 12.4,
+      "sourceCount": 2,
+      "source": "feeds.bbci.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+      "summary": "Finland has accused a Russian military plane of violating its airspace, just hours after announcing that an object shot down earlier in the week was most likely a Russian missile. Perhaps the more serious incident happened on 23 December, when what is now thought to be a Russian Kh-101 cruise missile entered Finnish airspace.",
+      "why": "This matters because it could affect economic conditions, trade, technology, public systems or international decisions.",
+      "confidence": "low",
+      "verified": false,
+      "editor": "Source-backed fallback",
+      "sources": [
+        {
+          "name": "feeds.bbci.co.uk",
+          "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-26T16:48:08+00:00"
+        },
+        {
+          "name": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rQ0hJRGdMWHRXRG9WNUcxdmE3UWMxbTE0b3lLQllfOWlYQzlRSmdKMXFRVndiUDhyRHotc1FpU2lSNkRhazZydERXU1R5UDZ0Wi12UW5teG9zYW8?oc=5",
+          "publishedAt": "2026-12-26T16:48:08+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-26T16:48:08+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-26T21:53:57.686803+00:00",
+      "corroborated": true,
+      "corroboratingSourcesAdded": 1,
+      "sourceQuality": "tier-1",
+      "trustedSourceCount": 2,
+      "primarySourceCount": 0,
+      "verificationScope": "source-backed",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
+    },
+    {
+      "id": "a04988f2bd596f",
+      "cat": "Indian Markets",
+      "icon": "IN",
+      "categories": [
+        "Indian Markets"
+      ],
+      "title": "Adani Group steals the Dalal Street show, leaves Tata and Reliance behind in 2026",
+      "publishedAt": "2026-12-26T12:26:00+00:00",
+      "importanceScore": 11.8,
+      "sourceCount": 2,
+      "source": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/adani-beats-tata-reliance-in-2026-what-went-right/videoshow/137062071.cms",
+      "summary": "While Tata, Reliance and HDFC Group collectively lost over Rs 10 lakh crore in market value in 2026, the Adani Group added nearly Rs 1.4 lakh crore. According to ACE Equity data, Reliance Group lost Rs 5.12 lakh crore in market value, or nearly 22% of its valuation, while Tata Group shed Rs 2.68 lakh crore, or 9.2%.",
+      "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
+      "confidence": "low",
+      "verified": false,
+      "editor": "Source-backed fallback",
+      "sources": [
+        {
+          "name": "economictimes.indiatimes.com",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/adani-beats-tata-reliance-in-2026-what-went-right/videoshow/137062071.cms",
+          "publishedAt": "2026-12-26T12:26:00+00:00"
+        },
+        {
+          "name": "economictimes.indiatimes.com",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/adani-group-steals-the-dalal-street-show-leaves-tata-and-reliance-behind-in-2026/slideshow/137053682.cms",
+          "publishedAt": "2026-12-26T04:20:11+00:00"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5qOHBzMk9WVndFaGZkeXEyMkl0VVkxWVlDZWMtenJSS2ZqblBqSlRMajkyX2J6UHpRMU9uTmhUb2Q1bUlYZzJCcUFoblJ2NmRBWUVHN1VTalVPVE1ienkzMENn?oc=5",
+          "publishedAt": "2026-12-26T06:30:00+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-26T12:26:00+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-26T21:53:57.686803+00:00",
+      "corroborated": true,
+      "corroboratingSourcesAdded": 1,
+      "sourceQuality": "tier-2",
+      "trustedSourceCount": 0,
+      "primarySourceCount": 0,
+      "verificationScope": "source-backed",
       "changed": true,
       "change": "New high-signal event entered the brief.",
       "lifecycle": "New"
@@ -128,72 +229,36 @@
       ],
       "firstSeen": "2026-12-26T04:52:06+00:00",
       "status": "Updated",
-      "lastChecked": "2026-12-26T18:07:38.151548+00:00",
+      "lastChecked": "2026-12-26T21:53:57.686803+00:00",
       "sourceQuality": "tier-2",
       "trustedSourceCount": 0,
       "primarySourceCount": 0,
       "verificationScope": "source-backed",
-      "previousTitle": "Infosys, Jio Financial Services and ITC among top Nifty losers in 2026",
-      "previousSummary": "The Nifty index remained in negative territory for 2026 despite a record inflow of foreign funds in November. Major heavyweight stocks weighed on the benchmark, with Infosys down 33% year‑to‑date (35% over one year, 31% over three years), Jio Financial Services down 31% YTD (32% over one year, 14.5% over three years) and ITC down 27% YTD (26.8% over one year, 31% over three years).",
+      "previousTitle": "Worst Nifty losers of 2026: Infosys, HDFC Bank, 8 others that dragged the benchmark lower. See full list",
+      "previousSummary": "The stock has fallen 32% in 2026 so far, extending its losses to 31% over one year and 43% over three years. ITC shares have slipped 27% in 2026, taking their one-year decline to 26.80% and three-year fall to 31%.",
       "previousPublishedAt": "2026-12-26T04:52:06+00:00",
       "previousSourceCount": 1,
-      "previousImportanceScore": 12.7,
-      "changed": true,
-      "change": "Material details changed since the previous brief.",
-      "lifecycle": "Updated"
-    },
-    {
-      "id": "86c5ecd612b688",
-      "cat": "Indian Markets",
-      "icon": "IN",
-      "categories": [
-        "Indian Markets"
-      ],
-      "title": "TCS and Infosys among 5 stocks with highest dividend yield. Check these income generators",
-      "publishedAt": "2026-12-26T08:56:56+00:00",
-      "importanceScore": 11.3,
-      "sourceCount": 1,
-      "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/tcs-and-infosys-among-5-stocks-with-highest-dividend-yield-check-these-income-generators/slideshow/137057933.cms",
-      "summary": "Here are the top 5 stocks which have the highest dividend yield, as reported by ETWealth. (Data as of December 16, 2026) Coal India had a dividend yield of around 6.8%.",
-      "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
-      "confidence": "low",
-      "verified": false,
-      "editor": "Source-backed fallback",
-      "sources": [
-        {
-          "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/tcs-and-infosys-among-5-stocks-with-highest-dividend-yield-check-these-income-generators/slideshow/137057933.cms",
-          "publishedAt": "2026-12-26T08:56:56+00:00"
-        }
-      ],
-      "firstSeen": "2026-12-26T08:56:56+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-26T18:07:38.151548+00:00",
-      "sourceQuality": "tier-2",
-      "trustedSourceCount": 0,
-      "primarySourceCount": 0,
-      "verificationScope": "source-backed",
-      "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
+      "previousImportanceScore": 11.7,
+      "changed": false,
+      "change": "No material change since the previous brief.",
+      "lifecycle": "Continuing"
     }
   ],
   "jarvisEditedCount": 2,
   "finalRejectedCount": 1,
-  "previousUpdated": "2026-12-26T13:12:03.586592+00:00",
+  "previousUpdated": "2026-12-26T18:07:38.151548+00:00",
   "changeSummary": {
     "new": 3,
     "updated": 1,
-    "continuing": 0
+    "continuing": 1
   },
   "sourceQualityModel": "primary / tier-1 / tier-2 / general",
   "verificationPolicy": "Verified requires tier-1/primary evidence or at least two distinct sources.",
   "history": {
     "availableFrom": "2026-12-23T23:00:45.768001+00:00",
-    "updated": "2026-12-26T18:07:38.151548+00:00",
-    "snapshotCount": 12,
-    "eventCount": 76,
+    "updated": "2026-12-26T21:53:57.686803+00:00",
+    "snapshotCount": 13,
+    "eventCount": 75,
     "retentionHours": 72
   }
 }
