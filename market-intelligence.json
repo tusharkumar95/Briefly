@@ -1,36 +1,17 @@
 {
-  "updated": "2026-12-26T01:46:19.335075+00:00",
+  "updated": "2026-12-26T09:04:43.966891+00:00",
   "engine": "Briefly Markets Intelligence v1",
   "policy": "Index direction comes from market data; causal drivers are stated only when collected sources explicitly connect them to the same-direction final move. Otherwise items are labeled context.",
   "markets": {
     "Canada": {
       "label": "Canada",
-      "headline": "TSX Composite rises 0.53% as banks and energy lead gains",
+      "headline": "S&P/TSX Composite rose 0.53%",
       "direction": "up",
       "move": "S&P/TSX Composite +0.53%",
-      "why": "Banking and energy stocks were cited as the primary contributors to the index's rise.",
-      "drivers": [
-        {
-          "label": "Banks and Energy Lead",
-          "detail": "BBN Times explicitly links the same-direction market move to this factor in its market headline.",
-          "kind": "driver"
-        },
-        {
-          "label": "Banks",
-          "detail": "Banking stocks led the rally, lifting the index.",
-          "kind": "driver"
-        },
-        {
-          "label": "Energy",
-          "detail": "Energy stocks added strength, supporting the overall gain.",
-          "kind": "driver"
-        }
-      ],
-      "sectors": [
-        "Financials",
-        "Energy"
-      ],
-      "confidence": "medium",
+      "why": "No single verified causal driver for the final move was established in the collected sources; the items below are context rather than proven causes.",
+      "drivers": [],
+      "sectors": [],
+      "confidence": "low",
       "primaryIndex": {
         "symbol": "^GSPTSE",
         "name": "S&P/TSX Composite",
@@ -45,28 +26,16 @@
         "source": "Yahoo Finance daily chart feed"
       },
       "secondaryIndex": null,
-      "sources": [
-        {
-          "name": "BBN Times",
-          "title": "Toronto Stock Exchange Today: S&P/TSX Composite Rises 0.72% to 34,779.31 for a Third Straight Gain as Banks and Energy Lead - BBN Times",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQTGFFV1dTX2NzZl9wRWlKNk02NW9MOFNaZUlRNU12YU81LXVXQmFDc3ZDTGxHX0M3Rkg5TDdLSXo5Z2lQZ2JXTnIzSVBfNURwNm45czVwaExrVi1QLWk5My1PQnJ0N2l4MlF4QXY2enJiem5oSkNkVFJ6RzBOcHRBMkkxdFRvSUZSU2hyLXNtOVFKY0QwdTFYVl9HaVUza2JjaC1YOGI4Q0xMSERmb3IzZFBNdlp5eEd0XzYzeEJIekQyVWRDbzN2dkw2WEhvakVQSGlHSHhUVllpc19UbW9sdmxXZ0tPNkVSc3M0TzI1aEs1ejA?oc=5",
-          "publishedAt": "2026-12-25T05:07:33+00:00"
-        }
-      ],
-      "evidenceCount": 1
+      "sources": [],
+      "evidenceCount": 0
     },
     "India": {
       "label": "India",
-      "headline": "Nifty 50 drops 0.96% as IT, Metal stocks slide amid US‑Iran tensions",
+      "headline": "Nifty and Sensex slip ~1% as IT and metal stocks drag the market",
       "direction": "down",
       "move": "Nifty 50 -0.96%",
-      "why": "Weakness in IT and metal stocks, together with heightened US‑Iran geopolitical tension, pulled the index lower.",
+      "why": "IT and metal stocks slid, pulling the broader indices lower.",
       "drivers": [
-        {
-          "label": "negative cues",
-          "detail": "DD India explicitly links the same-direction market move to this factor in its market headline.",
-          "kind": "driver"
-        },
         {
           "label": "IT and Metal Stocks Slide",
           "detail": "INDIA New England News explicitly links the same-direction market move to this factor in its market headline.",
@@ -78,15 +47,19 @@
           "kind": "driver"
         },
         {
-          "label": "US–Iran war",
-          "detail": "DD News explicitly links the same-direction market move to this factor in its market headline.",
+          "label": "IT sector",
+          "detail": "IT stocks slid, dragging the market lower.",
+          "kind": "context"
+        },
+        {
+          "label": "Metal sector",
+          "detail": "Metal stocks slid, contributing to the market decline.",
           "kind": "driver"
         }
       ],
       "sectors": [
         "Information Technology",
-        "Metals",
-        "Public Sector Banking"
+        "Metals"
       ],
       "confidence": "high",
       "primaryIndex": {
@@ -117,10 +90,28 @@
       },
       "sources": [
         {
-          "name": "DD India",
-          "title": "Sensex drops in early trade, Nifty below 25,400 amid negative cues - DD India",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZlZVMFpxWWpSWi1VNHlzUUpHZURtYUdoWlRlbF9UTXY1azJRSGptZ0ZFZnJ2VE5Sa21XVjBxZndlRUhUem9lWjF0NXJtb3RIWm5lUDloTlZUb08zcUkxbWpETlNTMV9TYmhOWVNKcWt5aUtfNjBjOTcyY0tXX0ZqbDFQWDEtUm56akQ3bGxycXFET1lScnlsLTJvTQ?oc=5",
-          "publishedAt": "2026-12-25T18:27:58+00:00"
+          "name": "DD News",
+          "title": "Sensex, Nifty trade flat in early deals amid mixed sectoral trends - DD News",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaC1lLV9TU2F6Q2xaZXlZYWZlbHJaVWg5WVF6UmJEZXpQTTY2ejZjZ2FGc19LRHZzekVHN0JYdHl2eHpYbDB4bVRPRktYMFY4MUdHeFQ1cVc2aFpVZnBORzQtODQyLTN0UEdCbUhXMDZxMTZTTXRLMFg2RlhwNXZkVXRnSVlJdWp6Q0Iwak5pcGZ1Nk9tRmc?oc=5",
+          "publishedAt": "2026-12-26T03:53:27+00:00"
+        },
+        {
+          "name": "The Economic Times",
+          "title": "F&O Talk: 25,600 is the immediate resistance for Nifty, says Sudeep Shah; gives 5 stocks for final week of - The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQTjdvQ1Fna3lYMHREbUlRNzNzb2Zpd0lTb3ZCNzJPMDRNTDkwTlR0RmdnLWw0dlhWVUVmODNVVkVDd1VpaVdmU1hZYU1BaVFoSW1VOVJDOFR5RVVSUVYxV3J3c0VxM0lTck1TaGZFUllrMzF2T21XT0tnNEptQ19GX2l1ZWdSUUNEMGs1MjBJS055SnlzQWpnUjB4ZVg5bnp0Y1Q5a1FZdDVwVzUtQTE5LUtIVmkwSzc0cGs1eHRfREVFaDdxQW9xTS11eC1QZFdJX0RvTDVGMWRhZDROQU5UYW5sVUtjV0N6d0swX05QV2RFdmd0MUloNW9sV0pWN1cxckdENGRweGxyZUhj0gGSAkFVX3lxTE4tVjdPWTloZ1MxX0dyUlFiaFF5dDZoWFNxcHJfT3daY3hZdzhNbi1mYmpBdGtWU0JqNGduNnVGY1JiN2pxTVpocWtCNFdUSVJUYU5rR0ZzZ1cxcDhtQkN1S1l1V1FHazBxeGluYWU4eDNmOGVXdVI1aTJFR2x3SGdJS29COV9OdW9jTHFpdUcyV1lxQXRScHBHdzRkRHljcGNDMUJMMTZXWUdieTB1V1BmYkN2aHNMSmZPSmFlU1ZUMkRCLVBIUXVLUndYVVV2ajM3ZTNDanBrekYzSWhMZE9HUlE4bHBST1RMRm5nYnoxdWNzYjRaMmd2WHN4U2NiNFcyNUhOSklpX0xZenduZWVNaWc?oc=5",
+          "publishedAt": "2026-12-26T07:16:33+00:00"
+        },
+        {
+          "name": "NDTV Profit",
+          "title": "Sensex, Nifty Pre-Market Cues: All You Need To Know Going Into Trade On Feb. 13 - NDTV Profit",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbmltekVJUG44dWhwUExCYUU4dV9KT21tazVnUDc3dHBRTjI4d2k5RVF3ODg5b1did3VrXzFPSGl4ak5td3NSZldNQTVFc1d0ZUNsWDNjNkFreERqbU1iNHRfV3g0QlY4c3dSUFd6YXhNNklqaTVUbXAyMTFzZjBxTHVwMG1ub0RudUpzS1NZUnJKOVV0SWZCcQ?oc=5",
+          "publishedAt": "2026-12-26T06:44:28+00:00"
+        },
+        {
+          "name": "HDFC Sky",
+          "title": "Stock Market Weekly: Sensex Falls 1,475 Points, Nifty Slips - HDFC Sky",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPLVpYWHJDcUV5SGpZWnhNb0gzcG44YnR4cDFWUFpIaUVLNEJEUnc1dGxGN0hHV3BuRnlud3VScDJrbmstbDdaUk1kRmdlNjBxV2dIYjM1b1p6Y1pnOEM2OG05MkM3aG5tWThFOF9tdldMVk5wcE1SY0tOUHYzd3BiRFVvQXNRVElFSVBFV2ZKRjJXLVZWbUN6OXJaU21xUGVGRWdlMXVn?oc=5",
+          "publishedAt": "2026-12-26T05:24:48+00:00"
         },
         {
           "name": "INDIA New England News",
@@ -133,24 +124,6 @@
           "title": "Indian Stock Market Ends Lower as Nifty Falls 0.96% Dec 24 - Multibagg AI",
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOE1TMTEyREhTcXRmLVl3WnZ0RWRvaEpJbVBZWXFwSDU5cjE0LUwzSWJiaGlzSXpNSkpOXzRzYmY0azhpRkI0Q09EZlpzV2V6ZGJtRmU4ZkNZWnAzTzVVWFpfY19UT25SUXdwOGRMNm5VLWh1U2w5RTZkM2tyMW8tSFhHemRBZHM?oc=5",
           "publishedAt": "2026-12-25T11:01:10+00:00"
-        },
-        {
-          "name": "The Economic Times",
-          "title": "Top Nifty stocks of 2026: Eternal, Adani Ports, 8 others defy weakness as Nifty dips almost 4% - The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxObkFKV25VVkhhdGhkWG83eFhOeGNLWlcxM3B0U0N1RnRRX3VXcEVQWnN5R0NsWWVzNXBjc1I4eG9zd2cwekFZVFlGeVRYX3BrN2c2Qmg2ZE91c2JZUWhGSzhYb2pQN0FDdThSWWV4dkFZY3Rnc0hVeXBzd3JwQUxyY0htcDJ5M3ppM1ZrWm05Vk9JWmhMTUVxaHRXSnRfNnZCWVlpMUlIVk5IaS1yZUpjdjdkYzhSdG02YWFuZlowbTdVVDZ0aUpnak9TdXFXX0plWjlsWmpxY1NkSnZvR21peERJZ0VMMU9xaGhHRUt5VW93SWs0WkZORy1PZVdUWS0zaVAwMk5tWnpyemc?oc=5",
-          "publishedAt": "2026-12-25T09:09:06+00:00"
-        },
-        {
-          "name": "MarketsMojo",
-          "title": "Sensex and Nifty Slip as IT Sector Drags Market; Yes Bank and Jubilant Ingrev. Lead Gains - MarketsMojo",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUzVmOW1DVTZPUk1TMjdRNk1pYTVVR1ZzVF9iWllQOTI1X3o0RkZlTUpfN1RwNWk0RzRBTlo1RjQxZld1R05veXZNX3RKRDhkM2R0aHAzdTVpcFBrdFFyRUdFNDdIc1BFUXdLZWYxZGpFZ2FEWEYwemNWTEhfbmc4NTVDbnA5UEsyVm95RWdMUVJKYVFTRTROYkhybnNKWVluWXg4NWdLM05JN21sNHVzVlZmY2xXQnZlaWNDNE5feF8yMkp1N2VOZGxYMDllZko5V3o1SGJWZTEteWctOVA0?oc=5",
-          "publishedAt": "2026-12-25T07:30:07+00:00"
-        },
-        {
-          "name": "DD News",
-          "title": "Sensex, Nifty fall nearly 2 percent amid US–Iran war - DD News",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTWdyUGx3OUdGVnNSd0lzX1VyNS1FQ1ZrSXNIaVZySm1DYUwxQ0F5LUhGdHFSenJGbWhrZmZsZW1oTmV5UWhjdDRRMmxpX2hsMlM3aFNFeW96SzF3QzA5MUYxNVhOaEF4N0dzcTJpUHBrYUVKdlNmYk5aNzllYUU0b3dVRHM?oc=5",
-          "publishedAt": "2026-12-25T05:28:00+00:00"
         }
       ],
       "evidenceCount": 7
