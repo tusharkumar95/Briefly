@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-25T20:52:20.727469+00:00",
+  "updated": "2026-12-26T01:46:19.335075+00:00",
   "engine": "Briefly Markets Intelligence v1",
   "policy": "Index direction comes from market data; causal drivers are stated only when collected sources explicitly connect them to the same-direction final move. Otherwise items are labeled context.",
   "markets": {
     "Canada": {
       "label": "Canada",
-      "headline": "TSX Composite climbs 0.53% to 35,460 as banks, technology, Brookfield and Shopify lead",
+      "headline": "TSX Composite rises 0.53% as banks and energy lead gains",
       "direction": "up",
       "move": "S&P/TSX Composite +0.53%",
-      "why": "Sources explicitly connect the gain to advances in banking stocks, technology shares, and the notable rises of Brookfield and Shopify.",
+      "why": "Banking and energy stocks were cited as the primary contributors to the index's rise.",
       "drivers": [
         {
           "label": "Banks and Energy Lead",
@@ -16,24 +16,19 @@
           "kind": "driver"
         },
         {
-          "label": "technology, financial stocks drive pre-Christmas rally",
-          "detail": "Tekedia explicitly links the same-direction market move to this factor in its market headline.",
-          "kind": "driver"
-        },
-        {
-          "label": "Brookfield, Shopify and Banks Advance",
-          "detail": "BBN Times explicitly links the same-direction market move to this factor in its market headline.",
-          "kind": "driver"
-        },
-        {
           "label": "Banks",
-          "detail": "Banking stocks advanced and were cited as a primary contributor to the index rise (BBN Times, Tekedia).",
+          "detail": "Banking stocks led the rally, lifting the index.",
+          "kind": "driver"
+        },
+        {
+          "label": "Energy",
+          "detail": "Energy stocks added strength, supporting the overall gain.",
           "kind": "driver"
         }
       ],
       "sectors": [
         "Financials",
-        "Technology"
+        "Energy"
       ],
       "confidence": "medium",
       "primaryIndex": {
@@ -56,34 +51,16 @@
           "title": "Toronto Stock Exchange Today: S&P/TSX Composite Rises 0.72% to 34,779.31 for a Third Straight Gain as Banks and Energy Lead - BBN Times",
           "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQTGFFV1dTX2NzZl9wRWlKNk02NW9MOFNaZUlRNU12YU81LXVXQmFDc3ZDTGxHX0M3Rkg5TDdLSXo5Z2lQZ2JXTnIzSVBfNURwNm45czVwaExrVi1QLWk5My1PQnJ0N2l4MlF4QXY2enJiem5oSkNkVFJ6RzBOcHRBMkkxdFRvSUZSU2hyLXNtOVFKY0QwdTFYVl9HaVUza2JjaC1YOGI4Q0xMSERmb3IzZFBNdlp5eEd0XzYzeEJIekQyVWRDbzN2dkw2WEhvakVQSGlHSHhUVllpc19UbW9sdmxXZ0tPNkVSc3M0TzI1aEs1ejA?oc=5",
           "publishedAt": "2026-12-25T05:07:33+00:00"
-        },
-        {
-          "name": "Tekedia",
-          "title": "Canada’s TSX climbs to two-week high as technology, financial stocks drive pre-Christmas rally - Tekedia",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPREt1VlZsS1QtNnpsaHBiUEJlTmJNd2M4Z0l0ZlRxN1lNbkZ3ZzhnZmp3N00tZkNNQUIwckVTdlZNT0loMHYtclAwQTFsd0o2VlRGazlWWFQtTXJ1b3RPeGdUS3hOQVhlRGhRXzBLWUxkMGxmbk1FMU9mRnM2UmYwbFdRN3BNR1NnN1BwQkI0Q0RkT0gwc3N1M2ItaWZKODhHZnQ4V1VYWlk3WDN1ejNQNTM1bi1Dd29u?oc=5",
-          "publishedAt": "2026-12-25T01:36:18+00:00"
-        },
-        {
-          "name": "BBN Times",
-          "title": "Toronto Stock Exchange: S&P/TSX Composite Climbs 0.53% to 35,460.25 as Brookfield, Shopify and Banks Advance - BBN Times",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVmtRUWJuRGxIVUhnVDlRY0xFSk9wZFhKUXVma3Q1QkVRaUk3YkFhRWg2a21XQ21ENjVkdHFvZDc1QjJISzU0M2VCbGNybkh5cV9xSURGanBfWDkyM1ZrWGU4dDgxc0dfd2ZDS0V2dzVjeFoweWRnSkxabXIzeEwyOE1UYmxZbVgyUVhFRDFreDBRUDZZLVd2N1hYQTFLZG5FZWpReXRxOUR1Y0VUX0pFX1NMYUhOamZKQ3lJM2JTd3gxc2pQNFU1czgyYUxDZHRJRGFGS01hYjZEUEFOREE?oc=5",
-          "publishedAt": "2026-12-24T22:17:15+00:00"
-        },
-        {
-          "name": "AD HOC NEWS",
-          "title": "S&P/ TSX Composite Closes 0.53% Higher at 35,460.25 - AD HOC NEWS",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaEd1eDV3bnJaT0xpMERvSWk0ald5VzZvSm9janRVOG5QRDRfWFFfXzJHaGg3WjA3VzlZUzBSdkdOektvaERQWEpZZXFVZ1Q5QkY3UHNCV2I3VVRVTFNDWmxPX3oyNUpVQm5aQTFoUGVKR3o5WDUyZmp0bEtVbHNWT2Zmbk9FU1Z0NG5tUmZZRlZFVTJSQ0ZmYWM0MGhfWmJ0RFNpa2VOeFd3N0FmakNjVjNBNEt1MFhWQVdPMHM3N3Q?oc=5",
-          "publishedAt": "2026-12-24T21:45:35+00:00"
         }
       ],
-      "evidenceCount": 4
+      "evidenceCount": 1
     },
     "India": {
       "label": "India",
-      "headline": "Nifty 50 fell 0.96%",
+      "headline": "Nifty 50 drops 0.96% as IT, Metal stocks slide amid US‑Iran tensions",
       "direction": "down",
       "move": "Nifty 50 -0.96%",
-      "why": "Same-day market coverage explicitly linked the final move to: negative cues; IT and Metal Stocks Slide; Nifty Falls 0.96% Dec 24.",
+      "why": "Weakness in IT and metal stocks, together with heightened US‑Iran geopolitical tension, pulled the index lower.",
       "drivers": [
         {
           "label": "negative cues",
@@ -106,8 +83,12 @@
           "kind": "driver"
         }
       ],
-      "sectors": [],
-      "confidence": "medium",
+      "sectors": [
+        "Information Technology",
+        "Metals",
+        "Public Sector Banking"
+      ],
+      "confidence": "high",
       "primaryIndex": {
         "symbol": "^NSEI",
         "name": "Nifty 50",
