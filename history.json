@@ -3,70 +3,6 @@
   "eventRetentionDays": 7,
   "snapshots": [
     {
-      "at": "2026-12-23T02:25:45.071649+00:00",
-      "changeSummary": {
-        "new": 2,
-        "updated": 0,
-        "continuing": 1
-      },
-      "stories": [
-        {
-          "id": "af741d371605ca",
-          "cat": "Canada",
-          "title": "Bank branches in Canada face cash shortages after government cyber‑attack advisory",
-          "summary": "Following a federal recommendation that Canadians keep several days’ worth of cash on hand in case cyberattacks disrupt digital payment systems, multiple bank branches across the country reported cash shortages. Viewers and readers reported difficulty withdrawing cash, some branches ran out entirely or offered limited denominations. An Ottawa Royal Bank branch ran out of cash last week, then increased deliveries, and similar reports emerged in Kelowna, B.C.",
-          "why": "The shortage limits consumers’ ability to obtain cash for everyday needs during a potential cyber‑incident.",
-          "publishedAt": "2026-12-23T01:40:25+00:00",
-          "firstSeen": "2026-12-23T01:40:25+00:00",
-          "importanceScore": 16.4,
-          "sourceCount": 2,
-          "sourceQuality": "tier-2",
-          "verified": true,
-          "confidence": "high",
-          "lifecycle": "New",
-          "changed": true,
-          "change": "New high-signal event entered the brief.",
-          "url": "https://globalnews.ca/news/12203704/canada-bank-cash-shortages-emergency-adviceberattack-warning/"
-        },
-        {
-          "id": "6333b040983e90",
-          "cat": "World",
-          "title": "Russia and Ukraine step up bridge attacks ahead of first Christmas ceasefire",
-          "summary": "In the days before the first of three 48‑hour ceasefires that begin Wednesday night, both sides increased strikes on bridges. Traffic was suspended on a bridge linking Russian‑occupied mainland Ukraine to Crimea after ten drones hit it, according to Moscow‑installed governor Vladimir Saldo. Repeated missile strikes have also partly cut off the larger Kerch bridge to the Russian mainland, and a Russian air attack on Zaporizhzhia killed six people, Ukrainian officials said.",
-          "why": "The attacks disrupt civilian movement and risk undermining the upcoming ceasefire.",
-          "publishedAt": "2026-12-22T21:32:03+00:00",
-          "firstSeen": "2026-12-22T21:32:03+00:00",
-          "importanceScore": 15.9,
-          "sourceCount": 3,
-          "sourceQuality": "tier-1",
-          "verified": true,
-          "confidence": "high",
-          "lifecycle": "New",
-          "changed": true,
-          "change": "New high-signal event entered the brief.",
-          "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "05eeeed5a3b2d3",
-          "cat": "World",
-          "title": "China and EU criticise US move to restrict AI chip exports",
-          "summary": "China and the European Union have criticised new US laws that will restrict overseas sales of America's most advanced AI chips following the Nvidia scandal. US lawmakers are concerned chips are being illegally diverted to China after Nvidia boss, Jensen Huang, said revealed he had an affair with a businesswoman suspected of being a Chinese spy.",
-          "why": "Trade developments can affect currencies, business costs, market access and the external balance of the economies involved.",
-          "publishedAt": "2026-12-22T14:38:28+00:00",
-          "firstSeen": "2026-12-22T14:38:28+00:00",
-          "importanceScore": 14.9,
-          "sourceCount": 3,
-          "sourceQuality": "tier-1",
-          "verified": false,
-          "confidence": "low",
-          "lifecycle": "Continuing",
-          "changed": false,
-          "change": "No material change since the previous brief.",
-          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
       "at": "2026-12-23T10:09:56.676682+00:00",
       "changeSummary": {
         "new": 4,
@@ -1271,6 +1207,142 @@
           "changed": false,
           "change": "No material change since the previous brief.",
           "url": "https://economictimes.indiatimes.com/markets/stocks/news/top-nifty-stocks-of-2026-eternal-adani-ports-8-others-defy-weakness-as-nifty-dips-almost-4/slideshow/137036594.cms"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-26T05:57:51.238283+00:00",
+      "changeSummary": {
+        "new": 4,
+        "updated": 3,
+        "continuing": 0
+      },
+      "stories": [
+        {
+          "id": "abe98237622aa6",
+          "cat": "World",
+          "title": "Fire at retirement home in Porto Belo, Brazil kills at least 14",
+          "summary": "A blaze broke out on Friday evening at the Lírio do Campo retirement home in Porto Belo, Santa Catarina, southern Brazil, killing at least 14 people. The Santa Catarina fire department said the fire is now under control while a search continues for any missing persons. Municipal officials have declared a seven‑day period of mourning and the cause of the fire is not yet known.",
+          "why": "The event raises concerns about fire‑safety standards in care facilities.",
+          "publishedAt": "2026-12-26T05:23:39+00:00",
+          "firstSeen": "2026-12-26T05:23:39+00:00",
+          "importanceScore": 15.4,
+          "sourceCount": 3,
+          "sourceQuality": "tier-1",
+          "verified": true,
+          "confidence": "high",
+          "lifecycle": "New",
+          "changed": true,
+          "change": "New high-signal event entered the brief.",
+          "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "63a2cfa2bcbe49",
+          "cat": "World",
+          "title": "China warns of global economic chaos over US chip law",
+          "summary": "China has warned that new US controls on chip exports will lead to \"massive disruption and chaos in international supply chains\" if they become law. It means chip exports face tighter licensing conditions, requirements to keep track of their locations and more controls on chipmaking equipment.",
+          "why": "Trade developments can affect currencies, business costs, market access and the external balance of the economies involved.",
+          "publishedAt": "2026-12-25T14:01:20+00:00",
+          "firstSeen": "2026-12-25T14:01:20+00:00",
+          "importanceScore": 15.3,
+          "sourceCount": 3,
+          "sourceQuality": "tier-1",
+          "verified": false,
+          "confidence": "low",
+          "lifecycle": "Updated",
+          "changed": true,
+          "change": "Material details changed since the previous brief.",
+          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "f9aeefc96f899c",
+          "cat": "World",
+          "title": "Russian missile strike cuts water to parts of Kyiv after Christmas ceasefire ends",
+          "summary": "An overnight Russian ballistic missile attack on Kyiv injured at least 11 people just after a two‑day Christmas ceasefire expired at 21:01 GMT. The strike hit an infrastructure facility, leaving residents on the entire east bank of the Dnipro River and some on the right bank without water. Both Russia and Ukraine claimed the other violated the truce, which was the first of three US‑brokered holiday pauses.",
+          "why": "The loss of water supplies in the capital raises humanitarian concerns and signals a rapid escalation after the ceasefire.",
+          "publishedAt": "2026-12-26T04:59:12+00:00",
+          "firstSeen": "2026-12-25T23:21:36+00:00",
+          "importanceScore": 14.2,
+          "sourceCount": 1,
+          "sourceQuality": "tier-1",
+          "verified": true,
+          "confidence": "high",
+          "lifecycle": "Updated",
+          "changed": true,
+          "change": "Material details changed since the previous brief.",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "0a1da8a45dde32",
+          "cat": "Indian Markets",
+          "title": "Worst Nifty losers of 2026: Infosys, HDFC Bank, 8 others that dragged the benchmark lower. See full list",
+          "summary": "The stock has fallen 32% in 2026 so far, extending its losses to 31% over one year and 43% over three years. ITC shares have slipped 27% in 2026, taking their one-year decline to 26.80% and three-year fall to 31%.",
+          "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
+          "publishedAt": "2026-12-26T04:52:06+00:00",
+          "firstSeen": "2026-12-26T04:52:06+00:00",
+          "importanceScore": 13.7,
+          "sourceCount": 1,
+          "sourceQuality": "tier-2",
+          "verified": false,
+          "confidence": "low",
+          "lifecycle": "New",
+          "changed": true,
+          "change": "New high-signal event entered the brief.",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/worst-nifty-losers-of-2026-infosys-hdfc-bank-8-others-that-dragged-the-benchmark-lower-see-full-list/slideshow/137053980.cms"
+        },
+        {
+          "id": "a04988f2bd596f",
+          "cat": "Indian Markets",
+          "title": "Adani Group steals the Dalal Street show, leaves Tata and Reliance behind in 2026",
+          "summary": "According to ACE Equity data, the Adani Group's combined market capitalisation rose 9.74% to Rs 15.71 lakh crore in 2026 so far. According to ACE Equity data, Reliance Group lost Rs 5.12 lakh crore in market value, or nearly 22% of its valuation, while Tata Group shed Rs 2.68 lakh crore, or 9.2%.",
+          "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
+          "publishedAt": "2026-12-26T04:20:11+00:00",
+          "firstSeen": "2026-12-26T04:20:11+00:00",
+          "importanceScore": 12.3,
+          "sourceCount": 1,
+          "sourceQuality": "tier-2",
+          "verified": false,
+          "confidence": "low",
+          "lifecycle": "New",
+          "changed": true,
+          "change": "New high-signal event entered the brief.",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/adani-group-steals-the-dalal-street-show-leaves-tata-and-reliance-behind-in-2026/slideshow/137053682.cms"
+        },
+        {
+          "id": "0a4405e583c752",
+          "cat": "India",
+          "title": "Japan's SMBC Wants 51% Of Yes Bank. How India's Banking Rescue Story Could End With A Japanese Takeover",
+          "summary": "The proposed investment comes on top of the more than ₹16,300 crore SMBC has already spent acquiring shares from existing shareholders, including State Bank of India (SBI), which led Yes Bank’s rescue in 2020. It could bring SMBC’s Indian banking operations under a single entity with Yes Bank at its centre, giving the Japanese group a much larger presence in the country’s financial sector.",
+          "why": "This matters because it could affect India’s economy, major industries, investment, jobs or trade.",
+          "publishedAt": "2026-12-25T08:28:44+00:00",
+          "firstSeen": "2026-12-25T08:28:44+00:00",
+          "importanceScore": 11.4,
+          "sourceCount": 1,
+          "sourceQuality": "general",
+          "verified": false,
+          "confidence": "low",
+          "lifecycle": "New",
+          "changed": true,
+          "change": "New high-signal event entered the brief.",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObElhVGFpektPNHVPT19zLXVYYk5yMnBvZkw5OWJ3Uy1sZTBtRlI0Ujc2cE5KVE1LMnJQZ3BzR3pFcXl4LU9vQXVESVg5TmFwd2NmQ0ExX0FIODFyYVlNaWZFU3lSb1pNT3Q4RE5Za1kyek96SDlfRWxCdWNpNlVVTzZJbmkxaXI2dm9qSnZiSUN6Zlc4ekxMZV9XUURYQkRSZkZUazN0Zy1TU1hBTUdvank0bXFzZ2xVQm5YVEIyTEVaYXFweXZqdXQwMkZOZlRM?oc=5"
+        },
+        {
+          "id": "d61c9834e3f52f",
+          "cat": "Canada",
+          "title": "Crisis advocate urges Canada to test German disaster-volunteer plan",
+          "summary": "“Changing the culture of preparedness requires more capabilities — knowing what to do and how to act — and how to work together,” says Cohen, the founder of Civil Protection Youth Canada. Germany’s Federal Agency for Technical Relief runs under the country’s public safety ministry, and it provides training and equipment to 88,000 unpaid volunteers who are primed to respond in a crisis from 669 local branches.",
+          "why": "This matters because it could affect Canada’s economy, major industries, investment, jobs or household costs.",
+          "publishedAt": "2026-12-25T16:20:38+00:00",
+          "firstSeen": "2026-12-25T16:20:38+00:00",
+          "importanceScore": 10.4,
+          "sourceCount": 2,
+          "sourceQuality": "tier-2",
+          "verified": false,
+          "confidence": "low",
+          "lifecycle": "Updated",
+          "changed": true,
+          "change": "1 additional source now support this event.",
+          "url": "https://globalnews.ca/news/12206839/canada-crisis-response-volunteer/"
         }
       ]
     }
@@ -3903,12 +3975,25 @@
           "lifecycle": "Continuing",
           "changed": false,
           "change": "No material change since the previous brief."
+        },
+        {
+          "at": "2026-12-26T05:57:51.238283+00:00",
+          "title": "China warns of global economic chaos over US chip law",
+          "summary": "China has warned that new US controls on chip exports will lead to \"massive disruption and chaos in international supply chains\" if they become law. It means chip exports face tighter licensing conditions, requirements to keep track of their locations and more controls on chipmaking equipment.",
+          "importanceScore": 15.3,
+          "sourceCount": 3,
+          "sourceQuality": "tier-1",
+          "verified": false,
+          "confidence": "low",
+          "lifecycle": "Updated",
+          "changed": true,
+          "change": "Material details changed since the previous brief."
         }
       ],
-      "lastSeen": "2026-12-26T00:03:44.665789+00:00",
+      "lastSeen": "2026-12-26T05:57:51.238283+00:00",
       "cat": "World",
-      "latestTitle": "China warns US chip export controls could disrupt global supply chains",
-      "latestSummary": "China’s Ministry of Commerce issued a strong statement saying that the United States’ newly passed legislation tightening licensing, tracking and equipment controls on semiconductor exports would cause massive disruption and chaos in international supply chains if it becomes law. President Donald Trump said he will sign the bill after Congress approved it. The Chinese ministry added that the measure interferes with other nations’ sovereignty and undermines the international economic and trade order.",
+      "latestTitle": "China warns of global economic chaos over US chip law",
+      "latestSummary": "China has warned that new US controls on chip exports will lead to \"massive disruption and chaos in international supply chains\" if they become law. It means chip exports face tighter licensing conditions, requirements to keep track of their locations and more controls on chipmaking equipment.",
       "why": "Trade developments can affect currencies, business costs, market access and the external balance of the economies involved.",
       "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
     },
@@ -3966,9 +4051,22 @@
           "lifecycle": "Continuing",
           "changed": false,
           "change": "No material change since the previous brief."
+        },
+        {
+          "at": "2026-12-26T05:57:51.238283+00:00",
+          "title": "Crisis advocate urges Canada to test German disaster-volunteer plan",
+          "summary": "“Changing the culture of preparedness requires more capabilities — knowing what to do and how to act — and how to work together,” says Cohen, the founder of Civil Protection Youth Canada. Germany’s Federal Agency for Technical Relief runs under the country’s public safety ministry, and it provides training and equipment to 88,000 unpaid volunteers who are primed to respond in a crisis from 669 local branches.",
+          "importanceScore": 10.4,
+          "sourceCount": 2,
+          "sourceQuality": "tier-2",
+          "verified": false,
+          "confidence": "low",
+          "lifecycle": "Updated",
+          "changed": true,
+          "change": "1 additional source now support this event."
         }
       ],
-      "lastSeen": "2026-12-26T00:03:44.665789+00:00",
+      "lastSeen": "2026-12-26T05:57:51.238283+00:00",
       "cat": "Canada",
       "latestTitle": "Crisis advocate urges Canada to test German disaster-volunteer plan",
       "latestSummary": "“Changing the culture of preparedness requires more capabilities — knowing what to do and how to act — and how to work together,” says Cohen, the founder of Civil Protection Youth Canada. Germany’s Federal Agency for Technical Relief runs under the country’s public safety ministry, and it provides training and equipment to 88,000 unpaid volunteers who are primed to respond in a crisis from 669 local branches.",
@@ -3991,15 +4089,128 @@
           "lifecycle": "New",
           "changed": true,
           "change": "New high-signal event entered the brief."
+        },
+        {
+          "at": "2026-12-26T05:57:51.238283+00:00",
+          "title": "Russian missile strike cuts water to parts of Kyiv after Christmas ceasefire ends",
+          "summary": "An overnight Russian ballistic missile attack on Kyiv injured at least 11 people just after a two‑day Christmas ceasefire expired at 21:01 GMT. The strike hit an infrastructure facility, leaving residents on the entire east bank of the Dnipro River and some on the right bank without water. Both Russia and Ukraine claimed the other violated the truce, which was the first of three US‑brokered holiday pauses.",
+          "importanceScore": 14.2,
+          "sourceCount": 1,
+          "sourceQuality": "tier-1",
+          "verified": true,
+          "confidence": "high",
+          "lifecycle": "Updated",
+          "changed": true,
+          "change": "Material details changed since the previous brief."
         }
       ],
-      "lastSeen": "2026-12-26T00:03:44.665789+00:00",
+      "lastSeen": "2026-12-26T05:57:51.238283+00:00",
       "cat": "World",
-      "latestTitle": "Russian ballistic missile hits Kyiv after Christmas ceasefire ends",
-      "latestSummary": "A Russian ballistic missile struck Kyiv a little over an hour after a two‑day Christmas cease‑fire between Russia and Ukraine expired at 21:01 GMT on Friday, Ukrainian officials said. Mayor Vitaly Klitschko reported explosions and urged residents to shelter; no casualties were reported immediately. The cease‑fire was the first of three US‑brokered truces covering Christmas, New Year and Orthodox Christmas, and Moscow refused to extend it.",
-      "why": "The attack demonstrates the cease‑fire’s fragility and heightens civilian safety concerns.",
+      "latestTitle": "Russian missile strike cuts water to parts of Kyiv after Christmas ceasefire ends",
+      "latestSummary": "An overnight Russian ballistic missile attack on Kyiv injured at least 11 people just after a two‑day Christmas ceasefire expired at 21:01 GMT. The strike hit an infrastructure facility, leaving residents on the entire east bank of the Dnipro River and some on the right bank without water. Both Russia and Ukraine claimed the other violated the truce, which was the first of three US‑brokered holiday pauses.",
+      "why": "The loss of water supplies in the capital raises humanitarian concerns and signals a rapid escalation after the ceasefire.",
       "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+    },
+    "abe98237622aa6": {
+      "id": "abe98237622aa6",
+      "firstSeen": "2026-12-26T05:23:39+00:00",
+      "snapshots": [
+        {
+          "at": "2026-12-26T05:57:51.238283+00:00",
+          "title": "Fire at retirement home in Porto Belo, Brazil kills at least 14",
+          "summary": "A blaze broke out on Friday evening at the Lírio do Campo retirement home in Porto Belo, Santa Catarina, southern Brazil, killing at least 14 people. The Santa Catarina fire department said the fire is now under control while a search continues for any missing persons. Municipal officials have declared a seven‑day period of mourning and the cause of the fire is not yet known.",
+          "importanceScore": 15.4,
+          "sourceCount": 3,
+          "sourceQuality": "tier-1",
+          "verified": true,
+          "confidence": "high",
+          "lifecycle": "New",
+          "changed": true,
+          "change": "New high-signal event entered the brief."
+        }
+      ],
+      "lastSeen": "2026-12-26T05:57:51.238283+00:00",
+      "cat": "World",
+      "latestTitle": "Fire at retirement home in Porto Belo, Brazil kills at least 14",
+      "latestSummary": "A blaze broke out on Friday evening at the Lírio do Campo retirement home in Porto Belo, Santa Catarina, southern Brazil, killing at least 14 people. The Santa Catarina fire department said the fire is now under control while a search continues for any missing persons. Municipal officials have declared a seven‑day period of mourning and the cause of the fire is not yet known.",
+      "why": "The event raises concerns about fire‑safety standards in care facilities.",
+      "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss"
+    },
+    "0a1da8a45dde32": {
+      "id": "0a1da8a45dde32",
+      "firstSeen": "2026-12-26T04:52:06+00:00",
+      "snapshots": [
+        {
+          "at": "2026-12-26T05:57:51.238283+00:00",
+          "title": "Worst Nifty losers of 2026: Infosys, HDFC Bank, 8 others that dragged the benchmark lower. See full list",
+          "summary": "The stock has fallen 32% in 2026 so far, extending its losses to 31% over one year and 43% over three years. ITC shares have slipped 27% in 2026, taking their one-year decline to 26.80% and three-year fall to 31%.",
+          "importanceScore": 13.7,
+          "sourceCount": 1,
+          "sourceQuality": "tier-2",
+          "verified": false,
+          "confidence": "low",
+          "lifecycle": "New",
+          "changed": true,
+          "change": "New high-signal event entered the brief."
+        }
+      ],
+      "lastSeen": "2026-12-26T05:57:51.238283+00:00",
+      "cat": "Indian Markets",
+      "latestTitle": "Worst Nifty losers of 2026: Infosys, HDFC Bank, 8 others that dragged the benchmark lower. See full list",
+      "latestSummary": "The stock has fallen 32% in 2026 so far, extending its losses to 31% over one year and 43% over three years. ITC shares have slipped 27% in 2026, taking their one-year decline to 26.80% and three-year fall to 31%.",
+      "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/worst-nifty-losers-of-2026-infosys-hdfc-bank-8-others-that-dragged-the-benchmark-lower-see-full-list/slideshow/137053980.cms"
+    },
+    "a04988f2bd596f": {
+      "id": "a04988f2bd596f",
+      "firstSeen": "2026-12-26T04:20:11+00:00",
+      "snapshots": [
+        {
+          "at": "2026-12-26T05:57:51.238283+00:00",
+          "title": "Adani Group steals the Dalal Street show, leaves Tata and Reliance behind in 2026",
+          "summary": "According to ACE Equity data, the Adani Group's combined market capitalisation rose 9.74% to Rs 15.71 lakh crore in 2026 so far. According to ACE Equity data, Reliance Group lost Rs 5.12 lakh crore in market value, or nearly 22% of its valuation, while Tata Group shed Rs 2.68 lakh crore, or 9.2%.",
+          "importanceScore": 12.3,
+          "sourceCount": 1,
+          "sourceQuality": "tier-2",
+          "verified": false,
+          "confidence": "low",
+          "lifecycle": "New",
+          "changed": true,
+          "change": "New high-signal event entered the brief."
+        }
+      ],
+      "lastSeen": "2026-12-26T05:57:51.238283+00:00",
+      "cat": "Indian Markets",
+      "latestTitle": "Adani Group steals the Dalal Street show, leaves Tata and Reliance behind in 2026",
+      "latestSummary": "According to ACE Equity data, the Adani Group's combined market capitalisation rose 9.74% to Rs 15.71 lakh crore in 2026 so far. According to ACE Equity data, Reliance Group lost Rs 5.12 lakh crore in market value, or nearly 22% of its valuation, while Tata Group shed Rs 2.68 lakh crore, or 9.2%.",
+      "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/adani-group-steals-the-dalal-street-show-leaves-tata-and-reliance-behind-in-2026/slideshow/137053682.cms"
+    },
+    "0a4405e583c752": {
+      "id": "0a4405e583c752",
+      "firstSeen": "2026-12-25T08:28:44+00:00",
+      "snapshots": [
+        {
+          "at": "2026-12-26T05:57:51.238283+00:00",
+          "title": "Japan's SMBC Wants 51% Of Yes Bank. How India's Banking Rescue Story Could End With A Japanese Takeover",
+          "summary": "The proposed investment comes on top of the more than ₹16,300 crore SMBC has already spent acquiring shares from existing shareholders, including State Bank of India (SBI), which led Yes Bank’s rescue in 2020. It could bring SMBC’s Indian banking operations under a single entity with Yes Bank at its centre, giving the Japanese group a much larger presence in the country’s financial sector.",
+          "importanceScore": 11.4,
+          "sourceCount": 1,
+          "sourceQuality": "general",
+          "verified": false,
+          "confidence": "low",
+          "lifecycle": "New",
+          "changed": true,
+          "change": "New high-signal event entered the brief."
+        }
+      ],
+      "lastSeen": "2026-12-26T05:57:51.238283+00:00",
+      "cat": "India",
+      "latestTitle": "Japan's SMBC Wants 51% Of Yes Bank. How India's Banking Rescue Story Could End With A Japanese Takeover",
+      "latestSummary": "The proposed investment comes on top of the more than ₹16,300 crore SMBC has already spent acquiring shares from existing shareholders, including State Bank of India (SBI), which led Yes Bank’s rescue in 2020. It could bring SMBC’s Indian banking operations under a single entity with Yes Bank at its centre, giving the Japanese group a much larger presence in the country’s financial sector.",
+      "why": "This matters because it could affect India’s economy, major industries, investment, jobs or trade.",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObElhVGFpektPNHVPT19zLXVYYk5yMnBvZkw5OWJ3Uy1sZTBtRlI0Ujc2cE5KVE1LMnJQZ3BzR3pFcXl4LU9vQXVESVg5TmFwd2NmQ0ExX0FIODFyYVlNaWZFU3lSb1pNT3Q4RE5Za1kyek96SDlfRWxCdWNpNlVVTzZJbmkxaXI2dm9qSnZiSUN6Zlc4ekxMZV9XUURYQkRSZkZUazN0Zy1TU1hBTUdvank0bXFzZ2xVQm5YVEIyTEVaYXFweXZqdXQwMkZOZlRM?oc=5"
     }
   },
-  "updated": "2026-12-26T00:03:44.665789+00:00"
+  "updated": "2026-12-26T05:57:51.238283+00:00"
 }
