@@ -1,15 +1,21 @@
 {
-  "updated": "2026-12-27T19:09:40.631258+00:00",
+  "updated": "2026-12-27T23:15:50.359138+00:00",
   "engine": "Briefly Markets Intelligence v1",
   "policy": "Index direction comes from market data; causal drivers are stated only when collected sources explicitly connect them to the same-direction final move. Otherwise items are labeled context.",
   "markets": {
     "Canada": {
       "label": "Canada",
-      "headline": "S&P/TSX Composite rose 0.53%",
+      "headline": "TSX Composite rises 0.53% to 35,460.3",
       "direction": "up",
       "move": "S&P/TSX Composite +0.53%",
       "why": "No single verified causal driver for the final move was established in the collected sources; the items below are context rather than proven causes.",
-      "drivers": [],
+      "drivers": [
+        {
+          "label": "S&P/TSX Composite index (^GSPTSE) Charts, Data & News - Yahoo Finance",
+          "detail": "Relevant same-day market context from the collected source.",
+          "kind": "context"
+        }
+      ],
       "sectors": [],
       "confidence": "low",
       "primaryIndex": {
@@ -26,8 +32,15 @@
         "source": "Yahoo Finance daily chart feed"
       },
       "secondaryIndex": null,
-      "sources": [],
-      "evidenceCount": 0
+      "sources": [
+        {
+          "name": "Yahoo! Finance Canada",
+          "title": "S&P/TSX Composite index (^GSPTSE) Charts, Data & News - Yahoo Finance - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9YbVM0MzVTNWdRRERLaXBsWGFnTi1Tb3BPTHhLYTY1eDF2Uml5cFlyTlc2X0FHMGtfWEFXdGFRLVAtaGJmOVJWaGJYZS1NZFQ1UXp0S3kyZ2o?oc=5",
+          "publishedAt": "2026-12-27T06:38:59+00:00"
+        }
+      ],
+      "evidenceCount": 1
     },
     "India": {
       "label": "India",
@@ -90,22 +103,22 @@
           "publishedAt": "2026-12-27T02:30:00+00:00"
         },
         {
-          "name": "DD News",
-          "title": "Sensex surges 628 points, Nifty gains 153 points as markets snap week-long losing streak - DD News",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeUhZQ0RaTmYwTDNoWEZMYnlBRmdlUmtieHVLaDJNbmkwazRyWGk2dWZWb0M1dnozS0JCLS1UeHd5M0l0cTczWWxrSloxUjlFZ01OOGt6d1VyNkdvYmlwd2tPTlduQm54eFZudlQtZGFPQnN0UkpHZHNBdkxiUmRoRDRub3dyLTREN0NEU0hEOGlRaHFxNmNPS2lLX3l4dTRMMjNlMG9CdlVwOXA1Q3dFWENUZw?oc=5",
-          "publishedAt": "2026-12-26T19:31:05+00:00"
-        },
-        {
-          "name": "DD News",
-          "title": "Sensex Rallies Over 500 Points in Early Trade, Nifty Crosses 25,800 on Sustained FII Inflows - DD News",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOa1Q5Nl9ZTldJVUx3VGZTYXZ1MS10SXNrWTR3Z3dvNUE5dXgyc05pZWtMTHdYQnNGQTlHQXBiQWlDUEVPNGs2VVJ3Zzh4bmRZcWZraGRLT3ZWUm1Uby1XWDJ2cERMODRJZ2ZuaUtjOW9DY1lyZ3EwZndkNm5xb055MmNnM3dSRks3VXdzNGdKODBjQnJIbGY0UU1HTmkzSGFmUlc0RWNIaDVqYzVBXzBMNWR2azc3ZUk?oc=5",
-          "publishedAt": "2026-12-26T19:27:32+00:00"
+          "name": "NDTV Profit",
+          "title": "Trade Setup For Dec 28: Bulls On Back Foot As Nifty Faces Heat Below 25,400; Check Key Levels - NDTV Profit",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPc3FTWktzU0gwaVctRXNYWVVmdThpUE1FMFVRTXB6ZXNwMXVFS0d5Q1BPdW5sRXVoWlJvcF9Ca1MyVXo5eGpJVm10TTRJcDJ6aUFNX1A2VlRUZi1PUV9xdE0wMTloTHJtS0xvVzZVYjZSQXhwc3F3NmJ6QWxGbXhmeHRvdTF2X1JBMWlfQVpzb0RXOVQwZE9lVEdWbnZCX2ZTOG1TcGpJWkZ4YUZMTjlpV040SThrRVNWYXJTaG9aRTZmaHNGSjBNMS1vRFZVbGZt0gHYAUFVX3lxTFBYV2tfRHNKRHF2T04ybmI2b2tudDJYLU52SXRQTXZtWkxQTW9pN1I4N2Z6S0tTeE90YzF5c25WeDVXLV81VElNQjVsNlJHb3JkN1dOekloVE1pWFdCUkEzTU5odml0Y2ZoMUh4QllSNHk2RFQ0ODRQS01KMkViUnRlZkJGbTZySVg3ZXdZbVNxcVhXQndKX2tiZk0tVUc1clRHZVJ2dmptLWk4dUVWcnhDc3MwbVRHdms4SXNCa0RfMzg3VDRKaHU4Tzd6UmRiSUMyUmpiUUxydw?oc=5",
+          "publishedAt": "2026-12-27T17:53:27+00:00"
         },
         {
           "name": "Livemint",
           "title": "What will move Indian stock markets this week? US Fed minutes, IIP data, crude oil prices among key triggers - List - Livemint",
           "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQSUR0NnRLdDBSU0lhdVV0S0xoR0xZRVhidlhGbWVYdnQ4Nlh2RjRtaXR0eFV0c0l5VFFUNkpJaTlxc2k4Qm5wcHc5QkNqNFJJQ0NzYjdQcjVjejloU2gtRy1tYVJIS2Z5OE9CWEFtUGJHTURDX0g4enZyZFBEMzlpQWZCa3dQNE0ydzl4TXQ1dE1fdGxPbGRhMzJOX05kT1JyRzFfYnZHRm54TlRzcVBfME8wUGxRdFdHUXR1TjdpVmU3ZGdkdzY2WTB6NFBrV1prXzdDeUFDNHpabXpIdTZqVW1jSlZKdjRzdkRQWVRpUm5peE9GOVhvUEd3dmZGOURiUjdVaV9n0gGLAkFVX3lxTE5CczM2MU43cGRLclJZZHY2Nk5WY1FYVGxFOE9tQnFiYXp4NlR2bGQ1WFVpOUYzYnBCdllTaEVBSDRGak1BOEctZXU2cnFxT3NBM1l2Q1R2NU9KR25CRG9wZDFXZlJCS1kyZDFtMDYwa2FjblhnMm5Ib2EyUVN3LWh1Sk82NXNpYmFTVS1RdjNpY2FpU29odXgxVXN1YzdSMG9VS2x3dEdiOEZCTXQ0Q01UUDNoSm5fQXlhRHlITHV4eVphNC1nNVNqMVEtVzZsQ2I1b2FBNWJTQXJmcVZTR1g2RndLaEdWcFlTSVVWeDRNUUJjaEdoTGRZbk5YTzBSaHNNNHRwYVBHOS01Zw?oc=5",
           "publishedAt": "2026-12-27T11:09:56+00:00"
+        },
+        {
+          "name": "informeia.com",
+          "title": "Rs 13,805 Crore FII Selling Drags Sensex, Nifty Down 1.7% - informeia.com",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ZR1RrSWtyRHE3UFpuc0JRNHhvSGJpOUpkY1d5YnE0Y0dPeDFvU0Jnc0cwVVJSbFJDME1rR3k1TFJWenVRZmtBZjFpR25KMlZQOWNYaFR0WFpwYS01M3FjMw?oc=5",
+          "publishedAt": "2026-12-27T09:07:50+00:00"
         }
       ],
       "evidenceCount": 7
