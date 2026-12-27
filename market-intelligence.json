@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T00:04:39.820957+00:00",
+  "updated": "2026-12-27T06:35:18.161952+00:00",
   "engine": "Briefly Markets Intelligence v1",
   "policy": "Index direction comes from market data; causal drivers are stated only when collected sources explicitly connect them to the same-direction final move. Otherwise items are labeled context.",
   "markets": {
@@ -31,11 +31,16 @@
     },
     "India": {
       "label": "India",
-      "headline": "Nifty 50 and Sensex fall as FIIs sell ₹13,805 crore",
+      "headline": "Nifty 50 fell 0.96%",
       "direction": "down",
       "move": "Nifty 50 -0.96%",
-      "why": "Foreign Institutional Investors (FIIs) dumped about ₹13,805 crore, creating strong selling pressure, while weakness in IT and metal stocks added to the downward momentum.",
+      "why": "Same-day market coverage explicitly linked the final move to: US–Iran war; FIIs Sell ₹13,805 Crore; IT and Metal Stocks Slide.",
       "drivers": [
+        {
+          "label": "US–Iran war",
+          "detail": "DD News explicitly links the same-direction market move to this factor in its market headline.",
+          "kind": "driver"
+        },
         {
           "label": "FIIs Sell ₹13,805 Crore",
           "detail": "Multibagg AI explicitly links the same-direction market move to this factor in its market headline.",
@@ -45,23 +50,10 @@
           "label": "IT and Metal Stocks Slide",
           "detail": "INDIA New England News explicitly links the same-direction market move to this factor in its market headline.",
           "kind": "driver"
-        },
-        {
-          "label": "FII net selling",
-          "detail": "FIIs sold ₹13,805 crore, directly linked to the market decline.",
-          "kind": "context"
-        },
-        {
-          "label": "IT and metal sector weakness",
-          "detail": "IT and metal stocks slid, contributing to the broader index fall.",
-          "kind": "context"
         }
       ],
-      "sectors": [
-        "Information Technology",
-        "Metals"
-      ],
-      "confidence": "high",
+      "sectors": [],
+      "confidence": "medium",
       "primaryIndex": {
         "symbol": "^NSEI",
         "name": "Nifty 50",
@@ -90,40 +82,40 @@
       },
       "sources": [
         {
+          "name": "DD News",
+          "title": "Sensex jumps 1,502 points, Nifty surges to 25,819 on foreign fund inflows, lower crude oil - DD News",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUmtmOU9XenIta2tRbTRFci0xcnB6UmVNSGJfQlczNFdsaFJEenYwaURWMV9ILUdTLUhESFp5ZHYwYlNvbS0tRkljTUt4ZWlwSzF4RnFCcTlheHZSRXg1WFUyWlhueTE5eXJrSEgtOXY5NkdkenI3YXZlc2hUM0h4N1p5cEVLSXZERkRQN2ZvUTg0YkNwN3pRZXItdS1TaTFOWFU2VzFXVTR3Q3FqUWxpWW5R?oc=5",
+          "publishedAt": "2026-12-27T03:57:18+00:00"
+        },
+        {
+          "name": "DD News",
+          "title": "Sensex Rallies Over 500 Points in Early Trade, Nifty Crosses 25,800 on Sustained FII Inflows - DD News",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOa1Q5Nl9ZTldJVUx3VGZTYXZ1MS10SXNrWTR3Z3dvNUE5dXgyc05pZWtMTHdYQnNGQTlHQXBiQWlDUEVPNGs2VVJ3Zzh4bmRZcWZraGRLT3ZWUm1Uby1XWDJ2cERMODRJZ2ZuaUtjOW9DY1lyZ3EwZndkNm5xb055MmNnM3dSRks3VXdzNGdKODBjQnJIbGY0UU1HTmkzSGFmUlc0RWNIaDVqYzVBXzBMNWR2azc3ZUk?oc=5",
+          "publishedAt": "2026-12-26T19:27:32+00:00"
+        },
+        {
+          "name": "DD News",
+          "title": "Sensex, Nifty fall nearly 2 percent amid US–Iran war - DD News",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTWdyUGx3OUdGVnNSd0lzX1VyNS1FQ1ZrSXNIaVZySm1DYUwxQ0F5LUhGdHFSenJGbWhrZmZsZW1oTmV5UWhjdDRRMmxpX2hsMlM3aFNFeW96SzF3QzA5MUYxNVhOaEF4N0dzcTJpUHBrYUVKdlNmYk5aNzllYUU0b3dVRHM?oc=5",
+          "publishedAt": "2026-12-26T19:01:39+00:00"
+        },
+        {
+          "name": "The Economic Times",
+          "title": "Nifty's 25,000 battle: Why the last week of 2026 could be crucial for stock market bulls - The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNMjgtZnZNX0pUSVN2aExHeTFHOWlOT2h6NFViV2hjYUNUaVJUcjdxdTd1dDdzQ3puUGVEVUJxMkNvdXNTMUFialg3ZUVKMzdkb0Z5YTVPWVlEeEpnVFJuN3M1eThkNlBlS2xXVGVHMkhweFlwQVVtclRsb0dhN3RfdDBISkdObVZMM2VtZDJQM2hxTHgzOWt1YV9zQzJWcXA3RVhENnh1RHYzRXEzRXhhbGlINEJxdzdOLVRyd3djal85cnBXMHl6aUpFeVlXWXNoMXJXZHJhNHN6N0JUVUlLLTI3SXdaVHZNb1lrWWtaR3fSAfYBQVVfeXFMUFREa0MwT3pRSHQ2M20tVXlFVW1Qdm4yRmxoWEcwTmVOSk9SZEMxNDJoeXNLaDNRVExXenZfaTd3Yzd2Z1BteFBzUDFrdlNPam53YXZGYko0dEp6Y0hib0ZFdWFhZDFHaGduOV9sWERQd2swdXdnNUNyWGZrYU14dEVYcEFDcWFPRUo2X2xuVTdMd2lGQllzSzJFTXBEakFadnMwbGF0RGFUcW5EQktwdUZmcHJwVXZJaWRfcC1KR3V1cWwzc3hNam1xUlRpaVM4VkhRemhzMm5xU2ZIMUlWSDJCTHlTSGx3X2pDTGtsWURVeHBYRVN3?oc=5",
+          "publishedAt": "2026-12-27T04:05:11+00:00"
+        },
+        {
+          "name": "The Economic Times",
+          "title": "Still waiting for Santa! Will Sensex, Nifty enter 2027 in the green? 5 factors to drive market action this - The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNMzBPZzdCTGVrYWwyTFRrV3NqdXNUQTA5MC14NUpzaWtMbmZqU0QyclA0NzJ0N3NmSDZtNDhqQUsyRUR2d25jVE9Jd3JFTHk4V0pIYmd2Smw3QS1iNDl1TTFtOGtaOHhSblM3Z0dZVFlhUkZ4aHF4WF9nWHhPUW9YWEZrR2hQZm91cTVZUkRWT2FJUW40M1Vpa3pIRzhxVjRzb1JfVk1pWW5JX1R4QUVTTl9GWUg5NXhJRVZyeGZQUFRlWEU1MkRCeHJJd1N3ZTliRldBTG00NXdObHZMaUZyOWJILVZmdHV0eWgyZ2N2bUFSaDlOTTNFamZGYUd0MUl5a3dpY2JEZU9Oa09rSUFr0gGUAkFVX3lxTFBhNmtFOEJaZEtldVJLOW02V2R6anBrb0hsQVdZd2kzMGtWNWw3UUtJeFc3NFpWN0VtdDlRUDRQbEpxWjhxNTJzbmNCS1ozQ3BXYmUtazZiWWYtazh0OUZzaU84a1lqcFcxZ2xpaHIxeTVYVG9PNmV3M05aVGdkekQ2WlE5UmVicnFNSkNRLXdvZ2xFY1BReS1OaUhkbkJFMlFrbHotZU82YXdvRTVJTlZ1Uzd1cWY1TWRPeENlaVJickFlRzMxeS1Eam5yb3dmZERidkVKbGlJTEJCdmFUT3VwZnBqNTJRci1nQVJ6SnBydDdCNmtCT1dXQjdwOUpFRG5zQll3WG1oRTJZMWc1X3NhUzdVdQ?oc=5",
+          "publishedAt": "2026-12-27T03:59:09+00:00"
+        },
+        {
           "name": "Multibagg AI",
           "title": "Nifty 50 and BSE Sensex Fall 1.74% as FIIs Sell ₹13,805 Crore - Multibagg AI",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObWptV0ZndUNTZHd1bzR4U09rQlF6NjNBeGg3djVfNmU2RUF1VDFzQ3pRQlhVQlMzelNiUjdoZ1dwak9ya3V0WTZmWUhrRUVTNnZtU2d5WndfSnc1Um50N1ZGckEwcE1JOE94SFdQYy1idDZPVEhUVHBwdG1SRkNnbG9n?oc=5",
           "publishedAt": "2026-12-26T13:00:37+00:00"
-        },
-        {
-          "name": "INDIA New England News",
-          "title": "Sensex Falls 673 Points, Nifty Slips Below 25,750 as IT and Metal Stocks Slide - INDIA New England News",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbno5SVZsWVJMaW5ON0NXN3R4SzdGOUsyajRqRkFKOEZxTjJTTkk1eFdKd3gxelJmS0R1eVYzbzFyWmJNVFhpR2FvSkEwNkxMT0w3ckhianRobVJWZTVPNWN0Tk9zLUV3ajQyRzhkN0RWc3RqeWZwdGhFMFJ3NFh2dkVFYnVmOWFZcTNINGxFRm9td2NvRFlOM01pcGk2UmtmVW1YTlRBcEg?oc=5",
-          "publishedAt": "2026-12-26T12:47:22+00:00"
-        },
-        {
-          "name": "DD News",
-          "title": "Sensex, Nifty trade flat in early deals amid mixed sectoral trends - DD News",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaC1lLV9TU2F6Q2xaZXlZYWZlbHJaVWg5WVF6UmJEZXpQTTY2ejZjZ2FGc19LRHZzekVHN0JYdHl2eHpYbDB4bVRPRktYMFY4MUdHeFQ1cVc2aFpVZnBORzQtODQyLTN0UEdCbUhXMDZxMTZTTXRLMFg2RlhwNXZkVXRnSVlJdWp6Q0Iwak5pcGZ1Nk9tRmc?oc=5",
-          "publishedAt": "2026-12-26T03:53:27+00:00"
-        },
-        {
-          "name": "Multibagg AI",
-          "title": "Nifty 50 Falls 1.74%, Clouding 2026 Santa Rally Outlook - Multibagg AI",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSm5OanBqVlYzQkc3ZWJLTkxmaUc0Q1BSN0Y3enFXX0FPU3owRGIwRmM0RnVvM2xla29ZWDZIa0RzeW9QWFdyd2RSRVhQZlUyOVh1dWw3RHJZaUxxbEZzbFVqdi0xUFdydUk5OURJTEdfMUlIb2xJY0FOU0VQVjUwSUQ4SQ?oc=5",
-          "publishedAt": "2026-12-26T18:01:08+00:00"
-        },
-        {
-          "name": "Ommcom News",
-          "title": "Nifty In 2026: A Look At The 5 Biggest Crashes And Rallies Of The Year - Ommcom News",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaEhTeXRJVjRsYkxSMUktWUNjLTE4RjhyZ1duVUpoT0wxM1NpTmRzVExQWk5ncTQ1NUtVekZlVzFnU2lDei1HcU9Gd1Q5bjI4eGZrR2ZXOXFJRUw0ZWxLcU9JM0h5WlR0YVFFUEZjQ01GZjNkYlRTSGtod0pjczlOVnFyQ0s3WFJYdnlCNmtJUi13dmplYWhlWnBwVVpiS1FRUTFhbHRJYWtSSG8?oc=5",
-          "publishedAt": "2026-12-26T13:03:03+00:00"
-        },
-        {
-          "name": "NDTV Profit",
-          "title": "Sensex, Nifty Pre-Market Cues: All You Need To Know Going Into Trade On Feb. 13 - NDTV Profit",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbmltekVJUG44dWhwUExCYUU4dV9KT21tazVnUDc3dHBRTjI4d2k5RVF3ODg5b1did3VrXzFPSGl4ak5td3NSZldNQTVFc1d0ZUNsWDNjNkFreERqbU1iNHRfV3g0QlY4c3dSUFd6YXhNNklqaTVUbXAyMTFzZjBxTHVwMG1ub0RudUpzS1NZUnJKOVV0SWZCcQ?oc=5",
-          "publishedAt": "2026-12-26T06:44:28+00:00"
         }
       ],
       "evidenceCount": 7
