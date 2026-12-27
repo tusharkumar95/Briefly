@@ -3,142 +3,6 @@
   "eventRetentionDays": 7,
   "snapshots": [
     {
-      "at": "2026-12-23T23:00:45.768001+00:00",
-      "changeSummary": {
-        "new": 4,
-        "updated": 2,
-        "continuing": 1
-      },
-      "stories": [
-        {
-          "id": "d8665e0331a910",
-          "cat": "Canada",
-          "title": "Canadian GDP rises 0.2% in October, driven by resource extraction rebound",
-          "summary": "Statistics Canada reported that real gross domestic product grew 0.2 % in October, reversing a 0.3 % decline in September. The gain was led by the mining, quarry and oil‑and‑gas sector, which posted a 3.2 % monthly increase—the strongest since December 2020—after maintenance at oilsands facilities ended. Forecasters say the slowing momentum may keep the Bank of Canada from raising rates in early 2027.",
-          "why": "The data shape expectations for monetary policy and highlight the resource sector’s role in short‑term growth.",
-          "publishedAt": "2026-12-23T14:10:23+00:00",
-          "firstSeen": "2026-12-23T14:10:23+00:00",
-          "importanceScore": 15.8,
-          "sourceCount": 2,
-          "sourceQuality": "tier-1",
-          "verified": true,
-          "confidence": "high",
-          "lifecycle": "New",
-          "changed": true,
-          "change": "New high-signal event entered the brief.",
-          "url": "https://www.cbc.ca/news/business/gdp-october-statcan-9.7472883?cmp=rss"
-        },
-        {
-          "id": "2113c9e59bd433",
-          "cat": "World",
-          "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-          "summary": "At least 14 people have been killed and two dozen injured in Russian air attacks on Kyiv, Zaporizhzhia and Dnipro, according to Ukrainian authorities, ahead of the first of three 48-hour ceasefires set to begin on Wednesday night. \"It is important that the world not remain silent about yet another Russian war crime – killings and destruction ahead of Christmas,\" Ukrainian President Volodymyr Zelensky said.",
-          "why": "This matters because it could affect economic conditions, trade, technology, public systems or international decisions.",
-          "publishedAt": "2026-12-23T18:43:15+00:00",
-          "firstSeen": "2026-12-23T09:23:59+00:00",
-          "importanceScore": 14.6,
-          "sourceCount": 3,
-          "sourceQuality": "tier-1",
-          "verified": false,
-          "confidence": "low",
-          "lifecycle": "Updated",
-          "changed": true,
-          "change": "Material details changed since the previous brief.",
-          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "c6275c335e272f",
-          "cat": "AI",
-          "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-          "summary": "Internet infrastructure provider Cloudflare says that calls to its cyberattack response team have increased by 3,000% since December 1, as hackers increasingly use autonomous AI tools to carry out their attacks. Cloudflare revealed the new data in a blog post, where it explains that it’s been tracking the increase in incident response calls via its REACT Incident Response Unit .",
-          "why": "This matters because it could change AI capabilities, costs, adoption, regulation or competitive positioning.",
-          "publishedAt": "2026-12-23T16:43:29+00:00",
-          "firstSeen": "2026-12-23T16:43:29+00:00",
-          "importanceScore": 14.4,
-          "sourceCount": 3,
-          "sourceQuality": "tier-2",
-          "verified": false,
-          "confidence": "low",
-          "lifecycle": "Updated",
-          "changed": true,
-          "change": "2 additional sources now support this event.",
-          "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
-        },
-        {
-          "id": "e69fd4846aa693",
-          "cat": "Indian Markets",
-          "title": "US stocks end higher on Nvidia gains, market choppy after inflation data",
-          "summary": "Wall Street’s main indexes finished higher on Wednesday, driven by a 4.4% rise in Nvidia and gains across chipmakers that lifted the broader chips index 1.7%. The market was volatile, with the latest inflation reading prompting expectations that the Federal Reserve will tighten monetary policy further next year. Technology stocks on the S&P 500 rose about 1.35% after a prior sell‑off, while other megacaps were mixed.",
-          "why": "Inflation data can shift expectations for central-bank interest rates, bond yields, borrowing costs and household purchasing power.",
-          "publishedAt": "2026-12-23T21:06:28+00:00",
-          "firstSeen": "2026-12-23T21:06:28+00:00",
-          "importanceScore": 13.8,
-          "sourceCount": 2,
-          "sourceQuality": "tier-2",
-          "verified": true,
-          "confidence": "high",
-          "lifecycle": "New",
-          "changed": true,
-          "change": "New high-signal event entered the brief.",
-          "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-end-higher-on-nvidia-but-trade-choppy-as-inflation-data-spurs-caution/articleshow/136996086.cms"
-        },
-        {
-          "id": "e95c08c934d36c",
-          "cat": "World",
-          "title": "World Bank Group Supports Foundations for Growth, Jobs and Social Protection in Senegal",
-          "summary": "Your request was blocked by our security system to protect against potential threats. Block Details: Your request was automatically blocked because it matched a pattern we use to protect against security threats.",
-          "why": "Changes in the global growth outlook can affect markets, trade, borrowing conditions and business investment across countries.",
-          "publishedAt": "2026-12-23T06:41:57+00:00",
-          "firstSeen": "2026-12-23T06:41:57+00:00",
-          "importanceScore": 13.2,
-          "sourceCount": 1,
-          "sourceQuality": "primary",
-          "verified": false,
-          "confidence": "low",
-          "lifecycle": "Continuing",
-          "changed": false,
-          "change": "No material change since the previous brief.",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZVFnM3k3Q1RrbWpvX0I3SlBZWU83b1J5QXpnUzFEQnpDbkwtZC0wZFUtZTZYN2tQTU1DbnowVU1QWXU3aXFtSElITi1xQm5TcmppUVJ5MktoX2tCdWJNUWF0MDBXLXhsbGE2OF9nc1V3bDlTSXFPbmNkMl9lSU1reVdSZktsMEtVNzlseG9sMkh3Y04xN0kxamN4c3VUS1VpRlhCUFNKN1k5dFVnTXlxZFBfa1hCSkJwMlMzY1RlV1Q3R3haWUJZckpDclpsVnY2ekhpWk5TN3U?oc=5"
-        },
-        {
-          "id": "b5435f3f6bac01",
-          "cat": "Indian Markets",
-          "title": "US Market Highlights: US stocks end higher as Nvidia leads chip rally, inflation concerns keep markets choppy",
-          "summary": "US Market Highlights: Wall Street ends higher as Nvidia and Broadcom lead a recovery in chip stocks. Rare earth stocks also rally as China weighs fresh export restrictions.",
-          "why": "Inflation data can shift expectations for central-bank interest rates, bond yields, borrowing costs and household purchasing power.",
-          "publishedAt": "2026-12-23T13:21:49+00:00",
-          "firstSeen": "2026-12-23T13:21:49+00:00",
-          "importanceScore": 12.6,
-          "sourceCount": 1,
-          "sourceQuality": "tier-2",
-          "verified": false,
-          "confidence": "low",
-          "lifecycle": "New",
-          "changed": true,
-          "change": "New high-signal event entered the brief.",
-          "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-inflation-data-nvidia-news-23rd-december-2026/liveblog/136985721.cms"
-        },
-        {
-          "id": "1e1ea451521685",
-          "cat": "Canada",
-          "title": "Moe says Sask. using its relationships to help Ottawa ‘find way’ to U.S. trade deal",
-          "summary": "Saskatchewan Premier Scott Moe says the province is using the relationships it has built to help Ottawa reach a trade agreement with the United States, as steep tariffs continue to hit a slice of the province’s exports. “We’re just trying to find our way to some trade certainty in that reviewed and renewed CUSMA agreement,” Moe said in a year-end interview with Global News’ Vanessa Tiberio.",
-          "why": "Trade developments can affect currencies, business costs, market access and the external balance of the economies involved.",
-          "publishedAt": "2026-12-23T22:51:13+00:00",
-          "firstSeen": "2026-12-23T22:51:13+00:00",
-          "importanceScore": 11.0,
-          "sourceCount": 1,
-          "sourceQuality": "tier-2",
-          "verified": false,
-          "confidence": "low",
-          "lifecycle": "New",
-          "changed": true,
-          "change": "New high-signal event entered the brief.",
-          "url": "https://globalnews.ca/news/12201426/moe-says-sask-using-its-relationships-to-help-ottawa-find-way-to-u-s-trade-deal/"
-        }
-      ]
-    },
-    {
       "at": "2026-12-24T03:18:49.872938+00:00",
       "changeSummary": {
         "new": 4,
@@ -1391,124 +1255,91 @@
           "url": "https://economictimes.indiatimes.com/markets/stocks/news/worst-nifty-losers-of-2026-infosys-hdfc-bank-8-others-that-dragged-the-benchmark-lower-see-full-list/slideshow/137053980.cms"
         }
       ]
+    },
+    {
+      "at": "2026-12-27T01:33:04.983484+00:00",
+      "changeSummary": {
+        "new": 1,
+        "updated": 0,
+        "continuing": 3
+      },
+      "stories": [
+        {
+          "id": "82774105609195",
+          "cat": "World",
+          "title": "Zelensky warns of possible massive Russian strikes ahead of next ceasefire",
+          "summary": "Ukrainian President Volodymyr Zelensky said Ukrainian intelligence has clear information that Russia is preparing new massive strikes ahead of the second of three short ceasefires planned for the new year. The warning follows the end of a two‑day Christmas truce, after which ballistic missiles struck Kyiv, killing at least one person and disrupting water supply, another person was killed in Sloviansk, and strikes were reported in Zaporizhzhia and Odesa. Russia’s defence ministry said it intercepted 87 Ukrainian drones.",
+          "why": "The warning indicates an increased risk of civilian casualties and could affect ceasefire negotiations.",
+          "publishedAt": "2026-12-26T13:05:14+00:00",
+          "firstSeen": "2026-12-26T13:05:14+00:00",
+          "importanceScore": 15.4,
+          "sourceCount": 3,
+          "sourceQuality": "tier-1",
+          "verified": true,
+          "confidence": "high",
+          "lifecycle": "Continuing",
+          "changed": false,
+          "change": "No material change since the previous brief.",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "7e517a27fafd61",
+          "cat": "India",
+          "title": "India’s Q1 2026‑27 real GDP growth 7.8%",
+          "summary": "India’s economy grew 7.8% year‑on‑year in the first quarter of fiscal year 2026‑27, the strongest Q1 performance since 2023‑24. Growth was driven by manufacturing and services, with real gross value added up 8.2%, investment 11.9%, household consumption 7.1% and exports 12.0%. In July, industrial production rose 6.7% and credit to industry and services increased 20.0% and 22.9% respectively.",
+          "why": "Trade developments can affect currencies, business costs, market access and the external balance of the economies involved.",
+          "publishedAt": "2026-12-26T16:05:00+00:00",
+          "firstSeen": "2026-12-26T16:05:00+00:00",
+          "importanceScore": 12.7,
+          "sourceCount": 1,
+          "sourceQuality": "general",
+          "verified": false,
+          "confidence": "medium",
+          "lifecycle": "New",
+          "changed": true,
+          "change": "New high-signal event entered the brief.",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE93ZjFnendiOTJmY3pRc21xdnBCQ3p2SkJ4OG11eVhpbjIyTDY2b1M5MEZsQ3NlYUdmQ2l3b0tHdTJ0YnNleUxFZDBGaENOYTEwc0tTUWRaeUdIeDdXa3lVT3VxVlQ3bzJHMkNhcHNUVGZNMTd1QjdvWWJ3?oc=5"
+        },
+        {
+          "id": "0a1da8a45dde32",
+          "cat": "Indian Markets",
+          "title": "Worst Nifty losers of 2026: Infosys, HDFC Bank, 8 others that dragged the benchmark lower. See full list",
+          "summary": "The stock has fallen 32% in 2026 so far, extending its losses to 31% over one year and 43% over three years. ITC shares have slipped 27% in 2026, taking their one-year decline to 26.80% and three-year fall to 31%.",
+          "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
+          "publishedAt": "2026-12-26T04:52:06+00:00",
+          "firstSeen": "2026-12-26T04:52:06+00:00",
+          "importanceScore": 11.7,
+          "sourceCount": 1,
+          "sourceQuality": "tier-2",
+          "verified": false,
+          "confidence": "low",
+          "lifecycle": "Continuing",
+          "changed": false,
+          "change": "No material change since the previous brief.",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/worst-nifty-losers-of-2026-infosys-hdfc-bank-8-others-that-dragged-the-benchmark-lower-see-full-list/slideshow/137053980.cms"
+        },
+        {
+          "id": "a04988f2bd596f",
+          "cat": "Indian Markets",
+          "title": "Adani Group steals the Dalal Street show, leaves Tata and Reliance behind in 2026",
+          "summary": "While Tata, Reliance and HDFC Group collectively lost over Rs 10 lakh crore in market value in 2026, the Adani Group added nearly Rs 1.4 lakh crore. According to ACE Equity data, Reliance Group lost Rs 5.12 lakh crore in market value, or nearly 22% of its valuation, while Tata Group shed Rs 2.68 lakh crore, or 9.2%.",
+          "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
+          "publishedAt": "2026-12-26T12:26:00+00:00",
+          "firstSeen": "2026-12-26T12:26:00+00:00",
+          "importanceScore": 11.0,
+          "sourceCount": 1,
+          "sourceQuality": "tier-2",
+          "verified": false,
+          "confidence": "low",
+          "lifecycle": "Continuing",
+          "changed": false,
+          "change": "No material change since the previous brief.",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/adani-beats-tata-reliance-in-2026-what-went-right/videoshow/137062071.cms"
+        }
+      ]
     }
   ],
   "events": {
-    "8fba9c8924b355": {
-      "id": "8fba9c8924b355",
-      "firstSeen": "2026-12-19T01:29:32+00:00",
-      "snapshots": [
-        {
-          "at": "2026-12-19T02:14:34.843871+00:00",
-          "title": "US imposes Iran-linked sanctions on two Indian companies, their three officials",
-          "summary": "Mumbai broker U M Khona and Company and its two executives faced sanctions for facilitating multiple imports from Iran. Washington: The US has imposed sanctions on an India-based customs broker and a shipping agent and associated officials for facilitating trade in Iranian petroleum products.",
-          "importanceScore": 11.9,
-          "sourceCount": 1,
-          "sourceQuality": "tier-2",
-          "verified": false,
-          "confidence": "low",
-          "lifecycle": "New",
-          "changed": true,
-          "change": "New high-signal event entered the brief."
-        },
-        {
-          "at": "2026-12-20T01:01:48.198456+00:00",
-          "title": "US imposes Iran-linked sanctions on two Indian companies, their three officials",
-          "summary": "Mumbai broker U M Khona and Company and its two executives faced sanctions for facilitating multiple imports from Iran. Washington: The US has imposed sanctions on an India-based customs broker and a shipping agent and associated officials for facilitating trade in Iranian petroleum products.",
-          "importanceScore": 9.9,
-          "sourceCount": 1,
-          "sourceQuality": "tier-2",
-          "verified": false,
-          "confidence": "low",
-          "lifecycle": "New",
-          "changed": true,
-          "change": "New high-signal event entered the brief."
-        }
-      ],
-      "lastSeen": "2026-12-20T01:01:48.198456+00:00",
-      "cat": "India",
-      "latestTitle": "US imposes Iran-linked sanctions on two Indian companies, their three officials",
-      "latestSummary": "Mumbai broker U M Khona and Company and its two executives faced sanctions for facilitating multiple imports from Iran. Washington: The US has imposed sanctions on an India-based customs broker and a shipping agent and associated officials for facilitating trade in Iranian petroleum products.",
-      "why": "Trade developments can affect currencies, business costs, market access and the external balance of the economies involved.",
-      "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/us-imposes-iran-linked-sanctions-on-two-indian-companies-their-three-officials/articleshow/136866610.cms"
-    },
-    "458aa2361f54be": {
-      "id": "458aa2361f54be",
-      "firstSeen": "2026-12-19T04:47:47+00:00",
-      "snapshots": [
-        {
-          "at": "2026-12-19T08:02:37.058558+00:00",
-          "title": "Fiji extends state of disaster for 30 days amid severe drought",
-          "summary": "Fiji has extended its national state of disaster for an additional 30 days, now running until 16 January, after the cabinet approved the extension on advice from the National Disaster Risk Management Council. Prime Minister Sitiveni Rabuka announced the move, noting that more than 65 % of monitored water sources are at critical levels as the strongest recorded El Niño fuels a severe drought across the islands.",
-          "importanceScore": 14.4,
-          "sourceCount": 1,
-          "sourceQuality": "tier-1",
-          "verified": true,
-          "confidence": "high",
-          "lifecycle": "New",
-          "changed": true,
-          "change": "New high-signal event entered the brief."
-        },
-        {
-          "at": "2026-12-19T14:14:48.599517+00:00",
-          "title": "Fiji extends national state of disaster for 30 days amid severe El Niño drought",
-          "summary": "Fiji has extended its nationwide state of disaster for an additional 30 days, now running until 16 January, after cabinet approval and advice from the National Disaster Risk Management Council. The extension responds to an El Niño event described as the strongest on record, which has driven a severe drought with more than 65 % of monitored water sources at critical levels. Prime Minister Sitiveni Rabuka announced the decision on Friday.",
-          "importanceScore": 13.4,
-          "sourceCount": 1,
-          "sourceQuality": "tier-1",
-          "verified": true,
-          "confidence": "high",
-          "lifecycle": "Continuing",
-          "changed": false,
-          "change": "No material change since the previous brief."
-        },
-        {
-          "at": "2026-12-19T18:32:43.192524+00:00",
-          "title": "Fiji extends state of disaster as El Niño drought worsens",
-          "summary": "Fiji’s cabinet approved a 30‑day extension of the national state of disaster, now set to run until 16 January, after Prime Minister Sitiveni Rabuka announced the decision on Friday. The extension follows an El Niño event, described as the strongest on record, that has driven a severe drought with more than 65 % of monitored water sources at critical levels.",
-          "importanceScore": 12.4,
-          "sourceCount": 1,
-          "sourceQuality": "tier-1",
-          "verified": true,
-          "confidence": "high",
-          "lifecycle": "Continuing",
-          "changed": false,
-          "change": "No material change since the previous brief."
-        },
-        {
-          "at": "2026-12-19T22:12:59.043256+00:00",
-          "title": "Fiji extends national state of disaster amid severe El Niño‑driven drought",
-          "summary": "Fiji has extended its national state of disaster for an additional 30 days, keeping the measure in place until 16 January after the cabinet approved the extension on Friday on advice from the National Disaster Risk Management Council. The extension follows a severe El Niño‑related drought that has left more than 65 % of monitored water sources at critical levels. The current El Niño is described as the strongest on record.",
-          "importanceScore": 12.4,
-          "sourceCount": 1,
-          "sourceQuality": "tier-1",
-          "verified": true,
-          "confidence": "high",
-          "lifecycle": "Continuing",
-          "changed": false,
-          "change": "No material change since the previous brief."
-        },
-        {
-          "at": "2026-12-20T01:01:48.198456+00:00",
-          "title": "Fiji extends state of disaster by 30 days as El Niño fuels severe drought",
-          "summary": "Fiji’s government has extended the nationwide state of disaster for an additional 30 days, now running until 16 January, after cabinet approval and advice from the National Disaster Risk Management Council. The extension follows the strongest‑on‑record El Niño, which has driven a severe drought with more than 65 % of monitored water sources at critical levels. The original declaration was made on 18 November.",
-          "importanceScore": 12.4,
-          "sourceCount": 1,
-          "sourceQuality": "tier-1",
-          "verified": true,
-          "confidence": "high",
-          "lifecycle": "Updated",
-          "changed": true,
-          "change": "Material facts or figures changed since the previous brief."
-        }
-      ],
-      "lastSeen": "2026-12-20T01:01:48.198456+00:00",
-      "cat": "World",
-      "latestTitle": "Fiji extends state of disaster by 30 days as El Niño fuels severe drought",
-      "latestSummary": "Fiji’s government has extended the nationwide state of disaster for an additional 30 days, now running until 16 January, after cabinet approval and advice from the National Disaster Risk Management Council. The extension follows the strongest‑on‑record El Niño, which has driven a severe drought with more than 65 % of monitored water sources at critical levels. The original declaration was made on 18 November.",
-      "why": "The extension signals acute water‑supply risks for Fiji’s population and the need for coordinated relief.",
-      "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss"
-    },
     "338f5f70e2c911": {
       "id": "338f5f70e2c911",
       "firstSeen": "2026-12-19T07:05:23+00:00",
@@ -1599,57 +1430,6 @@
       "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/best-smallcap-stocks-of-2026-hfcl-honasa-consumer-and-8-others-make-the-list-own-any/slideshow/136871344.cms"
     },
-    "c6417f650fd3c5": {
-      "id": "c6417f650fd3c5",
-      "firstSeen": "2026-12-19T09:07:54+00:00",
-      "snapshots": [
-        {
-          "at": "2026-12-19T14:14:48.599517+00:00",
-          "title": "GLP‑1 optimism lifts Indian pharma stocks, five large‑caps surge up to 145% in 2026",
-          "summary": "In 2026 the Nifty Pharma index rose about 39% year‑to‑date while the broader Nifty 50 fell roughly 2%, as optimism over global GLP‑1 weight‑loss drugs and semaglutide patent expiries boosted expectations for Indian generic makers. Five large‑cap pharma companies with GLP‑1 exposure were the top gainers, including a Hyderabad firm up 145% to Rs 2,719, another Hyderabad firm up 100% to Rs 12,655, and a generics supplier up 62% to Rs 1,930.",
-          "importanceScore": 12.0,
-          "sourceCount": 1,
-          "sourceQuality": "tier-2",
-          "verified": false,
-          "confidence": "medium",
-          "lifecycle": "New",
-          "changed": true,
-          "change": "New high-signal event entered the brief."
-        },
-        {
-          "at": "2026-12-19T18:32:43.192524+00:00",
-          "title": "Weight loss drug boom sends these 5 pharma stocks surging up to 145% in 2026. What lies ahead for the sector?",
-          "summary": "Pharmaceutical stocks are leading India’s stock market in 2026, with the Nifty Pharma index surging 39% year-to-date against a 2% decline in the Nifty 50. Another Hyderabad-based company in the winner’s list, which saw its stock surging 100% in 2026.",
-          "importanceScore": 12.0,
-          "sourceCount": 1,
-          "sourceQuality": "tier-2",
-          "verified": false,
-          "confidence": "low",
-          "lifecycle": "Updated",
-          "changed": true,
-          "change": "Material details changed since the previous brief."
-        },
-        {
-          "at": "2026-12-19T22:12:59.043256+00:00",
-          "title": "Weight loss drug boom sends these 5 pharma stocks surging up to 145% in 2026. What lies ahead for the sector?",
-          "summary": "Pharmaceutical stocks are leading India’s stock market in 2026, with the Nifty Pharma index surging 39% year-to-date against a 2% decline in the Nifty 50. Another Hyderabad-based company in the winner’s list, which saw its stock surging 100% in 2026.",
-          "importanceScore": 11.0,
-          "sourceCount": 1,
-          "sourceQuality": "tier-2",
-          "verified": false,
-          "confidence": "low",
-          "lifecycle": "Continuing",
-          "changed": false,
-          "change": "No material change since the previous brief."
-        }
-      ],
-      "lastSeen": "2026-12-19T22:12:59.043256+00:00",
-      "cat": "Indian Markets",
-      "latestTitle": "Weight loss drug boom sends these 5 pharma stocks surging up to 145% in 2026. What lies ahead for the sector?",
-      "latestSummary": "Pharmaceutical stocks are leading India’s stock market in 2026, with the Nifty Pharma index surging 39% year-to-date against a 2% decline in the Nifty 50. Another Hyderabad-based company in the winner’s list, which saw its stock surging 100% in 2026.",
-      "why": "This matters because it could expand treatment options or demonstrate a clinically meaningful new medical technology.",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/weight-loss-drug-boom-sends-these-5-pharma-stocks-surging-up-to-145-in-2026-what-lies-ahead-for-the-sector/slideshow/136873033.cms"
-    },
     "2a755b18a5957f": {
       "id": "2a755b18a5957f",
       "firstSeen": "2026-12-19T07:26:58+00:00",
@@ -1700,69 +1480,6 @@
       "latestSummary": "It expects RBI to shift from calibrated tightening to neutral before considering further monetary measures. RBI is expected to hold interest rates steady until the Union Budget 2027-28 as it assesses the impact of earlier rate hikes",
       "why": "RBI action or currency-market developments can affect rupee volatility, hedging costs and foreign-exchange conditions for businesses and investors.",
       "url": "https://economictimes.indiatimes.com/news/economy/finance/rbi-likely-to-hold-rates-steady-until-union-budget-shift-stance-to-neutral-sbi-research/articleshow/136871424.cms"
-    },
-    "6fe39e2f28120c": {
-      "id": "6fe39e2f28120c",
-      "firstSeen": "2026-12-19T16:30:37+00:00",
-      "snapshots": [
-        {
-          "at": "2026-12-19T18:32:43.192524+00:00",
-          "title": "Alberta town issues emergency alert following break to its sole waterline",
-          "summary": "An Alberta town is asking residents to significantly cut back on water use while it scrambles to repair a break in its sole waterline. The Town of Strathmore issued an emergency alert Friday asking residents to halt all non-essential water use.",
-          "importanceScore": 11.4,
-          "sourceCount": 1,
-          "sourceQuality": "tier-2",
-          "verified": false,
-          "confidence": "low",
-          "lifecycle": "New",
-          "changed": true,
-          "change": "New high-signal event entered the brief."
-        },
-        {
-          "at": "2026-12-19T22:12:59.043256+00:00",
-          "title": "Alberta town issues emergency alert following break to its sole waterline",
-          "summary": "An Alberta town is asking residents to significantly cut back on water use while it scrambles to repair a break in its sole waterline. The Town of Strathmore issued an emergency alert Friday asking residents to halt all non-essential water use.",
-          "importanceScore": 10.4,
-          "sourceCount": 1,
-          "sourceQuality": "tier-2",
-          "verified": false,
-          "confidence": "low",
-          "lifecycle": "Continuing",
-          "changed": false,
-          "change": "No material change since the previous brief."
-        }
-      ],
-      "lastSeen": "2026-12-19T22:12:59.043256+00:00",
-      "cat": "Canada",
-      "latestTitle": "Alberta town issues emergency alert following break to its sole waterline",
-      "latestSummary": "An Alberta town is asking residents to significantly cut back on water use while it scrambles to repair a break in its sole waterline. The Town of Strathmore issued an emergency alert Friday asking residents to halt all non-essential water use.",
-      "why": "This matters because it could affect Canada’s economy, major industries, investment, jobs or household costs.",
-      "url": "https://globalnews.ca/news/12199537/strathmore-emergency-water-alert/"
-    },
-    "26425f9587af16": {
-      "id": "26425f9587af16",
-      "firstSeen": "2026-12-19T03:42:49+00:00",
-      "snapshots": [
-        {
-          "at": "2026-12-19T22:12:59.043256+00:00",
-          "title": "US inflation report set to influence markets ahead of holiday week",
-          "summary": "Investors are awaiting Wednesday’s inflation data for clues on Federal Reserve policy and the outlook for interest rates in 2027. The S&P 500 rose this week after volatile sessions but remains about 6% below its October peak. Analysts note lingering concerns over AI infrastructure costs, uncertain returns and rising financing needs, and a possible 3.3% core PCE reading combined with thin Christmas‑day trading could heighten market swings.",
-          "importanceScore": 11.1,
-          "sourceCount": 1,
-          "sourceQuality": "tier-2",
-          "verified": false,
-          "confidence": "medium",
-          "lifecycle": "New",
-          "changed": true,
-          "change": "New high-signal event entered the brief."
-        }
-      ],
-      "lastSeen": "2026-12-19T22:12:59.043256+00:00",
-      "cat": "Indian Markets",
-      "latestTitle": "US inflation report set to influence markets ahead of holiday week",
-      "latestSummary": "Investors are awaiting Wednesday’s inflation data for clues on Federal Reserve policy and the outlook for interest rates in 2027. The S&P 500 rose this week after volatile sessions but remains about 6% below its October peak. Analysts note lingering concerns over AI infrastructure costs, uncertain returns and rising financing needs, and a possible 3.3% core PCE reading combined with thin Christmas‑day trading could heighten market swings.",
-      "why": "Inflation data can shift expectations for central-bank interest rates, bond yields, borrowing costs and household purchasing power.",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-street-week-ahead-inflation-data-headlines-holiday-shortened-week-as-investors-hope-for-santa-rally/articleshow/136868072.cms"
     },
     "b135e61fdd7a7a": {
       "id": "b135e61fdd7a7a",
@@ -3198,14 +2915,27 @@
           "lifecycle": "New",
           "changed": true,
           "change": "New high-signal event entered the brief."
+        },
+        {
+          "at": "2026-12-27T01:33:04.983484+00:00",
+          "title": "India’s Q1 2026‑27 real GDP growth 7.8%",
+          "summary": "India’s economy grew 7.8% year‑on‑year in the first quarter of fiscal year 2026‑27, the strongest Q1 performance since 2023‑24. Growth was driven by manufacturing and services, with real gross value added up 8.2%, investment 11.9%, household consumption 7.1% and exports 12.0%. In July, industrial production rose 6.7% and credit to industry and services increased 20.0% and 22.9% respectively.",
+          "importanceScore": 12.7,
+          "sourceCount": 1,
+          "sourceQuality": "general",
+          "verified": false,
+          "confidence": "medium",
+          "lifecycle": "New",
+          "changed": true,
+          "change": "New high-signal event entered the brief."
         }
       ],
-      "lastSeen": "2026-12-24T03:18:49.872938+00:00",
+      "lastSeen": "2026-12-27T01:33:04.983484+00:00",
       "cat": "India",
-      "latestTitle": "India’s GDP Performance",
-      "latestSummary": "প্রকাশিত: 01 SEP 2026 14:53 PM **A Strong Start to 2026-27 with 7.8% Real GDP Growth** _India’s economy began 2026-27 on a strong note, with real GDP growth accelerating to **7.8% in Q1**, riding on manufacturing and services, while real GVA rose **8.2%**. Credit to industry and services grew **20.0% and 22.9%**, respectively, in July._ India entered 2026-27 amid persistent geopolitical tensions and uncertainty around global trade.",
-      "why": "This matters because it can affect economic growth, prices, employment, borrowing costs or trade decisions.",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB2NkZFUndkakxwZ3plemJjbGh6bExzWTF5Q2p5ZG1ZeDRUTE1LOW04WkswT01TVjhXWHZYdEs0Nk1DRUlobHd1WlM3Smx4U09GSWlIcmx2UmpuUjlSOUFaZjhKQ3N0MEVFVlUtUE1WRDZEYmplWW93?oc=5"
+      "latestTitle": "India’s Q1 2026‑27 real GDP growth 7.8%",
+      "latestSummary": "India’s economy grew 7.8% year‑on‑year in the first quarter of fiscal year 2026‑27, the strongest Q1 performance since 2023‑24. Growth was driven by manufacturing and services, with real gross value added up 8.2%, investment 11.9%, household consumption 7.1% and exports 12.0%. In July, industrial production rose 6.7% and credit to industry and services increased 20.0% and 22.9% respectively.",
+      "why": "Trade developments can affect currencies, business costs, market access and the external balance of the economies involved.",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE93ZjFnendiOTJmY3pRc21xdnBCQ3p2SkJ4OG11eVhpbjIyTDY2b1M5MEZsQ3NlYUdmQ2l3b0tHdTJ0YnNleUxFZDBGaENOYTEwc0tTUWRaeUdIeDdXa3lVT3VxVlQ3bzJHMkNhcHNUVGZNMTd1QjdvWWJ3?oc=5"
     },
     "37b253b5d49948": {
       "id": "37b253b5d49948",
@@ -4009,9 +3739,22 @@
           "lifecycle": "Continuing",
           "changed": false,
           "change": "No material change since the previous brief."
+        },
+        {
+          "at": "2026-12-27T01:33:04.983484+00:00",
+          "title": "Worst Nifty losers of 2026: Infosys, HDFC Bank, 8 others that dragged the benchmark lower. See full list",
+          "summary": "The stock has fallen 32% in 2026 so far, extending its losses to 31% over one year and 43% over three years. ITC shares have slipped 27% in 2026, taking their one-year decline to 26.80% and three-year fall to 31%.",
+          "importanceScore": 11.7,
+          "sourceCount": 1,
+          "sourceQuality": "tier-2",
+          "verified": false,
+          "confidence": "low",
+          "lifecycle": "Continuing",
+          "changed": false,
+          "change": "No material change since the previous brief."
         }
       ],
-      "lastSeen": "2026-12-26T21:53:57.686803+00:00",
+      "lastSeen": "2026-12-27T01:33:04.983484+00:00",
       "cat": "Indian Markets",
       "latestTitle": "Worst Nifty losers of 2026: Infosys, HDFC Bank, 8 others that dragged the benchmark lower. See full list",
       "latestSummary": "The stock has fallen 32% in 2026 so far, extending its losses to 31% over one year and 43% over three years. ITC shares have slipped 27% in 2026, taking their one-year decline to 26.80% and three-year fall to 31%.",
@@ -4060,9 +3803,22 @@
           "lifecycle": "New",
           "changed": true,
           "change": "New high-signal event entered the brief."
+        },
+        {
+          "at": "2026-12-27T01:33:04.983484+00:00",
+          "title": "Adani Group steals the Dalal Street show, leaves Tata and Reliance behind in 2026",
+          "summary": "While Tata, Reliance and HDFC Group collectively lost over Rs 10 lakh crore in market value in 2026, the Adani Group added nearly Rs 1.4 lakh crore. According to ACE Equity data, Reliance Group lost Rs 5.12 lakh crore in market value, or nearly 22% of its valuation, while Tata Group shed Rs 2.68 lakh crore, or 9.2%.",
+          "importanceScore": 11.0,
+          "sourceCount": 1,
+          "sourceQuality": "tier-2",
+          "verified": false,
+          "confidence": "low",
+          "lifecycle": "Continuing",
+          "changed": false,
+          "change": "No material change since the previous brief."
         }
       ],
-      "lastSeen": "2026-12-26T21:53:57.686803+00:00",
+      "lastSeen": "2026-12-27T01:33:04.983484+00:00",
       "cat": "Indian Markets",
       "latestTitle": "Adani Group steals the Dalal Street show, leaves Tata and Reliance behind in 2026",
       "latestSummary": "While Tata, Reliance and HDFC Group collectively lost over Rs 10 lakh crore in market value in 2026, the Adani Group added nearly Rs 1.4 lakh crore. According to ACE Equity data, Reliance Group lost Rs 5.12 lakh crore in market value, or nearly 22% of its valuation, while Tata Group shed Rs 2.68 lakh crore, or 9.2%.",
@@ -4148,13 +3904,26 @@
           "lifecycle": "Updated",
           "changed": true,
           "change": "2 additional sources now support this event."
+        },
+        {
+          "at": "2026-12-27T01:33:04.983484+00:00",
+          "title": "Zelensky warns of possible massive Russian strikes ahead of next ceasefire",
+          "summary": "Ukrainian President Volodymyr Zelensky said Ukrainian intelligence has clear information that Russia is preparing new massive strikes ahead of the second of three short ceasefires planned for the new year. The warning follows the end of a two‑day Christmas truce, after which ballistic missiles struck Kyiv, killing at least one person and disrupting water supply, another person was killed in Sloviansk, and strikes were reported in Zaporizhzhia and Odesa. Russia’s defence ministry said it intercepted 87 Ukrainian drones.",
+          "importanceScore": 15.4,
+          "sourceCount": 3,
+          "sourceQuality": "tier-1",
+          "verified": true,
+          "confidence": "high",
+          "lifecycle": "Continuing",
+          "changed": false,
+          "change": "No material change since the previous brief."
         }
       ],
-      "lastSeen": "2026-12-26T21:53:57.686803+00:00",
+      "lastSeen": "2026-12-27T01:33:04.983484+00:00",
       "cat": "World",
-      "latestTitle": "Zelensky warns of possible massive Russian strikes ahead of New Year ceasefire",
-      "latestSummary": "Ukrainian President Volodymyr Zelensky warned that Ukrainian intelligence had clear information Russia was preparing new large‑scale attacks ahead of the second of three short ceasefires planned for the New Year. The warning followed Moscow’s resumption of strikes after the Christmas truce, including ballistic missiles that hit Kyiv, killing at least one person and cutting water to part of the city, plus attacks that killed a person in Sloviansk and struck Zaporizhzhia and Odesa.",
-      "why": "The alert indicates an elevated risk of intensified fighting and civilian casualties just before a negotiated pause.",
+      "latestTitle": "Zelensky warns of possible massive Russian strikes ahead of next ceasefire",
+      "latestSummary": "Ukrainian President Volodymyr Zelensky said Ukrainian intelligence has clear information that Russia is preparing new massive strikes ahead of the second of three short ceasefires planned for the new year. The warning follows the end of a two‑day Christmas truce, after which ballistic missiles struck Kyiv, killing at least one person and disrupting water supply, another person was killed in Sloviansk, and strikes were reported in Zaporizhzhia and Odesa. Russia’s defence ministry said it intercepted 87 Ukrainian drones.",
+      "why": "The warning indicates an increased risk of civilian casualties and could affect ceasefire negotiations.",
       "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
     },
     "1aab71f2a6815c": {
@@ -4258,5 +4027,5 @@
       "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
     }
   },
-  "updated": "2026-12-26T21:53:57.686803+00:00"
+  "updated": "2026-12-27T01:33:04.983484+00:00"
 }
