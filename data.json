@@ -1,89 +1,84 @@
 {
-  "updated": "2026-12-27T08:52:50.277567+00:00",
+  "updated": "2026-12-27T16:14:46.444622+00:00",
   "engine": "Briefly Intelligence v2",
   "editor": "Jarvis verified when evidence supports it; source-backed fallback otherwise",
   "windowHours": 24,
   "coverage": {
-    "rawCandidates": 40,
-    "nonNoiseCandidates": 40,
-    "officialOrPrimaryCandidates": 6,
-    "enrichedCandidates": 39,
-    "readableCandidates": 29,
-    "eventClusters": 28,
-    "materialEvents": 10,
-    "selectedEvents": 6,
+    "rawCandidates": 36,
+    "nonNoiseCandidates": 35,
+    "officialOrPrimaryCandidates": 2,
+    "enrichedCandidates": 34,
+    "readableCandidates": 27,
+    "eventClusters": 27,
+    "materialEvents": 6,
+    "selectedEvents": 5,
     "seededStories": 4,
     "corroboratedStories": 1,
     "addedCorroboratingSources": 2
   },
   "stories": [
     {
-      "id": "82774105609195",
+      "id": "5cb734f0d2dcfe",
       "cat": "World",
       "icon": "🌍",
       "categories": [
         "World"
       ],
-      "title": "Zelensky warns of possible massive Russian strikes before next ceasefire",
-      "publishedAt": "2026-12-26T13:05:14+00:00",
-      "importanceScore": 15.4,
+      "title": "Two women killed by debris from intercepted Houthi missile in Riyadh",
+      "publishedAt": "2026-12-27T12:01:12+00:00",
+      "importanceScore": 12.9,
       "sourceCount": 3,
       "source": "feeds.bbci.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "summary": "Ukrainian President Volodymyr Zelensky said intelligence had clear information that Russia is preparing new large‑scale strikes ahead of the second of three short ceasefires planned for the new year. The warning follows Moscow’s resumption of attacks after a two‑day Christmas truce ended, including ballistic missiles that hit Kyiv, killing at least one person and cutting water to part of the city, as well as strikes in Sloviansk, Zaporizhzhia and Odesa. Russia’s defence ministry said it intercepted 87 Ukrainian drones.",
-      "why": "The warning indicates an increased risk of civilian casualties and infrastructure damage before the scheduled ceasefire.",
+      "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+      "summary": "Saudi civil defence said that falling debris from a missile intercepted over Riyadh killed two women—one Egyptian and one Syrian—and injured 24 people, including eight Saudi nationals. The incident, the first fatal strike on the capital since a Houthi attack on the international airport in October, caused limited damage to civilian infrastructure. Houthi spokesperson claimed the missile hit two power stations and a target in Khamis Mushait, though Saudi authorities have not confirmed those claims.",
+      "why": "It illustrates the risk that missile interceptions in densely populated areas can cause civilian casualties and property damage.",
       "confidence": "high",
       "verified": true,
       "editor": "Jarvis",
       "sources": [
         {
           "name": "feeds.bbci.co.uk",
-          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-26T13:05:14+00:00"
+          "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-27T12:01:12+00:00"
         },
         {
-          "name": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TNmJ0V3U3bmhiczlZRnJtUEwwdGJGUll1WEJranI2aVF1RVpwY0M1WnpEZ3ZfaVNPcDBoSDI5ZmJsRjlPdmFTVWt1WVZsZkFEWXRKV3I0V1dHc0E?oc=5",
-          "publishedAt": "2026-12-26T13:05:14+00:00"
+          "name": "Taipei Times",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9GRVFaWjdJNk13YWNycDZiVlBnTHhkcW4xUzI0UVNJN3ZWYkgySEVIUjQ0NFlmVTJLV1NqMVNoWXpkSmxnOVAzQzk3V3k1VnhOV1hvMDNWcWlBVy1NeGhsT25CbzRMSEZYRDk4RzhfclpuVE9GbXd3eQ?oc=5",
+          "publishedAt": "2026-12-27T16:00:00+00:00"
         },
         {
-          "name": "Yahoo News UK",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRVBaUk9Ia3hKUUx4Ym9HbkdHV3l1bFFSd1NKZEx4OWU3aWhYVFBsTmJPb29lbkd3b2loUHdDSkx3ZFVxUlhPV3ppM1VZN25sbzk1VkZPZTEwRkZXNzltTDJmOXdPTWJYZWVVTk9QS3lrZU1OTzZ0R3NrN003SUFnN0RpQmd1dw?oc=5",
-          "publishedAt": "2026-12-26T22:13:43+00:00"
+          "name": "Oz Arab Media",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB3YkdxdWxva1ExdUtfVEhfTUlCeWVxbVh1NW1SMTRibUF4NnF6eThEZUROZDJsa3BYaWY5RnRoZHBjcTUyM2I0LWRDNzJnTDhUZ19qdWppZ0JZOUtDaVJDUjFLcnhmNGRyeGQ4YmUtZUxfdkpH?oc=5",
+          "publishedAt": "2026-12-27T12:30:27+00:00"
         }
       ],
-      "firstSeen": "2026-12-26T13:05:14+00:00",
-      "status": "Updated",
-      "lastChecked": "2026-12-27T08:52:50.277567+00:00",
+      "firstSeen": "2026-12-27T12:01:12+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-27T16:14:46.444622+00:00",
       "corroborated": true,
       "corroboratingSourcesAdded": 2,
       "sourceQuality": "tier-1",
-      "trustedSourceCount": 2,
+      "trustedSourceCount": 1,
       "primarySourceCount": 0,
       "verificationScope": "strong-source-or-corroborated",
-      "previousTitle": "Zelensky warns of possible massive Russian strikes ahead of next ceasefire",
-      "previousSummary": "Ukrainian President Volodymyr Zelensky said Ukrainian intelligence has clear information that Russia is preparing new massive strikes ahead of the second of three short ceasefires planned for the new year. The warning follows the end of a two‑day Christmas truce, after which ballistic missiles struck Kyiv, killing at least one person and disrupting water supply, another person was killed in Sloviansk, and strikes were reported in Zaporizhzhia and Odesa. Russia’s defence ministry said it intercepted 87 Ukrainian drones.",
-      "previousPublishedAt": "2026-12-26T13:05:14+00:00",
-      "previousSourceCount": 3,
-      "previousImportanceScore": 15.4,
-      "changed": false,
-      "change": "No material change since the previous brief.",
-      "lifecycle": "Continuing"
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
     },
     {
-      "id": "86c5ecd612b688",
+      "id": "0e1505e66ab80f",
       "cat": "Indian Markets",
       "icon": "IN",
       "categories": [
         "Indian Markets"
       ],
-      "title": "TCS and Infosys among 5 stocks with highest dividend yield. Check these income generators",
-      "publishedAt": "2026-12-26T08:56:56+00:00",
-      "importanceScore": 10.3,
+      "title": "After a forgettable 2026 for Nifty, 10 ways investors could make money in 2027",
+      "publishedAt": "2026-12-27T08:46:22+00:00",
+      "importanceScore": 11.3,
       "sourceCount": 1,
       "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/tcs-and-infosys-among-5-stocks-with-highest-dividend-yield-check-these-income-generators/slideshow/137057933.cms",
-      "summary": "Here are the top 5 stocks which have the highest dividend yield, as reported by ETWealth. (Data as of December 16, 2026) Coal India had a dividend yield of around 6.8%.",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/after-a-forgettable-2026-for-nifty-10-ways-investors-could-make-money-in-2027/slideshow/137078531.cms",
+      "summary": "After a challenging 2026, improving corporate earnings, renewed foreign buying and reasonable valuations could support Indian equities in 2027. Jefferies and ICICI Direct expect Nifty to reach 29,500 and 30,000, respectively.",
       "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
       "confidence": "low",
       "verified": false,
@@ -91,13 +86,49 @@
       "sources": [
         {
           "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/tcs-and-infosys-among-5-stocks-with-highest-dividend-yield-check-these-income-generators/slideshow/137057933.cms",
-          "publishedAt": "2026-12-26T08:56:56+00:00"
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/after-a-forgettable-2026-for-nifty-10-ways-investors-could-make-money-in-2027/slideshow/137078531.cms",
+          "publishedAt": "2026-12-27T08:46:22+00:00"
         }
       ],
-      "firstSeen": "2026-12-26T08:56:56+00:00",
+      "firstSeen": "2026-12-27T08:46:22+00:00",
       "status": "New",
-      "lastChecked": "2026-12-27T08:52:50.277567+00:00",
+      "lastChecked": "2026-12-27T16:14:46.444622+00:00",
+      "sourceQuality": "tier-2",
+      "trustedSourceCount": 0,
+      "primarySourceCount": 0,
+      "verificationScope": "source-backed",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
+    },
+    {
+      "id": "52dcbdde57e0c3",
+      "cat": "Indian Markets",
+      "icon": "IN",
+      "categories": [
+        "Indian Markets"
+      ],
+      "title": "Multibaggers of 2026: 7 largecap stocks rally up to 286% in 1 year despite overall market weakness",
+      "publishedAt": "2026-12-27T04:12:20+00:00",
+      "importanceScore": 10.3,
+      "sourceCount": 1,
+      "source": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/multibaggers-of-2026-7-largecap-stocks-rally-up-to-286-in-1-year-despite-overall-market-weakness/slideshow/137074829.cms",
+      "summary": "The Indian stock market is struggling to recoup losses despite the sharp recovery rally in the second half of 2026, with Sensex and Nifty still down more than 3%. In this context, these seven stocks with more than Rs 50,000 crore in market capitalisation have delivered multibagger returns of 100% to 300%, more than doubling investors’ wealth this year and bucking the market weakness.",
+      "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
+      "confidence": "low",
+      "verified": false,
+      "editor": "Source-backed fallback",
+      "sources": [
+        {
+          "name": "economictimes.indiatimes.com",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/multibaggers-of-2026-7-largecap-stocks-rally-up-to-286-in-1-year-despite-overall-market-weakness/slideshow/137074829.cms",
+          "publishedAt": "2026-12-27T04:12:20+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-27T04:12:20+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-27T16:14:46.444622+00:00",
       "sourceQuality": "tier-2",
       "trustedSourceCount": 0,
       "primarySourceCount": 0,
@@ -107,21 +138,21 @@
       "lifecycle": "New"
     }
   ],
-  "jarvisEditedCount": 2,
-  "finalRejectedCount": 2,
-  "previousUpdated": "2026-12-27T01:33:04.983484+00:00",
+  "jarvisEditedCount": 1,
+  "finalRejectedCount": 0,
+  "previousUpdated": "2026-12-27T08:52:50.277567+00:00",
   "changeSummary": {
-    "new": 1,
+    "new": 3,
     "updated": 0,
-    "continuing": 1
+    "continuing": 0
   },
   "sourceQualityModel": "primary / tier-1 / tier-2 / general",
   "verificationPolicy": "Verified requires tier-1/primary evidence or at least two distinct sources.",
   "history": {
-    "availableFrom": "2026-12-24T11:32:09.499364+00:00",
-    "updated": "2026-12-27T08:52:50.277567+00:00",
+    "availableFrom": "2026-12-24T18:47:39.867249+00:00",
+    "updated": "2026-12-27T16:14:46.444622+00:00",
     "snapshotCount": 13,
-    "eventCount": 67,
+    "eventCount": 70,
     "retentionHours": 72
   }
 }
