@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T12:28:12.450048+00:00",
+  "updated": "2026-12-28T22:59:19.538221+00:00",
   "engine": "Briefly Markets Intelligence v1",
   "policy": "Index direction comes from market data; causal drivers are stated only when collected sources explicitly connect them to the same-direction final move. Otherwise items are labeled context.",
   "markets": {
@@ -8,7 +8,7 @@
       "headline": "TSX rises as tech sector fuels weekly gain",
       "direction": "up",
       "move": "S&P/TSX Composite +0.53%",
-      "why": "Tech stocks helped extend the weekly rally, pushing the S&P/TSX Composite higher.",
+      "why": "Tech stocks led the market higher, extending the weekly rally per Business Recorder.",
       "drivers": [
         {
           "label": "tech contributes to broad-based advance",
@@ -16,15 +16,15 @@
           "kind": "driver"
         },
         {
-          "label": "Technology sector",
-          "detail": "Tech contributed to a broad‑based advance, extending the weekly gain.",
-          "kind": "context"
+          "label": "Tech sector",
+          "detail": "Tech stocks contributed to a broad-based advance, driving the index up",
+          "kind": "driver"
         }
       ],
       "sectors": [
         "Technology"
       ],
-      "confidence": "medium",
+      "confidence": "high",
       "primaryIndex": {
         "symbol": "^GSPTSE",
         "name": "S&P/TSX Composite",
@@ -47,15 +47,9 @@
           "publishedAt": "2026-12-28T00:03:56+00:00"
         },
         {
-          "name": "Yahoo! Finance Canada",
-          "title": "S&P/TSX Composite index (^GSPTSE) Charts, Data & News - Yahoo Finance - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9YbVM0MzVTNWdRRERLaXBsWGFnTi1Tb3BPTHhLYTY1eDF2Uml5cFlyTlc2X0FHMGtfWEFXdGFRLVAtaGJmOVJWaGJYZS1NZFQ1UXp0S3kyZ2o?oc=5",
-          "publishedAt": "2026-12-28T11:02:57+00:00"
-        },
-        {
           "name": "Kalkine Media",
-          "title": "Shopify (TSX:SHOP) Holiday Commerce Shifts Attention From Traffic To Merchant Economics S&P/TSX 60 - Kalkine Media",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNalRuTm9wNWZaNE9lYlJoUXJJbkdwWlpSNVRETzZadjBBZHBPb2tsQzlTbjBLUlhRSmZvYWFELTJlNTY0V1B2S0J1R2ZORWhqMTRjY1pYZzNwU0ptcUk1UlVIYThXVmc3ZzRKWUpoa1hsd3VxU0Y2eXpGaFEwZXZRV1p0cFM2dzdKdmpJMzdBekpTMGdSaGFUdElUQ0lIc3NiTVVZSTdvckhzVHhPWXQwbGRCMldRcU1YQmJMRnVqZ0hZU1lQcXd5X09pOFVMc2xtdWF1NV9R?oc=5",
+          "title": "Definity Financial (TSX:DFY) Claims Experience Is A Separate Test Of The Market Rebound - Kalkine Media",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPckIyV1JoUGtVYWNIeG5KNExvbEtkeEhWQ21lVlhFLUhsa2dENzFmMWpQc3p0VU5GQThIcWt3WkVnS3FrTFlzOE94WDZHdHZCaWE2S3hTN1RHYU9TUmV5MWhfYk02WXJUZzk2LVphMGk2X3AxM3ZNZkVIcTl4QmlfdGNZQkJLNk12cjdwY2hlUXZBcTk3cGVWazNQVDdBaGFmeGRFQzhCZTI3T0dEbmlrUjdYTXdrNUNMdDAxLTNfenN3SVBod3YzNw?oc=5",
           "publishedAt": "2026-12-28T08:08:00+00:00"
         },
         {
@@ -66,40 +60,35 @@
         },
         {
           "name": "Kalkine Media",
-          "title": "Emera (TSX:EMA) Electric Utility Spending And Financing Costs Remain Interconnected S&P/TSX 60 - Kalkine Media",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOC1WZFBUWm9RY0puaGxjZ0ptdHR3b1c4eEtFcUJIZDk0TGRfa1ZMUXNuU3BpM1B2Ti0wZFliZmozQVBTREJCSWVSQTV1RWNJQW5ZZWhxd3NRUUNBZUlYckFmd1pSYmRNSzcwenRoMFA3S0gwVVpHSlliakR4UWRVR3FobGxuUFAxRmNtLV8zc1VRM2NseXBTajk0NFozNGU5Yy1yOTE2XzhSbkZ2Qkl3WU11U25EaWExS2RiU0V3bXdCMk5NVlN3enU2T3I?oc=5",
+          "title": "Cenovus Energy (TSX:CVE) Thermal Operations Remain Linked To Downstream Flexibility S&P/TSX 60 - Kalkine Media",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdlVuLUtISEY5cEExblliWDlSSGd1RjNEUjdTWk1mZVJza210LUkyRWlPeHlCX0h6XzRLOEZ0QUZ5UTA2d3RsRzc5TWQ4cGpFd0owbTkyM1YydE8wQWhMNWtfTHU5SDBaYjBwXzhFTlBuRHJNZEw3SnM0RXBJQVB6eUtOWUVtYlBnLVFXZlQwSW0xVlBXRkFpMXByM0JVRi1NNHJEUjVlQnU1NWZKalllRnNBVXR6azFHbmQ3X3FHbkoxZXMxMlVSYVBoaw?oc=5",
           "publishedAt": "2026-12-28T08:08:00+00:00"
         }
       ],
-      "evidenceCount": 5
+      "evidenceCount": 4
     },
     "India": {
       "label": "India",
-      "headline": "Nifty 50 rose 0.44%",
-      "direction": "up",
-      "move": "Nifty 50 +0.44%",
-      "why": "Same-day market coverage explicitly linked the final move to: Recovering From Early Losses; Brent Steadies.",
+      "headline": "Nifty 50 fell 0.96%",
+      "direction": "down",
+      "move": "Nifty 50 -0.96%",
+      "why": "Same-day market coverage explicitly linked the final move to: Tepid Opening; Sensex and Nifty Slip into the Red.",
       "drivers": [
         {
-          "label": "Recovering From Early Losses",
-          "detail": "Kotak Neo explicitly links the same-direction market move to this factor in its market headline.",
-          "kind": "driver"
-        },
-        {
-          "label": "Brent Steadies",
-          "detail": "Univest explicitly links the same-direction market move to this factor in its market headline.",
+          "label": "Tepid Opening; Sensex and Nifty Slip into the Red",
+          "detail": "Hindusthan Samachar English explicitly links the same-direction market move to this factor in its market headline.",
           "kind": "driver"
         }
       ],
       "sectors": [],
-      "confidence": "medium",
+      "confidence": "low",
       "primaryIndex": {
         "symbol": "^NSEI",
         "name": "Nifty 50",
-        "price": 25390.65,
-        "previousClose": 25280.4,
-        "change": 110.25,
-        "changePct": 0.44,
+        "price": 25280.4,
+        "previousClose": 25526.0,
+        "change": -245.6,
+        "changePct": -0.96,
         "currency": "INR",
         "exchange": "NSI",
         "timezone": "Asia/Kolkata",
@@ -109,10 +98,10 @@
       "secondaryIndex": {
         "symbol": "^BSESN",
         "name": "Sensex",
-        "price": 82479.22,
-        "previousClose": 82179.2,
-        "change": 300.02,
-        "changePct": 0.37,
+        "price": 82179.2,
+        "previousClose": 82965.33,
+        "change": -786.12,
+        "changePct": -0.95,
         "currency": "INR",
         "exchange": "BSE",
         "timezone": "Asia/Kolkata",
@@ -121,10 +110,28 @@
       },
       "sources": [
         {
+          "name": "PrimeXBT",
+          "title": "Sensex climbs 340 points as bank stock buying lifts Nifty to 25,390.65 - PrimeXBT",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQX3I4VGFaRG1PWEI2aUdqODlIa3NZazFMdmtTcDNyWHREb0JoX2dYbFhQdUFHTTRGMFpUOEw0a25XLUdiZ0VONG1TNDQ4UEUxcG5pVFphb1h0WWF1bEZuR3U0N0EyQkxfb0ZpaXdQUTY5LTc2TUxNX3ZxWVR6N0Q0VDFTb1U0S1NWdmI0SlpuXzdwRHI2OG9nN0ktakw?oc=5",
+          "publishedAt": "2026-12-28T12:02:15+00:00"
+        },
+        {
           "name": "Kotak Neo",
           "title": "Closing Bell, 28 December 2026: BSE Sensex and Nifty 50 Finish Higher After Recovering From Early Losses - Kotak Neo",
           "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOV1Fzekw5RGYxaGp0dl9TMExsTnd1UkpsOXlZM2dkd2xERnJHYnNNd1U0U2NSUnpLSTRPUDVibVZDRk44N0xmVTFrbXBvRmVnZFFTZTBIWGU4NGk5N21GbGhadWt5eFRnVWtyclV0dUhQWFRsNTljanJ3d1hDLXpYdjJfdFNyci1vMnBzTGZ4SXBqWkt4Rzdqa2ZVWldPMWZXdi02bVIyMTVGTjVCWEdPSkJ5aS1zRExrVVpZanAzUUlfaVFTUVAwT0czSzZzSjhhaWstaVlTWllZX3ZFeFE?oc=5",
           "publishedAt": "2026-12-28T11:11:43+00:00"
+        },
+        {
+          "name": "Reuters",
+          "title": "Indian shares edge higher in choppy year-end trade; AI-chip curbs weigh on Asia - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdW90N1pPeWVHdHZWaTE2dWVmdE51UjdKamI0T1pHcUEzaUdQdnF3bm92Mm1KeTZiUmZSRWs5MFJjWEY3NjRrQlBtU3JVOWUxZ2hPSEJhQUVUb1VlQ2dYTlpBU3U1QUp3VnNwbHhFZ0JTVU9NR05FRHZNM3l5N2hoTVRlbk02eUVhd2tueURJLWx1UzBON0E?oc=5",
+          "publishedAt": "2026-12-28T10:23:13+00:00"
+        },
+        {
+          "name": "Hindusthan Samachar English",
+          "title": "Indian Equities Retreat Under Selling Pressure After Tepid Opening; Sensex and Nifty Slip into the Red - Hindusthan Samachar English",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWkdFaTc4V0hEN05WbEdSaW1hOElSZ1VkZUhnaFJMTzN2U1AyVGxLMmdIS1NUV0NoWlNoUlNQWnNRUjVNX1dJQ1ZzNnlxNXVMUlFqbVhoMGwxVUZnejJ0eUtmZzd1eE42RXhGWVVHRVEwdDBNZUNRamgtRjJ4eVljcHNWLW1EWlh4UXdr?oc=5",
+          "publishedAt": "2026-12-28T06:09:02+00:00"
         },
         {
           "name": "Univest",
@@ -133,28 +140,10 @@
           "publishedAt": "2026-12-28T05:33:00+00:00"
         },
         {
-          "name": "Moneycontrol.com",
-          "title": "GIFT Nifty up over 100 pts, signals positive start for Sensex, Nifty; crude oil eases, Asian markets slip - Moneycontrol.com",
-          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNYmZMVDl0YlRGRDVObURFNWlQaXZuSGoxWGhHX1p0NklEVF92SlpfYzVyczVIdVdFdGxuWWxWcVpoaDEzNGsyM1ZQVGU4Wi1qVGFCbm9mMmEzWUl3OVlmdHdhUDItanNpWnVNVUdkcTNJWURwVG1Cc0UzU2pMYmlaUHJoUHVBS3oxZTcxc0p0NzBDd3BudktpNW1SbVJkM2E3NEhMQkhGLWgwU0RFTGQyLWVnVXY1UTFray1kRW1sVXhnN2tBSGMtZDhGLXlDRzBYYlVRMl9kYVlNZWk3YmZLc0ljVWw3S3hxUzloa1k4cHBvZUFqa0pPSWZR0gH_AUFVX3lxTE12MGxhU3lKUDdJbDVOLUE1RkxDTGtTRG1kQ3czNlc0VmhIbDkxTXB0WlZTQ09oR1Flb3dFMzdXSlVNdWZWTF9OYWRIZjUzRkdma0Z6RGhkcHBKb09lZjJ0YjNTeERiTUNpN3lhQThRMUkxQTFYZExTYlYtNnA0SHBPdHJzUnJvR3JWczA0R2hLa2hHb1NKa3d4VVNPVFhDNHZlb0lLcVlsS0tURjJtVVgtWVN3MWE0bnpYa2lHcm1yeUZ5UDlRSUFPc0JWRmo0YWdsMlJhVWF6YUt1UjJQbzR4UlhVVjVHWTg1andDcTgxYWlJLWxhdHNYV3VYenl3RQ?oc=5",
-          "publishedAt": "2026-12-28T02:33:40+00:00"
-        },
-        {
-          "name": "Liquide Blog",
-          "title": "Share Market Today: Nifty 50, Bank Nifty | Dec 24, 2026 - Liquide Blog",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPeWFQWExzSmFweXQ1c1BHdExOeE5NdEdSMFFna0ptNlBkaEttMmVIQ3NnR3NuMXZiNEJha2tmX01IYUxvMWg1Q2kwRW0xbzU0cl9kWlhyUUJXVGpGLUpSR2VLVU9MckxiNG5ZQnpmclJiOTdRZW84X1N5RndFN3JlWFktcnVHNzh1ZDJTQ0IyNUpOT2ZROHNSTllKNjdjMTJYajhMQzhBVUE1SnpvQTRrV0IwbkNhQ3pjMk00VU5MZWRuUEpGczZwNXlCVnlMc05zNUV3?oc=5",
-          "publishedAt": "2026-12-28T12:27:24+00:00"
-        },
-        {
-          "name": "The Hindu",
-          "title": "Stock markets rebound on value buying; Sensex climbs 340 points, Nifty ends near 25,400 - The Hindu",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVDd0anQzcnNaZHlORjExX1JuYkhCUDFaQV9fTmt2WmtUczg3V3FSbnFQLWtUM0lRNXNxWFdlNUZsXzdBdWZTYzFQZXJKMFRhdktzN3JyMS1TcnlmQ0F0Szc1M3hLYmJJRmdtaEUyQlhwM1NJaHNNYUJ2NkY0R1oyNUlDemtOekt5MTYtaTBEZkd4NWpjaGtvR1F2SGpVcUZQN2ZnRXNyNkdPNjY3U1B6dWhmLVpIOEQ1VXlmcS1Oa0VtaS0xQkJYOEs5d1Y2V01EMnZZOG1pWlNxQmhKd2hB0gHmAUFVX3lxTE5DaXNYR3ptTHp1UjlHUjNEa1RlT090RDB4MmRUZVJwblVGcDVqRXBqQUpveDlhaTZoS0dIX3UyckhOeUt1MlFuMDRaeW1PVGxsMEVEV0xZQXgxVEIwN2lIX0lIX3cxYXMydjUybk9VQUpZMWtlaHU1eFc2NnhYUWo2RERVVEVzNnB1WjJNdGlqRzdxUDJmcnNuSGNwR2NEN3BUX3Izb2NTNXJ5OXhmWEdCcFFlOEo1M1Y3NXJHU1EwTVFCLWNHX2o2dk8ycThwbWpvaTJsbXZyY2NPV0F5TThTLTlYUjNn?oc=5",
-          "publishedAt": "2026-12-28T11:13:30+00:00"
-        },
-        {
-          "name": "Rediff.com",
-          "title": "Sensex, Nifty rebound: Value buying powered recovery in banking stocks - Rediff.com",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZWYzYjhvWk5GNzdtbW9mYUlUdmFGWHV3S1FrZ0ZKUl9EbTdndVpNX0JVaG9FMWJYMGxlR1Jzak02cW82N2RSVVlib1o5MUUyX01JSDU0REJBSXN5bVpUaWVNTWt4UWlQSzIxNjdIWnVNaHFCX25wY3dYZVd5OEl5Nl9lYlg0N2o0OEE5TDh6RTRlc216NWEzSXZibXVta05xUVNJSWwwZ250c3hQeHdhaXJtMVTSAbcBQVVfeXFMTXpJOHNLZmxfOEtmU1lZWUphYTI5WVg4REg5anFZLVZEZjF5TDYyellNZWE0b2gwbzZDeDFhZmJ1UWZGRW1ZQ0l2NWsxb1JzRF9iNmJKOGo4YnpXNmN3dVpWeEY3YV9WZThPcU85c2NNRC1ORHNSSHlxU2VlREc4TFR6RDl2VUFBR3VicVVjZmxUWi03NW5qak5URGRueE5BZ1puS0JEbE42UGlnZ1NsLVdfUFRoWUpJ?oc=5",
-          "publishedAt": "2026-12-28T11:01:17+00:00"
+          "name": "NDTV Profit",
+          "title": "Trade Setup For Dec 29: Nifty Finds Support At 25,200 Amid Choppy Recovery; Key Levels To Watch - NDTV Profit",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMGVfMDI4S0l6UndLenNOLVROaWU2dk9TbjVQR1A0MHc0enQ5SmFBOVB2RXl3UG1LcU9pTXN3WXlIeUZxQWlGNmxRdU5KMzZOQ0hyaGx1c3A0RVVETVp5UXBER0F4VENLMFRxRWNPZnlMX1FzLXVwUzh6dEotcXVlaUppNzZudzJqYmhFQ29FUU9BRHQyaGYtZWRoZ3Y4VXpOcmI4ajFMYVhOQ3dCODZoTml4YWhKWkhJenhzbFF0S3Y0YjhETWFWTXU0Rm13c19RYjEw0gHbAUFVX3lxTE9kNVEtT051a2cyVFZqUHA4ekRoSHN6Y2Naei0zR2tnby1SMGJXMlRhVFRyVjB3Nzc0WTRSQy1ydmdLeHpPTnRzLVRIdm1nX1AxRWJFLVdwOC1oT3FJNWxIa2dIVl9GZHZENkVRTmF1eWwxOTBTaVNjS0RlbE02R1NHTmYwQXBIZlZaSm5aczdFLWx2clM4aUd2NHBmX3Vmd0NyNDBFYzRRY2haQzZPa3VRSWZNTTJuMDRjWEE0TEtXVzRCWTRid1FNZndMdGV6MmdBVm95Ulhaa2F0WQ?oc=5",
+          "publishedAt": "2026-12-28T17:54:17+00:00"
         }
       ],
       "evidenceCount": 7
