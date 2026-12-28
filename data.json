@@ -1,22 +1,70 @@
 {
-  "updated": "2026-12-28T08:12:19.595609+00:00",
+  "updated": "2026-12-28T19:06:41.010213+00:00",
   "engine": "Briefly Intelligence v2",
   "editor": "Jarvis verified when evidence supports it; source-backed fallback otherwise",
   "windowHours": 24,
   "coverage": {
-    "rawCandidates": 57,
-    "nonNoiseCandidates": 57,
-    "officialOrPrimaryCandidates": 5,
-    "enrichedCandidates": 56,
-    "readableCandidates": 39,
-    "eventClusters": 38,
-    "materialEvents": 23,
-    "selectedEvents": 9,
+    "rawCandidates": 69,
+    "nonNoiseCandidates": 68,
+    "officialOrPrimaryCandidates": 6,
+    "enrichedCandidates": 66,
+    "readableCandidates": 43,
+    "eventClusters": 43,
+    "materialEvents": 28,
+    "selectedEvents": 8,
     "seededStories": 8,
     "corroboratedStories": 5,
-    "addedCorroboratingSources": 9
+    "addedCorroboratingSources": 10
   },
   "stories": [
+    {
+      "id": "2da565fc4e4144",
+      "cat": "Indian Markets",
+      "icon": "IN",
+      "categories": [
+        "Indian Markets"
+      ],
+      "title": "Indian housing sales inch up 1% in 2026, value rises 2% to Rs 6.13 lakh crore",
+      "publishedAt": "2026-12-28T10:12:01+00:00",
+      "importanceScore": 15.1,
+      "sourceCount": 3,
+      "source": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/markets/digital-real-estate/housing-sales-rise-1-to-3-99-lakh-units-in-2026-value-up-2-to-rs-6-13-lakh-cr-anarock/articleshow/137106118.cms",
+      "summary": "In 2026, sales of residential units across seven major Indian cities increased 1% to 399,035 homes, while the total sales value grew 2% to about Rs 6.13 lakh crore and average prices rose 7%. Developers launched 469,640 new homes, expanding fresh supply by 12% to a record level, with Bengaluru and Hyderabad posting growth and Delhi‑NCR seeing a 12% price jump.",
+      "why": "The data signals modest demand resilience and expanding supply in key urban markets, influencing construction activity, financing flows, and broader economic sentiment.",
+      "confidence": "high",
+      "verified": true,
+      "editor": "Jarvis",
+      "sources": [
+        {
+          "name": "economictimes.indiatimes.com",
+          "url": "https://economictimes.indiatimes.com/markets/digital-real-estate/housing-sales-rise-1-to-3-99-lakh-units-in-2026-value-up-2-to-rs-6-13-lakh-cr-anarock/articleshow/137106118.cms",
+          "publishedAt": "2026-12-28T10:12:01+00:00"
+        },
+        {
+          "name": "ET BrandEquity",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNMDM1QWdlTy12ZGlVT1VEY2U0cUxUdWJkRmdmSkk0LVF0ZTdSeG5rckQtV01UTUxsQXUtQ3FMVzVkc3V0VU44VnlJZHpyTTR5VTk0d1JfTkhLYklWQXJELWlQR29zZlk5S3FCU250Uk1kM3cwSFZLdWRoRU1kVlI1M3VjNndQd0pRekZFa01SLUM0NWVTeDVUUElRRE1fRUIwNXFUSHlIbjYweXZWdFZreDZ5dmliVUxCNVlfUy12aGhRN2F4S19IQk9XUGZzZUhxaUVMaVU0Wkh4WTlsbFJzR0tJMVoyQlBmZVl5MEVIRGs2N1pqaHfSAfsBQVVfeXFMT2tvUm1RUDBRbTNXRC01akdCcnRzUjVQSWc5SllrbkVnb1hYcnVXY0VWUy1MUHBqWVpwbTVWdWFwNEJzTTlQdDJMQzdsaFppaHRRaGx5MlhrS1JrWDNoeEYtMThCdXFyUWwtMWFDU0hreEliVFdvWG91MW1SZmdNZ0VLQlk5c1lfYU5VdFZ1SDVTMUNRMUZfRl8xLU1rekdOZ01ZbjNhWEtIaEhPcWdVTmhRSDRTUzNQY3JVNC05LXUxUTAxeHdvcEQwZjdGQWRTRWpHNWZDcENFRVNJcEgyQ2ZwdGF6NW5uR3FlTF9ONnJtTVUybV9OVElodWs?oc=5",
+          "publishedAt": "2026-12-28T10:53:35+00:00"
+        },
+        {
+          "name": "NDTV Profit",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQZVVGSUVWZVFyd0w2N2ZVMGRHT2tjcjYxR1MtaFhqVGxQTUlKal9yMjhqVy1mZDJNRUtINVJsdVNqUjJOVEVTYll5aTd5NXYyRTdvUy1Ed1A4R2k0b0hCeVFnRlRPa3NOOW1EaHBPZ0dOeE5iQW9EQ3FtemZxNXJkZWoxLVdwMWM0aFVhbDBQdU53WS1MX2t5a3VYUUxYRzNHNU1aOEZPTUR1YUpwZFA3TXZ0YktTamRxbkJ0QUNqOTBVQ0RDcVVxUmtsYXFJVEYzVmptMnVYSV80TG1LaEg0SjU1N3VidFVPMkFKSGw5SdIB9wFBVV95cUxNOHBwLTZCQ2VabUFyWHhWNmMxYTZPWUsyNUxuSlpqbDdjenI2WUFsNk42TDlIRFRURU9TbVRoanVMejQ2a0lMY3lPZUx0WE5ST2d6aW13YTdIUC00UkhSaWdFU0RMMGVaY3lVdGItdFpiLW9DT0tkWklnSURlSXVlMHBMdGhjRkg2OFFpY1h5ZHZsaVpMb3FHbW9MR21ub1ZTX253TUxhWFBNVm0wcmhnZjVnWW1RTkl5UFBpekFUQVZPZW05UnVKSTNqWnVnb1BuYnh6RWE0TnJ2djZNN2oyaFJ3Tm4zLUlMRHU1VU12UTdsa1pzOXNR?oc=5",
+          "publishedAt": "2026-12-28T09:45:00+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-28T10:12:01+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-28T19:06:41.010213+00:00",
+      "corroborated": true,
+      "corroboratingSourcesAdded": 2,
+      "sourceQuality": "tier-2",
+      "trustedSourceCount": 0,
+      "primarySourceCount": 0,
+      "verificationScope": "strong-source-or-corroborated",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
+    },
     {
       "id": "71bc81954b03cf",
       "cat": "World",
@@ -24,46 +72,104 @@
       "categories": [
         "World"
       ],
-      "title": "Trump says he will not sign AI chip export limits bill",
-      "publishedAt": "2026-12-28T07:07:03+00:00",
-      "importanceScore": 15.9,
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "publishedAt": "2026-12-28T08:29:23+00:00",
+      "importanceScore": 14.9,
       "sourceCount": 3,
       "source": "feeds.bbci.co.uk",
       "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "summary": "President Donald Trump announced he will not sign the Export Controls Modernization Act, saying the tighter AI chip export limits are “not necessary” and would damage U.S.–China relations. The announcement reverses a statement made earlier in the week when he said he would sign the legislation, which Congress passed unanimously in December. The act consolidates five separate proposals that would restrict the sale of semiconductor manufacturing equipment to China and other U.S. adversaries.",
+      "summary": "US President Donald Trump has said he will not sign a bill that would put tighter limits on AI chip exports, calling it \"not necessary\" and arguing that it would do \"serious damage\" to the US-China relationship. Trump's Sunday announcement marks a reversal from his position earlier this week, when he said he would sign the legislation Congress passed in December.",
       "why": "Trade developments can affect currencies, business costs, market access and the external balance of the economies involved.",
-      "confidence": "high",
+      "confidence": "low",
+      "verified": false,
+      "editor": "Source-backed fallback",
+      "sources": [
+        {
+          "name": "feeds.bbci.co.uk",
+          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-28T08:29:23+00:00"
+        },
+        {
+          "name": "Capital FM Africa",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVE9oWWVWZVZJcDc0ak1fNzM2cmpoM3FCZnVXRFNjNFpUS05LS2p6ckl5SXhLMU03em5YVVdyZkZyYnBnWkw0eENKTEVCbndQX0NZeUNNeGpLcVVoT2ZRTWZCX1VYdVE0VmhvREo2Zm9mazdvblltSG9Vel9rTDFWQzM2VlZTQkZsMWNmVng3MGhRTmktT2hGb2hxSlpnSzFVSUE?oc=5",
+          "publishedAt": "2026-12-28T06:29:51+00:00"
+        },
+        {
+          "name": "WINN FM",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPLXRfVm9wUURJYnpYTng4eDlld194eGVzWXBuWW5nSHNweHhjazBIYmFKWG1VNXBNa3BYb2l1eE54WHpvQnRZcHRxVldtUi1zRDRCcXlYdi1lMmtxQVB1aHVfRmFETFN1UnhrN29paWNJaXRFbkYtUHNmdVJRTVl3emlQZnVBaF80STdhYy1wVjZOSWxUY21SQjBsVFdKWEpKRnB6X1c4WQ?oc=5",
+          "publishedAt": "2026-12-28T14:05:21+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-28T07:07:03+00:00",
+      "status": "Updated",
+      "lastChecked": "2026-12-28T19:06:41.010213+00:00",
+      "corroborated": true,
+      "corroboratingSourcesAdded": 2,
+      "sourceQuality": "tier-1",
+      "trustedSourceCount": 1,
+      "primarySourceCount": 0,
+      "verificationScope": "source-backed",
+      "previousTitle": "Trump says he will not sign AI chip export limits bill",
+      "previousSummary": "President Donald Trump announced he will not sign the Export Controls Modernization Act, saying the tighter AI chip export limits are “not necessary” and would damage U.S.–China relations. The announcement reverses a statement made earlier in the week when he said he would sign the legislation, which Congress passed unanimously in December. The act consolidates five separate proposals that would restrict the sale of semiconductor manufacturing equipment to China and other U.S. adversaries.",
+      "previousPublishedAt": "2026-12-28T07:07:03+00:00",
+      "previousSourceCount": 3,
+      "previousImportanceScore": 15.9,
+      "changed": false,
+      "change": "No material change since the previous brief.",
+      "lifecycle": "Continuing"
+    },
+    {
+      "id": "73b16492cd2486",
+      "cat": "World",
+      "icon": "🌍",
+      "categories": [
+        "World"
+      ],
+      "title": "Singapore charges Megaspeed over Nvidia chip scandal",
+      "publishedAt": "2026-12-28T03:37:58+00:00",
+      "importanceScore": 14.1,
+      "sourceCount": 3,
+      "source": "feeds.bbci.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+      "summary": "Singapore has filed two criminal charges against Megaspeed, a Singapore‑based technology firm, under its anti‑corruption law for the movement of Nvidia chips, making it the first country to charge the company. The United States is also investigating Megaspeed for alleged violations of U.S. export controls related to shipping Nvidia chips to China. Megaspeed has been under Singaporean investigation since early 2025 over accusations that it falsely declared purchases of computing servers.",
+      "why": "Trade developments can affect currencies, business costs, market access and the external balance of the economies involved.",
+      "confidence": "medium",
       "verified": true,
       "editor": "Jarvis",
       "sources": [
         {
           "name": "feeds.bbci.co.uk",
-          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-28T07:07:03+00:00"
+          "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-28T03:37:58+00:00"
         },
         {
           "name": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBJbGhheTQ3MG5jcENpUzJuSS1wblVKaEFCeEdFNTI1dm1zbXQ4OEtmZ3U3WldGbEZtWjVGbzhFQTBYSGRFQ3B1QjQ0X0RoMWgzelVTcHVndi12b185MWdaUjdlVHNKT1MtRFRmTnQ1RlM?oc=5",
-          "publishedAt": "2026-12-27T21:55:02+00:00"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxY3ZyNURDQkdTbE9ZYU1aRWVvdXZRYkg1UjJ6ejJkSGxDYklzX3JYTmxib0FnV3JCc1VvakpOY2ROWnZ1dTZZMk9iZktTNFBSaGtpY19Sbk02OGM?oc=5",
+          "publishedAt": "2026-12-28T03:37:58+00:00"
         },
         {
-          "name": "The Annapurna Express",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1xQTdKUFlzbGtvYWxmWDJyU2JHS2RUWEpNYl84RVA4cWMzMm85bUhLQU1FTGItR3RaV25faWlMTlVQZldpeXVidTJIRkNPWDZadVVscThIdw?oc=5",
-          "publishedAt": "2026-12-28T02:56:03+00:00"
+          "name": "Washington Examiner",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaWdnQkV5UVNTUTJtUkJrd09kX0R6U1BJcTVhcWtLOXc2bTE5ZUc0U2NicEpmc0w3Z0ZDM0hpaGJ1aUQ4V1g0ak4zMlJnY0lFOFl0STN5XzE4UUtsTklLM1RQT1ZaYlc1c0JRQzI4UlBaZ3QxMXRHbnFaR093Vmk2TUlSM1lQTmZQUy1Na3FubVpocFNTNGdyVmx0V1JjNE1ncl96Yg?oc=5",
+          "publishedAt": "2026-12-28T16:30:21+00:00"
         }
       ],
-      "firstSeen": "2026-12-28T07:07:03+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-28T08:12:19.595609+00:00",
+      "firstSeen": "2026-12-28T03:37:58+00:00",
+      "status": "Updated",
+      "lastChecked": "2026-12-28T19:06:41.010213+00:00",
       "corroborated": true,
       "corroboratingSourcesAdded": 2,
       "sourceQuality": "tier-1",
       "trustedSourceCount": 2,
       "primarySourceCount": 0,
       "verificationScope": "strong-source-or-corroborated",
+      "previousTitle": "Singapore charges Megaspeed over Nvidia chip scandal",
+      "previousSummary": "Singapore has filed criminal charges against Megaspeed, a Singapore‑based technology firm tied to an Nvidia chip controversy. The company faces two anti‑corruption counts for moving Nvidia chips, making Singapore the first nation to bring such charges. The United States is also probing Megaspeed for possible breaches of U.S. export‑control rules, and Singapore’s investigation dates back to early 2025 over false server‑purchase declarations.",
+      "previousPublishedAt": "2026-12-28T03:37:58+00:00",
+      "previousSourceCount": 1,
+      "previousImportanceScore": 13.5,
       "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
+      "change": "2 additional sources now support this event.",
+      "lifecycle": "Updated"
     },
     {
       "id": "d835619ea41018",
@@ -72,17 +178,17 @@
       "categories": [
         "AI"
       ],
-      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "title": "Trump warns chip export controls could trigger Taiwan attack",
       "publishedAt": "2026-12-27T22:15:00+00:00",
-      "importanceScore": 14.8,
+      "importanceScore": 13.8,
       "sourceCount": 3,
       "source": "techcrunch.com",
       "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-      "summary": "A message sent on behalf of President Donald Trump warned congressional Republicans that new chip export controls “could end up, literally, in World War III,” according to Axios . The message to lawmakers was reportedly sent over the holidays and strikes a very different tone than Trump’s statement Thursday that he would sign the bill after reading it that evening.",
+      "summary": "In a holiday‑time message to Republican lawmakers, President Donald Trump warned that the newly passed bipartisan chip export control bill could “end up, literally, in World III” and make a Chinese attack on Taiwan inevitable. Earlier that week he said he would sign the bill after reading it. The House and Senate approved the controls unanimously; the measure will become law unless Trump vetoes it before the end of the year.",
       "why": "Trade developments can affect currencies, business costs, market access and the external balance of the economies involved.",
-      "confidence": "low",
-      "verified": false,
-      "editor": "Source-backed fallback",
+      "confidence": "high",
+      "verified": true,
+      "editor": "Jarvis",
       "sources": [
         {
           "name": "techcrunch.com",
@@ -102,54 +208,102 @@
       ],
       "firstSeen": "2026-12-27T22:15:00+00:00",
       "status": "Updated",
-      "lastChecked": "2026-12-28T08:12:19.595609+00:00",
+      "lastChecked": "2026-12-28T19:06:41.010213+00:00",
+      "corroborated": true,
+      "corroboratingSourcesAdded": 2,
+      "sourceQuality": "tier-2",
+      "trustedSourceCount": 0,
+      "primarySourceCount": 0,
+      "verificationScope": "strong-source-or-corroborated",
+      "previousTitle": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "previousSummary": "A message sent on behalf of President Donald Trump warned congressional Republicans that new chip export controls “could end up, literally, in World War III,” according to Axios . The message to lawmakers was reportedly sent over the holidays and strikes a very different tone than Trump’s statement Thursday that he would sign the bill after reading it that evening.",
+      "previousPublishedAt": "2026-12-27T22:15:00+00:00",
+      "previousSourceCount": 3,
+      "previousImportanceScore": 14.8,
+      "changed": true,
+      "change": "Material details changed since the previous brief.",
+      "lifecycle": "Updated"
+    },
+    {
+      "id": "7c000e63c0d455",
+      "cat": "Indian Markets",
+      "icon": "IN",
+      "categories": [
+        "Indian Markets"
+      ],
+      "title": "US Stock Market Live Updates: US stocks fall as China chip curbs hit semiconductor shares, Cuba tensions weigh",
+      "publishedAt": "2026-12-28T13:10:35+00:00",
+      "importanceScore": 13.7,
+      "sourceCount": 3,
+      "source": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-ai-trade-nvidia-china-chip-curbs-cuba-strike-december-28-2026/liveblog/137112103.cms",
+      "summary": "US stocks decline on Monday as proposed legislation tightening chip exports to China revives trade tensions and weighs on semiconductor shares. Nvidia, Micron and Sandisk fall, while Washington's strikes on Cuba add to geopolitical concerns.",
+      "why": "Trade developments can affect currencies, business costs, market access and the external balance of the economies involved.",
+      "confidence": "low",
+      "verified": false,
+      "editor": "Source-backed fallback",
+      "sources": [
+        {
+          "name": "economictimes.indiatimes.com",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-ai-trade-nvidia-china-chip-curbs-cuba-strike-december-28-2026/liveblog/137112103.cms",
+          "publishedAt": "2026-12-28T13:10:35+00:00"
+        },
+        {
+          "name": "Investor's Business Daily",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNT24zRzB2eFprN0FqWUdvUkk3OWdHekJONlEzamY2c2VKczlaX0VvdUdIZm1qTGtUbU9vc3VLVTJCcHVDdE00RWM4dTI1M1dfSjZ0akVrS3JxMmJRV1BrU3JUNUN6MV8yRk9FcnMzR2tUTnVSWS1BVnpjSXJHaXNvZTdaUDQ2a0tMejd0TDZKV3V1U2dQUHM3dVVsSHdFN1FDMlpNT3pVZw?oc=5",
+          "publishedAt": "2026-12-28T15:19:00+00:00"
+        },
+        {
+          "name": "Eurasia Business News",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNS0FiTWVQSGk5WV9fWlNSaktKSHR0cG0xMG9VQXFEUWhNSmZRX0lQR244OF9VSzFBVWpCX1hKcjVlYmY3a1dvSzlqVEp3ckYwVGd5YW5YdFhoYlNtRU1obmpLbUk1T3RGcW9mbHFweVFycDc3ZkM2eC1DZ1p1SGlOVXg1ckZ2SFh0ZHlLcDZDeWFoeThNelRSMXZtWU5vazRPLTBkeDhOU0V3MlFPV2JxVmhoSnFIU1hsTUhvcjFFMVRWTktJbmxFR045bzZ4WEdaVGU3d1huTjI?oc=5",
+          "publishedAt": "2026-12-28T14:59:08+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-28T13:10:35+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-28T19:06:41.010213+00:00",
       "corroborated": true,
       "corroboratingSourcesAdded": 2,
       "sourceQuality": "tier-2",
       "trustedSourceCount": 0,
       "primarySourceCount": 0,
       "verificationScope": "source-backed",
-      "previousTitle": "Trump warns Republicans chip export bill could make Chinese attack on Taiwan inevitable",
-      "previousSummary": "A message sent on President Donald Trump’s behalf warned GOP lawmakers that the Export Controls Modernization Act, which bars licenses for advanced AI chip sales to China, makes a Chinese attack on Taiwan “inevitable.” The bill passed the House unanimously (331‑0) and cleared the Senate without objection; it will become law unless Trump vetoes it by Jan 1. China said it would respond with “resolute countermeasures.”",
-      "previousPublishedAt": "2026-12-27T22:15:00+00:00",
-      "previousSourceCount": 3,
-      "previousImportanceScore": 15.8,
       "changed": true,
-      "change": "Material details changed since the previous brief.",
-      "lifecycle": "Updated"
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
     },
     {
-      "id": "73b16492cd2486",
+      "id": "d9b3aeeddbf5b9",
       "cat": "World",
       "icon": "🌍",
       "categories": [
         "World"
       ],
-      "title": "Singapore charges Megaspeed over Nvidia chip scandal",
-      "publishedAt": "2026-12-28T03:37:58+00:00",
-      "importanceScore": 13.5,
+      "title": "Why has the US launched an attack on Cuba?",
+      "publishedAt": "2026-12-28T14:19:07+00:00",
+      "importanceScore": 11.5,
       "sourceCount": 1,
       "source": "feeds.bbci.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-      "summary": "Singapore has filed criminal charges against Megaspeed, a Singapore‑based technology firm tied to an Nvidia chip controversy. The company faces two anti‑corruption counts for moving Nvidia chips, making Singapore the first nation to bring such charges. The United States is also probing Megaspeed for possible breaches of U.S. export‑control rules, and Singapore’s investigation dates back to early 2025 over false server‑purchase declarations.",
-      "why": "The case highlights enforcement of anti‑corruption and export‑control laws that could affect global tech supply chains and geopolitical tensions.",
-      "confidence": "high",
-      "verified": true,
-      "editor": "Jarvis",
+      "url": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
+      "summary": "Donald Trump said the US carried out a \"precision strike\" on Cuba, which has \"destroyed the military facility and naval shipyard in the Port of Havana\". The Cuban government has said the attack violates international law, while the country's president called the attack \"limited\" but \"completely unjustified\" [](https://www.bbc.com/) Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live Documentaries Weather BBC Shop BritBox",
+      "why": "This matters because it could affect economic conditions, trade, technology, public systems or international decisions.",
+      "confidence": "low",
+      "verified": false,
+      "editor": "Source-backed fallback",
       "sources": [
         {
           "name": "feeds.bbci.co.uk",
-          "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-28T03:37:58+00:00"
+          "url": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-28T14:19:07+00:00"
         }
       ],
-      "firstSeen": "2026-12-28T03:37:58+00:00",
+      "firstSeen": "2026-12-28T14:19:07+00:00",
       "status": "New",
-      "lastChecked": "2026-12-28T08:12:19.595609+00:00",
+      "lastChecked": "2026-12-28T19:06:41.010213+00:00",
       "sourceQuality": "tier-1",
       "trustedSourceCount": 1,
       "primarySourceCount": 0,
-      "verificationScope": "strong-source-or-corroborated",
+      "verificationScope": "source-backed",
       "changed": true,
       "change": "New high-signal event entered the brief.",
       "lifecycle": "New"
@@ -163,7 +317,7 @@
       ],
       "title": "Donald Trump threw tariffs, visa hurdles and tantrums at India. Then came the trade deal",
       "publishedAt": "2026-12-28T06:39:12+00:00",
-      "importanceScore": 13.3,
+      "importanceScore": 11.3,
       "sourceCount": 1,
       "source": "economictimes.indiatimes.com",
       "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/donald-trump-threw-tariffs-visa-hurdles-and-tantrums-at-india-then-came-the-trade-deal/articleshow/137099655.cms",
@@ -180,81 +334,37 @@
         }
       ],
       "firstSeen": "2026-12-28T06:39:12+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-28T08:12:19.595609+00:00",
+      "status": "Updated",
+      "lastChecked": "2026-12-28T19:06:41.010213+00:00",
       "sourceQuality": "tier-2",
       "trustedSourceCount": 0,
       "primarySourceCount": 0,
       "verificationScope": "source-backed",
+      "previousTitle": "Donald Trump threw tariffs, visa hurdles and tantrums at India. Then came the trade deal",
+      "previousSummary": "Today, he is running one of most successful car rental services for VIP clients To heal from a ‘bad breakup’, Texas nurse Aidan Albidrez climbed the Rockies’ highest peak for solace; a frozen phone in a snowstorm left him lost for 26 hours before a dramatic rescue",
+      "previousPublishedAt": "2026-12-28T06:39:12+00:00",
+      "previousSourceCount": 1,
+      "previousImportanceScore": 13.3,
       "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
-    },
-    {
-      "id": "b908ad9e71cae6",
-      "cat": "India",
-      "icon": "🇮🇳",
-      "categories": [
-        "India",
-        "Indian Markets"
-      ],
-      "title": "Analysts flag four risks to Indian equities through 2027",
-      "publishedAt": "2026-12-28T04:16:05+00:00",
-      "importanceScore": 13.3,
-      "sourceCount": 3,
-      "source": "bfsi.economictimes.indiatimes.com",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPLWMyNHFoX3M5UUpzZUR3OUVJT2p5eEFjR2VPZkd6UG94TEUxd3M2S09OdTFxalhocnE3cE9XUnpGSmJUWFhJRFZ0V0pjbDRXcUl0ZlpycS05LXpNNVZON3Q2dlI3azNLYnloMm4xZFJyVW5xamt3OXhDbm5fZFpLVXk0Ry1kMFRXLVI3QUR2blZlZnNlZzBjVXNGSTVPM0QwOVB2V1Rmd3ppX1NYemN1dThKeUtQSzZVSW9TSdIBvAFBVV95cUxPLWMyNHFoX3M5UUpzZUR3OUVJT2p5eEFjR2VPZkd6UG94TEUxd3M2S09OdTFxalhocnE3cE9XUnpGSmJUWFhJRFZ0V0pjbDRXcUl0ZlpycS05LXpNNVZON3Q2dlI3azNLYnloMm4xZFJyVW5xamt3OXhDbm5fZFpLVXk0Ry1kMFRXLVI3QUR2blZlZnNlZzBjVXNGSTVPM0QwOVB2V1Rmd3ppX1NYemN1dThKeUtQSzZVSW9TSQ?oc=5",
-      "summary": "India’s equity market has lagged global peers, with currency weakness reducing relative returns despite rapid economic growth. Analysts have highlighted four risk areas that could affect returns by 2027: artificial‑intelligence disruption to software outsourcing, tighter carbon‑emission regulations, weak monsoon rains curbing agricultural and rural demand, and mineral‑supply constraints that may limit manufacturing and clean‑energy projects.",
-      "why": "These risks could pressure corporate earnings and loan performance, altering the risk‑return profile for investors.",
-      "confidence": "medium",
-      "verified": true,
-      "editor": "Jarvis",
-      "sources": [
-        {
-          "name": "bfsi.economictimes.indiatimes.com",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPLWMyNHFoX3M5UUpzZUR3OUVJT2p5eEFjR2VPZkd6UG94TEUxd3M2S09OdTFxalhocnE3cE9XUnpGSmJUWFhJRFZ0V0pjbDRXcUl0ZlpycS05LXpNNVZON3Q2dlI3azNLYnloMm4xZFJyVW5xamt3OXhDbm5fZFpLVXk0Ry1kMFRXLVI3QUR2blZlZnNlZzBjVXNGSTVPM0QwOVB2V1Rmd3ppX1NYemN1dThKeUtQSzZVSW9TSdIBvAFBVV95cUxPLWMyNHFoX3M5UUpzZUR3OUVJT2p5eEFjR2VPZkd6UG94TEUxd3M2S09OdTFxalhocnE3cE9XUnpGSmJUWFhJRFZ0V0pjbDRXcUl0ZlpycS05LXpNNVZON3Q2dlI3azNLYnloMm4xZFJyVW5xamt3OXhDbm5fZFpLVXk0Ry1kMFRXLVI3QUR2blZlZnNlZzBjVXNGSTVPM0QwOVB2V1Rmd3ppX1NYemN1dThKeUtQSzZVSW9TSQ?oc=5",
-          "publishedAt": "2026-12-28T04:16:05+00:00"
-        },
-        {
-          "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/four-blind-spots-for-investors-in-indian-stocks-in-2027/articleshow/137094161.cms",
-          "publishedAt": "2026-12-28T01:20:48+00:00"
-        },
-        {
-          "name": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcEVoQlBfaWJYd09yZ0JEbFZUNzctbDZuRm9FWi1NTzBxTzZ1VmdZWFBIU2RTZjNPQ2tvakRKeW95VXhIWGMzQlVrN1VuaHZaUW8zdElDVGlyT2UybVB3NnFXV2FXM2xFT1pKVTlza25zSG5XYy1YY2NHaXlvaGZhMUt1NXdXS19PWDZUNGFSU3FOYXRwMDRZSGdGc25OenNNRnAwc1lXNERWTmZwTkF0a3VILU90N1A5WVluQkM2N2pjZlZD?oc=5",
-          "publishedAt": "2026-12-27T19:00:27+00:00"
-        }
-      ],
-      "firstSeen": "2026-12-28T04:16:05+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-28T08:12:19.595609+00:00",
-      "corroborated": true,
-      "corroboratingSourcesAdded": 1,
-      "sourceQuality": "tier-1",
-      "trustedSourceCount": 1,
-      "primarySourceCount": 0,
-      "verificationScope": "strong-source-or-corroborated",
-      "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
+      "change": "Its significance score fell as the evidence changed.",
+      "lifecycle": "Updated"
     }
   ],
   "jarvisEditedCount": 3,
-  "finalRejectedCount": 3,
-  "previousUpdated": "2026-12-28T01:11:38.753212+00:00",
+  "finalRejectedCount": 1,
+  "previousUpdated": "2026-12-28T08:12:19.595609+00:00",
   "changeSummary": {
-    "new": 4,
-    "updated": 1,
-    "continuing": 0
+    "new": 3,
+    "updated": 3,
+    "continuing": 1
   },
   "sourceQualityModel": "primary / tier-1 / tier-2 / general",
   "verificationPolicy": "Verified requires tier-1/primary evidence or at least two distinct sources.",
   "history": {
-    "availableFrom": "2026-12-25T13:53:43.265865+00:00",
-    "updated": "2026-12-28T08:12:19.595609+00:00",
+    "availableFrom": "2026-12-25T19:52:44.534805+00:00",
+    "updated": "2026-12-28T19:06:41.010213+00:00",
     "snapshotCount": 12,
-    "eventCount": 72,
+    "eventCount": 74,
     "retentionHours": 72
   }
 }
