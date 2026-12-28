@@ -1,23 +1,30 @@
 {
-  "updated": "2026-12-27T23:15:50.359138+00:00",
+  "updated": "2026-12-28T03:19:08.622765+00:00",
   "engine": "Briefly Markets Intelligence v1",
   "policy": "Index direction comes from market data; causal drivers are stated only when collected sources explicitly connect them to the same-direction final move. Otherwise items are labeled context.",
   "markets": {
     "Canada": {
       "label": "Canada",
-      "headline": "TSX Composite rises 0.53% to 35,460.3",
+      "headline": "TSX extends weekly gain as tech contributes to broad-based advance",
       "direction": "up",
       "move": "S&P/TSX Composite +0.53%",
-      "why": "No single verified causal driver for the final move was established in the collected sources; the items below are context rather than proven causes.",
+      "why": "Technology stocks led the rally, extending the index's weekly gain and driving a broad‑based advance.",
       "drivers": [
         {
-          "label": "S&P/TSX Composite index (^GSPTSE) Charts, Data & News - Yahoo Finance",
-          "detail": "Relevant same-day market context from the collected source.",
+          "label": "tech contributes to broad-based advance",
+          "detail": "Business Recorder explicitly links the same-direction market move to this factor in its market headline.",
+          "kind": "driver"
+        },
+        {
+          "label": "Technology sector",
+          "detail": "Tech stocks contributed to the broad‑based advance.",
           "kind": "context"
         }
       ],
-      "sectors": [],
-      "confidence": "low",
+      "sectors": [
+        "Technology"
+      ],
+      "confidence": "medium",
       "primaryIndex": {
         "symbol": "^GSPTSE",
         "name": "S&P/TSX Composite",
@@ -34,25 +41,41 @@
       "secondaryIndex": null,
       "sources": [
         {
+          "name": "Business Recorder",
+          "title": "TSX extends weekly gain as tech contributes to broad-based advance - Business Recorder",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1jRG5id0o3dnZkeGpPaGpqRVRsT04tSnBBQXA5UlF2V2JUYVRvd2dSWEtFWVFVSWw0OXFsV3RfQUNrZ29NMkZiR0MzUWxnbnZtM2dXQTdB0gFWQVVfeXFMTWNEbmJ3Sjd2dmR4ak9oampFVGxPTi1KcEFBcDlSUXZXYlRhVG93Z1JYS0VZUVVJbDQ5cWxXdF9BQ2tnb00yRmJHQzNRbGdudm0zZ1dBN0E?oc=5",
+          "publishedAt": "2026-12-28T00:03:56+00:00"
+        },
+        {
           "name": "Yahoo! Finance Canada",
           "title": "S&P/TSX Composite index (^GSPTSE) Charts, Data & News - Yahoo Finance - Yahoo! Finance Canada",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9YbVM0MzVTNWdRRERLaXBsWGFnTi1Tb3BPTHhLYTY1eDF2Uml5cFlyTlc2X0FHMGtfWEFXdGFRLVAtaGJmOVJWaGJYZS1NZFQ1UXp0S3kyZ2o?oc=5",
-          "publishedAt": "2026-12-27T06:38:59+00:00"
+          "publishedAt": "2026-12-27T06:52:10+00:00"
         }
       ],
-      "evidenceCount": 1
+      "evidenceCount": 2
     },
     "India": {
       "label": "India",
       "headline": "Nifty 50 fell 0.96%",
       "direction": "down",
       "move": "Nifty 50 -0.96%",
-      "why": "Same-day market coverage explicitly linked the final move to: Fed Rate-Hike Fears Hit IT and FMCG Stocks.",
+      "why": "No single verified causal driver for the final move was established in the collected sources; the items below are context rather than proven causes.",
       "drivers": [
         {
-          "label": "Fed Rate-Hike Fears Hit IT and FMCG Stocks",
-          "detail": "BBN Times explicitly links the same-direction market move to this factor in its market headline.",
-          "kind": "driver"
+          "label": "GIFT Nifty up over 100 pts, signals positive start for Sensex, Nifty; crude oil eases, Asi",
+          "detail": "Relevant same-day market context from the collected source.",
+          "kind": "context"
+        },
+        {
+          "label": "Stock Market Today: GIFT Nifty Signals Cautious Start; Global Cues, Crude Oil Prices In Fo",
+          "detail": "Relevant same-day market context from the collected source.",
+          "kind": "context"
+        },
+        {
+          "label": "Pre-Market 28 December 2026: Indian Markets Enter Final Week of Year After Sharp Sell-Off;",
+          "detail": "Relevant same-day market context from the collected source.",
+          "kind": "context"
         }
       ],
       "sectors": [],
@@ -85,40 +108,40 @@
       },
       "sources": [
         {
-          "name": "BBN Times",
-          "title": "BSE SENSEX Sinks 786 Points to 82,179.20 as Fed Rate-Hike Fears Hit IT and FMCG Stocks - BBN Times",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVmNabVFpc1NQdGh1Uk5lNFpLS2RCY2ZHM0RZRXVoNk56OGw3ZGNmWmo1emF2NDMzUmJHODVtR0dsbnBKSzFTYnJvQTlxVzFUZjVxTVdYeThvTjEzWDltRDVDTjg4Mm5ySXVYZEViRE14TDFnQ1JISnBxb0JpaExEYWRtdGFPdFI4dDlJUG9WQ0VGWFh6aUhraHRmZHNzRWdMS1JROTBTbEg1R0pYTURXaTl0aTZiSG9LWmQydVdR?oc=5",
-          "publishedAt": "2026-12-27T04:12:56+00:00"
+          "name": "Moneycontrol.com",
+          "title": "GIFT Nifty up over 100 pts, signals positive start for Sensex, Nifty; crude oil eases, Asian markets slip - Moneycontrol.com",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNYmZMVDl0YlRGRDVObURFNWlQaXZuSGoxWGhHX1p0NklEVF92SlpfYzVyczVIdVdFdGxuWWxWcVpoaDEzNGsyM1ZQVGU4Wi1qVGFCbm9mMmEzWUl3OVlmdHdhUDItanNpWnVNVUdkcTNJWURwVG1Cc0UzU2pMYmlaUHJoUHVBS3oxZTcxc0p0NzBDd3BudktpNW1SbVJkM2E3NEhMQkhGLWgwU0RFTGQyLWVnVXY1UTFray1kRW1sVXhnN2tBSGMtZDhGLXlDRzBYYlVRMl9kYVlNZWk3YmZLc0ljVWw3S3hxUzloa1k4cHBvZUFqa0pPSWZR0gH_AUFVX3lxTE12MGxhU3lKUDdJbDVOLUE1RkxDTGtTRG1kQ3czNlc0VmhIbDkxTXB0WlZTQ09oR1Flb3dFMzdXSlVNdWZWTF9OYWRIZjUzRkdma0Z6RGhkcHBKb09lZjJ0YjNTeERiTUNpN3lhQThRMUkxQTFYZExTYlYtNnA0SHBPdHJzUnJvR3JWczA0R2hLa2hHb1NKa3d4VVNPVFhDNHZlb0lLcVlsS0tURjJtVVgtWVN3MWE0bnpYa2lHcm1yeUZ5UDlRSUFPc0JWRmo0YWdsMlJhVWF6YUt1UjJQbzR4UlhVVjVHWTg1andDcTgxYWlJLWxhdHNYV3VYenl3RQ?oc=5",
+          "publishedAt": "2026-12-28T02:33:40+00:00"
         },
         {
-          "name": "DD News",
-          "title": "Sensex jumps 1,502 points, Nifty surges to 25,819 on foreign fund inflows, lower crude oil - DD News",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUmtmOU9XenIta2tRbTRFci0xcnB6UmVNSGJfQlczNFdsaFJEenYwaURWMV9ILUdTLUhESFp5ZHYwYlNvbS0tRkljTUt4ZWlwSzF4RnFCcTlheHZSRXg1WFUyWlhueTE5eXJrSEgtOXY5NkdkenI3YXZlc2hUM0h4N1p5cEVLSXZERkRQN2ZvUTg0YkNwN3pRZXItdS1TaTFOWFU2VzFXVTR3Q3FqUWxpWW5R?oc=5",
-          "publishedAt": "2026-12-27T03:57:18+00:00"
+          "name": "News18",
+          "title": "Stock Market Today: GIFT Nifty Signals Cautious Start; Global Cues, Crude Oil Prices In Focus - News18",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONE1oN25qUHVxVnpXOEZ6RW9IUEJtNDhjVHRFd0NkT1JLVG1zRGFsSEZmd2c0YXl5cHNCZC1MaEY0Q3k5VGpfMVF0MC0xT01NMnlqNlZDc2h0N2hpMVFPTG9PSjNPUDhMcDlaVGJGVHl2c3NiTkNGMXd5U3c5OXRobnZJeE1XcDVJdmlDLVZMODlxMUQ1b3BocVMyS0lUdkpXX0xFMlBQZTAwa0F4Y192a1FtWXRLRGdMQVhoQUliSGZhZkk0SzAtQjR6ZVdweWsxcWRfbFIwLWlfMVc0cUlLcW40QQ?oc=5",
+          "publishedAt": "2026-12-28T02:58:21+00:00"
         },
         {
-          "name": "The Siasat Daily",
-          "title": "Nifty, Sensex 2026: 10-yr winning streak set to end after wild ride - The Siasat Daily",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQc1I0S2tfNWYwZUdzVUJkVVQtLWE0NG1WMVRMd1dIRVdzUUE0Y1pUWmNVRG9ITHFUbFNWNV9COElVYlZQeWVQb3QxX2pmZ1FjRmdmVDhQTUhHYjJGQ19CZ25Venc1LWRKM1lRR2F5T0g5WDNUYnFRM1dwbkZCXzV5Nm0xcUMyZjVnVXM5RlQ3NFo2R3RTVHM5bmNNcDVRUdIBowFBVV95cUxOYUM0dGFzNWxzcjJKVF9JQkhUcEJub1BDcExNUEpiN3dFUy1GbTlJenBCbER5bG1DQXVvc2JSTzVMMUM2dVgxSGNDSEhSR0xzRWNFa29Rc2wzbnZSVWdiMEdLY0NNbElzWURzSjZjWExud3FtcDdRUElXc2NkLTIxMG1fMDJlbHYwbmhpUGtUN1RuRVczYnhid1IxTDh4RG1mN3Jn?oc=5",
-          "publishedAt": "2026-12-27T02:30:00+00:00"
+          "name": "Kotak Neo",
+          "title": "Pre-Market 28 December 2026: Indian Markets Enter Final Week of Year After Sharp Sell-Off; GIFT Nifty Points to a Negative Opening - Kotak Neo",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNVUxjREFTd21fTVhSSnpvUE5DMnZSVnlCSWZJeFdrYTRYOTRON25kV1NQcmJSVm1RR2hjcDE3T0V4Sjd0Rlo2VlhxSlNjb2NQTUVGbUJOa2JTN2dDQXcyYjdLX185VVBHbzI1emZkcmJ6UjRCMnNRTDB5STU2SzBWRGw3djhDOWt5RGRVc240djdZTnFJMFFDQ1Ric3Q5NElpaFZBQldqWDk5eTEybndTdXNrYlBnZkhfdldRRjNGTDgyTzBSLU1xWVlYU3hYazVsWXVzaTlrWUh5QlV4ZVFhb05YbFBHaGctRE1LMHlZRlZaMTdLRDF4WjRVODA3Nnc?oc=5",
+          "publishedAt": "2026-12-28T02:48:24+00:00"
         },
         {
-          "name": "NDTV Profit",
-          "title": "Trade Setup For Dec 28: Bulls On Back Foot As Nifty Faces Heat Below 25,400; Check Key Levels - NDTV Profit",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPc3FTWktzU0gwaVctRXNYWVVmdThpUE1FMFVRTXB6ZXNwMXVFS0d5Q1BPdW5sRXVoWlJvcF9Ca1MyVXo5eGpJVm10TTRJcDJ6aUFNX1A2VlRUZi1PUV9xdE0wMTloTHJtS0xvVzZVYjZSQXhwc3F3NmJ6QWxGbXhmeHRvdTF2X1JBMWlfQVpzb0RXOVQwZE9lVEdWbnZCX2ZTOG1TcGpJWkZ4YUZMTjlpV040SThrRVNWYXJTaG9aRTZmaHNGSjBNMS1vRFZVbGZt0gHYAUFVX3lxTFBYV2tfRHNKRHF2T04ybmI2b2tudDJYLU52SXRQTXZtWkxQTW9pN1I4N2Z6S0tTeE90YzF5c25WeDVXLV81VElNQjVsNlJHb3JkN1dOekloVE1pWFdCUkEzTU5odml0Y2ZoMUh4QllSNHk2RFQ0ODRQS01KMkViUnRlZkJGbTZySVg3ZXdZbVNxcVhXQndKX2tiZk0tVUc1clRHZVJ2dmptLWk4dUVWcnhDc3MwbVRHdms4SXNCa0RfMzg3VDRKaHU4Tzd6UmRiSUMyUmpiUUxydw?oc=5",
-          "publishedAt": "2026-12-27T17:53:27+00:00"
+          "name": "IndiaIPO",
+          "title": "LIVE: GIFT Nifty signals subdued start; Kospi slips 1%, Brent at $90/bbl - IndiaIPO",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNUFVY2RVUHBLb2phck1VLVZEVkJhZWY0Sng5WXI5UDhVYmVRU3ZxZVJwc2xITHhHM1VtRVU3QUVpV3NoWk5yc1I1bm1NajBYRVFnTU01N0c3Q3pROFNHUUs4d0xidU54Vk9Hbjh5N25sMEpwRzIzdGIwT3hLSjNEdjZJTVN2Z2ZkeHlhelU1enp0SUQ1NHpTQVFlNXowOG1SMW1OVg?oc=5",
+          "publishedAt": "2026-12-28T02:34:01+00:00"
         },
         {
-          "name": "Livemint",
-          "title": "What will move Indian stock markets this week? US Fed minutes, IIP data, crude oil prices among key triggers - List - Livemint",
-          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQSUR0NnRLdDBSU0lhdVV0S0xoR0xZRVhidlhGbWVYdnQ4Nlh2RjRtaXR0eFV0c0l5VFFUNkpJaTlxc2k4Qm5wcHc5QkNqNFJJQ0NzYjdQcjVjejloU2gtRy1tYVJIS2Z5OE9CWEFtUGJHTURDX0g4enZyZFBEMzlpQWZCa3dQNE0ydzl4TXQ1dE1fdGxPbGRhMzJOX05kT1JyRzFfYnZHRm54TlRzcVBfME8wUGxRdFdHUXR1TjdpVmU3ZGdkdzY2WTB6NFBrV1prXzdDeUFDNHpabXpIdTZqVW1jSlZKdjRzdkRQWVRpUm5peE9GOVhvUEd3dmZGOURiUjdVaV9n0gGLAkFVX3lxTE5CczM2MU43cGRLclJZZHY2Nk5WY1FYVGxFOE9tQnFiYXp4NlR2bGQ1WFVpOUYzYnBCdllTaEVBSDRGak1BOEctZXU2cnFxT3NBM1l2Q1R2NU9KR25CRG9wZDFXZlJCS1kyZDFtMDYwa2FjblhnMm5Ib2EyUVN3LWh1Sk82NXNpYmFTVS1RdjNpY2FpU29odXgxVXN1YzdSMG9VS2x3dEdiOEZCTXQ0Q01UUDNoSm5fQXlhRHlITHV4eVphNC1nNVNqMVEtVzZsQ2I1b2FBNWJTQXJmcVZTR1g2RndLaEdWcFlTSVVWeDRNUUJjaEdoTGRZbk5YTzBSaHNNNHRwYVBHOS01Zw?oc=5",
-          "publishedAt": "2026-12-27T11:09:56+00:00"
+          "name": "Business Standard",
+          "title": "Angel One says tech charts signal caution for Nifty 50; recommends 3 stocks - Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNb0xHUU1IRnE0em81VDdwc3B0MWlETUtmeFkwVFlGMjFxaUFpTm9QWnJzYWxGRy0tajZ1NEUxOVN1Ni1Kc1Rta2g1TGxUOU9XSXU2UUVuUmFqcHhDc3dkWmZkRG01enVWUHZmTHdKbElEU204M055SWk1b1o0ZUR2WVhFaUhnUk16dnI2cGVwN081QlRBbWZxNDQ2aHY0aS1pS1ptS2RxNzlyQ1JNcmVBNzY2aTBUQktTdDZNQmFMeGhtVkFMd29pejE4eDRyMlJhRFR5MHlVV2bSAd4BQVVfeXFMT09TWC1TT25GTnRmczA1dVVGMUU2cnJvV2hwQXB1YTJCb0dHbTdkMjFIRmc2TTZSNGxaMk5JSk1kREZTckh5VngydS1qQjEybV9BZ1ZSVmRYbW9DZTNfbFBQOHpIeTVTRzl4RDhyMzkzYVpCZzdWeS1vanFFT2RHR3NlYWR3ZExyaTNpNUp5S2FWVWhZYkxGUEljd2hGSXNpNmkxcnM3bm9TTl9kQkF6MG16MWlCaWNnOHlpeEdEVXZOTC1pNWN6TVJibFk2Ul9CRk5GMy1MSkd1aHROTWZR?oc=5",
+          "publishedAt": "2026-12-28T02:24:33+00:00"
         },
         {
-          "name": "informeia.com",
-          "title": "Rs 13,805 Crore FII Selling Drags Sensex, Nifty Down 1.7% - informeia.com",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ZR1RrSWtyRHE3UFpuc0JRNHhvSGJpOUpkY1d5YnE0Y0dPeDFvU0Jnc0cwVVJSbFJDME1rR3k1TFJWenVRZmtBZjFpR25KMlZQOWNYaFR0WFpwYS01M3FjMw?oc=5",
-          "publishedAt": "2026-12-27T09:07:50+00:00"
+          "name": "Dalal Street Investment Journal",
+          "title": "GIFT Nifty Signals Higher Opening; November IIP Data and December 29 Expiry in Focus - Dalal Street Investment Journal",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbW9YQWFqbGtBSUgtRWdyb0x3Vlh2ckJCb2ZQTmMwV2xQMXZpbkpYVUtjSTg0aE94VjRTTnhDMURmNlpTNEk4RFJFdG5xVVNFYUgxRjFmSm5XTmpsZUpvcDZKeE1SamNXWEpuRVhaOG1pM1U0S1U4ZFJrU2F1ODg5VGJMdklEeGFYSVlmQkJiaEx0cmR1d3UtQm1BZHdGRGlQRmdIeS1Ydjc5MFNvU3VfaDJldkcyQ2lnSnZueFdSSmJqdTNTX3BhZWNCWTI?oc=5",
+          "publishedAt": "2026-12-28T02:21:12+00:00"
         }
       ],
       "evidenceCount": 7
