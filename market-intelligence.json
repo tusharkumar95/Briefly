@@ -1,48 +1,60 @@
 {
-  "updated": "2026-12-29T13:58:21.788129+00:00",
+  "updated": "2026-12-29T21:34:11.366585+00:00",
   "engine": "Briefly Markets Intelligence v1",
   "policy": "Index direction comes from market data; causal drivers are stated only when collected sources explicitly connect them to the same-direction final move. Otherwise items are labeled context.",
   "markets": {
     "Canada": {
       "label": "Canada",
-      "headline": "S&P/TSX Composite rose 0.53%",
+      "headline": "TSX closes higher as energy gains",
       "direction": "up",
-      "move": "S&P/TSX Composite +0.53%",
-      "why": "Same-day market coverage explicitly linked the final move to: Bullish Momentum Builds; Technology and Healthcare Stocks Fuel Holiday Rally.",
+      "move": "S&P/TSX Composite +0.21%",
+      "why": "Energy sector stocks rose, providing the primary lift that pushed the S&P/TSX Composite higher at the close.",
       "drivers": [
+        {
+          "label": "energy gains",
+          "detail": "marketscreener.com explicitly links the same-direction market move to this factor in its market headline.",
+          "kind": "driver"
+        },
         {
           "label": "Bullish Momentum Builds",
           "detail": "kalkine.ca explicitly links the same-direction market move to this factor in its market headline.",
           "kind": "driver"
         },
         {
-          "label": "Technology and Healthcare Stocks Fuel Holiday Rally",
-          "detail": "kalkine.ca explicitly links the same-direction market move to this factor in its market headline.",
+          "label": "Energy sector gains",
+          "detail": "Energy stocks advanced, directly cited as the reason for the higher close.",
           "kind": "driver"
+        },
+        {
+          "label": "Bullish market sentiment",
+          "detail": "General bullish momentum noted earlier in the day, but not directly linked to the final move.",
+          "kind": "context"
         }
       ],
-      "sectors": [],
-      "confidence": "medium",
+      "sectors": [
+        "Energy"
+      ],
+      "confidence": "high",
       "primaryIndex": {
         "symbol": "^GSPTSE",
         "name": "S&P/TSX Composite",
-        "price": 35460.3,
-        "previousClose": 35274.8,
-        "change": 185.5,
-        "changePct": 0.53,
+        "price": 35533.16,
+        "previousClose": 35460.3,
+        "change": 72.86,
+        "changePct": 0.21,
         "currency": "CAD",
         "exchange": "TSI",
         "timezone": "America/Toronto",
-        "asOf": "2026-12-24T18:20:01+00:00",
+        "asOf": "2026-12-29T21:20:01+00:00",
         "source": "Yahoo Finance daily chart feed"
       },
       "secondaryIndex": null,
       "sources": [
         {
-          "name": "Simply Wall St",
-          "title": "Canadian Stock Market Today: TSX Futures Edge Lower On US Auto Tariff Risk - Simply Wall St",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNcnh5bDlFbVZDMF9pWWVMUmdIek9IeTd0NENSUjRpdkFBM2RhNWR2UXM0NElFVzFqNTYwMnNMNlhjRHR3WVlSdjBwdWwwVGFNQXh2OHhtM1U3d0Vkay1saGM3ZExxbWJXZ1cyZXl0Q3FUVE4tMnRCS1BpTTc5VnV6Y3RFZ3FDVTVUZE8tTlI5T1FacUtHaG5IYWxlUEVhSzBxNFFFc0tDZGpMUjlITnljREVqem1GMGNPSThlUEFFVXV0Smw5R3VaRVBhTXRNX18tcU4yc2I3SU1xUmJDMV9xcXlIYW3SAeoBQVVfeXFMUHpqa0psQ29VdzM0NXJETEo1QmNiZ0NPSkpfYUFTVHVaY0czbkRyRXlEdDJJa2VEZEw3WVJETmJIT1ZISnFvQ0xfZEVFVkhtVFprektXYkhtcm5SWVZSYWxfb3l6S3I3aUIxeDREWWlQVHBuWTNQTDF0elQ5RkpEUU04RlZzbm0xUUt0LWlzWVJ3LTZDUTVhMlhXYTh2NTVkZjZIaDNCbkFkYTBQNDdyenVNYVE0TFAzaEVlUmhoQlVXV2dUaTl0ODJzNWVLTTg1cHdOaWppTFppVkNPWmJNbjdvMWduTFZnZ3ZR?oc=5",
-          "publishedAt": "2026-12-29T13:07:57+00:00"
+          "name": "marketscreener.com",
+          "title": "TSX closes higher as energy gains - marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeGNLT3ZhWGo3bGpSMWVvdEJvSlI0REhvN1RHMkVLM2JCcWtTZWREZFhzMjUxNzZGVFRRVFFHYzI2amQtUzlYZGlmM1Nkc0ZwMXVjb3hvZ1RDVF96RWppdnhjYTd4VVgzeW54RzFVRzctNVhGTk1Lb1BpM1U5S2Q3REdiZ1I5SXZJVlAxdU5icw?oc=5",
+          "publishedAt": "2026-12-29T21:26:22+00:00"
         },
         {
           "name": "kalkine.ca",
@@ -51,59 +63,54 @@
           "publishedAt": "2026-12-29T13:06:00+00:00"
         },
         {
-          "name": "kalkine.ca",
-          "title": "TSX Climbs to Two-Week High as Technology and Healthcare Stocks Fuel Holiday Rally - kalkine.ca",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObFZtWVA0R29fVG1Wc2xwaWJsNVU3V1NUZ2didFJFTnBuM3JPaVVmTDJWVHBXTGlUUFVGZzJ0UGhsNElKaVVnRmpobXEtNDMwOV9xd096cnotYkhUWEtwV3ZVRmoyRjdKdlpKZW9LUkdLOURZM1VaRDJienNYVTktOTU0enktZEVMdGcxZnRZTVNyd2E3aVNTUGU5NnEzR3BMSE9NQVg3cTVWbnJqYnhPS0x2X0UtQkJ0?oc=5",
-          "publishedAt": "2026-12-29T12:31:39+00:00"
-        },
-        {
-          "name": "kalkine.ca",
-          "title": "Why TSX:BOIL lost ground on the TSX: Beyond Oil sank to a 52-week low as it closed a C$12.7 million placement - kalkine.ca",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNHp3NGJBSGR2NERpMmVXUDgxU0tDNjdoMzJKcTFNbk95SGVYMHdnNDVUVUxRYkowbkE4S0oxbklMejE0NF9kSzJlX014NEVDUTNZaTh5WTlVdEtFSWhIbmdlWTRtZUlkSWQzRFNZaUNIYUtRTHdUM3JabVl6em9TN3JTTHFvaGhDTlRiQ0J0bDFacGlKa3hfeVRYRDhBdzZIb0N1dXdlVGZXZ2xxRGhsa1V3ajhQcTgwTzUxUVlDWlI4cnJJLWxsUWpaM3dkYkFtWVlQbjdqb0Q?oc=5",
-          "publishedAt": "2026-12-29T09:23:00+00:00"
-        },
-        {
-          "name": "kalkine.ca",
-          "title": "Why TSX:MDA slid on the S&P/TSX Composite: the space-tech stock bucked a broad Christmas Eve rally in thin holiday trade - kalkine.ca",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQzMzbjJac0NyNEQ2Y2l1aU1ZRm9pUEFxOS01NHFGQ05oR1huOW5QLTZsQzRxU1NrOW05TVhuNWNMVkl3d2FjX2NKZlhBUjlXNWVQVk5Oa2F3NnY5WTJoZFJOUHc0UE1fX0hhYmxMUXpybFNpTHBvamN1TjREcFZJLVFEYUVOb015Q3YzR0hQVGp6dnJMQncwOWZCN0tjWi14cG5OajJaOUhlR21CMVIwbktCS2xwRFo2YUYyeTBvZzJZX0puQ0xMRXI3cGQ0eDgwNHAyckl3bmlhU2otZi03aURCeTNXUQ?oc=5",
-          "publishedAt": "2026-12-29T09:23:00+00:00"
+          "name": "The Motley Fool Canada",
+          "title": "TSX Today: Suncor Stock Inches Closer to $100 Even as Oil Prices Slide Below US$80 - The Motley Fool Canada",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPY1A5THhlNzlBbFM1U3ZneEJjMlFnb2VSVFd6YkNiZU5IVFM0cDRRV0VmRkdKYkoyRlRRRmZNZHg4YndqeW1OZ3MzMFN3UVJacVJ0RXRfZmk1TGo1SXpjWTJpSWFUT3I5VkVnVTA0cGE2UFVwNjZfaTVXZTVadzBTNEZ5NXItNXdHbUtNOGFkeW1Ud2Fld05lZ25hYjlZelRnMkxndW52ZEw4ZGZVYnpyYw?oc=5",
+          "publishedAt": "2026-12-29T17:00:00+00:00"
         },
         {
           "name": "Kalkine Media",
-          "title": "Constellation Software (TSX:CSU) Acquisition Economics Matter As Capital Tightens - Kalkine Media",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUUpFc1BaTk5wV3VyWlY0emxxQjdDVnZHVnkta2JRVmZ4UTZFY0ZFcDZYN2MtdG41VkVYSWx1M243LUktblJnbjQ4VjZuOHhSSldrWGtzUFk2dmpiSFFqS1V6aDM0S0xCcWQ0VDRveFM5c0c2bzJjaTFrbXFrcTRoZkRVNmpEQU10Q2Fwai1YTWlLZFJ4YmRhcHRxRFpSWElURXRsSFJmTkt4OTlXSE1VdDRRWDdLaFlCSU9uekVQREdjQQ?oc=5",
-          "publishedAt": "2026-12-29T11:44:00+00:00"
+          "title": "S&P/TSX Composite Index Morning Wrap 29-12-2026: Oil Up, Metals Firm, What Next? - Kalkine Media",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMnM4a0hDNFpBRVdqeDZfci1odGU0U3dKRm1XVzZ5SV9QNmQzSXg2TzM3cW9GVVBUNDFJZUl4RERUUnFuYnJ4Zzhab0pRYy1fcC1Gc0NEWVkwc25DNTBqaGg4V3FESmNscGZENEwyeXVWN2NjNU94MVdrZGg2bXR0Qjg5VFMzRzBRdDgzR2trZTRfWUJ2b0oyWm9BV1d2VHdnRkNBdlNfWWZjcFhFMTNfcjNZb3RieU9HQ2tsdQ?oc=5",
+          "publishedAt": "2026-12-29T16:05:00+00:00"
+        },
+        {
+          "name": "Kalkine Media",
+          "title": "Seabridge Gold (TSX:SEA) Deposit Scale Meets Long Development Path - Kalkine Media",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNLUdqa0NMVEwyV0xMVGx2dDVHaXdPZkdib2s3ZGFUU1dvVHJOZjIyMWt4RktMb2hQbWUtbFh6WFNmcXZ2LXg1QUM0ZExYeE5LSGE1SUFxUWVkSlhsU1E2d0tLdUtFSmNwbWhlYzNPVE4tTVlyOGo4a1diTmpkVXZJbGVrV0NCLWxoaDAwb2EzYUFkWmxtQV92c2lMZUw1TldkQnhKM3ZB?oc=5",
+          "publishedAt": "2026-12-29T13:28:00+00:00"
+        },
+        {
+          "name": "Kalkine Media",
+          "title": "Suncor (TSX:SU) Integrated Refining Moderates A Changing Crude Signal - Kalkine Media",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNR3FwTC1TdEVSaFJLWXZfZUVBeHFxUTl3YVNGQURiT2ZEczRldVZFVlhrT0Rnc2x2ajBNbC1wYlYtWGFXWlU0d0I4cWxDak5zMzFSZHV6YThYU1R3SENQeFlSRXhWY3ZqaWw5ZHA3a21MOFFtQnRtcVhMWS12WmpUSS0wMV9femx1d2VYX0NXdTRNRU0zZ2ZEX2Y0cXl2enNuRE9uYV9hZ3B0VUNfV0E?oc=5",
+          "publishedAt": "2026-12-29T13:28:00+00:00"
         }
       ],
       "evidenceCount": 7
     },
     "India": {
       "label": "India",
-      "headline": "Nifty 50 fell 0.46%",
-      "direction": "down",
-      "move": "Nifty 50 -0.46%",
-      "why": "Same-day market coverage explicitly linked the final move to: Selling Hits Banking and IT Stocks; rising crude and rupee depreciation drag markets.",
+      "headline": "Nifty 50 rose 0.44%",
+      "direction": "up",
+      "move": "Nifty 50 +0.44%",
+      "why": "Same-day market coverage explicitly linked the final move to: GIFT Nifty signals gains.",
       "drivers": [
         {
-          "label": "Selling Hits Banking and IT Stocks",
-          "detail": "Kotak Neo explicitly links the same-direction market move to this factor in its market headline.",
-          "kind": "driver"
-        },
-        {
-          "label": "rising crude and rupee depreciation drag markets",
-          "detail": "The Tribune explicitly links the same-direction market move to this factor in its market headline.",
+          "label": "GIFT Nifty signals gains",
+          "detail": "The Economic Times explicitly links the same-direction market move to this factor in its market headline.",
           "kind": "driver"
         }
       ],
       "sectors": [],
-      "confidence": "medium",
+      "confidence": "low",
       "primaryIndex": {
         "symbol": "^NSEI",
         "name": "Nifty 50",
-        "price": 25274.85,
-        "previousClose": 25390.65,
-        "change": -115.8,
-        "changePct": -0.46,
+        "price": 25390.65,
+        "previousClose": 25280.4,
+        "change": 110.25,
+        "changePct": 0.44,
         "currency": "INR",
         "exchange": "NSI",
         "timezone": "Asia/Kolkata",
@@ -113,10 +120,10 @@
       "secondaryIndex": {
         "symbol": "^BSESN",
         "name": "Sensex",
-        "price": 81906.22,
-        "previousClose": 82519.08,
-        "change": -612.86,
-        "changePct": -0.74,
+        "price": 82519.08,
+        "previousClose": 82179.2,
+        "change": 339.88,
+        "changePct": 0.41,
         "currency": "INR",
         "exchange": "BSE",
         "timezone": "Asia/Kolkata",
@@ -124,6 +131,24 @@
         "source": "Yahoo Finance daily chart feed"
       },
       "sources": [
+        {
+          "name": "The Economic Times",
+          "title": "D-Street poised for positive start as GIFT Nifty signals gains - The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcnVWZjdTaXczaXVCYnFjbG53MlhDNHJhbkF0Z2w4WXNJYWc4aGFTS0hVREhnYThVRVlPWlQ0NE9lcUFvOFpxNXUwZXNRZl9EalpQa2xEZWIwdnJQWUU4d0tKdHVaVHliNlY2enhIUnZHSDJBUHJkV1RHcmlCN0NjeVV3bnR1cU5idF8tNzZYWWpHWTFCeEhjTFFaVGhYYVF6d0Y5c0hHR0tva0prNlRPWGFPNC1lbzYwazNSMTROR1VBRE9aQnhRT0sxeFZ2Tm9pemfSAdcBQVVfeXFMUEJ0czB2ekp6QmkwNlhuNUpUbEI4d3NKZF9xTGd4VE15SWFOZTN0Y0R3bGFKUlpFclYxemhLV1BZTmJfZmhGZm9qYkVpVk5xRDNEVF9OWmh0bndNSmlQc1RNSnlidFo3LU4yRVp4aHZOOFN4ZzFaQ1NrZlU4QlphcG1lYzZaY2dsdWltOXJKYmp4SkFDSTRNY0ZfZnNaeDUyQnNOeThVRmNfd2dEdEVZZHN0cWNLY0FzY01wZEVMZ3JiTl9PU1FMdUFVVjBpZ3hXTW1CMTl3eGM?oc=5",
+          "publishedAt": "2026-12-29T01:36:59+00:00"
+        },
+        {
+          "name": "INDIA New England News",
+          "title": "Sensex Falls 673 Points, Nifty Slips Below 25,750 as IT and Metal Stocks Slide - INDIA New England News",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbno5SVZsWVJMaW5ON0NXN3R4SzdGOUsyajRqRkFKOEZxTjJTTkk1eFdKd3gxelJmS0R1eVYzbzFyWmJNVFhpR2FvSkEwNkxMT0w3ckhianRobVJWZTVPNWN0Tk9zLUV3ajQyRzhkN0RWc3RqeWZwdGhFMFJ3NFh2dkVFYnVmOWFZcTNINGxFRm9td2NvRFlOM01pcGk2UmtmVW1YTlRBcEg?oc=5",
+          "publishedAt": "2026-12-29T15:23:29+00:00"
+        },
+        {
+          "name": "Tekedia",
+          "title": "Indian Stocks Recover From Early Losses as Nifty, Sensex Gain, Rupee Suffers Sharpest Drop Since July - Tekedia",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVF8ySElQTzFYeTJUV1BfYklBVVFzd0RyUmdzMXVmbVFMeE52aHVQaUFDdnJvbkxGZDhJYjhkeDlMa1ZzUVQzMEFpWmtKTG0tRVExRzl4aTNELVNHa09rV2ViTzB5R1lVQTFlTTJTX0xGT3kzNF83NktOai1UMkdnVHc3bUJ2OE80WHZPNzFpUXJhYUtFZllOVWI5UHVRcHVxNTNzb0M0NlBpMkZWSHZCTDdnSFpobzhXSldtVEZsUVhFUQ?oc=5",
+          "publishedAt": "2026-12-29T12:57:10+00:00"
+        },
         {
           "name": "Goa Chronicle",
           "title": "Sensex falls 337 points, Nifty ends below 25,300 as crude prices climb - Goa Chronicle",
@@ -137,28 +162,10 @@
           "publishedAt": "2026-12-29T11:49:10+00:00"
         },
         {
-          "name": "The Tribune",
-          "title": "Sensex closes 337 points down, Nifty falls 0.46% as rising crude and rupee depreciation drag markets - The Tribune",
-          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNUldjbUIyeG9Ba3JtQ1ZMX050MExMcGdUbVN4S0JoS1RKQWtmaGdCRjBDaW9IYktiNXpvRVg5QVptM1l5MXZjVTlad2F5NEt2UFdjekdlRVdzYnpZX2JYLWxFeGpxQ3JxSmVuNnR0T21xUUVWbkI4UGJUSjlsRGhoT3RJVVBHeUlvOHFLZ1R0RUQ0dkdnX3BNVng4V2MxanBvd2phMHNpSjNjcUFodHBTV0xOTklKVzVSWklYWjY4MlpWbm1xOVVibEh2SmFwLWl3M3otWTJrMVdTa1RocEJKUlBPTFhhWUZQT1lKZ0hmMjBOR05vSkdtclpB0gH6AUFVX3lxTE1SV2NtQjJ4b0Frcm1DVkxfTnQwTExwZ1RtU3hLQmhLVEpBa2ZoZ0JGMENpb0hiS2I1em9FWDlBWm0zWXkxdmNVOVp3YXk0S3ZQV2N6R2VFV3NiellfYlgtbEV4anFDcnFKZW42dHRPbXFRRVZuQjhQYlRKOWxEaGhPdElVUEd5SW84cUtnVHRFRDR2R2dfcE1WeDhXYzFqcG93amEwc2lKM2NxQWh0cFNXTE5OSUpXNVJaSVhaNjgyWlZubXE5VWJsSHZKYXAtaXczei1ZMmsxV1NrVGhwQkpSUE9MWGFZRlBPWUpnSGYyME5HTm9KR21yWkE?oc=5",
-          "publishedAt": "2026-12-29T10:27:29+00:00"
-        },
-        {
-          "name": "The Economic Times",
-          "title": "D-Street poised for positive start as GIFT Nifty signals gains - The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcnVWZjdTaXczaXVCYnFjbG53MlhDNHJhbkF0Z2w4WXNJYWc4aGFTS0hVREhnYThVRVlPWlQ0NE9lcUFvOFpxNXUwZXNRZl9EalpQa2xEZWIwdnJQWUU4d0tKdHVaVHliNlY2enhIUnZHSDJBUHJkV1RHcmlCN0NjeVV3bnR1cU5idF8tNzZYWWpHWTFCeEhjTFFaVGhYYVF6d0Y5c0hHR0tva0prNlRPWGFPNC1lbzYwazNSMTROR1VBRE9aQnhRT0sxeFZ2Tm9pemfSAdcBQVVfeXFMUEJ0czB2ekp6QmkwNlhuNUpUbEI4d3NKZF9xTGd4VE15SWFOZTN0Y0R3bGFKUlpFclYxemhLV1BZTmJfZmhGZm9qYkVpVk5xRDNEVF9OWmh0bndNSmlQc1RNSnlidFo3LU4yRVp4aHZOOFN4ZzFaQ1NrZlU4QlphcG1lYzZaY2dsdWltOXJKYmp4SkFDSTRNY0ZfZnNaeDUyQnNOeThVRmNfd2dEdEVZZHN0cWNLY0FzY01wZEVMZ3JiTl9PU1FMdUFVVjBpZ3hXTW1CMTl3eGM?oc=5",
-          "publishedAt": "2026-12-29T01:36:59+00:00"
-        },
-        {
-          "name": "Goa Chronicle",
-          "title": "Sensex and Nifty reverse early losses as Indian shares end higher - Goa Chronicle",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbURlVEJ4NTdXRTZWME5nV0JXYk1Cbkh1YUNqaWJaaktRaFhyalJfU0dKRllrNlZ5ZXlCSUUtV3ZheU1lZVBLZnFJZzVkSlh2TTRXVUxJZEpsUHBsTS04SUNHWHdrS0tNdUQtMU50d0tjS25xSnpnUTg2MEdLei1mam1XU242WW4tMXM5UjY0ZUdva0VoX1E?oc=5",
-          "publishedAt": "2026-12-29T05:27:37+00:00"
-        },
-        {
-          "name": "theopenpress.in",
-          "title": "Stock Market Today: Sensex Falls, Nifty Slips Below 25,350; IT, FMCG and Metal Stocks Under Pressure - theopenpress.in",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcndfWUxUWi1SZXZmUDRpYUpvY19uSEFIcDQ0UkxEUXZqRG9DTDBjdFFQWmhhVU83dGNKQUoxMWJZTjk5UlFKdnZ1RHdwLTBNbW1DU1FMQ3FYYTJSeVNIamVOaVgtREVFTWRtcktpeFZEdTNiZGZOd0JMejZweVptLUxKQW8wY0FpZWdQTWEza25LRkEzQ3Zz?oc=5",
-          "publishedAt": "2026-12-29T03:54:00+00:00"
+          "name": "PrimeXBT",
+          "title": "Nifty 50 Falls 0.67% to One-Month Low as Indian Stocks Close Lower - PrimeXBT",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQlhud2IxaXcyTjdldC15OEVBX29uS20xUF9sTEdNSkJEUUVDSTRWNF8wWTgzUE90dlEzd2dIY1hlU1EwVGlIb3pzMC16R1JWWTlsTnhnZlQ5LWhra3U3YW1zZ0tkaTZVSXVmQU9SRGI3eU1NMFZQcjhnQzBxMHdaTW9xelhPUng0M2tCbWh5emNHUlB6Y3p3?oc=5",
+          "publishedAt": "2026-12-29T11:02:19+00:00"
         }
       ],
       "evidenceCount": 7
