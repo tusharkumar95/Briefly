@@ -1,55 +1,91 @@
 {
-  "updated": "2026-12-29T02:26:44.141950+00:00",
+  "updated": "2026-12-29T11:05:21.128922+00:00",
   "engine": "Briefly Intelligence v2",
   "editor": "Jarvis verified when evidence supports it; source-backed fallback otherwise",
   "windowHours": 24,
   "coverage": {
-    "rawCandidates": 73,
+    "rawCandidates": 74,
     "nonNoiseCandidates": 73,
     "officialOrPrimaryCandidates": 8,
-    "enrichedCandidates": 70,
-    "readableCandidates": 44,
+    "enrichedCandidates": 71,
+    "readableCandidates": 45,
     "eventClusters": 44,
-    "materialEvents": 26,
-    "selectedEvents": 8,
-    "seededStories": 7,
+    "materialEvents": 25,
+    "selectedEvents": 6,
+    "seededStories": 5,
     "corroboratedStories": 3,
     "addedCorroboratingSources": 4
   },
   "stories": [
     {
-      "id": "15122ebcdd50e1",
-      "cat": "Canada",
-      "icon": "🇨🇦",
+      "id": "0e8249afe7d829",
+      "cat": "World",
+      "icon": "🌍",
       "categories": [
-        "Canada"
+        "World"
       ],
-      "title": "Canadian Blood Services urges walk-ins amid cyberattack online bookings outage",
-      "publishedAt": "2026-12-28T20:51:58+00:00",
-      "importanceScore": 14.0,
+      "title": "UN warns of civilian casualties as fighting escalates near Sudan‑Ethiopia border",
+      "publishedAt": "2026-12-29T05:11:42+00:00",
+      "importanceScore": 14.1,
+      "sourceCount": 1,
+      "source": "feeds.bbci.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+      "summary": "The United Nations said it had received alarming reports of civilian casualties and thousands of people fleeing fighting in Sudan’s Gedaref state, near the Ethiopian border. The Sudanese army says it is battling Rapid Support Forces fighters who crossed into Sudan from Ethiopia, prompting Sudan to recall its ambassador and declare Ethiopia an aggressor, a charge Ethiopia denies. The war, which began in April 2023, has already caused thousands of deaths and displaced millions.",
+      "why": "The escalation could deepen an already severe humanitarian crisis affecting millions.",
+      "confidence": "high",
+      "verified": true,
+      "editor": "Jarvis",
+      "sources": [
+        {
+          "name": "feeds.bbci.co.uk",
+          "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-29T05:11:42+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-29T05:11:42+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-29T11:05:21.128922+00:00",
+      "sourceQuality": "tier-1",
+      "trustedSourceCount": 1,
+      "primarySourceCount": 0,
+      "verificationScope": "strong-source-or-corroborated",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
+    },
+    {
+      "id": "85edc50278b26d",
+      "cat": "Indian Markets",
+      "icon": "IN",
+      "categories": [
+        "Indian Markets"
+      ],
+      "title": "Higher US yields, oil drag India bonds in muted trade",
+      "publishedAt": "2026-12-29T05:06:07+00:00",
+      "importanceScore": 13.0,
       "sourceCount": 2,
-      "source": "globalnews.ca",
-      "url": "https://globalnews.ca/news/12208438/canadian-blood-services-walk-in-donors-needed-cybersecurity-incident/",
-      "summary": "Canadian Blood Services is issuing an urgent, nationwide call for walk-in donors after it was hit with a cybersecurity incident that took down its online appointment booking service. 21, the organization says it experienced a cybersecurity incident that prompted it to take several systems offline, including appointment bookings.",
-      "why": "This matters because it could affect Canada’s economy, major industries, investment, jobs or household costs.",
+      "source": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/higher-us-yields-oil-drag-india-bonds-in-muted-trade/articleshow/137128180.cms",
+      "summary": "Union Bank of India is preparing to raise 100 billion rupees through infrastructure bonds next month, building on a previous 70-billion-rupee issue that offered a 7.94% annual coupon. Brent and 10-year US yields climbed, lifting the 2036 benchmark to 7.2843%.",
+      "why": "RBI action or currency-market developments can affect rupee volatility, hedging costs and foreign-exchange conditions for businesses and investors.",
       "confidence": "low",
       "verified": false,
       "editor": "Source-backed fallback",
       "sources": [
         {
-          "name": "globalnews.ca",
-          "url": "https://globalnews.ca/news/12208438/canadian-blood-services-walk-in-donors-needed-cybersecurity-incident/",
-          "publishedAt": "2026-12-28T20:51:58+00:00"
+          "name": "economictimes.indiatimes.com",
+          "url": "https://economictimes.indiatimes.com/markets/bonds/higher-us-yields-oil-drag-india-bonds-in-muted-trade/articleshow/137128180.cms",
+          "publishedAt": "2026-12-29T05:06:07+00:00"
         },
         {
-          "name": "Global News",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQTQyZWJtRVVmVUFXbDk0RFlrNExyTVpURF81VXJHbEUyNmFxQTJqTVdLZHJrblFnVUEza2xDNXI5TVYtT016ZTFydk5OUVlOc25xcGxKMEVmY3NFMjRfaW50VmwxT3F2TEhPU21XWWEwNUdTZFBnLVhsMHhxbkZZQVZVbkxlNVA4VGJ0Q1B4RmctNjktRExTTno4Q0hjdTNaQXRRdXZCTHQ?oc=5",
-          "publishedAt": "2026-12-28T20:51:58+00:00"
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSTVGUGRtU2xka05IcUpmd1k4OGRkNHVTTnRaRlJTdFhEM2VFc1ZpSG5XOUNjaHFydGdlX2pJTlgyOGlydFFVMFpRN19keUpSd19jWEt3T1JYUENvT3ctYUVESkRpbUY5QXJyc3FRV21XTzktWFNUQXlIdHNsR21sczBJekFkd3lYcHpZZFctZFMtSFFvZVJxWG1mSGRobVVoUTM3ZnQxdi1EM0I3YndsbnF3aV9QU2l3V2w2OGRRWQ?oc=5",
+          "publishedAt": "2026-12-29T04:47:00+00:00"
         }
       ],
-      "firstSeen": "2026-12-28T20:51:58+00:00",
+      "firstSeen": "2026-12-29T05:06:07+00:00",
       "status": "New",
-      "lastChecked": "2026-12-29T02:26:44.141950+00:00",
+      "lastChecked": "2026-12-29T11:05:21.128922+00:00",
       "corroborated": true,
       "corroboratingSourcesAdded": 1,
       "sourceQuality": "tier-2",
@@ -61,98 +97,40 @@
       "lifecycle": "New"
     },
     {
-      "id": "71bc81954b03cf",
-      "cat": "World",
-      "icon": "🌍",
+      "id": "864f8e3b300b1e",
+      "cat": "Indian Markets",
+      "icon": "IN",
       "categories": [
-        "World"
+        "Indian Markets"
       ],
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "publishedAt": "2026-12-28T08:29:23+00:00",
-      "importanceScore": 13.9,
-      "sourceCount": 3,
-      "source": "feeds.bbci.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "summary": "US President Donald Trump has said he will not sign a bill that would put tighter limits on AI chip exports, calling it \"not necessary\" and arguing that it would do \"serious damage\" to the US-China relationship. Trump's Sunday announcement marks a reversal from his position earlier this week, when he said he would sign the legislation Congress passed in December.",
-      "why": "Trade developments can affect currencies, business costs, market access and the external balance of the economies involved.",
-      "confidence": "low",
-      "verified": false,
-      "editor": "Source-backed fallback",
-      "sources": [
-        {
-          "name": "feeds.bbci.co.uk",
-          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-28T08:29:23+00:00"
-        },
-        {
-          "name": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWUzdCd2ZGSlhhOUhpOFB2ZGNTWnlEWmwtalZUcEdVU0xlb0xoT2NFcVR1Uy1wUEZuUHBVX1lldDFvdUFtbl9LX01SRUtHWnItVXhmNEV3Qnhjd2s?oc=5",
-          "publishedAt": "2026-12-28T08:29:23+00:00"
-        },
-        {
-          "name": "Saudi Gazette",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWTgtOFNwcE0wSWRpUlgyLUlNX1ROMWRMSWptREVhbElsOHVwREhmYkFRN2Z3WUNOcnN6VC1kWU9mVnJrc054THdleVJqTEpSdkEtT2VydE5KQWVvWS11ZnE4dFA2WVh1eXJhS0JJMnlyR3c5bWFFWGZGTDJjZ2tmbFJ5OTREYUk2bFFKQmtOdTcyeHR3SmIwMkZRWURlZS02YThPSkhBY08yVUQ5clZDRDN3SWl4TklHX29PemlBZkY?oc=5",
-          "publishedAt": "2026-12-28T03:27:00+00:00"
-        }
-      ],
-      "firstSeen": "2026-12-28T07:07:03+00:00",
-      "status": "Updated",
-      "lastChecked": "2026-12-29T02:26:44.141950+00:00",
-      "corroborated": true,
-      "corroboratingSourcesAdded": 2,
-      "sourceQuality": "tier-1",
-      "trustedSourceCount": 2,
-      "primarySourceCount": 0,
-      "verificationScope": "source-backed",
-      "previousTitle": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "previousSummary": "US President Donald Trump has said he will not sign a bill that would put tighter limits on AI chip exports, calling it \"not necessary\" and arguing that it would do \"serious damage\" to the US-China relationship. Trump's Sunday announcement marks a reversal from his position earlier this week, when he said he would sign the legislation Congress passed in December.",
-      "previousPublishedAt": "2026-12-28T08:29:23+00:00",
-      "previousSourceCount": 3,
-      "previousImportanceScore": 14.9,
-      "changed": false,
-      "change": "No material change since the previous brief.",
-      "lifecycle": "Continuing"
-    },
-    {
-      "id": "92e0e218c4ed0b",
-      "cat": "India",
-      "icon": "🇮🇳",
-      "categories": [
-        "India"
-      ],
-      "title": "Donald Trump threw tariffs, visa hurdles and tantrums at India. Then came the trade deal",
-      "publishedAt": "2026-12-28T06:39:12+00:00",
-      "importanceScore": 11.3,
+      "title": "FIIs favourite! IT among 10 sectors that attracted foreign money in CY26",
+      "publishedAt": "2026-12-29T10:30:34+00:00",
+      "importanceScore": 12.3,
       "sourceCount": 1,
       "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/donald-trump-threw-tariffs-visa-hurdles-and-tantrums-at-india-then-came-the-trade-deal/articleshow/137099655.cms",
-      "summary": "Today, he is running one of most successful car rental services for VIP clients To heal from a ‘bad breakup’, Texas nurse Aidan Albidrez climbed the Rockies’ highest peak for solace; a frozen phone in a snowstorm left him lost for 26 hours before a dramatic rescue",
-      "why": "Trade developments can affect currencies, business costs, market access and the external balance of the economies involved.",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/fiis-favourite-it-among-10-sectors-that-attracted-foreign-money-in-cy26/slideshow/137137159.cms",
+      "summary": "Foreign institutional investors (FIIs) invested in nearly 10 sectors in the current calendar year so far, with seven sectors attracting inflows of over Rs 1,000 crore. (December data is available till December 15.) Consumer Services attracted the highest FII investment in the current calendar year so far, with net inflows of Rs 19,591 crore.",
+      "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
       "confidence": "low",
       "verified": false,
       "editor": "Source-backed fallback",
       "sources": [
         {
           "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/donald-trump-threw-tariffs-visa-hurdles-and-tantrums-at-india-then-came-the-trade-deal/articleshow/137099655.cms",
-          "publishedAt": "2026-12-28T06:39:12+00:00"
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/fiis-favourite-it-among-10-sectors-that-attracted-foreign-money-in-cy26/slideshow/137137159.cms",
+          "publishedAt": "2026-12-29T10:30:34+00:00"
         }
       ],
-      "firstSeen": "2026-12-28T06:39:12+00:00",
-      "status": "Updated",
-      "lastChecked": "2026-12-29T02:26:44.141950+00:00",
+      "firstSeen": "2026-12-29T10:30:34+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-29T11:05:21.128922+00:00",
       "sourceQuality": "tier-2",
       "trustedSourceCount": 0,
       "primarySourceCount": 0,
       "verificationScope": "source-backed",
-      "previousTitle": "Donald Trump threw tariffs, visa hurdles and tantrums at India. Then came the trade deal",
-      "previousSummary": "Today, he is running one of most successful car rental services for VIP clients To heal from a ‘bad breakup’, Texas nurse Aidan Albidrez climbed the Rockies’ highest peak for solace; a frozen phone in a snowstorm left him lost for 26 hours before a dramatic rescue",
-      "previousPublishedAt": "2026-12-28T06:39:12+00:00",
-      "previousSourceCount": 1,
-      "previousImportanceScore": 11.3,
-      "changed": false,
-      "change": "No material change since the previous brief.",
-      "lifecycle": "Continuing"
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
     },
     {
       "id": "d9b3aeeddbf5b9",
@@ -161,56 +139,63 @@
       "categories": [
         "World"
       ],
-      "title": "Why has the US launched an attack on Cuba?",
+      "title": "US carries out precision strikes on Havana port facility",
       "publishedAt": "2026-12-28T14:19:07+00:00",
-      "importanceScore": 10.5,
-      "sourceCount": 1,
+      "importanceScore": 11.3,
+      "sourceCount": 2,
       "source": "feeds.bbci.co.uk",
       "url": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
-      "summary": "Donald Trump said the US carried out a \"precision strike\" on Cuba, which has \"destroyed the military facility and naval shipyard in the Port of Havana\". The Cuban government has said the attack violates international law, while the country's president called the attack \"limited\" but \"completely unjustified\" [](https://www.bbc.com/) Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live Documentaries Weather BBC Shop BritBox",
-      "why": "This matters because it could affect economic conditions, trade, technology, public systems or international decisions.",
-      "confidence": "low",
-      "verified": false,
-      "editor": "Source-backed fallback",
+      "summary": "In the early hours of Monday, President Donald Trump announced that the United States conducted precision strikes targeting warehouses at a military facility and naval shipyard in Havana’s port. Trump described the operation as a “complete success” and said Cuba’s attack‑drone and missile program posed a direct threat to the United States. The Cuban government condemned the attack as a violation of international law, calling it limited but unjustified.",
+      "why": "The strikes represent a sharp escalation in U.S.–Cuba tensions and could impact regional security dynamics.",
+      "confidence": "high",
+      "verified": true,
+      "editor": "Jarvis",
       "sources": [
         {
           "name": "feeds.bbci.co.uk",
           "url": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
           "publishedAt": "2026-12-28T14:19:07+00:00"
+        },
+        {
+          "name": "KUT",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQR3VXMHBwV2JGcjdaMXJDNzVkWlNjbUNLVGJxbTh1RUswOHo2NkdfWnR3eE1uYkIxOGhTempPWTQtWXVLTXNXZkxlamExZHh4bTd4bWVlVU1XQVVWQUQwWmFGd2VFTkNCblNnaEtqZUQ0N2g3UWNFOWF5UE9PeHB4TlhKM05xWHNaQWZJM3JwemM?oc=5",
+          "publishedAt": "2026-12-28T21:16:21+00:00"
         }
       ],
       "firstSeen": "2026-12-28T14:19:07+00:00",
       "status": "Updated",
-      "lastChecked": "2026-12-29T02:26:44.141950+00:00",
+      "lastChecked": "2026-12-29T11:05:21.128922+00:00",
+      "corroborated": true,
+      "corroboratingSourcesAdded": 1,
       "sourceQuality": "tier-1",
       "trustedSourceCount": 1,
       "primarySourceCount": 0,
-      "verificationScope": "source-backed",
+      "verificationScope": "strong-source-or-corroborated",
       "previousTitle": "Why has the US launched an attack on Cuba?",
       "previousSummary": "Donald Trump said the US carried out a \"precision strike\" on Cuba, which has \"destroyed the military facility and naval shipyard in the Port of Havana\". The Cuban government has said the attack violates international law, while the country's president called the attack \"limited\" but \"completely unjustified\" [](https://www.bbc.com/) Home News Sport Business Technology Health Culture Arts Travel Earth Audio Video Live Documentaries Weather BBC Shop BritBox",
       "previousPublishedAt": "2026-12-28T14:19:07+00:00",
       "previousSourceCount": 1,
-      "previousImportanceScore": 11.5,
-      "changed": false,
-      "change": "No material change since the previous brief.",
-      "lifecycle": "Continuing"
+      "previousImportanceScore": 10.5,
+      "changed": true,
+      "change": "Material details changed since the previous brief.",
+      "lifecycle": "Updated"
     }
   ],
-  "jarvisEditedCount": 0,
-  "finalRejectedCount": 3,
-  "previousUpdated": "2026-12-28T19:06:41.010213+00:00",
+  "jarvisEditedCount": 2,
+  "finalRejectedCount": 1,
+  "previousUpdated": "2026-12-29T02:26:44.141950+00:00",
   "changeSummary": {
-    "new": 1,
-    "updated": 0,
-    "continuing": 3
+    "new": 3,
+    "updated": 1,
+    "continuing": 0
   },
   "sourceQualityModel": "primary / tier-1 / tier-2 / general",
   "verificationPolicy": "Verified requires tier-1/primary evidence or at least two distinct sources.",
   "history": {
-    "availableFrom": "2026-12-26T05:57:51.238283+00:00",
-    "updated": "2026-12-29T02:26:44.141950+00:00",
+    "availableFrom": "2026-12-26T13:12:03.586592+00:00",
+    "updated": "2026-12-29T11:05:21.128922+00:00",
     "snapshotCount": 11,
-    "eventCount": 72,
+    "eventCount": 69,
     "retentionHours": 72
   }
 }
