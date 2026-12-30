@@ -1,79 +1,36 @@
 {
-  "updated": "2026-12-30T07:56:48.778281+00:00",
+  "updated": "2026-12-30T16:10:19.716127+00:00",
   "engine": "Briefly Intelligence v2",
   "editor": "Jarvis verified when evidence supports it; source-backed fallback otherwise",
   "windowHours": 24,
   "coverage": {
     "rawCandidates": 80,
-    "nonNoiseCandidates": 80,
-    "officialOrPrimaryCandidates": 13,
-    "enrichedCandidates": 77,
-    "readableCandidates": 52,
-    "eventClusters": 52,
-    "materialEvents": 26,
-    "selectedEvents": 6,
-    "seededStories": 5,
-    "corroboratedStories": 4,
-    "addedCorroboratingSources": 5
+    "nonNoiseCandidates": 79,
+    "officialOrPrimaryCandidates": 16,
+    "enrichedCandidates": 74,
+    "readableCandidates": 49,
+    "eventClusters": 49,
+    "materialEvents": 23,
+    "selectedEvents": 4,
+    "seededStories": 3,
+    "corroboratedStories": 1,
+    "addedCorroboratingSources": 1
   },
   "stories": [
     {
-      "id": "e0d60080e065a5",
-      "cat": "World",
-      "icon": "🌍",
-      "categories": [
-        "World"
-      ],
-      "title": "AI experts warn of existential risk as UK urges emergency stockpiles",
-      "publishedAt": "2026-12-30T01:03:49+00:00",
-      "importanceScore": 14.9,
-      "sourceCount": 2,
-      "source": "feeds.bbci.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
-      "summary": "This autumn the UK government urged citizens to stockpile food and bottled water as a precaution against weather, cyber or other serious emergencies. In September, AI researcher Jacob Coxon left Anthropic, saying that if AI progress continues at its current rate there is a strong chance humanity could die soon. Anthropic safety lead Evan Hubinger said there is a greater than 10% chance AI could kill all humans within the next decade, and earlier this month Microsoft President Brad Smith warned a “truly catastrophic” event could occur without stronger AI safety measures.",
-      "why": "The combined warnings highlight an urgent need for governments and industry to strengthen AI safety and emergency‑preparedness policies.",
-      "confidence": "high",
-      "verified": true,
-      "editor": "Jarvis",
-      "sources": [
-        {
-          "name": "feeds.bbci.co.uk",
-          "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-30T01:03:49+00:00"
-        },
-        {
-          "name": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sc215TGlXemgzZlA4SDBTYUxGNGZ3NFJCb1NjdkFoVWVrLTg3QjdJTnNBVWUtbV9WNXFfU3N6M3JpTW1LX3VtUmFYNjBOR2tKNXl4WWFkMHphTEE?oc=5",
-          "publishedAt": "2026-12-30T01:03:49+00:00"
-        }
-      ],
-      "firstSeen": "2026-12-30T01:03:49+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-30T07:56:48.778281+00:00",
-      "corroborated": true,
-      "corroboratingSourcesAdded": 1,
-      "sourceQuality": "tier-1",
-      "trustedSourceCount": 2,
-      "primarySourceCount": 0,
-      "verificationScope": "strong-source-or-corroborated",
-      "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
-    },
-    {
-      "id": "507697bdde68f1",
+      "id": "d4a1f9ed879254",
       "cat": "Indian Markets",
       "icon": "IN",
       "categories": [
         "Indian Markets"
       ],
-      "title": "Oil prices dip despite fresh Houthi strikes on Saudi energy facilities",
-      "publishedAt": "2026-12-30T02:08:06+00:00",
-      "importanceScore": 13.6,
-      "sourceCount": 3,
+      "title": "US Stock Market live: S&P 500, Nasdaq rise as AI stocks rebound ahead of Fed minutes",
+      "publishedAt": "2026-12-30T13:06:47+00:00",
+      "importanceScore": 13.1,
+      "sourceCount": 2,
       "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-dip-despite-fresh-houthi-strikes-on-saudi-energy-facilities/articleshow/137155836.cms",
-      "summary": "Brent dropped 0.84% to $88.62 per barrel, while West Texas Intermediate slid 0.60% to $78.46. Meanwhile, Houthi claims of attacks on Saudi energy sites and shipping concerns near Cuba kept regional risks in focus.",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-alphabet-google-gemini-ai-broadcom-amd-intel-nvidia-meta-apple-semiconductor-stocks-chip-stocks-treasury-yield-fed-meeting-minutes-interest-rates-fed-rate-hike-us-stock-market-today-wall-street-futures-santa-claus-rally-us-cuba-tensions-30th-december-2026/liveblog/137172246.cms",
+      "summary": "Dow Jones | Nasdaq | S&P 500 Live: US stocks trade largely flat after two sessions of losses, with investors assessing a bearish death cross signal on the S&P 500. **1 New Update** US Stock Market live: Nomura’s ex-trading chief Steve Ashley set to exit as Marex takes over crypto unit, Bloomberg reports Steve Ashley, former trading chief at Nomura Holdings and chairman of its cryptocurrency unit Laser Digital, is expected to join Marex Group following its takeover of the subsidiary.",
       "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
       "confidence": "low",
       "verified": false,
@@ -81,25 +38,20 @@
       "sources": [
         {
           "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-dip-despite-fresh-houthi-strikes-on-saudi-energy-facilities/articleshow/137155836.cms",
-          "publishedAt": "2026-12-30T02:08:06+00:00"
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-alphabet-google-gemini-ai-broadcom-amd-intel-nvidia-meta-apple-semiconductor-stocks-chip-stocks-treasury-yield-fed-meeting-minutes-interest-rates-fed-rate-hike-us-stock-market-today-wall-street-futures-santa-claus-rally-us-cuba-tensions-30th-december-2026/liveblog/137172246.cms",
+          "publishedAt": "2026-12-30T13:06:47+00:00"
         },
         {
-          "name": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOHBETTlGdGpVcjBZanY0VXpORFVGUWJuMjZ4bkM3SldBekVoY250TkRaeWY1cXZkNkZqY01wSENuLVBkajJhbDVINWhsWG1ESlNoZ2NFUzlyOEtjWE0ycEF4bFNIY1hXc1JUc29vanFOSXNtemtxSEJndUt1WEhzMFloYmQtbGpSeFNkcWtGY1NGbHhYZkU3a3E5cERnWkJzUjd6TG5yZTU3NWNCR1RraXBPeDlPZXVzYkN2QkRzQTNVbGFJdFJSaUpvZlpCMGNIY3U1QjU4bw?oc=5",
-          "publishedAt": "2026-12-30T01:54:00+00:00"
-        },
-        {
-          "name": "NST Online",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOblY4Sng4R1F5VDlsQW1fMWJKb25WU2RjMjZ3c3ZMNzF2ZzlIa2FLN1FDQy1MOV94YVRId1BlY2RtSldkVGwzTFpVQzFKY1paV291V3BtZ1lZbXpwZEo3RTVPS1NSeUZQV0o5b2o0Zks0T3ZSajRFaW9fU005VnpoNmYzN0hHUXlwclVPeDhGTEN2Z3A0TG9QaWdIMDFHOVBUbzBuaU9VNWpYSDRpUFQ0Tml5bDTSAboBQVVfeXFMTi1SNTVKTjgxVWZhNHhGdzUwZGpPTEpQVUdOREIwU05FekFlS256eUQzSFhRSklybGRaWWxhLXZsVlB5NnZmdnRnRUxVUkZiV3BPQWVCS1NpcXZTMm53TUROYWF5ODVzRk5UOU5hU0JSeXFFV3NlWk9ITUxNZGZ1WXhvZzNlWkRpTGxUMERnUGlOM2hlNmhUYy05enZjeUJQMjRmVmRCM3hRZVZtX0Z0cTZmZFpyZ1BXNjJn?oc=5",
-          "publishedAt": "2026-12-30T01:59:09+00:00"
+          "name": "Around Prague",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeE9vd1BzMEUyT0xBYU1wd29od3k2NHdDVGt3ZVIxZVp5dG43UGxTZTlFcXhzUjNhRkVKU19FVDdHTmtLdXBFclg0cTVjaDBiQmE5aVhCLUpCamhPcTA3VXNONzlXQzdmN0ZkckhrRzR3d0g1aWI1cllydDAzT0hjaU1wT2hoVXQtdFB6ZUVZbHNaNG9YenAzdW1DcnpjZFdyU2VVSDBMdm1VNHZXMGc?oc=5",
+          "publishedAt": "2026-12-30T15:35:46+00:00"
         }
       ],
-      "firstSeen": "2026-12-30T02:08:06+00:00",
+      "firstSeen": "2026-12-30T13:06:47+00:00",
       "status": "New",
-      "lastChecked": "2026-12-30T07:56:48.778281+00:00",
+      "lastChecked": "2026-12-30T16:10:19.716127+00:00",
       "corroborated": true,
-      "corroboratingSourcesAdded": 2,
+      "corroboratingSourcesAdded": 1,
       "sourceQuality": "tier-2",
       "trustedSourceCount": 0,
       "primarySourceCount": 0,
@@ -109,45 +61,81 @@
       "lifecycle": "New"
     },
     {
-      "id": "729b67c6282ff0",
-      "cat": "World",
-      "icon": "🌍",
+      "id": "25aceac9a2ff83",
+      "cat": "Indian Markets",
+      "icon": "IN",
       "categories": [
-        "World"
+        "Indian Markets"
       ],
-      "title": "US Strikes on Cuba Raise Trade and Investment Risks",
-      "publishedAt": "2026-12-30T06:44:06+00:00",
-      "importanceScore": 12.9,
+      "title": "Indian government bond yields fall as oil prices retreat",
+      "publishedAt": "2026-12-30T12:28:01+00:00",
+      "importanceScore": 13.1,
       "sourceCount": 1,
-      "source": "Spherical Insights",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQeFpjWGdXZ3ZKMTZFVWJsNXp1bndncGt0eWNwS25GUXlCYUlpcl9mTlltdUNVcUlPQi1yYmN4U3hpSlpYcXhhTC0zUEZ2bGFFMHlzVnB6LWxKNDlCM0tjQ1Z4U1FMV1J2VGczNnlGWTFFZGtWTkY4cDQtREY5bWFJbk1DRHhBTEdxNmdoZ0hPSUhES2szTmZQWFpablNROU9xbV9lRnhiYXBFVHdnd3p1LTZoZ3l2TFJNV3hELVVKQ3QzbnZPbm9ZSFJOWWQ1SlRBeXg0Tl9La2xjZ2o4cjB3czdPN0gwT29sQ3lnbkZ3?oc=5",
-      "summary": "On 28 December 2026 the United States carried out military strikes against Cuba, heightening geopolitical uncertainty throughout the Caribbean. The action has prompted concerns that additional shipping, financial‑transaction and commercial‑agreement restrictions could increase the cost and difficulty of importing fuel, food, machinery and pharmaceuticals, leading companies to reassess exposure and compliance requirements.",
-      "why": "The escalation threatens regional supply‑chain stability and investor confidence for firms linked to Cuban trade routes.",
+      "source": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/indias-10-year-bond-posts-best-day-in-a-week-as-oil-retreats/articleshow/137170774.cms",
+      "summary": "On Wednesday Indian government bonds rose as softer oil prices and lower U.S. Treasury yields lifted sentiment. The benchmark 2036 bond yield slipped three basis points to 7.2707%, its lowest level in a week. Treasury bill yields were 6.09%, 6.62% and 6.71%, and the RBI accepted the full amount of a large bond sale despite tight liquidity.",
+      "why": "RBI action or currency-market developments can affect rupee volatility, hedging costs and foreign-exchange conditions for businesses and investors.",
       "confidence": "medium",
       "verified": false,
       "editor": "Jarvis",
       "sources": [
         {
-          "name": "Spherical Insights",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQeFpjWGdXZ3ZKMTZFVWJsNXp1bndncGt0eWNwS25GUXlCYUlpcl9mTlltdUNVcUlPQi1yYmN4U3hpSlpYcXhhTC0zUEZ2bGFFMHlzVnB6LWxKNDlCM0tjQ1Z4U1FMV1J2VGczNnlGWTFFZGtWTkY4cDQtREY5bWFJbk1DRHhBTEdxNmdoZ0hPSUhES2szTmZQWFpablNROU9xbV9lRnhiYXBFVHdnd3p1LTZoZ3l2TFJNV3hELVVKQ3QzbnZPbm9ZSFJOWWQ1SlRBeXg0Tl9La2xjZ2o4cjB3czdPN0gwT29sQ3lnbkZ3?oc=5",
-          "publishedAt": "2026-12-30T06:44:06+00:00"
+          "name": "economictimes.indiatimes.com",
+          "url": "https://economictimes.indiatimes.com/markets/bonds/indias-10-year-bond-posts-best-day-in-a-week-as-oil-retreats/articleshow/137170774.cms",
+          "publishedAt": "2026-12-30T12:28:01+00:00"
         }
       ],
-      "firstSeen": "2026-12-30T06:44:06+00:00",
+      "firstSeen": "2026-12-30T12:28:01+00:00",
       "status": "New",
-      "lastChecked": "2026-12-30T07:56:48.778281+00:00",
-      "sourceQuality": "general",
+      "lastChecked": "2026-12-30T16:10:19.716127+00:00",
+      "sourceQuality": "tier-2",
       "trustedSourceCount": 0,
       "primarySourceCount": 0,
       "verificationScope": "single-source-reviewed",
       "changed": true,
       "change": "New high-signal event entered the brief.",
       "lifecycle": "New"
+    },
+    {
+      "id": "118936aa707f69",
+      "cat": "Indian Markets",
+      "icon": "IN",
+      "categories": [
+        "Indian Markets"
+      ],
+      "title": "Adani Ports hits the high notes as ITC, TCS drag in Nifty 50’s 2026 scorecard",
+      "publishedAt": "2026-12-30T15:13:20+00:00",
+      "importanceScore": 12.3,
+      "sourceCount": 1,
+      "source": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/adani-ports-hits-the-high-notes-as-itc-tcs-drag-in-nifty-50s-2026-scorecard/slideshow/137175528.cms",
+      "summary": "Adani Ports and Special Economic Zone was among the standout Nifty 50 performers in 2026, even as the benchmark slipped into negative territory. The contrasting returns underline how sharply individual stock performances diverged in 2026, even as the Nifty 50 ended the period down 2.8%.",
+      "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
+      "confidence": "low",
+      "verified": false,
+      "editor": "Source-backed fallback",
+      "sources": [
+        {
+          "name": "economictimes.indiatimes.com",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/adani-ports-hits-the-high-notes-as-itc-tcs-drag-in-nifty-50s-2026-scorecard/slideshow/137175528.cms",
+          "publishedAt": "2026-12-30T15:13:20+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-30T15:13:20+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-30T16:10:19.716127+00:00",
+      "sourceQuality": "tier-2",
+      "trustedSourceCount": 0,
+      "primarySourceCount": 0,
+      "verificationScope": "source-backed",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
     }
   ],
-  "jarvisEditedCount": 2,
-  "finalRejectedCount": 2,
-  "previousUpdated": "2026-12-30T00:42:31.578960+00:00",
+  "jarvisEditedCount": 1,
+  "finalRejectedCount": 0,
+  "previousUpdated": "2026-12-30T07:56:48.778281+00:00",
   "changeSummary": {
     "new": 3,
     "updated": 0,
@@ -156,10 +144,10 @@
   "sourceQualityModel": "primary / tier-1 / tier-2 / general",
   "verificationPolicy": "Verified requires tier-1/primary evidence or at least two distinct sources.",
   "history": {
-    "availableFrom": "2026-12-27T08:52:50.277567+00:00",
-    "updated": "2026-12-30T07:56:48.778281+00:00",
+    "availableFrom": "2026-12-27T16:14:46.444622+00:00",
+    "updated": "2026-12-30T16:10:19.716127+00:00",
     "snapshotCount": 10,
-    "eventCount": 70,
+    "eventCount": 69,
     "retentionHours": 72
   }
 }
