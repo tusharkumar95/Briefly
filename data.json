@@ -1,36 +1,127 @@
 {
-  "updated": "2026-12-30T16:10:19.716127+00:00",
+  "updated": "2026-12-30T22:08:33.894047+00:00",
   "engine": "Briefly Intelligence v2",
   "editor": "Jarvis verified when evidence supports it; source-backed fallback otherwise",
   "windowHours": 24,
   "coverage": {
     "rawCandidates": 80,
-    "nonNoiseCandidates": 79,
-    "officialOrPrimaryCandidates": 16,
+    "nonNoiseCandidates": 80,
+    "officialOrPrimaryCandidates": 11,
     "enrichedCandidates": 74,
-    "readableCandidates": 49,
-    "eventClusters": 49,
-    "materialEvents": 23,
-    "selectedEvents": 4,
-    "seededStories": 3,
-    "corroboratedStories": 1,
-    "addedCorroboratingSources": 1
+    "readableCandidates": 53,
+    "eventClusters": 53,
+    "materialEvents": 24,
+    "selectedEvents": 5,
+    "seededStories": 5,
+    "corroboratedStories": 3,
+    "addedCorroboratingSources": 4
   },
   "stories": [
     {
-      "id": "d4a1f9ed879254",
+      "id": "a94bb44ee08d0b",
+      "cat": "World",
+      "icon": "🌍",
+      "categories": [
+        "World"
+      ],
+      "title": "Ceasefire between Ukraine and Russia set to run until Jan 1",
+      "publishedAt": "2026-12-30T21:03:27+00:00",
+      "importanceScore": 16.4,
+      "sourceCount": 3,
+      "source": "feeds.bbci.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "summary": "A ceasefire between Moscow and Kyiv began at 23:00 on Wednesday (21:00 GMT) and is scheduled to end on the evening of 1 January. The truce follows a Ukrainian drone strike on Lgov in Russia’s Kursk region that killed 18 people, including a four‑year‑old child, and injured 40, and a Russian attack on Kyiv that killed one person, injured several and disrupted power and water for thousands. The first phase of a two‑day prisoner exchange involving 1,400 detainees was carried out in Belarus.",
+      "why": "The pause allows civilian protection and facilitates a large‑scale prisoner swap.",
+      "confidence": "high",
+      "verified": true,
+      "editor": "Jarvis",
+      "sources": [
+        {
+          "name": "feeds.bbci.co.uk",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-30T21:03:27+00:00"
+        },
+        {
+          "name": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DY2RkaXE5d1Q5TnFGbTBxYk9XOHZ2YnhXcnlEQ0FuYlJSYkR3UW1wMkwyeVc3RDRySmFIbTMxVjl3S1pFV2dpbnItUVM4RklDUk1ublZCcHl3cms?oc=5",
+          "publishedAt": "2026-12-30T21:03:27+00:00"
+        },
+        {
+          "name": "dukagjini.com",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSmJPWVppX2xCX29iclVhLWZQVmdqc1ZMTENfUEVydlBIWHY0ZUp1andXTklwMDF3N3JKSG9vQUJjd0dma21iRm9IdWhrVE9QVFRUTzNjeDlwQXplem1Zd0ZOZFlibWFfUTNIR1oxcFFZRVFqV1FPc0F6cnVwVVU0TTBn?oc=5",
+          "publishedAt": "2026-12-30T21:40:35+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-30T21:03:27+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-30T22:08:33.894047+00:00",
+      "corroborated": true,
+      "corroboratingSourcesAdded": 2,
+      "sourceQuality": "tier-1",
+      "trustedSourceCount": 2,
+      "primarySourceCount": 0,
+      "verificationScope": "strong-source-or-corroborated",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
+    },
+    {
+      "id": "738c3da9ee0cad",
+      "cat": "World",
+      "icon": "🌍",
+      "categories": [
+        "World"
+      ],
+      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+      "publishedAt": "2026-12-30T18:49:24+00:00",
+      "importanceScore": 14.7,
+      "sourceCount": 2,
+      "source": "feeds.bbci.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+      "summary": "It was a marked reversal from their roles in the US war with Iran, where Vance has often played a central part while Rubio has seemed content to stay out of the spotlight. The dynamic reflects the challenge both men face as they consider running for president in 2028.",
+      "why": "This matters because it could affect economic conditions, trade, technology, public systems or international decisions.",
+      "confidence": "low",
+      "verified": false,
+      "editor": "Source-backed fallback",
+      "sources": [
+        {
+          "name": "feeds.bbci.co.uk",
+          "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-30T18:49:24+00:00"
+        },
+        {
+          "name": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWSmxTLXp4cWtaUm4zeV9IQ2x3RnkwUGRjSDM2ZFBJdVQ2UTk3QnZ3R05lZGFlbzdHVTRONzV5QkhwRE5fUWNhaldEclY1SEZoYWpQWHQ3STRydzA?oc=5",
+          "publishedAt": "2026-12-30T18:49:24+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-30T18:49:24+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-30T22:08:33.894047+00:00",
+      "corroborated": true,
+      "corroboratingSourcesAdded": 1,
+      "sourceQuality": "tier-1",
+      "trustedSourceCount": 2,
+      "primarySourceCount": 0,
+      "verificationScope": "source-backed",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
+    },
+    {
+      "id": "146c8b6fd563d3",
       "cat": "Indian Markets",
       "icon": "IN",
       "categories": [
         "Indian Markets"
       ],
-      "title": "US Stock Market live: S&P 500, Nasdaq rise as AI stocks rebound ahead of Fed minutes",
-      "publishedAt": "2026-12-30T13:06:47+00:00",
-      "importanceScore": 13.1,
-      "sourceCount": 2,
+      "title": "SMBC set to take the driver's seat at Yes Bank: What you need to know about the Rs 69,928 crore deal",
+      "publishedAt": "2026-12-30T12:19:09+00:00",
+      "importanceScore": 12.7,
+      "sourceCount": 1,
       "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-alphabet-google-gemini-ai-broadcom-amd-intel-nvidia-meta-apple-semiconductor-stocks-chip-stocks-treasury-yield-fed-meeting-minutes-interest-rates-fed-rate-hike-us-stock-market-today-wall-street-futures-santa-claus-rally-us-cuba-tensions-30th-december-2026/liveblog/137172246.cms",
-      "summary": "Dow Jones | Nasdaq | S&P 500 Live: US stocks trade largely flat after two sessions of losses, with investors assessing a bearish death cross signal on the S&P 500. **1 New Update** US Stock Market live: Nomura’s ex-trading chief Steve Ashley set to exit as Marex takes over crypto unit, Bloomberg reports Steve Ashley, former trading chief at Nomura Holdings and chairman of its cryptocurrency unit Laser Digital, is expected to join Marex Group following its takeover of the subsidiary.",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/smbc-set-to-take-the-drivers-seat-at-yes-bank-what-you-need-to-know-about-the-rs-69928-crore-deal/slideshow/137170740.cms",
+      "summary": "Japan’s Sumitomo Mitsui Banking Corporation (SMBC) is set to become Yes Bank’s promoter through a proposed Rs 69,928 crore transaction involving a fresh equity infusion and merger of its Indian banking operations. Yes Bank will issue up to 2,406.33 crore fresh shares to SMBC at Rs 22.10 apiece, raising up to Rs 53,180 crore.",
       "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
       "confidence": "low",
       "verified": false,
@@ -38,20 +129,13 @@
       "sources": [
         {
           "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-alphabet-google-gemini-ai-broadcom-amd-intel-nvidia-meta-apple-semiconductor-stocks-chip-stocks-treasury-yield-fed-meeting-minutes-interest-rates-fed-rate-hike-us-stock-market-today-wall-street-futures-santa-claus-rally-us-cuba-tensions-30th-december-2026/liveblog/137172246.cms",
-          "publishedAt": "2026-12-30T13:06:47+00:00"
-        },
-        {
-          "name": "Around Prague",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeE9vd1BzMEUyT0xBYU1wd29od3k2NHdDVGt3ZVIxZVp5dG43UGxTZTlFcXhzUjNhRkVKU19FVDdHTmtLdXBFclg0cTVjaDBiQmE5aVhCLUpCamhPcTA3VXNONzlXQzdmN0ZkckhrRzR3d0g1aWI1cllydDAzT0hjaU1wT2hoVXQtdFB6ZUVZbHNaNG9YenAzdW1DcnpjZFdyU2VVSDBMdm1VNHZXMGc?oc=5",
-          "publishedAt": "2026-12-30T15:35:46+00:00"
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/smbc-set-to-take-the-drivers-seat-at-yes-bank-what-you-need-to-know-about-the-rs-69928-crore-deal/slideshow/137170740.cms",
+          "publishedAt": "2026-12-30T12:19:09+00:00"
         }
       ],
-      "firstSeen": "2026-12-30T13:06:47+00:00",
+      "firstSeen": "2026-12-30T12:19:09+00:00",
       "status": "New",
-      "lastChecked": "2026-12-30T16:10:19.716127+00:00",
-      "corroborated": true,
-      "corroboratingSourcesAdded": 1,
+      "lastChecked": "2026-12-30T22:08:33.894047+00:00",
       "sourceQuality": "tier-2",
       "trustedSourceCount": 0,
       "primarySourceCount": 0,
@@ -61,55 +145,19 @@
       "lifecycle": "New"
     },
     {
-      "id": "25aceac9a2ff83",
+      "id": "d335b06466d436",
       "cat": "Indian Markets",
       "icon": "IN",
       "categories": [
         "Indian Markets"
       ],
-      "title": "Indian government bond yields fall as oil prices retreat",
-      "publishedAt": "2026-12-30T12:28:01+00:00",
-      "importanceScore": 13.1,
+      "title": "Suzlon Energy among 9 stocks hitting 52-week low; slipped up to 17% in a month",
+      "publishedAt": "2026-12-30T11:18:16+00:00",
+      "importanceScore": 12.1,
       "sourceCount": 1,
       "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/indias-10-year-bond-posts-best-day-in-a-week-as-oil-retreats/articleshow/137170774.cms",
-      "summary": "On Wednesday Indian government bonds rose as softer oil prices and lower U.S. Treasury yields lifted sentiment. The benchmark 2036 bond yield slipped three basis points to 7.2707%, its lowest level in a week. Treasury bill yields were 6.09%, 6.62% and 6.71%, and the RBI accepted the full amount of a large bond sale despite tight liquidity.",
-      "why": "RBI action or currency-market developments can affect rupee volatility, hedging costs and foreign-exchange conditions for businesses and investors.",
-      "confidence": "medium",
-      "verified": false,
-      "editor": "Jarvis",
-      "sources": [
-        {
-          "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/markets/bonds/indias-10-year-bond-posts-best-day-in-a-week-as-oil-retreats/articleshow/137170774.cms",
-          "publishedAt": "2026-12-30T12:28:01+00:00"
-        }
-      ],
-      "firstSeen": "2026-12-30T12:28:01+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-30T16:10:19.716127+00:00",
-      "sourceQuality": "tier-2",
-      "trustedSourceCount": 0,
-      "primarySourceCount": 0,
-      "verificationScope": "single-source-reviewed",
-      "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
-    },
-    {
-      "id": "118936aa707f69",
-      "cat": "Indian Markets",
-      "icon": "IN",
-      "categories": [
-        "Indian Markets"
-      ],
-      "title": "Adani Ports hits the high notes as ITC, TCS drag in Nifty 50’s 2026 scorecard",
-      "publishedAt": "2026-12-30T15:13:20+00:00",
-      "importanceScore": 12.3,
-      "sourceCount": 1,
-      "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/adani-ports-hits-the-high-notes-as-itc-tcs-drag-in-nifty-50s-2026-scorecard/slideshow/137175528.cms",
-      "summary": "Adani Ports and Special Economic Zone was among the standout Nifty 50 performers in 2026, even as the benchmark slipped into negative territory. The contrasting returns underline how sharply individual stock performances diverged in 2026, even as the Nifty 50 ended the period down 2.8%.",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/suzlon-energy-among-9-stocks-hitting-52-week-low-slipped-up-to-17-in-a-month/slideshow/137168734.cms",
+      "summary": "Amid the market decline, 9 stocks from the BSE 100 touched fresh 52-week lows, hitting their lowest price levels in the past year. A 52-week low refers to the lowest price at which a stock has traded over the past year and is commonly used as an indicator of its recent price performance.",
       "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
       "confidence": "low",
       "verified": false,
@@ -117,13 +165,13 @@
       "sources": [
         {
           "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/adani-ports-hits-the-high-notes-as-itc-tcs-drag-in-nifty-50s-2026-scorecard/slideshow/137175528.cms",
-          "publishedAt": "2026-12-30T15:13:20+00:00"
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/suzlon-energy-among-9-stocks-hitting-52-week-low-slipped-up-to-17-in-a-month/slideshow/137168734.cms",
+          "publishedAt": "2026-12-30T11:18:16+00:00"
         }
       ],
-      "firstSeen": "2026-12-30T15:13:20+00:00",
+      "firstSeen": "2026-12-30T11:18:16+00:00",
       "status": "New",
-      "lastChecked": "2026-12-30T16:10:19.716127+00:00",
+      "lastChecked": "2026-12-30T22:08:33.894047+00:00",
       "sourceQuality": "tier-2",
       "trustedSourceCount": 0,
       "primarySourceCount": 0,
@@ -134,18 +182,18 @@
     }
   ],
   "jarvisEditedCount": 1,
-  "finalRejectedCount": 0,
-  "previousUpdated": "2026-12-30T07:56:48.778281+00:00",
+  "finalRejectedCount": 1,
+  "previousUpdated": "2026-12-30T16:10:19.716127+00:00",
   "changeSummary": {
-    "new": 3,
+    "new": 4,
     "updated": 0,
     "continuing": 0
   },
   "sourceQualityModel": "primary / tier-1 / tier-2 / general",
   "verificationPolicy": "Verified requires tier-1/primary evidence or at least two distinct sources.",
   "history": {
-    "availableFrom": "2026-12-27T16:14:46.444622+00:00",
-    "updated": "2026-12-30T16:10:19.716127+00:00",
+    "availableFrom": "2026-12-28T01:11:38.753212+00:00",
+    "updated": "2026-12-30T22:08:33.894047+00:00",
     "snapshotCount": 10,
     "eventCount": 69,
     "retentionHours": 72
