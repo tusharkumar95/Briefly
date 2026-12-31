@@ -1,60 +1,60 @@
 {
-  "updated": "2026-12-31T02:45:43.469448+00:00",
+  "updated": "2026-12-31T11:02:15.793590+00:00",
   "engine": "Briefly Intelligence v2",
   "editor": "Jarvis verified when evidence supports it; source-backed fallback otherwise",
   "windowHours": 24,
   "coverage": {
-    "rawCandidates": 72,
-    "nonNoiseCandidates": 72,
+    "rawCandidates": 77,
+    "nonNoiseCandidates": 77,
     "officialOrPrimaryCandidates": 8,
-    "enrichedCandidates": 65,
-    "readableCandidates": 47,
-    "eventClusters": 47,
+    "enrichedCandidates": 75,
+    "readableCandidates": 49,
+    "eventClusters": 49,
     "materialEvents": 26,
-    "selectedEvents": 7,
-    "seededStories": 7,
-    "corroboratedStories": 6,
-    "addedCorroboratingSources": 11
+    "selectedEvents": 6,
+    "seededStories": 6,
+    "corroboratedStories": 5,
+    "addedCorroboratingSources": 8
   },
   "stories": [
     {
-      "id": "2257c20c22156e",
+      "id": "2507c32bc641ed",
       "cat": "World",
       "icon": "🌍",
       "categories": [
         "World"
       ],
-      "title": "Woolworths reports A$1bn loss after cyber‑attack shuts online services",
-      "publishedAt": "2026-12-31T01:52:39+00:00",
-      "importanceScore": 16.2,
+      "title": "Trump signs law banning Chinese car sales in US until at least 2042",
+      "publishedAt": "2026-12-31T07:20:23+00:00",
+      "importanceScore": 16.4,
       "sourceCount": 3,
       "source": "feeds.bbci.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
-      "summary": "Woolworths said it lost about A$1 billion (US$647 million) in the month after a cyber‑attack forced the shutdown of its online platforms, including the Woolworths and Big W websites and the Milkrun delivery service. The breach exposed data of roughly 14 million customers. The worst impact was between 8 and 30 December, with about A$860 million of the loss linked to food sales.",
-      "why": "The loss shows how a cyber‑attack can severely affect retailer revenue and operations during peak shopping periods.",
+      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "summary": "President Donald Trump signed the Connected Vehicle Security Act, which prohibits the sale of Chinese‑manufactured automobiles in the United States through at least 2042. The bill, passed by Congress on 17 December with bipartisan support, authorises the Commerce Department to keep the ban in place indefinitely. Existing high tariffs had already limited Chinese car imports, and the new law formalises a longer‑term restriction.",
+      "why": "The ban reshapes the U.S. automotive market and heightens trade tensions with China.",
       "confidence": "high",
       "verified": true,
       "editor": "Jarvis",
       "sources": [
         {
           "name": "feeds.bbci.co.uk",
-          "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-31T01:52:39+00:00"
+          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-31T07:20:23+00:00"
         },
         {
-          "name": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LRXhVUVI0NFNobTVOQWNkeXF4bW1GTDNBYk5PQmdPMjhBWkllWVFNVWQtNnB5OFJLMFZGSF8xbDlNb1h5TWRQQ3Myak5SVXpyV1VhZkJCWEttTVE?oc=5",
-          "publishedAt": "2026-12-31T01:38:59+00:00"
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcGhweTVpTDFOaDlWeDkzLUdjODRUWmhEN0I2M2p0Z0NQMTVHa3M3ellEc05fUGtZR25ULTgtR1ZJX2szT2VkU0tNZktpdG5DWnRMOE1JSjlKVGRTOVpOWEtCWHZPSzAzUGlTVTBqbXIwSUFjTmtOQTNSS3lxdHc5TkRpZTU5YlA2Mzk5UHVtTWFGREQzM0FHQUc0Y2haX1N4ZVg5YW4xQQ?oc=5",
+          "publishedAt": "2026-12-31T08:29:41+00:00"
         },
         {
-          "name": "Operativ Məlumat Mərkəzi",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdVByRWJ4b3pLc19aYng0bnVrREpJNWhjTlREZGpkU3RkYVNpU1poZk9EQnRaTkUzUHF4cW1nX0p1WlljeEdJdVNsV055TmE4VEwxOWRmUDJ2OGpDWE9CdGZlTHRLQy1ISE5Md2k1LXlvTlRsYmxzY1lacm05WDZYOXl3?oc=5",
-          "publishedAt": "2026-12-31T01:42:17+00:00"
+          "name": "CNBC",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5RNGpoV2xXTUx1TDNKWk55MzMwOVM5WE9qRG9PTUZRdDJKUDVoTl8tTjEwTDNhX0s4b1NGZnFhbGJHU1I4dDdvUXBiWjdLbGhZVUh6N0FqSFVMQ3JuRXAtM3gzd3M4dzA3NW9SOUo1dDBCWElfYlVLczNab1MxZ9IBgwFBVV95cUxOOHhvQ0lmRmNlMzRsZHE0dGFKRGxVaU81ZXVTNEZIalRMWFd5YjdHZHc0NGRhMXRaNUtuRm9GRTRWQVNEUEZhby1TNVlXUXY3MUpHQ2E2ODlsWXpuR3FkN1FDMENlWnBzeTFuWTNsSEVMLXQtNEdIeGFqdHdRenJtQmtnTQ?oc=5",
+          "publishedAt": "2026-12-31T05:07:09+00:00"
         }
       ],
-      "firstSeen": "2026-12-31T01:52:39+00:00",
+      "firstSeen": "2026-12-31T07:20:23+00:00",
       "status": "New",
-      "lastChecked": "2026-12-31T02:45:43.469448+00:00",
+      "lastChecked": "2026-12-31T11:02:15.793590+00:00",
       "corroborated": true,
       "corroboratingSourcesAdded": 2,
       "sourceQuality": "tier-1",
@@ -72,14 +72,14 @@
       "categories": [
         "World"
       ],
-      "title": "Ceasefire between Ukraine and Russia begins, set to run until Jan 1",
-      "publishedAt": "2026-12-30T21:03:27+00:00",
+      "title": "New Year ceasefire between Russia and Ukraine holds",
+      "publishedAt": "2026-12-31T06:49:42+00:00",
       "importanceScore": 15.4,
       "sourceCount": 3,
       "source": "feeds.bbci.co.uk",
       "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "summary": "A truce between Moscow and Kyiv began at 23:00 on Wednesday (21:00 GMT) and is slated to end on the evening of 1 January. It follows a Ukrainian drone strike on Lgov in Russia’s Kursk region that killed 18 people, including a four‑year‑old, and injured 40, and a Russian overnight attack that killed one person in Kyiv and cut power and water for thousands. The first phase of a two‑day, 1,400‑prisoner swap took place in Belarus.",
-      "why": "The ceasefire temporarily halts fighting, reduces civilian casualties, and facilitates a large prisoner exchange, influencing humanitarian conditions and diplomatic negotiations.",
+      "summary": "A 48‑hour ceasefire began at 21:01 GMT on Wednesday and will end at the same time on Friday, marking the second of three holiday truces. Kyiv and other parts of Ukraine reported a quiet night with no air‑raid sirens or frontline fighting. About 700 prisoners of war are slated for release during the pause, and a further two‑day ceasefire is scheduled for the following week.",
+      "why": "The pause limits civilian casualties and creates space for possible diplomatic engagement.",
       "confidence": "high",
       "verified": true,
       "editor": "Jarvis",
@@ -87,51 +87,51 @@
         {
           "name": "feeds.bbci.co.uk",
           "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-30T21:03:27+00:00"
+          "publishedAt": "2026-12-31T06:49:42+00:00"
         },
         {
-          "name": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DY2RkaXE5d1Q5TnFGbTBxYk9XOHZ2YnhXcnlEQ0FuYlJSYkR3UW1wMkwyeVc3RDRySmFIbTMxVjl3S1pFV2dpbnItUVM4RklDUk1ublZCcHl3cms?oc=5",
-          "publishedAt": "2026-12-30T21:03:27+00:00"
+          "name": "Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMG5LWGJJbGZmZFlTNElSUW1kOXlKcm5pTGxSRkVPeFN2M0lMa3hKT3F3cjFZWndfVFJPWTdEUWdfUWdFUXk4bkZQR2Nvc1lrSW42bXdOSTAtdzVLT0xhVnVBUVNnQWxMMzdCMTNUdG1mSmoyUXItSVktc2R3S0NhbG1sdlkweUN5bXVlQjRCOGliT1h5cEl2TzBqcXBqOXZZMGVfUGxSQU9vQ0E?oc=5",
+          "publishedAt": "2026-12-30T21:18:10+00:00"
         },
         {
-          "name": "dukagjini.com",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSmJPWVppX2xCX29iclVhLWZQVmdqc1ZMTENfUEVydlBIWHY0ZUp1andXTklwMDF3N3JKSG9vQUJjd0dma21iRm9IdWhrVE9QVFRUTzNjeDlwQXplem1Zd0ZOZFlibWFfUTNIR1oxcFFZRVFqV1FPc0F6cnVwVVU0TTBn?oc=5",
-          "publishedAt": "2026-12-30T21:40:35+00:00"
+          "name": "Sky News",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONGxQOG44ZGpQV0tXNzRQMmVXWThYcTZXSWk0MGx3S1dVdTBaZmZrVV9QZHIwN3VLY1RWZVJ2V1Q1OG9pQ3J6aVdpVXIxSEtOWWdfXzh2Y1lKNHczQ0lMRjFQMUJiY3htbFZHNmdyS3VxSFR6QzdkbjdWUVNjdVNweFc3NFY2MEFBbmJjOTJSRUVBREkyRXFfVEFsRGVrQ2dBd18ta1NCaUh4SjFoamJIRldfS0RTRDdMYjVkaUhWVXZSWXI2eXhWcjExdm1OaXlldmc?oc=5",
+          "publishedAt": "2026-12-31T04:21:28+00:00"
         }
       ],
       "firstSeen": "2026-12-30T21:03:27+00:00",
       "status": "Updated",
-      "lastChecked": "2026-12-31T02:45:43.469448+00:00",
+      "lastChecked": "2026-12-31T11:02:15.793590+00:00",
       "corroborated": true,
       "corroboratingSourcesAdded": 2,
       "sourceQuality": "tier-1",
-      "trustedSourceCount": 2,
+      "trustedSourceCount": 1,
       "primarySourceCount": 0,
       "verificationScope": "strong-source-or-corroborated",
-      "previousTitle": "Ceasefire between Ukraine and Russia set to run until Jan 1",
-      "previousSummary": "A ceasefire between Moscow and Kyiv began at 23:00 on Wednesday (21:00 GMT) and is scheduled to end on the evening of 1 January. The truce follows a Ukrainian drone strike on Lgov in Russia’s Kursk region that killed 18 people, including a four‑year‑old child, and injured 40, and a Russian attack on Kyiv that killed one person, injured several and disrupted power and water for thousands. The first phase of a two‑day prisoner exchange involving 1,400 detainees was carried out in Belarus.",
+      "previousTitle": "Ceasefire between Ukraine and Russia begins, set to run until Jan 1",
+      "previousSummary": "A truce between Moscow and Kyiv began at 23:00 on Wednesday (21:00 GMT) and is slated to end on the evening of 1 January. It follows a Ukrainian drone strike on Lgov in Russia’s Kursk region that killed 18 people, including a four‑year‑old, and injured 40, and a Russian overnight attack that killed one person in Kyiv and cut power and water for thousands. The first phase of a two‑day, 1,400‑prisoner swap took place in Belarus.",
       "previousPublishedAt": "2026-12-30T21:03:27+00:00",
       "previousSourceCount": 3,
-      "previousImportanceScore": 16.4,
-      "changed": false,
-      "change": "No material change since the previous brief.",
-      "lifecycle": "Continuing"
+      "previousImportanceScore": 15.4,
+      "changed": true,
+      "change": "Material details changed since the previous brief.",
+      "lifecycle": "Updated"
     },
     {
-      "id": "738c3da9ee0cad",
+      "id": "2257c20c22156e",
       "cat": "World",
       "icon": "🌍",
       "categories": [
         "World"
       ],
-      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-      "publishedAt": "2026-12-30T18:49:24+00:00",
-      "importanceScore": 14.5,
-      "sourceCount": 3,
+      "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+      "publishedAt": "2026-12-31T01:52:39+00:00",
+      "importanceScore": 14.4,
+      "sourceCount": 2,
       "source": "feeds.bbci.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
-      "summary": "Secretary of State Marco Rubio was a conspicuous presence by President Donald Trump's side as they explained and defended the US decision to attack Cuba. Speaking to reporters on Monday morning in the hours after the military strike, Rubio echoed Trump's justification, saying it was intolerable for a \"dangerous regime\" 90 miles from Florida to possess weapons he said were capable of threatening American interests and security.",
+      "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+      "summary": "Australian retail giant Woolworths has revealed A$1bn ($647m, £509m) in losses this month after it suffered a cyber-attack that forced it to shut down its online operations. The country's largest supermarket chain announced in early December that a database containing the information of 14 million customers had been breached.",
       "why": "This matters because it could affect economic conditions, trade, technology, public systems or international decisions.",
       "confidence": "low",
       "verified": false,
@@ -139,37 +139,80 @@
       "sources": [
         {
           "name": "feeds.bbci.co.uk",
-          "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-30T18:49:24+00:00"
+          "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-31T01:52:39+00:00"
         },
         {
-          "name": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWSmxTLXp4cWtaUm4zeV9IQ2x3RnkwUGRjSDM2ZFBJdVQ2UTk3QnZ3R05lZGFlbzdHVTRONzV5QkhwRE5fUWNhaldEclY1SEZoYWpQWHQ3STRydzA?oc=5",
-          "publishedAt": "2026-12-30T18:49:24+00:00"
-        },
-        {
-          "name": "Yahoo News Singapore",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbkhlcERwVU1mcVVBckJkS2lzOVAwMVhQLXBVMng0S09vY3pfT0Vpa0w5MDIxV01Va2JLWmlEbE9yVzZGcng0MjB2ZnlCNWNWNW9uS2JaQWJMendJNEFDaV93RklCU0xiTHFieVZ6THN6T3BjcnZrZGl5OEd0d0lnOA?oc=5",
-          "publishedAt": "2026-12-30T18:49:28+00:00"
+          "name": "Hiru News",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSGVucEJNTllEWWlrZnRXMGdoRG45NkpldVpZbmpWX3VDOE8zR19rUFVtTHJxd3dKMjZfd0ZkWWJXWTBUcGluXzBfNFZyMVhLV1pBVlA1MkM4Rjcwa3JhcWRWSzZrSlJRblhSbkE1VWlfZGdQRllDaFp5eTBrUjdhZkd2OW51c2xiNllscnhib2M1V3lWZ0IwZDdManVmYjVjc09GSnoyUjBub3FXRnFXZw?oc=5",
+          "publishedAt": "2026-12-31T05:05:39+00:00"
         }
       ],
-      "firstSeen": "2026-12-30T18:49:24+00:00",
+      "firstSeen": "2026-12-31T01:52:39+00:00",
       "status": "Updated",
-      "lastChecked": "2026-12-31T02:45:43.469448+00:00",
+      "lastChecked": "2026-12-31T11:02:15.793590+00:00",
       "corroborated": true,
-      "corroboratingSourcesAdded": 2,
+      "corroboratingSourcesAdded": 1,
       "sourceQuality": "tier-1",
-      "trustedSourceCount": 2,
+      "trustedSourceCount": 1,
       "primarySourceCount": 0,
       "verificationScope": "source-backed",
-      "previousTitle": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-      "previousSummary": "It was a marked reversal from their roles in the US war with Iran, where Vance has often played a central part while Rubio has seemed content to stay out of the spotlight. The dynamic reflects the challenge both men face as they consider running for president in 2028.",
-      "previousPublishedAt": "2026-12-30T18:49:24+00:00",
-      "previousSourceCount": 2,
-      "previousImportanceScore": 14.7,
+      "previousTitle": "Woolworths reports A$1bn loss after cyber‑attack shuts online services",
+      "previousSummary": "Woolworths said it lost about A$1 billion (US$647 million) in the month after a cyber‑attack forced the shutdown of its online platforms, including the Woolworths and Big W websites and the Milkrun delivery service. The breach exposed data of roughly 14 million customers. The worst impact was between 8 and 30 December, with about A$860 million of the loss linked to food sales.",
+      "previousPublishedAt": "2026-12-31T01:52:39+00:00",
+      "previousSourceCount": 3,
+      "previousImportanceScore": 16.2,
       "changed": true,
       "change": "Material details changed since the previous brief.",
       "lifecycle": "Updated"
+    },
+    {
+      "id": "5cc9c064b6e7c7",
+      "cat": "Indian Markets",
+      "icon": "IN",
+      "categories": [
+        "Indian Markets"
+      ],
+      "title": "Rupee falls 14 paise to 93.85 against US dollar in early trade",
+      "publishedAt": "2026-12-31T04:21:22+00:00",
+      "importanceScore": 13.3,
+      "sourceCount": 3,
+      "source": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-14-paise-to-93-85-against-us-dollar-in-early-trade/articleshow/137187895.cms",
+      "summary": "The dollar index was at 106.98, while Brent crude climbed 3.23% to USD 87.04 a barrel. Indian equities edged higher, despite foreign investors selling Rs 369.08 crore of shares on Wednesday.",
+      "why": "RBI action or currency-market developments can affect rupee volatility, hedging costs and foreign-exchange conditions for businesses and investors.",
+      "confidence": "low",
+      "verified": false,
+      "editor": "Source-backed fallback",
+      "sources": [
+        {
+          "name": "economictimes.indiatimes.com",
+          "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-14-paise-to-93-85-against-us-dollar-in-early-trade/articleshow/137187895.cms",
+          "publishedAt": "2026-12-31T04:21:22+00:00"
+        },
+        {
+          "name": "BusinessLine",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNV2R3MUtjQ3NudW1fQVcySkt2QUtLV2NfWmVnTVZuQmM4MUJkZENHbU54QkgtVWs3bkludkE4bmppM2pZdnlsVmpCOGFJQmFqVTNfMzdPYWZMT0ZSOG5ONUhYLWd3MDFKaUZ2MDEweWtyT3lyUG94SVpxVG41NnVfUlhJbUpwc3ktVHlSblphazMyTUctYWNEeW4ybGtMeVU0ZmUyeTVpdjhlNmkwMTVqVXVQOERET2ZDM0ZlanNtRHkzcWNHcU5Fb0hoQkTSAdMBQVVfeXFMUGpKNjRLQjlKUUg4Ujl1RW8yMm4weC1JcThfSm9QUGVJcUtmaUktZU90bXJnejZjbC1UUS03UmlyT19icXZyOHB4NE1VS0hlX2tkR0FvbklXZHVqNXR0RHNzVlI2YUF0Q2pSMFdSLWFJSWVFVWpSaThwTG5RM3NIRjNrYVFVSWxrM3k4TTk5WnlzZi1WMTl0TTB3WnV4NDRRbGhhb1VUbjZHTnNVMjA2M3FucHpWUXh1bGNYOFNEVTUxQTgyWjZNVWJUVktjakQtckhMRQ?oc=5",
+          "publishedAt": "2026-12-31T04:24:44+00:00"
+        },
+        {
+          "name": "The New Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNd0p5Z3RHTElHbVluWW90eGRtd3VaOHhIMjhPcEhGcEI2TU5xUmFSLWplSzY4S0pZeFc1WEM5Mzh2aXFPNHI2QnBwMkl6YVhBTUc5cnlPWEhqbTdXU2E5YTFPNS0xd3FZNjQ4bmdkS19tQmpqY0NHc1FrZFhZZ3FEM18wbHgzdjM5a2xsTUlNeklvWlFuZGd3WFBPZ3p3MTZNQ3F0LWRwQ19VWmxZZDg3YnE4cWIyQU91QVFibGxB0gHLAUFVX3lxTFBDZUZrUHhyYzdoMmVKRktOWnVxSF8zcm5IaXlGMjF6eko1TFhTcTA4NVFsaFlRVzZHdlFUT3hHc0w1bFVHZGxnQ3V3ajlzczJDVHJCWE5oeE1NdzBDZlVDdnlEeV83SlphR3BHOVoyUUw4bzNkQi1pdF9lblpQaUZ1UTNSYnF1WHhQanUzQ001TmU3bEQ5VlNFR1h0LTkzdFQ3Z3pEWHVhdHpnSWJXd1pCVDVLVVNDY0lnZmtHODROQmJvaG1BZWZkejlR?oc=5",
+          "publishedAt": "2026-12-31T04:13:48+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-31T04:21:22+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-31T11:02:15.793590+00:00",
+      "corroborated": true,
+      "corroboratingSourcesAdded": 2,
+      "sourceQuality": "tier-2",
+      "trustedSourceCount": 0,
+      "primarySourceCount": 0,
+      "verificationScope": "source-backed",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
     },
     {
       "id": "146c8b6fd563d3",
@@ -180,95 +223,52 @@
       ],
       "title": "SMBC to become majority promoter of Yes Bank in Rs 69,928 crore deal",
       "publishedAt": "2026-12-30T12:19:09+00:00",
-      "importanceScore": 12.5,
-      "sourceCount": 2,
+      "importanceScore": 11.7,
+      "sourceCount": 1,
       "source": "economictimes.indiatimes.com",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/smbc-set-to-take-the-drivers-seat-at-yes-bank-what-you-need-to-know-about-the-rs-69928-crore-deal/slideshow/137170740.cms",
-      "summary": "Japan’s Sumitomo Mitsui Banking Corporation (SMBC) will become Yes Bank’s promoter through a proposed Rs 69,928 crore transaction that includes a fresh equity issue of up to 2,406.33 crore shares at Rs 22.10 each, raising up to Rs 53,180 crore, and a share‑swap for SMBC’s Indian branches valued at about Rs 16,748 crore. The Yes Bank board approved the plan, which would lift SMBC’s stake from 24.9% to roughly 62% on a fully‑diluted basis, subject to shareholder and regulator approvals and an open offer for up to 26% of the expanded capital.",
-      "why": "The infusion could more than double Yes Bank’s net worth and raise its CET1 capital ratio to about 27%, strengthening its financial position.",
-      "confidence": "high",
-      "verified": true,
+      "summary": "Japan’s Sumitomo Mitsui Banking Corporation (SMBC) will acquire a majority stake in Yes Bank through a proposed Rs 69,928 crore transaction that includes a fresh equity infusion of up to 2,406.33 crore shares at Rs 22.10 each (raising up to Rs 53,180 crore) and a merger of SMBC’s Indian branches for 757.8 crore shares valued at about Rs 16,748 crore. The Yes Bank board approved the plan, which would lift SMBC’s holding from 24.9% to roughly 62% on a fully diluted basis, pending shareholder and regulator approvals and an EGM on 23 January 2027.",
+      "why": "The transaction would markedly boost Yes Bank’s capital base and CET1 ratio, strengthening its financial stability.",
+      "confidence": "medium",
+      "verified": false,
       "editor": "Jarvis",
       "sources": [
         {
           "name": "economictimes.indiatimes.com",
           "url": "https://economictimes.indiatimes.com/markets/stocks/news/smbc-set-to-take-the-drivers-seat-at-yes-bank-what-you-need-to-know-about-the-rs-69928-crore-deal/slideshow/137170740.cms",
           "publishedAt": "2026-12-30T12:19:09+00:00"
-        },
-        {
-          "name": "The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE40TVdfekFKbWF6Z1pMeTNBYUxDMzZ6ZEFRTFJlclBaY21ibXU4b3ZNWjR6LWtWU3dsZ1NkOFM1ejg0YnF0Zi1ROTlmRmhMMkd4WkdtbUlsUVlaY3RzVDgwak93?oc=5",
-          "publishedAt": "2026-12-30T14:00:59+00:00"
         }
       ],
       "firstSeen": "2026-12-30T12:19:09+00:00",
       "status": "Updated",
-      "lastChecked": "2026-12-31T02:45:43.469448+00:00",
-      "corroborated": true,
-      "corroboratingSourcesAdded": 1,
+      "lastChecked": "2026-12-31T11:02:15.793590+00:00",
       "sourceQuality": "tier-2",
       "trustedSourceCount": 0,
       "primarySourceCount": 0,
-      "verificationScope": "strong-source-or-corroborated",
-      "previousTitle": "SMBC set to take the driver's seat at Yes Bank: What you need to know about the Rs 69,928 crore deal",
-      "previousSummary": "Japan’s Sumitomo Mitsui Banking Corporation (SMBC) is set to become Yes Bank’s promoter through a proposed Rs 69,928 crore transaction involving a fresh equity infusion and merger of its Indian banking operations. Yes Bank will issue up to 2,406.33 crore fresh shares to SMBC at Rs 22.10 apiece, raising up to Rs 53,180 crore.",
+      "verificationScope": "single-source-reviewed",
+      "previousTitle": "SMBC to become majority promoter of Yes Bank in Rs 69,928 crore deal",
+      "previousSummary": "Japan’s Sumitomo Mitsui Banking Corporation (SMBC) will become Yes Bank’s promoter through a proposed Rs 69,928 crore transaction that includes a fresh equity issue of up to 2,406.33 crore shares at Rs 22.10 each, raising up to Rs 53,180 crore, and a share‑swap for SMBC’s Indian branches valued at about Rs 16,748 crore. The Yes Bank board approved the plan, which would lift SMBC’s stake from 24.9% to roughly 62% on a fully‑diluted basis, subject to shareholder and regulator approvals and an open offer for up to 26% of the expanded capital.",
       "previousPublishedAt": "2026-12-30T12:19:09+00:00",
-      "previousSourceCount": 1,
-      "previousImportanceScore": 12.7,
+      "previousSourceCount": 2,
+      "previousImportanceScore": 12.5,
       "changed": true,
       "change": "Material facts or figures changed since the previous brief.",
       "lifecycle": "Updated"
-    },
-    {
-      "id": "7e517a27fafd61",
-      "cat": "India",
-      "icon": "🇮🇳",
-      "categories": [
-        "India"
-      ],
-      "title": "India’s GDP Performance",
-      "publishedAt": "2026-12-30T08:50:44+00:00",
-      "importanceScore": 11.7,
-      "sourceCount": 1,
-      "source": "Press Information Bureau",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB2NkZFUndkakxwZ3plemJjbGh6bExzWTF5Q2p5ZG1ZeDRUTE1LOW04WkswT01TVjhXWHZYdEs0Nk1DRUlobHd1WlM3Smx4U09GSWlIcmx2UmpuUjlSOUFaZjhKQ3N0MEVFVlUtUE1WRDZEYmplWW93?oc=5",
-      "summary": "প্রকাশিত: 01 SEP 2026 14:53 PM **A Strong Start to 2026-27 with 7.8% Real GDP Growth** _India’s economy began 2026-27 on a strong note, with real GDP growth accelerating to **7.8% in Q1**, riding on manufacturing and services, while real GVA rose **8.2%**. Credit to industry and services grew **20.0% and 22.9%**, respectively, in July._ India entered 2026-27 amid persistent geopolitical tensions and uncertainty around global trade.",
-      "why": "This matters because it can affect economic growth, prices, employment, borrowing costs or trade decisions.",
-      "confidence": "low",
-      "verified": false,
-      "editor": "Source-backed fallback",
-      "sources": [
-        {
-          "name": "Press Information Bureau",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB2NkZFUndkakxwZ3plemJjbGh6bExzWTF5Q2p5ZG1ZeDRUTE1LOW04WkswT01TVjhXWHZYdEs0Nk1DRUlobHd1WlM3Smx4U09GSWlIcmx2UmpuUjlSOUFaZjhKQ3N0MEVFVlUtUE1WRDZEYmplWW93?oc=5",
-          "publishedAt": "2026-12-30T08:50:44+00:00"
-        }
-      ],
-      "firstSeen": "2026-12-30T08:50:44+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-31T02:45:43.469448+00:00",
-      "sourceQuality": "general",
-      "trustedSourceCount": 0,
-      "primarySourceCount": 0,
-      "verificationScope": "source-backed",
-      "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
     }
   ],
   "jarvisEditedCount": 3,
-  "finalRejectedCount": 2,
-  "previousUpdated": "2026-12-30T22:08:33.894047+00:00",
+  "finalRejectedCount": 1,
+  "previousUpdated": "2026-12-31T02:45:43.469448+00:00",
   "changeSummary": {
     "new": 2,
-    "updated": 2,
-    "continuing": 1
+    "updated": 3,
+    "continuing": 0
   },
   "sourceQualityModel": "primary / tier-1 / tier-2 / general",
   "verificationPolicy": "Verified requires tier-1/primary evidence or at least two distinct sources.",
   "history": {
-    "availableFrom": "2026-12-28T08:12:19.595609+00:00",
-    "updated": "2026-12-31T02:45:43.469448+00:00",
+    "availableFrom": "2026-12-28T19:06:41.010213+00:00",
+    "updated": "2026-12-31T11:02:15.793590+00:00",
     "snapshotCount": 10,
     "eventCount": 67,
     "retentionHours": 72
