@@ -1,37 +1,43 @@
 {
-  "updated": "2026-12-31T00:03:06.423749+00:00",
+  "updated": "2026-12-31T07:23:01.285986+00:00",
   "engine": "Briefly Markets Intelligence v1",
   "policy": "Index direction comes from market data; causal drivers are stated only when collected sources explicitly connect them to the same-direction final move. Otherwise items are labeled context.",
   "markets": {
     "Canada": {
       "label": "Canada",
-      "headline": "TSX falls as energy and materials stocks slide",
+      "headline": "TSX slides 0.6% as base and battery metal stocks fall and Fed minutes signal hawkish stance",
       "direction": "down",
       "move": "S&P/TSX Composite -0.60%",
-      "why": "A decline in energy and materials sector shares weighed on the index.",
+      "why": "The market was pulled lower by declines in base metal and battery metal stocks, reinforced by hawkish commentary in the Federal Reserve minutes.",
       "drivers": [
         {
-          "label": "Decline In Energy, Materials Sectors",
-          "detail": "Nasdaq explicitly links the same-direction market move to this factor in its market headline.",
+          "label": "Base metal stocks decline",
+          "detail": "Materials sector stocks tied to base metals fell, dragging the index lower.",
           "kind": "driver"
         },
         {
-          "label": "Energy & Materials weakness",
-          "detail": "Energy and materials sector stocks fell, pulling the TSX lower.",
+          "label": "Battery metal stocks decline",
+          "detail": "Shares of companies involved in battery metals also dropped, adding to the sell‑off.",
+          "kind": "driver"
+        },
+        {
+          "label": "Hawkish Fed minutes",
+          "detail": "Federal Reserve minutes indicated a more aggressive stance on monetary policy, weighing on risk assets.",
           "kind": "driver"
         }
       ],
       "sectors": [
-        "Energy",
-        "Materials"
+        "Materials",
+        "Healthcare",
+        "Real Estate"
       ],
       "confidence": "high",
       "primaryIndex": {
         "symbol": "^GSPTSE",
         "name": "S&P/TSX Composite",
-        "price": 35318.87,
+        "price": 35318.9,
         "previousClose": 35533.2,
-        "change": -214.33,
+        "change": -214.3,
         "changePct": -0.6,
         "currency": "CAD",
         "exchange": "TSI",
@@ -41,6 +47,12 @@
       },
       "secondaryIndex": null,
       "sources": [
+        {
+          "name": "Investing.com",
+          "title": "TSX ends lower on base metal and battery metal stocks, hawkish Fed minutes - Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeW5xd1hyaUFmQmRyeXpHUDBwQVF2ekd5OF9vNWhBS2Vnb2lqNVlQWGlmRHJiQTVLdkVZckJMcWIxVjViYXBORTF4TGZua2tBam1qQkx6cmpVZ0laLTYzbGlJajcyd3FsYkY4NmhWNWZFS09kN1ZrMjlpR2N0X1BTYURxOVRycEE3YXVPOFdYamNvSTZMbFpXWTNheDFLNWttRkdvRl9EUVZ4akhjemkzdzluTHIyeUFlX0NUd0NGa0RfZw?oc=5",
+          "publishedAt": "2026-12-30T22:00:57+00:00"
+        },
         {
           "name": "Investing.com",
           "title": "Canada stocks lower at close of trade; S&P/TSX Composite down 0.60% - Investing.com",
@@ -54,114 +66,113 @@
           "publishedAt": "2026-12-30T21:30:00+00:00"
         },
         {
-          "name": "The Globe and Mail",
-          "title": "TSX Today: This Canadian Stock Just Matched the Market’s Entire 2026 Gain in Less Than 4 Hours - The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOcGtpTzVoYzNIaTRtZUl3NXBXeE10dDE5aFRVMUlLRkd3UW1vem5JRjB6cEV2dWdTRl9wOXZGdGZYcHNwcVRJX1J1MWVPWVdpTDNDRUt2UTV5WHRZMWV5cHNLa21icEh0NzFXS1hFS1pNWVpzaUlGZGg5cDlYX01vQ2IxR3dyNzZYUFZ6YW5HVHYyOFpUNmNoN3pBbjRmTWJSNlMwTEh2cVp0dElsbmdfWHJCakVRck15UVVJUVB5cF9jNkpJQTA5YnpFdGlIQjRiRzdHRDIxMHBrdTBsNnpjZ3M1Z2JuUVJETWVoT1NNcFAyYlBjbUo1N244NlV0azZ4ZS1nanduNUc?oc=5",
-          "publishedAt": "2026-12-30T18:52:19+00:00"
+          "name": "Yahoo Finance",
+          "title": "Why Canadian Imperial Bank Of Commerce (TSX:CM) Is Getting Attention Today - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaGZDZjdGYkwyODBlZEpNTEg3aDlLaE9oZHljQVYxR1VyY00taWYzUFRzU3JNblk2ZzM5c1g5cUMtSnFqV3RLai11bnV4RWhTZG9mRXU0NzRJeEJJd1FFckVsaVlOQUF4TUlDVU5yV1MtRndqcTRYWU1Qb0F3d29GSExZcXhhQ2RMZ29Qb25LYmNkNkR3ZTJWMVVRZ0dPb293QUE?oc=5",
+          "publishedAt": "2026-12-31T03:30:41+00:00"
         },
         {
-          "name": "Nasdaq",
-          "title": "Canadian Stocks Dip Amid Decline In Energy, Materials Sectors - Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQ3NILWhHaUdueUNVY01ZdjJvRmFlVV9UQUkwNmdpbHBhZTZpQUZzNzZYMEQ1NnFXXy1MVWI4WnNZT0tid3drYkVHejJ5Q3IwZDhmMGMyc2hlS1QxTHNQeWhFS0hkREc5VFY5eno0dnFQMXRvQnFKc3hVdjhXVjkyUTlJdHl1dXNGa1V6VFY2bmFFbkk?oc=5",
-          "publishedAt": "2026-12-30T21:33:00+00:00"
+          "name": "Yahoo! Finance Canada",
+          "title": "TSX Today: BlackBerry Blasts Past $20 as Canada’s Year-End Rally Gains Steam - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObEZ6UXFDY0xqdV9mdDFNQVBodUpxWmo5S1VUNS1HaTBodTdpSi1lNkFpSElDLWpsb1JQNmFnYzRodHRmV19QdUJuV3ctcFdwRHNBUzVmcFpEYm04enBmazluZ0hrZlEyZzFHM1lYcnJXTzR0MThTVUhsOXU2OU1uYkQwc1pFTHYz?oc=5",
+          "publishedAt": "2026-12-30T16:00:00+00:00"
         },
         {
           "name": "kalkine.ca",
           "title": "S&P/TSX Composite Index Eyes a Higher Opening as Bullish Momentum Gains Traction - kalkine.ca",
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTWV1M2hEa0prWl9sUjQtNU42aHlKM2tlYklIQmFZTFVMTDhnTFBzcjY4M2stVFk5WktIWUZCX0gwbGZ4amF4YjFaMm1iNERlbFhYQlo2a3Y3cEYyeTdOQm0wb2MxendFV1VUcXdfdzQ5UHA0RnMzX25rZWJCeVlDenZZdVl0dXNuODlpMVFoZ1NQWG4zZWRid29jdnYtTjFCNkZRRFhWWGxLUjlnZXFqcnZWSQ?oc=5",
           "publishedAt": "2026-12-30T11:50:00+00:00"
-        },
-        {
-          "name": "Investing.com",
-          "title": "Canada stocks higher at close of trade; S&P/TSX Composite up 0.21% - Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcWQ3bV9kbDZwanNLOFd6Z213LVZiZ24zZlZBOGo4M09wOVVFa3dGX1p6dG02RzdPQW1NRWRmRzlKNF85Y1R6OUJPNGNnNDIwRXA3c04zNkVXWFMtdXVIZTlyZ1ZqcXduUTdQMzRZOW9OUXFSLUxPRll4ZklLZ3ZleHZ4c1ZvRGw5VW11cEhXdERKWUcxZl9Kem9JZjhBNlVIRU5QM3ZabERWNENkRDd0MTU3NTJtby1BVlE?oc=5",
-          "publishedAt": "2026-12-30T08:16:35+00:00"
         }
       ],
       "evidenceCount": 7
     },
     "India": {
       "label": "India",
-      "headline": "Nifty 50 fell 0.46%",
-      "direction": "down",
-      "move": "Nifty 50 -0.46%",
-      "why": "Same-day market coverage explicitly linked the final move to: Nifty Ends Below 25,100; rupee weakness weighs on investor sentiment.",
+      "headline": "Nifty 50 rose 0.19%",
+      "direction": "up",
+      "move": "Nifty 50 +0.19%",
+      "why": "No single verified causal driver for the final move was established in the collected sources; the items below are context rather than proven causes.",
       "drivers": [
         {
-          "label": "Nifty Ends Below 25,100",
-          "detail": "Multibagg AI explicitly links the same-direction market move to this factor in its market headline.",
-          "kind": "driver"
+          "label": "Sensex rebounds 298 points on the last day of 2026, but crude oil, rupee cap gains",
+          "detail": "Relevant same-day market context from the collected source.",
+          "kind": "context"
         },
         {
-          "label": "rupee weakness weighs on investor sentiment",
-          "detail": "https://www.indiagazette.com/ explicitly links the same-direction market move to this factor in its market headline.",
-          "kind": "driver"
+          "label": "Sensex rises 200 points on final day of 2026; Nifty above 25,100. Will the new year offer ",
+          "detail": "Relevant same-day market context from the collected source.",
+          "kind": "context"
+        },
+        {
+          "label": "Pre-Market 31 December 2026: GIFT Nifty Hints at Negative Opening as Sensex, Nifty Extend ",
+          "detail": "Relevant same-day market context from the collected source.",
+          "kind": "context"
         }
       ],
       "sectors": [],
-      "confidence": "medium",
+      "confidence": "low",
       "primaryIndex": {
         "symbol": "^NSEI",
         "name": "Nifty 50",
-        "price": 25274.85,
-        "previousClose": 25390.65,
-        "change": -115.8,
-        "changePct": -0.46,
+        "price": 25126.6,
+        "previousClose": 25078.65,
+        "change": 47.95,
+        "changePct": 0.19,
         "currency": "INR",
         "exchange": "NSI",
         "timezone": "Asia/Kolkata",
-        "asOf": "2026-12-30T10:11:23+00:00",
+        "asOf": "2026-12-31T07:23:43+00:00",
         "source": "Yahoo Finance daily chart feed"
       },
       "secondaryIndex": {
         "symbol": "^BSESN",
         "name": "Sensex",
-        "price": 82181.98,
-        "previousClose": 82519.08,
-        "change": -337.1,
-        "changePct": -0.41,
+        "price": 81502.24,
+        "previousClose": 81546.42,
+        "change": -44.18,
+        "changePct": -0.05,
         "currency": "INR",
         "exchange": "BSE",
         "timezone": "Asia/Kolkata",
-        "asOf": "2026-12-30T10:12:27+00:00",
+        "asOf": "2026-12-31T07:08:42+00:00",
         "source": "Yahoo Finance daily chart feed"
       },
       "sources": [
         {
+          "name": "The Week",
+          "title": "Sensex rebounds 298 points on the last day of 2026, but crude oil, rupee cap gains - The Week",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN3k4VUF0SW9ZRXVuaGhDYlh3YlVzQmh4alE5bk16MTY5a3NFRmhYOF9hRzBDTzhxVEoyUVBHZGJNZHo1ZmNidTBUTTFISVZ6dGF3V0ZhOVhuWWlfcVphSWVfOXV1LUUtdkwwNW14SExiNkZsOTFMUTBmMnZ1OXRESUxnZXNuWExKTlRDZ2s0SnZiaVJrcDlnU25FQkFrUHJmLWfSAacBQVVfeXFMT1hQelVaNHRjT3NEWnRYM3dsa2NTWV9SUE4wRlJtZEpKejd6QzVZd1BWM3dSRmpLUTFhTVNOTjcwYUV1cnFva0dWWDd3T2V4XzB5ZE0tTzRfLXU3ZmU3UUk0cDlFUTFENmFKcFNVWmNQdVNmZlFqOVkyZnpOVW9ETHZhRXltVXJQQjJXcTBJX09iYmZtU2l2a3lla1NaajFpZlhBZy10VUU?oc=5",
+          "publishedAt": "2026-12-31T05:11:18+00:00"
+        },
+        {
           "name": "The Economic Times",
-          "title": "D-St poised for positive start as GIFT Nifty signals gains - The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSktfQ3RxU0o4X3NZSGxaUzZSNVh5TlRXcTJKbGdjZVhwMG4tWTdLa0xTMERMY2hfSmFzazJCRGRpVDhPQXk4NW82U0Z3ZUlwSDg3OU9rVFpNUFZBZ29lMEgwRXludWtOQ1dkMUdSS1prSzVnS0tyd2JXZlVQaGtVZWx0TmVsSkpzZmp0Nl9vcnoySk1UZERfWU1lQUM1SklieFVjYmFqYXBudC1GejJlajkwUWdsTWVwbXRFdmhjQTBZZko0OGs00gHMAUFVX3lxTE53UF9GZlo0YTN5dWhkTU1qRm5GNnFXRGtEVmtpUEo1Vkt1MEZtcFdKWHZRMUtNckVaMzNtRnpIZVA2b0IyVm44c3hKME5KUno1QWIwc3Zra2lmVy03QkdRMkFGTnVqbklXX0dwQzY3NlNLQ0lINURxWEkyUlJaSmE2NVhWOE9KOHJRU2hEalo0QmVFMm5JejFMd1ZQUmtjbFdlclNCeWgtdjV4alRmRWRTYnpfR2tURkpFMTZpcVR5SDVVNTBLb2VQOWVVUg?oc=5",
-          "publishedAt": "2026-12-30T00:30:00+00:00"
+          "title": "Sensex rises 200 points on final day of 2026; Nifty above 25,100. Will the new year offer redemption? - The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPbWsyWTV4SWdjcVEyeE5iYjRXUmFySUxpN2YtQ1Jwb2lFTXUxbm9tTVlRLVJyRUFHNkZFLWFYWUtKRWVRUGEyby1mQWtScFY1WmxRNERwc2swYURCaDQ0RXh5QUlKdFVLNWlRam9rTGUtYUU5Q0tjSkEtMjVsUTFOQ2xUb3o0ck11UEM5dnUwbzJXcDJvUDN1UHY2YUZOallfRFJELUJNWGF5LThNNUYzX2Q5TXRIM09NVkhCVklIZ1J1M2pzUW1Ydlp4N0c1RWFmcUprT0htV1lScFpaNlZrWDRJOXpsZF9TbmJoVm1FZGhpemhzNmx0dXFBSHYyckps0gGGAkFVX3lxTE93cVB2V09YU0xVeXlwSXpvUUdYUFQ5bi1sQXhRaWp6ZGltNFV2MXdpNmFwbWNlSDlfZ2ZYQjVyaGlIV1I3V29QVWVYcjFsaUVDbkFzbHA1RnR3anF3c3V3cFdoazQyTlpST3QyX21fN1hZRmdCcG1YTjlDQVczQXF0Ykp5QmNUaUFmTmswYUxPQmlhaS0xXy1rYkNKUzRFeFNkRkFvY19NREg3Y3BFUGV3WnRoREdVN3JXYzdnNC16QW5KWWpicF9oVDdfSURhczhzZHpVWE9PX2VLUGo2NTVrOW9FNHdWa1pUS01mdFZDWE9jTURmVE45ZUFWazBDblRGSWZWRmc?oc=5",
+          "publishedAt": "2026-12-31T04:20:16+00:00"
+        },
+        {
+          "name": "Kotak Neo",
+          "title": "Pre-Market 31 December 2026: GIFT Nifty Hints at Negative Opening as Sensex, Nifty Extend Year-End Losses - Kotak Neo",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUWw2bF9OOTRXSGVoNE9Yc0tub01DQXBQcjdyZExwSWFzS1VKX3JpcEEtNDFQYWt1Z2VuUnVUQk5mTDRrSURERDlObUx5R1JZNjl2aUIxSGRtdXZUY0JHcFJtZUJoZDl1a2hsUTdKUXlVeGZyOFhjcnBDeURrYkdVRmozblVYMlFiODhNejh0V1NUY1RWaWhobURXZVlQUm1VcktNUUE1bmZUZkw3MFh0SGt0OTZmTWx2Z2tRY2Z0bzQwYTRzQnllUDltRVc2eUlxcUtTS1E1WlRLUTFLMWl3?oc=5",
+          "publishedAt": "2026-12-31T02:40:53+00:00"
+        },
+        {
+          "name": "IndiaIPO",
+          "title": "Sensex Today | Stock Market Highlights: Sensex ends 623 pts lower, Nifty below 25,100; metals, consu - IndiaIPO",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRGFLRXl6RzlZWmRnOG1XOEJlRTU2WnNfblJ4MTVlUXVFenZ1WEJDQi1PbmJyV05tRUZUbDBmRU1nVXB4a3hWTnNEVGZONXo4UHJNUkpUbWpvUllTQV9scVJ1R0wxeEc2NlF0aWN4NVF2QVozVkJvX2huN2c3SFl4YTFTTjEtdkNsVnJsMmI0UzhWclRIQmtSTTMtZkdmX0gyWkRGRkRGRDRPM2w0dGNWWTJ2bjVQS01MUklwSVk1cVVNY3VweEZ1VQ?oc=5",
+          "publishedAt": "2026-12-31T04:43:49+00:00"
+        },
+        {
+          "name": "Trade Brains",
+          "title": "Sensex & Nifty 50 | Stock Market Live Updates Today: GIFT Nifty Signals Muted Start on 2026’s Final Trading Day - Trade Brains",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNTnYxZE9EQ3dlVWtwLXg3UHVodnNaY3BSSmhGWUt2RF9wdmp3QktVNENKUk9zWXl0MVNsMktON2lwd0lTZmh2am1EekxpXzBrRnM0RWpfWnhQZjJfbWgxVE9CWU51WFFGNXlTNk5lS01MSUNHZnJUMzV0NDFrczg2WVowVUt4SXhqMmVNUkw5X0U4NVNIbS04TU1ZR0s0MzhxN0lUZnkyMjI5S2tVUTh6UGZKUDlLQS1hRGxwUFl5VEhVRWlfTTRVa3NFcldnRWtRVU1fYWFfaWJxUk5aX1JtYk9HVkdaa01fb1FuNUlxTFFreVB4bDhn?oc=5",
+          "publishedAt": "2026-12-31T03:38:33+00:00"
         },
         {
           "name": "Kotak Neo",
           "title": "Closing Bell, 30 December 2026: BSE Sensex and Nifty 50 End in the Red After Witnessing Volatile Trade - Kotak Neo",
           "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOa3QzQmljRkFuaUpmUDV3UHZld3NKSGJ1d2QtZ1hMNmtUZW82NXRBUkU5V1YyQzVZcnc4N01VNnNXMEJBZm1hSjVXSldNcXpfN1Q5ekVqRVhERW9QOUpYYzFva3lBX1dKT0paZ2xBRGphQ3dtdExYR01mbXBtN0RMUG1KS281MkUzQXZrN19EY0Vwc1U3X2Z0N2Rid1BaN21CeDNidUNjMnljZ0pYTDVVYmh2OE5JVWhUcmhqSUlSVmZMa3RGRlJ1UC14QzVCTC1CeVh6aG5QR1o1TU0?oc=5",
           "publishedAt": "2026-12-30T11:12:55+00:00"
-        },
-        {
-          "name": "Multibagg AI",
-          "title": "BSE Sensex Falls 636 Points as Nifty Ends Below 25,100 - Multibagg AI",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWWZIVXBzckh4enJtYjc5Z2VKZUZrclUzVndBZ2s3d3hCY0xWT2xpcjR1c04xMTN1SVBfODJXOGtmUno5OEdFZnFfeUtGN2p0dkllTFNCU0xRcmg5ZXdOcHdpcU0zWlJ3aV9qSFF0ck9OSjNyWUFlSV9xZWlXc2MzdA?oc=5",
-          "publishedAt": "2026-12-30T11:00:26+00:00"
-        },
-        {
-          "name": "The Economic Times",
-          "title": "Why did market crash today? Sensex plunges 1,394 points from day's high, Nifty closes below 25,100. 4 key - The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNTElnVjZIQ3h2Wm05RzMzWGVNdlg2UW4tdkkza2h3UlljVW1qX1o4ZnBXRVB3NEZSZEp2dzFhWmhXNUZjbGdkTElhX2o4UlhrbDYzME0yeHhNVnJrUnIxT3doQ2VKem5pR1ByZU8zMWh3amUxOU5JbWJ3VnpDdWl5S28zdUVURWlfekxlYjVaYmw3Wk81bV92OFNhWTdjU0QwUnpoM1N1TFFIUVBEaDEtNmNVYTNybllFN0tCckt3YVNad0wxcGdyMVAyXzdLaU9RSDRnYmVWWTdJVElwVkpIRG5Fc2VWQWxLWGRyaVBUMU9vbm1qdjhUVjRTQlh6amh4bFIxbnNhY0NDenF1UkhZdVRsQjhpcWFoY29qWXlWNkZKN2xqMUNRMjZadE1jZlNUMDZuUNIBugJBVV95cUxPNEc3XzRfcGhROUUwS21FQ0gtLTJJTlFEbEJvLVE5aHpvNXV2YkFyWkxWdzI1LTBSc1VIMWNMbHVoZnYwUEpDX0c4MXphbk55bjU2Z3ZjcWRycXJOLTRiLVdiMTVyZmpLNU5aWWNkOVNHR0ttZEhWOTRJVl9VTFlqTHFzUElJZm9hWWNLVmthMjRuYlVMOG9QM1dBVDVmT1VuMnR0RFlmaDZJSGpyTWktOWl2WjFwbW1zS2FzdEJnMjhob01zc1B4cnU0eWRyLVVieEFlM0NzZDhselJPdXY5cnFzMzROWmZicTVvdG0tOHpUdktsQU54bHpGQ2ZfVjN2VDVVU0dZR1kwQVhSVjhtRktPam1DOU1QOEtJdjY0bmNYUG9GTTM1RkJTakFwbUpRQlFjYlc1dmlEQQ?oc=5",
-          "publishedAt": "2026-12-30T09:04:34+00:00"
-        },
-        {
-          "name": "https://www.indiagazette.com/",
-          "title": "Sensex falls 623 points, Nifty slips 0.78% by closing as rupee weakness weighs on investor sentiment - https://www.indiagazette.com/",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbUY3ZGZlWHhGb1VEdF9LTENQdEJmbU1raWpLbGFxa2pJb01tWVMxVDdCcUZhYndKTkRyZFRyQ2QzT3Q1OWhaX3NZbGVhSGxGamFhQ3NVNWZqZWVoZUdNSHZuNXZiLXZDeFE4MlY4MVdYMEVaRnhGNnR4XzROOG1EbG04ODJpRVZPc2drbFVTd0V3WXhkQ1NFUUxqYlJRMHBJUjBfTWgyT2xKT2lvekdpMU9wNm1WeUJIYjEwTmtwM29fZ0paRjN5QXExcG5wcjRrQ21YNm11YVc?oc=5",
-          "publishedAt": "2026-12-30T07:19:00+00:00"
-        },
-        {
-          "name": "The Economic Times",
-          "title": "Why is market rising today? Sensex rallies over 700 points, Nifty above 25,450. 4 factors behind Rs 4 lakh - The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNYW9SQUxCMEpMMTk5cmtCZjJfSXdrWlNET2xncWRVQTVxSTc4NDl1bDF4VmQxQkZkOVV5eG4wYllOQWN4NklLNGV1X3liTDRUbEVrS3hBbVZlc1VFMmYxbEpVU3J0SW1Fb3lWRnNBazFFeXJhLXYwN09jX2dLdmJSS3ZjM2FYeE5KdjhtbmJiUlQtVDhlUXBSU1lfaVJyRnAybktxN1NTQzdkTVNMc1FzUGlfZTBUcEh4WldOaE9tUG9JSG14X2ExQzg5d3QyOFdKdFdtRGVQUWwxbXBnWnpSdW5LUUlZbVZKWVhMNkEtaTc1cEtNN3FNUjlBR1NmRkJ3cHYtN01GcGkyeWlTZE55QzhPSUNOS03SAZwCQVVfeXFMTWhuek5MNmVRUWl3elg2Q053OUxobUFrR0tMR09VcV9sTTVUUVhmNnlwbHplSVZtTlJIbE5RdVhETk14UlJzb2tDRF9UNzNEdVRQa3BFb0I1bW93MGNITU5zYldHNldTejVLU3dFZ0ZyRTJycHhIUnhlNlBWdHkxek9rejIzZ3pYalh0SF9jSF90dnMtQ2ZSNDJqbmpJMjUybUpGemVxVEJla3RkR0o5bkhxaTdjdGhHT3kxOVFXWHVlSHFHLTQ5aWpSMm1HczBqRHYySEZVMWRNbnlQWGpRNHBOcU9Lb0QwQXE1dlZxZjlqZUt5TW0zZHBIZ0xFZXdPV1FiYWM5YjZ0NkVTbms5Wkd1ZFBOSVBodFREY1g?oc=5",
-          "publishedAt": "2026-12-30T04:10:37+00:00"
         }
       ],
       "evidenceCount": 7
