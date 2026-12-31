@@ -1,22 +1,63 @@
 {
-  "updated": "2026-12-31T11:02:15.793590+00:00",
+  "updated": "2026-12-31T18:49:24.369323+00:00",
   "engine": "Briefly Intelligence v2",
   "editor": "Jarvis verified when evidence supports it; source-backed fallback otherwise",
   "windowHours": 24,
   "coverage": {
-    "rawCandidates": 77,
-    "nonNoiseCandidates": 77,
-    "officialOrPrimaryCandidates": 8,
-    "enrichedCandidates": 75,
-    "readableCandidates": 49,
-    "eventClusters": 49,
-    "materialEvents": 26,
-    "selectedEvents": 6,
-    "seededStories": 6,
-    "corroboratedStories": 5,
-    "addedCorroboratingSources": 8
+    "rawCandidates": 75,
+    "nonNoiseCandidates": 75,
+    "officialOrPrimaryCandidates": 5,
+    "enrichedCandidates": 74,
+    "readableCandidates": 42,
+    "eventClusters": 42,
+    "materialEvents": 27,
+    "selectedEvents": 7,
+    "seededStories": 7,
+    "corroboratedStories": 0,
+    "addedCorroboratingSources": 0
   },
   "stories": [
+    {
+      "id": "a94bb44ee08d0b",
+      "cat": "World",
+      "icon": "🌍",
+      "categories": [
+        "World"
+      ],
+      "title": "Russia and Ukraine swap hundreds of prisoners as New Year ceasefire starts",
+      "publishedAt": "2026-12-31T14:55:56+00:00",
+      "importanceScore": 14.6,
+      "sourceCount": 1,
+      "source": "feeds.bbci.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "summary": "On the first day of a New Year ceasefire, Russia and Ukraine swapped hundreds of detainees, with the truce taking effect at 23:00 local time (21:00 GMT) and set to run until the evening of 1 January. Both sides reported violations; Ukraine cited a drone strike on Kharkiv that killed a 16‑year‑old and injured two, while Moscow said overall fire intensity had fallen. In Kyiv, residents enjoyed a quiet morning at a fairground, including ice‑skating.",
+      "why": "The exchange and ceasefire reduce fighting and provide a humanitarian gesture.",
+      "confidence": "high",
+      "verified": true,
+      "editor": "Jarvis",
+      "sources": [
+        {
+          "name": "feeds.bbci.co.uk",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-31T14:55:56+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-30T21:03:27+00:00",
+      "status": "Updated",
+      "lastChecked": "2026-12-31T18:49:24.369323+00:00",
+      "sourceQuality": "tier-1",
+      "trustedSourceCount": 1,
+      "primarySourceCount": 0,
+      "verificationScope": "strong-source-or-corroborated",
+      "previousTitle": "New Year ceasefire between Russia and Ukraine holds",
+      "previousSummary": "A 48‑hour ceasefire began at 21:01 GMT on Wednesday and will end at the same time on Friday, marking the second of three holiday truces. Kyiv and other parts of Ukraine reported a quiet night with no air‑raid sirens or frontline fighting. About 700 prisoners of war are slated for release during the pause, and a further two‑day ceasefire is scheduled for the following week.",
+      "previousPublishedAt": "2026-12-31T06:49:42+00:00",
+      "previousSourceCount": 3,
+      "previousImportanceScore": 15.4,
+      "changed": true,
+      "change": "Material details changed since the previous brief.",
+      "lifecycle": "Updated"
+    },
     {
       "id": "2507c32bc641ed",
       "cat": "World",
@@ -24,14 +65,14 @@
       "categories": [
         "World"
       ],
-      "title": "Trump signs law banning Chinese car sales in US until at least 2042",
+      "title": "Trump signs law banning Chinese car sales in U.S. until at least 2042",
       "publishedAt": "2026-12-31T07:20:23+00:00",
-      "importanceScore": 16.4,
-      "sourceCount": 3,
+      "importanceScore": 13.8,
+      "sourceCount": 1,
       "source": "feeds.bbci.co.uk",
       "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-      "summary": "President Donald Trump signed the Connected Vehicle Security Act, which prohibits the sale of Chinese‑manufactured automobiles in the United States through at least 2042. The bill, passed by Congress on 17 December with bipartisan support, authorises the Commerce Department to keep the ban in place indefinitely. Existing high tariffs had already limited Chinese car imports, and the new law formalises a longer‑term restriction.",
-      "why": "The ban reshapes the U.S. automotive market and heightens trade tensions with China.",
+      "summary": "The White House confirmed that President Donald Trump signed the Connected Vehicle Security Act, which bans the sale of Chinese‑manufactured automobiles in the United States through at least 2042 and gives the Commerce Department authority to extend the prohibition indefinitely. The bill, passed by Congress on 17 December, was promoted on national‑security and job‑protection grounds, even though existing high tariffs already restrict Chinese car imports.",
+      "why": "The measure could reshape the U.S. auto market and alter trade dynamics with China.",
       "confidence": "high",
       "verified": true,
       "editor": "Jarvis",
@@ -40,83 +81,95 @@
           "name": "feeds.bbci.co.uk",
           "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
           "publishedAt": "2026-12-31T07:20:23+00:00"
-        },
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcGhweTVpTDFOaDlWeDkzLUdjODRUWmhEN0I2M2p0Z0NQMTVHa3M3ellEc05fUGtZR25ULTgtR1ZJX2szT2VkU0tNZktpdG5DWnRMOE1JSjlKVGRTOVpOWEtCWHZPSzAzUGlTVTBqbXIwSUFjTmtOQTNSS3lxdHc5TkRpZTU5YlA2Mzk5UHVtTWFGREQzM0FHQUc0Y2haX1N4ZVg5YW4xQQ?oc=5",
-          "publishedAt": "2026-12-31T08:29:41+00:00"
-        },
-        {
-          "name": "CNBC",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5RNGpoV2xXTUx1TDNKWk55MzMwOVM5WE9qRG9PTUZRdDJKUDVoTl8tTjEwTDNhX0s4b1NGZnFhbGJHU1I4dDdvUXBiWjdLbGhZVUh6N0FqSFVMQ3JuRXAtM3gzd3M4dzA3NW9SOUo1dDBCWElfYlVLczNab1MxZ9IBgwFBVV95cUxOOHhvQ0lmRmNlMzRsZHE0dGFKRGxVaU81ZXVTNEZIalRMWFd5YjdHZHc0NGRhMXRaNUtuRm9GRTRWQVNEUEZhby1TNVlXUXY3MUpHQ2E2ODlsWXpuR3FkN1FDMENlWnBzeTFuWTNsSEVMLXQtNEdIeGFqdHdRenJtQmtnTQ?oc=5",
-          "publishedAt": "2026-12-31T05:07:09+00:00"
         }
       ],
       "firstSeen": "2026-12-31T07:20:23+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-31T11:02:15.793590+00:00",
-      "corroborated": true,
-      "corroboratingSourcesAdded": 2,
+      "status": "Updated",
+      "lastChecked": "2026-12-31T18:49:24.369323+00:00",
       "sourceQuality": "tier-1",
-      "trustedSourceCount": 2,
+      "trustedSourceCount": 1,
       "primarySourceCount": 0,
       "verificationScope": "strong-source-or-corroborated",
+      "previousTitle": "Trump signs law banning Chinese car sales in US until at least 2042",
+      "previousSummary": "President Donald Trump signed the Connected Vehicle Security Act, which prohibits the sale of Chinese‑manufactured automobiles in the United States through at least 2042. The bill, passed by Congress on 17 December with bipartisan support, authorises the Commerce Department to keep the ban in place indefinitely. Existing high tariffs had already limited Chinese car imports, and the new law formalises a longer‑term restriction.",
+      "previousPublishedAt": "2026-12-31T07:20:23+00:00",
+      "previousSourceCount": 3,
+      "previousImportanceScore": 16.4,
+      "changed": true,
+      "change": "Its significance score fell as the evidence changed.",
+      "lifecycle": "Updated"
+    },
+    {
+      "id": "81196787c29156",
+      "cat": "Indian Markets",
+      "icon": "IN",
+      "categories": [
+        "Indian Markets"
+      ],
+      "title": "From Jio Platforms to NSE: How the biggest IPOs of 2026 are faring now",
+      "publishedAt": "2026-12-31T11:46:27+00:00",
+      "importanceScore": 13.4,
+      "sourceCount": 1,
+      "source": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/from-jio-platforms-to-nse-how-the-biggest-ipos-of-2026-are-faring-now/slideshow/137199113.cms",
+      "summary": "A record 135 IPOs raised Rs 1.93 lakh crore in 2026, an all-time high, with the Jio Platforms and NSE mega issues leading the way; 84 of them now trade above their issue price. It has since delivered a return of 44.1% over its issue price, the highest among the five biggest IPOs.",
+      "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
+      "confidence": "low",
+      "verified": false,
+      "editor": "Source-backed fallback",
+      "sources": [
+        {
+          "name": "economictimes.indiatimes.com",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/from-jio-platforms-to-nse-how-the-biggest-ipos-of-2026-are-faring-now/slideshow/137199113.cms",
+          "publishedAt": "2026-12-31T11:46:27+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-31T11:46:27+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-31T18:49:24.369323+00:00",
+      "sourceQuality": "tier-2",
+      "trustedSourceCount": 0,
+      "primarySourceCount": 0,
+      "verificationScope": "source-backed",
       "changed": true,
       "change": "New high-signal event entered the brief.",
       "lifecycle": "New"
     },
     {
-      "id": "a94bb44ee08d0b",
-      "cat": "World",
-      "icon": "🌍",
+      "id": "6422c4e944fb29",
+      "cat": "Indian Markets",
+      "icon": "IN",
       "categories": [
-        "World"
+        "Indian Markets"
       ],
-      "title": "New Year ceasefire between Russia and Ukraine holds",
-      "publishedAt": "2026-12-31T06:49:42+00:00",
-      "importanceScore": 15.4,
-      "sourceCount": 3,
-      "source": "feeds.bbci.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "summary": "A 48‑hour ceasefire began at 21:01 GMT on Wednesday and will end at the same time on Friday, marking the second of three holiday truces. Kyiv and other parts of Ukraine reported a quiet night with no air‑raid sirens or frontline fighting. About 700 prisoners of war are slated for release during the pause, and a further two‑day ceasefire is scheduled for the following week.",
-      "why": "The pause limits civilian casualties and creates space for possible diplomatic engagement.",
-      "confidence": "high",
-      "verified": true,
+      "title": "NTPC Green Energy to raise ~30 billion rupees via 10‑year bond in January",
+      "publishedAt": "2026-12-31T03:58:29+00:00",
+      "importanceScore": 12.8,
+      "sourceCount": 1,
+      "source": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/ntpc-green-energy-plans-second-debt-sale-for-fy27-in-january-bankers-say/articleshow/137187540.cms",
+      "summary": "NTPC Green Energy intends to raise about 30 billion rupees by issuing a 10‑year bond in January, marking its second debt issuance this financial year. The AAA‑rated notes have secured commitments from long‑only investors, and the Reserve Bank of India has accepted the full sale amount despite tight market liquidity.",
+      "why": "The proceeds will fund the subsidiary’s renewable‑energy projects and add a sizable AAA‑rated offering to India’s corporate bond market.",
+      "confidence": "medium",
+      "verified": false,
       "editor": "Jarvis",
       "sources": [
         {
-          "name": "feeds.bbci.co.uk",
-          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-31T06:49:42+00:00"
-        },
-        {
-          "name": "Anadolu Ajansı",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMG5LWGJJbGZmZFlTNElSUW1kOXlKcm5pTGxSRkVPeFN2M0lMa3hKT3F3cjFZWndfVFJPWTdEUWdfUWdFUXk4bkZQR2Nvc1lrSW42bXdOSTAtdzVLT0xhVnVBUVNnQWxMMzdCMTNUdG1mSmoyUXItSVktc2R3S0NhbG1sdlkweUN5bXVlQjRCOGliT1h5cEl2TzBqcXBqOXZZMGVfUGxSQU9vQ0E?oc=5",
-          "publishedAt": "2026-12-30T21:18:10+00:00"
-        },
-        {
-          "name": "Sky News",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONGxQOG44ZGpQV0tXNzRQMmVXWThYcTZXSWk0MGx3S1dVdTBaZmZrVV9QZHIwN3VLY1RWZVJ2V1Q1OG9pQ3J6aVdpVXIxSEtOWWdfXzh2Y1lKNHczQ0lMRjFQMUJiY3htbFZHNmdyS3VxSFR6QzdkbjdWUVNjdVNweFc3NFY2MEFBbmJjOTJSRUVBREkyRXFfVEFsRGVrQ2dBd18ta1NCaUh4SjFoamJIRldfS0RTRDdMYjVkaUhWVXZSWXI2eXhWcjExdm1OaXlldmc?oc=5",
-          "publishedAt": "2026-12-31T04:21:28+00:00"
+          "name": "economictimes.indiatimes.com",
+          "url": "https://economictimes.indiatimes.com/markets/bonds/ntpc-green-energy-plans-second-debt-sale-for-fy27-in-january-bankers-say/articleshow/137187540.cms",
+          "publishedAt": "2026-12-31T03:58:29+00:00"
         }
       ],
-      "firstSeen": "2026-12-30T21:03:27+00:00",
-      "status": "Updated",
-      "lastChecked": "2026-12-31T11:02:15.793590+00:00",
-      "corroborated": true,
-      "corroboratingSourcesAdded": 2,
-      "sourceQuality": "tier-1",
-      "trustedSourceCount": 1,
+      "firstSeen": "2026-12-31T03:58:29+00:00",
+      "status": "New",
+      "lastChecked": "2026-12-31T18:49:24.369323+00:00",
+      "sourceQuality": "tier-2",
+      "trustedSourceCount": 0,
       "primarySourceCount": 0,
-      "verificationScope": "strong-source-or-corroborated",
-      "previousTitle": "Ceasefire between Ukraine and Russia begins, set to run until Jan 1",
-      "previousSummary": "A truce between Moscow and Kyiv began at 23:00 on Wednesday (21:00 GMT) and is slated to end on the evening of 1 January. It follows a Ukrainian drone strike on Lgov in Russia’s Kursk region that killed 18 people, including a four‑year‑old, and injured 40, and a Russian overnight attack that killed one person in Kyiv and cut power and water for thousands. The first phase of a two‑day, 1,400‑prisoner swap took place in Belarus.",
-      "previousPublishedAt": "2026-12-30T21:03:27+00:00",
-      "previousSourceCount": 3,
-      "previousImportanceScore": 15.4,
+      "verificationScope": "single-source-reviewed",
       "changed": true,
-      "change": "Material details changed since the previous brief.",
-      "lifecycle": "Updated"
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
     },
     {
       "id": "2257c20c22156e",
@@ -127,8 +180,8 @@
       ],
       "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
       "publishedAt": "2026-12-31T01:52:39+00:00",
-      "importanceScore": 14.4,
-      "sourceCount": 2,
+      "importanceScore": 12.6,
+      "sourceCount": 1,
       "source": "feeds.bbci.co.uk",
       "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
       "summary": "Australian retail giant Woolworths has revealed A$1bn ($647m, £509m) in losses this month after it suffered a cyber-attack that forced it to shut down its online operations. The country's largest supermarket chain announced in early December that a database containing the information of 14 million customers had been breached.",
@@ -141,71 +194,52 @@
           "name": "feeds.bbci.co.uk",
           "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
           "publishedAt": "2026-12-31T01:52:39+00:00"
-        },
-        {
-          "name": "Hiru News",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSGVucEJNTllEWWlrZnRXMGdoRG45NkpldVpZbmpWX3VDOE8zR19rUFVtTHJxd3dKMjZfd0ZkWWJXWTBUcGluXzBfNFZyMVhLV1pBVlA1MkM4Rjcwa3JhcWRWSzZrSlJRblhSbkE1VWlfZGdQRllDaFp5eTBrUjdhZkd2OW51c2xiNllscnhib2M1V3lWZ0IwZDdManVmYjVjc09GSnoyUjBub3FXRnFXZw?oc=5",
-          "publishedAt": "2026-12-31T05:05:39+00:00"
         }
       ],
       "firstSeen": "2026-12-31T01:52:39+00:00",
       "status": "Updated",
-      "lastChecked": "2026-12-31T11:02:15.793590+00:00",
-      "corroborated": true,
-      "corroboratingSourcesAdded": 1,
+      "lastChecked": "2026-12-31T18:49:24.369323+00:00",
       "sourceQuality": "tier-1",
       "trustedSourceCount": 1,
       "primarySourceCount": 0,
       "verificationScope": "source-backed",
-      "previousTitle": "Woolworths reports A$1bn loss after cyber‑attack shuts online services",
-      "previousSummary": "Woolworths said it lost about A$1 billion (US$647 million) in the month after a cyber‑attack forced the shutdown of its online platforms, including the Woolworths and Big W websites and the Milkrun delivery service. The breach exposed data of roughly 14 million customers. The worst impact was between 8 and 30 December, with about A$860 million of the loss linked to food sales.",
+      "previousTitle": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+      "previousSummary": "Australian retail giant Woolworths has revealed A$1bn ($647m, £509m) in losses this month after it suffered a cyber-attack that forced it to shut down its online operations. The country's largest supermarket chain announced in early December that a database containing the information of 14 million customers had been breached.",
       "previousPublishedAt": "2026-12-31T01:52:39+00:00",
-      "previousSourceCount": 3,
-      "previousImportanceScore": 16.2,
-      "changed": true,
-      "change": "Material details changed since the previous brief.",
-      "lifecycle": "Updated"
+      "previousSourceCount": 2,
+      "previousImportanceScore": 14.4,
+      "changed": false,
+      "change": "No material change since the previous brief.",
+      "lifecycle": "Continuing"
     },
     {
-      "id": "5cc9c064b6e7c7",
-      "cat": "Indian Markets",
-      "icon": "IN",
+      "id": "41a08e780db91b",
+      "cat": "Canada",
+      "icon": "🇨🇦",
       "categories": [
-        "Indian Markets"
+        "Canada"
       ],
-      "title": "Rupee falls 14 paise to 93.85 against US dollar in early trade",
-      "publishedAt": "2026-12-31T04:21:22+00:00",
-      "importanceScore": 13.3,
-      "sourceCount": 3,
-      "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-14-paise-to-93-85-against-us-dollar-in-early-trade/articleshow/137187895.cms",
-      "summary": "The dollar index was at 106.98, while Brent crude climbed 3.23% to USD 87.04 a barrel. Indian equities edged higher, despite foreign investors selling Rs 369.08 crore of shares on Wednesday.",
-      "why": "RBI action or currency-market developments can affect rupee volatility, hedging costs and foreign-exchange conditions for businesses and investors.",
+      "title": "U.S. tariff uncertainty looms over Canadian auto, steel sectors",
+      "publishedAt": "2026-12-31T16:41:58+00:00",
+      "importanceScore": 12.5,
+      "sourceCount": 1,
+      "source": "globalnews.ca",
+      "url": "https://globalnews.ca/news/12210975/us-tariffs-canada-jan-1/",
+      "summary": "Canadian automakers and steel producers are ringing in the new year with the threat of additional U.S. President Donald Trump threatened to increase tariffs on Canadian-made cars, truck, auto parts and steel to 50 per cent on Jan 1, 2027.",
+      "why": "Trade developments can affect currencies, business costs, market access and the external balance of the economies involved.",
       "confidence": "low",
       "verified": false,
       "editor": "Source-backed fallback",
       "sources": [
         {
-          "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-14-paise-to-93-85-against-us-dollar-in-early-trade/articleshow/137187895.cms",
-          "publishedAt": "2026-12-31T04:21:22+00:00"
-        },
-        {
-          "name": "BusinessLine",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNV2R3MUtjQ3NudW1fQVcySkt2QUtLV2NfWmVnTVZuQmM4MUJkZENHbU54QkgtVWs3bkludkE4bmppM2pZdnlsVmpCOGFJQmFqVTNfMzdPYWZMT0ZSOG5ONUhYLWd3MDFKaUZ2MDEweWtyT3lyUG94SVpxVG41NnVfUlhJbUpwc3ktVHlSblphazMyTUctYWNEeW4ybGtMeVU0ZmUyeTVpdjhlNmkwMTVqVXVQOERET2ZDM0ZlanNtRHkzcWNHcU5Fb0hoQkTSAdMBQVVfeXFMUGpKNjRLQjlKUUg4Ujl1RW8yMm4weC1JcThfSm9QUGVJcUtmaUktZU90bXJnejZjbC1UUS03UmlyT19icXZyOHB4NE1VS0hlX2tkR0FvbklXZHVqNXR0RHNzVlI2YUF0Q2pSMFdSLWFJSWVFVWpSaThwTG5RM3NIRjNrYVFVSWxrM3k4TTk5WnlzZi1WMTl0TTB3WnV4NDRRbGhhb1VUbjZHTnNVMjA2M3FucHpWUXh1bGNYOFNEVTUxQTgyWjZNVWJUVktjakQtckhMRQ?oc=5",
-          "publishedAt": "2026-12-31T04:24:44+00:00"
-        },
-        {
-          "name": "The New Indian Express",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNd0p5Z3RHTElHbVluWW90eGRtd3VaOHhIMjhPcEhGcEI2TU5xUmFSLWplSzY4S0pZeFc1WEM5Mzh2aXFPNHI2QnBwMkl6YVhBTUc5cnlPWEhqbTdXU2E5YTFPNS0xd3FZNjQ4bmdkS19tQmpqY0NHc1FrZFhZZ3FEM18wbHgzdjM5a2xsTUlNeklvWlFuZGd3WFBPZ3p3MTZNQ3F0LWRwQ19VWmxZZDg3YnE4cWIyQU91QVFibGxB0gHLAUFVX3lxTFBDZUZrUHhyYzdoMmVKRktOWnVxSF8zcm5IaXlGMjF6eko1TFhTcTA4NVFsaFlRVzZHdlFUT3hHc0w1bFVHZGxnQ3V3ajlzczJDVHJCWE5oeE1NdzBDZlVDdnlEeV83SlphR3BHOVoyUUw4bzNkQi1pdF9lblpQaUZ1UTNSYnF1WHhQanUzQ001TmU3bEQ5VlNFR1h0LTkzdFQ3Z3pEWHVhdHpnSWJXd1pCVDVLVVNDY0lnZmtHODROQmJvaG1BZWZkejlR?oc=5",
-          "publishedAt": "2026-12-31T04:13:48+00:00"
+          "name": "globalnews.ca",
+          "url": "https://globalnews.ca/news/12210975/us-tariffs-canada-jan-1/",
+          "publishedAt": "2026-12-31T16:41:58+00:00"
         }
       ],
-      "firstSeen": "2026-12-31T04:21:22+00:00",
+      "firstSeen": "2026-12-31T16:41:58+00:00",
       "status": "New",
-      "lastChecked": "2026-12-31T11:02:15.793590+00:00",
-      "corroborated": true,
-      "corroboratingSourcesAdded": 2,
+      "lastChecked": "2026-12-31T18:49:24.369323+00:00",
       "sourceQuality": "tier-2",
       "trustedSourceCount": 0,
       "primarySourceCount": 0,
@@ -213,64 +247,23 @@
       "changed": true,
       "change": "New high-signal event entered the brief.",
       "lifecycle": "New"
-    },
-    {
-      "id": "146c8b6fd563d3",
-      "cat": "Indian Markets",
-      "icon": "IN",
-      "categories": [
-        "Indian Markets"
-      ],
-      "title": "SMBC to become majority promoter of Yes Bank in Rs 69,928 crore deal",
-      "publishedAt": "2026-12-30T12:19:09+00:00",
-      "importanceScore": 11.7,
-      "sourceCount": 1,
-      "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/smbc-set-to-take-the-drivers-seat-at-yes-bank-what-you-need-to-know-about-the-rs-69928-crore-deal/slideshow/137170740.cms",
-      "summary": "Japan’s Sumitomo Mitsui Banking Corporation (SMBC) will acquire a majority stake in Yes Bank through a proposed Rs 69,928 crore transaction that includes a fresh equity infusion of up to 2,406.33 crore shares at Rs 22.10 each (raising up to Rs 53,180 crore) and a merger of SMBC’s Indian branches for 757.8 crore shares valued at about Rs 16,748 crore. The Yes Bank board approved the plan, which would lift SMBC’s holding from 24.9% to roughly 62% on a fully diluted basis, pending shareholder and regulator approvals and an EGM on 23 January 2027.",
-      "why": "The transaction would markedly boost Yes Bank’s capital base and CET1 ratio, strengthening its financial stability.",
-      "confidence": "medium",
-      "verified": false,
-      "editor": "Jarvis",
-      "sources": [
-        {
-          "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/smbc-set-to-take-the-drivers-seat-at-yes-bank-what-you-need-to-know-about-the-rs-69928-crore-deal/slideshow/137170740.cms",
-          "publishedAt": "2026-12-30T12:19:09+00:00"
-        }
-      ],
-      "firstSeen": "2026-12-30T12:19:09+00:00",
-      "status": "Updated",
-      "lastChecked": "2026-12-31T11:02:15.793590+00:00",
-      "sourceQuality": "tier-2",
-      "trustedSourceCount": 0,
-      "primarySourceCount": 0,
-      "verificationScope": "single-source-reviewed",
-      "previousTitle": "SMBC to become majority promoter of Yes Bank in Rs 69,928 crore deal",
-      "previousSummary": "Japan’s Sumitomo Mitsui Banking Corporation (SMBC) will become Yes Bank’s promoter through a proposed Rs 69,928 crore transaction that includes a fresh equity issue of up to 2,406.33 crore shares at Rs 22.10 each, raising up to Rs 53,180 crore, and a share‑swap for SMBC’s Indian branches valued at about Rs 16,748 crore. The Yes Bank board approved the plan, which would lift SMBC’s stake from 24.9% to roughly 62% on a fully‑diluted basis, subject to shareholder and regulator approvals and an open offer for up to 26% of the expanded capital.",
-      "previousPublishedAt": "2026-12-30T12:19:09+00:00",
-      "previousSourceCount": 2,
-      "previousImportanceScore": 12.5,
-      "changed": true,
-      "change": "Material facts or figures changed since the previous brief.",
-      "lifecycle": "Updated"
     }
   ],
   "jarvisEditedCount": 3,
   "finalRejectedCount": 1,
-  "previousUpdated": "2026-12-31T02:45:43.469448+00:00",
+  "previousUpdated": "2026-12-31T11:02:15.793590+00:00",
   "changeSummary": {
-    "new": 2,
-    "updated": 3,
-    "continuing": 0
+    "new": 3,
+    "updated": 2,
+    "continuing": 1
   },
   "sourceQualityModel": "primary / tier-1 / tier-2 / general",
   "verificationPolicy": "Verified requires tier-1/primary evidence or at least two distinct sources.",
   "history": {
     "availableFrom": "2026-12-28T19:06:41.010213+00:00",
-    "updated": "2026-12-31T11:02:15.793590+00:00",
-    "snapshotCount": 10,
-    "eventCount": 67,
+    "updated": "2026-12-31T18:49:24.369323+00:00",
+    "snapshotCount": 11,
+    "eventCount": 61,
     "retentionHours": 72
   }
 }
