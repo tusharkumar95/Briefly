@@ -1,22 +1,70 @@
 {
-  "updated": "2026-12-31T18:49:24.369323+00:00",
+  "updated": "2027-01-01T00:41:33.650499+00:00",
   "engine": "Briefly Intelligence v2",
   "editor": "Jarvis verified when evidence supports it; source-backed fallback otherwise",
   "windowHours": 24,
   "coverage": {
-    "rawCandidates": 75,
-    "nonNoiseCandidates": 75,
-    "officialOrPrimaryCandidates": 5,
-    "enrichedCandidates": 74,
-    "readableCandidates": 42,
-    "eventClusters": 42,
-    "materialEvents": 27,
+    "rawCandidates": 80,
+    "nonNoiseCandidates": 79,
+    "officialOrPrimaryCandidates": 4,
+    "enrichedCandidates": 78,
+    "readableCandidates": 47,
+    "eventClusters": 47,
+    "materialEvents": 28,
     "selectedEvents": 7,
     "seededStories": 7,
-    "corroboratedStories": 0,
-    "addedCorroboratingSources": 0
+    "corroboratedStories": 7,
+    "addedCorroboratingSources": 11
   },
   "stories": [
+    {
+      "id": "6d78a97174f033",
+      "cat": "World",
+      "icon": "🌍",
+      "categories": [
+        "World"
+      ],
+      "title": "Trump raises US tariffs on Canadian cars to 35%",
+      "publishedAt": "2026-12-31T23:49:15+00:00",
+      "importanceScore": 20.6,
+      "sourceCount": 3,
+      "source": "feeds.bbci.co.uk",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "summary": "President Donald Trump signed a proclamation on Thursday increasing the United States ad‑valorem tariff on Canadian passenger vehicles and automotive parts from 25% to 35%, a 10‑percentage‑point rise that will become effective about a week after the Commerce Department publishes the details in the Federal Register. Both governments say a broader trade deal remains possible, while Canadian official Mark Carney called the tariffs “entirely unjustified.”",
+      "why": "Trade developments can affect currencies, business costs, market access and the external balance of the economies involved.",
+      "confidence": "high",
+      "verified": true,
+      "editor": "Jarvis",
+      "sources": [
+        {
+          "name": "feeds.bbci.co.uk",
+          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-31T23:49:15+00:00"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQM1JQc3pBQjZ4cjVXazd4ZFJfUktsMUhyMHZDMDlwVzdBUXZjdjJpT29OQVZLTnlWZ2pKT1pDQW5UX2N2YVdjZDhqdnBpZVVNRC1HeWZEcEZjSE13U0lJSmdRUzhxRmktXy04Zmx0M3hFa2VFM19hWGhEWHQ2cTZJd2ctRkxwNjB1Y1VlQ19MZkNHRHg4Y3c?oc=5",
+          "publishedAt": "2026-12-31T23:29:00+00:00"
+        },
+        {
+          "name": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE93Zmh1RUdRRkd1czRjTUNyZ0F1OG9YN1IzYkRMSjYxSzAyVURCcFdtdXBhVnpUTG8tNlNlTnl3Z3RVVnVYbnl0eDNTUlVwSlN3MWhObm91dDVJZVpnb3c?oc=5",
+          "publishedAt": "2026-12-31T23:17:10+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-31T23:49:15+00:00",
+      "status": "New",
+      "lastChecked": "2027-01-01T00:41:33.650499+00:00",
+      "corroborated": true,
+      "corroboratingSourcesAdded": 2,
+      "sourceQuality": "tier-1",
+      "trustedSourceCount": 2,
+      "primarySourceCount": 0,
+      "verificationScope": "strong-source-or-corroborated",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
+    },
     {
       "id": "a94bb44ee08d0b",
       "cat": "World",
@@ -24,39 +72,99 @@
       "categories": [
         "World"
       ],
-      "title": "Russia and Ukraine swap hundreds of prisoners as New Year ceasefire starts",
-      "publishedAt": "2026-12-31T14:55:56+00:00",
-      "importanceScore": 14.6,
-      "sourceCount": 1,
+      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+      "publishedAt": "2026-12-31T20:15:31+00:00",
+      "importanceScore": 15.4,
+      "sourceCount": 3,
       "source": "feeds.bbci.co.uk",
       "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "summary": "On the first day of a New Year ceasefire, Russia and Ukraine swapped hundreds of detainees, with the truce taking effect at 23:00 local time (21:00 GMT) and set to run until the evening of 1 January. Both sides reported violations; Ukraine cited a drone strike on Kharkiv that killed a 16‑year‑old and injured two, while Moscow said overall fire intensity had fallen. In Kyiv, residents enjoyed a quiet morning at a fairground, including ice‑skating.",
-      "why": "The exchange and ceasefire reduce fighting and provide a humanitarian gesture.",
+      "summary": "Russia and Ukraine have exchanged hundreds more prisoners on the first day of a New Year ceasefire that appears to be largely holding despite claims of violations from both sides. The latest ceasefire took effect at 23:00 on Wednesday (21:00 GMT) and is due to last until the evening of 1 January.",
+      "why": "This matters because it could affect economic conditions, trade, technology, public systems or international decisions.",
+      "confidence": "low",
+      "verified": false,
+      "editor": "Source-backed fallback",
+      "sources": [
+        {
+          "name": "feeds.bbci.co.uk",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-31T20:15:31+00:00"
+        },
+        {
+          "name": "Yahoo News Canada",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBOaktwcG0yRlBJY3hmd1NOajJST1pMVEVNMTFleUtpcDlJQkt2UHZCMWMyRXJsb2g1NS1Razl3THk1SDRRSzVMRm11MF9qMjJrZTNKQjQ3ZHY3VTRUcE9PV2R5dWItbTJoMDZJbmNqZkRSdGVOZXNveUpheDhWUQ?oc=5",
+          "publishedAt": "2026-12-31T11:25:40+00:00"
+        },
+        {
+          "name": "Punch Newspapers",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZjF1WXlpZnhCRWtsSW1DdkZxQ09uclpVdFEyS3hqWVNjZk5EbjFnR0FIRlAwX0ZyR0ZDaVFtU0dYU2UyVFVNdVgtZnNjdjlTUFJJLTNxT01EeWVwMVJOZWpiSmgycGZfWi10VTk4S1IycndWU05weG50MWJ2NHJTU0FWVFpUUGJqdmxYOTBrMW1MUExhX2JJ?oc=5",
+          "publishedAt": "2026-12-31T11:22:49+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-30T21:03:27+00:00",
+      "status": "Updated",
+      "lastChecked": "2027-01-01T00:41:33.650499+00:00",
+      "corroborated": true,
+      "corroboratingSourcesAdded": 2,
+      "sourceQuality": "tier-1",
+      "trustedSourceCount": 1,
+      "primarySourceCount": 0,
+      "verificationScope": "source-backed",
+      "previousTitle": "Russia and Ukraine swap hundreds of prisoners as New Year ceasefire starts",
+      "previousSummary": "On the first day of a New Year ceasefire, Russia and Ukraine swapped hundreds of detainees, with the truce taking effect at 23:00 local time (21:00 GMT) and set to run until the evening of 1 January. Both sides reported violations; Ukraine cited a drone strike on Kharkiv that killed a 16‑year‑old and injured two, while Moscow said overall fire intensity had fallen. In Kyiv, residents enjoyed a quiet morning at a fairground, including ice‑skating.",
+      "previousPublishedAt": "2026-12-31T14:55:56+00:00",
+      "previousSourceCount": 1,
+      "previousImportanceScore": 14.6,
+      "changed": true,
+      "change": "Material details changed since the previous brief.",
+      "lifecycle": "Updated"
+    },
+    {
+      "id": "15997775c93667",
+      "cat": "Indian Markets",
+      "icon": "IN",
+      "categories": [
+        "Indian Markets"
+      ],
+      "title": "Indian government bond yields surge as oil shock and rate‑hike expectations hit market",
+      "publishedAt": "2026-12-31T13:08:02+00:00",
+      "importanceScore": 15.1,
+      "sourceCount": 3,
+      "source": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-suffer-worst-year-since-2022-on-oil-shock-rate-hikes/articleshow/137201377.cms",
+      "summary": "Indian government bonds fell after hawkish Federal Reserve minutes strengthened expectations of further US rate hikes, pushing the benchmark 6.94% 2036 bond yield up 2.5 basis points to 7.2964% on Thursday. In 2026 yields rose roughly 70 basis points amid high oil prices—oil up 47% on Iran‑conflict fears—and tighter policy, with the RBI adding a 75‑basis‑point rate increase in the final quarter. Analysts now anticipate another RBI hike in 2027, targeting ten‑year yields of 7%‑7.5%.",
+      "why": "Higher yields increase borrowing costs for the Indian government and corporates, affecting fiscal financing and investment decisions.",
       "confidence": "high",
       "verified": true,
       "editor": "Jarvis",
       "sources": [
         {
-          "name": "feeds.bbci.co.uk",
-          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-31T14:55:56+00:00"
+          "name": "economictimes.indiatimes.com",
+          "url": "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-suffer-worst-year-since-2022-on-oil-shock-rate-hikes/articleshow/137201377.cms",
+          "publishedAt": "2026-12-31T13:08:02+00:00"
+        },
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcGJIdzlwX2FIMGJxTDRRbVVMSFBrckxmX0xxZjBnU3VyMjJxMVZFRG04YXlhaU9JU3Z0ZV9VQURlOW1uTkZPekJTMDZDNDNWSUJ4dGJqZGR4MEdUcXlFel8ta0JDNjNod2NLQ2owTjNNdy1MLXdaM0gtSXJvMXpmeUt4NDhjbnozLTNYQ01DT0E3U2FNUDc5Y3JDSDVaaHpXNmJ1NDJJYTRhbV9QV0ZZcEw5eEd1Qm0zWjFlU2ppYkwzb2dGdVBwWG80Sm1LUGVu?oc=5",
+          "publishedAt": "2026-12-31T11:55:02+00:00"
+        },
+        {
+          "name": "The Lufkin Daily News",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPQ0RFOUZyLTdyYUNVTVI4SG5ieDRSVWhJY3lNMjVPRmc5RDdsS3pSajBtcklObThkaWNEb2FsbEZnak5MaFEtOXE3NDNjWWx5NnBIa1otYjFtRktXUnhKUEpMeHVoWDcxR3puSDNZeTFDMHNKaE1nbmdYR2t3clVvTHZhbDJneDlWMm00NkJ3TllVcU1OV2pDSFhnSmttMmJaem5KSFlObFZ2dFJGWmp5UXZZWWRCcndtSDlZb3VWNmdJSFdFNnF3b0llcFpJb1VXT1ZTVDFQNnF0VDIyWld4UlBkOEZfRVB4blotOVJ6SVhSUjhVdnV2Mg?oc=5",
+          "publishedAt": "2026-12-31T12:11:06+00:00"
         }
       ],
-      "firstSeen": "2026-12-30T21:03:27+00:00",
-      "status": "Updated",
-      "lastChecked": "2026-12-31T18:49:24.369323+00:00",
-      "sourceQuality": "tier-1",
-      "trustedSourceCount": 1,
+      "firstSeen": "2026-12-31T13:08:02+00:00",
+      "status": "New",
+      "lastChecked": "2027-01-01T00:41:33.650499+00:00",
+      "corroborated": true,
+      "corroboratingSourcesAdded": 2,
+      "sourceQuality": "tier-2",
+      "trustedSourceCount": 0,
       "primarySourceCount": 0,
       "verificationScope": "strong-source-or-corroborated",
-      "previousTitle": "New Year ceasefire between Russia and Ukraine holds",
-      "previousSummary": "A 48‑hour ceasefire began at 21:01 GMT on Wednesday and will end at the same time on Friday, marking the second of three holiday truces. Kyiv and other parts of Ukraine reported a quiet night with no air‑raid sirens or frontline fighting. About 700 prisoners of war are slated for release during the pause, and a further two‑day ceasefire is scheduled for the following week.",
-      "previousPublishedAt": "2026-12-31T06:49:42+00:00",
-      "previousSourceCount": 3,
-      "previousImportanceScore": 15.4,
       "changed": true,
-      "change": "Material details changed since the previous brief.",
-      "lifecycle": "Updated"
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
     },
     {
       "id": "2507c32bc641ed",
@@ -65,38 +173,98 @@
       "categories": [
         "World"
       ],
-      "title": "Trump signs law banning Chinese car sales in U.S. until at least 2042",
+      "title": "Trump signs legislation to ban Chinese cars from US market",
       "publishedAt": "2026-12-31T07:20:23+00:00",
-      "importanceScore": 13.8,
-      "sourceCount": 1,
+      "importanceScore": 14.4,
+      "sourceCount": 3,
       "source": "feeds.bbci.co.uk",
       "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-      "summary": "The White House confirmed that President Donald Trump signed the Connected Vehicle Security Act, which bans the sale of Chinese‑manufactured automobiles in the United States through at least 2042 and gives the Commerce Department authority to extend the prohibition indefinitely. The bill, passed by Congress on 17 December, was promoted on national‑security and job‑protection grounds, even though existing high tariffs already restrict Chinese car imports.",
-      "why": "The measure could reshape the U.S. auto market and alter trade dynamics with China.",
-      "confidence": "high",
-      "verified": true,
-      "editor": "Jarvis",
+      "summary": "US President Donald Trump has signed legislation to ban Chinese cars from being sold in America until at least 2042, the White House has said. It comes after lawmakers raised concerns about national security and jobs despite existing high tariffs on Chinese cars already effectively blocking its cars from the US market.",
+      "why": "This matters because it could affect economic conditions, trade, technology, public systems or international decisions.",
+      "confidence": "low",
+      "verified": false,
+      "editor": "Source-backed fallback",
       "sources": [
         {
           "name": "feeds.bbci.co.uk",
           "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
           "publishedAt": "2026-12-31T07:20:23+00:00"
+        },
+        {
+          "name": "the deep dive",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZTVHdVptWGV3MWVLYk40ejNfaU8xWmV3LVg4ZkJmTVQ0MkpIN215NnF3STFWbGFNVmhueFYzcUY2bWExdTc5YVNvYVptcnR5eWtrYlVRQzQzc3dhcFlXTkpPT3VtMUs0QmFJMU1JaEhNMFRMZ2JueENTV3FZbldoeHY1TWtwc090VzBCNmFZV2t5bzFOTEFV?oc=5",
+          "publishedAt": "2026-12-31T16:16:51+00:00"
+        },
+        {
+          "name": "GM Authority",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQR2xoazdUVlljSHN4cUt1cEtaYkYzN0JnNGZpdnA2VHh6TlUxLTZ3NFVkd3ZQNG9SazAxWVl4eWZCMllKNHkxZ0lXU2JVeEdabHdURTVTcjlEdjNZRmhXNkJJOVdWR1pNVjZ1dkJLU3lFMzFXemNBTTJyTl95RGtoTlMzeTVsZzRuRjJIQVhDVGVkYmpWZVZyeA?oc=5",
+          "publishedAt": "2026-12-31T16:43:11+00:00"
         }
       ],
       "firstSeen": "2026-12-31T07:20:23+00:00",
       "status": "Updated",
-      "lastChecked": "2026-12-31T18:49:24.369323+00:00",
+      "lastChecked": "2027-01-01T00:41:33.650499+00:00",
+      "corroborated": true,
+      "corroboratingSourcesAdded": 2,
       "sourceQuality": "tier-1",
       "trustedSourceCount": 1,
       "primarySourceCount": 0,
-      "verificationScope": "strong-source-or-corroborated",
-      "previousTitle": "Trump signs law banning Chinese car sales in US until at least 2042",
-      "previousSummary": "President Donald Trump signed the Connected Vehicle Security Act, which prohibits the sale of Chinese‑manufactured automobiles in the United States through at least 2042. The bill, passed by Congress on 17 December with bipartisan support, authorises the Commerce Department to keep the ban in place indefinitely. Existing high tariffs had already limited Chinese car imports, and the new law formalises a longer‑term restriction.",
+      "verificationScope": "source-backed",
+      "previousTitle": "Trump signs law banning Chinese car sales in U.S. until at least 2042",
+      "previousSummary": "The White House confirmed that President Donald Trump signed the Connected Vehicle Security Act, which bans the sale of Chinese‑manufactured automobiles in the United States through at least 2042 and gives the Commerce Department authority to extend the prohibition indefinitely. The bill, passed by Congress on 17 December, was promoted on national‑security and job‑protection grounds, even though existing high tariffs already restrict Chinese car imports.",
       "previousPublishedAt": "2026-12-31T07:20:23+00:00",
-      "previousSourceCount": 3,
-      "previousImportanceScore": 16.4,
+      "previousSourceCount": 1,
+      "previousImportanceScore": 13.8,
       "changed": true,
-      "change": "Its significance score fell as the evidence changed.",
+      "change": "Material facts or figures changed since the previous brief.",
+      "lifecycle": "Updated"
+    },
+    {
+      "id": "6422c4e944fb29",
+      "cat": "Indian Markets",
+      "icon": "IN",
+      "categories": [
+        "Indian Markets"
+      ],
+      "title": "NTPC Green Energy to raise ~30 bn rupees via 10‑year bond in January",
+      "publishedAt": "2026-12-31T03:58:29+00:00",
+      "importanceScore": 13.6,
+      "sourceCount": 2,
+      "source": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/ntpc-green-energy-plans-second-debt-sale-for-fy27-in-january-bankers-say/articleshow/137187540.cms",
+      "summary": "NTPC Green Energy, the renewable subsidiary of NTPC, plans to raise around 30 billion rupees through a 10‑year bond sale in January. It is the company's second debt issuance this financial year and has secured commitments from long‑only investors. The notes carry AAA ratings from CRISIL and India Ratings, supported by the parent’s credit strength and long‑term power purchase agreements.",
+      "why": "The issuance reflects strong investor appetite for high‑quality Indian corporate bonds as yields rise.",
+      "confidence": "high",
+      "verified": true,
+      "editor": "Jarvis",
+      "sources": [
+        {
+          "name": "economictimes.indiatimes.com",
+          "url": "https://economictimes.indiatimes.com/markets/bonds/ntpc-green-energy-plans-second-debt-sale-for-fy27-in-january-bankers-say/articleshow/137187540.cms",
+          "publishedAt": "2026-12-31T03:58:29+00:00"
+        },
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNMFctb2gxSXN1UFJXeUxKR1A2MHp6ajYyOXNlb05HanctV1FuQWNjdFQyZzE1bDRUSXdYWDk5RE9PMWltU0ZVYjhpLXlUMkNHWVJseFVWLXZBRV81MVNHNVR0R1EyV29BWjFKRHUzQ0lDRVVRVFA5T2htYTVkbnJMV2NtX1F3RWJWNjVyZllrY0ZzdXhQS25qODhvbVE1Wm5JSmx6RWdIZ01EeV9yYjZpMnFNdUhjOEh0N1J0aEFLeEc5MmR0UEZjT0RuWEV1b1dmXzFsTzlob21aV01oalF5SjJQN1g?oc=5",
+          "publishedAt": "2026-12-31T03:35:00+00:00"
+        }
+      ],
+      "firstSeen": "2026-12-31T03:58:29+00:00",
+      "status": "Updated",
+      "lastChecked": "2027-01-01T00:41:33.650499+00:00",
+      "corroborated": true,
+      "corroboratingSourcesAdded": 1,
+      "sourceQuality": "tier-2",
+      "trustedSourceCount": 0,
+      "primarySourceCount": 0,
+      "verificationScope": "strong-source-or-corroborated",
+      "previousTitle": "NTPC Green Energy to raise ~30 billion rupees via 10‑year bond in January",
+      "previousSummary": "NTPC Green Energy intends to raise about 30 billion rupees by issuing a 10‑year bond in January, marking its second debt issuance this financial year. The AAA‑rated notes have secured commitments from long‑only investors, and the Reserve Bank of India has accepted the full sale amount despite tight market liquidity.",
+      "previousPublishedAt": "2026-12-31T03:58:29+00:00",
+      "previousSourceCount": 1,
+      "previousImportanceScore": 12.8,
+      "changed": true,
+      "change": "1 additional source now support this event.",
       "lifecycle": "Updated"
     },
     {
@@ -108,8 +276,8 @@
       ],
       "title": "From Jio Platforms to NSE: How the biggest IPOs of 2026 are faring now",
       "publishedAt": "2026-12-31T11:46:27+00:00",
-      "importanceScore": 13.4,
-      "sourceCount": 1,
+      "importanceScore": 13.2,
+      "sourceCount": 2,
       "source": "economictimes.indiatimes.com",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/from-jio-platforms-to-nse-how-the-biggest-ipos-of-2026-are-faring-now/slideshow/137199113.cms",
       "summary": "A record 135 IPOs raised Rs 1.93 lakh crore in 2026, an all-time high, with the Jio Platforms and NSE mega issues leading the way; 84 of them now trade above their issue price. It has since delivered a return of 44.1% over its issue price, the highest among the five biggest IPOs.",
@@ -122,124 +290,66 @@
           "name": "economictimes.indiatimes.com",
           "url": "https://economictimes.indiatimes.com/markets/stocks/news/from-jio-platforms-to-nse-how-the-biggest-ipos-of-2026-are-faring-now/slideshow/137199113.cms",
           "publishedAt": "2026-12-31T11:46:27+00:00"
+        },
+        {
+          "name": "The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNaFdXeWRGSTAzRzhVeGFsMUF2dUJjalFMUVpaVFFfZ1AwTjhFeWRwLS0zcl9NUGV5Q181SFRPN05kY2o3SnpEeTNhTzBSaTNwVUU0ZDNxN2hFT1B6ZmdZMUlNUzd2Zk1ETks4a2V5Y2ZFcDYtMUpob2JLeHVzd2psaWxJQjU1dl9MUDdmMnVJaUxHeXRjcm1SWlJ6Z3hIUklPNTl1STdyZFc2WkpmVGs5ZnNnTFNvVml5bGZmaWR5RDJ1a2pRT0VFUS1SaHhSRF9UaE9WenBNaTNPNWVWR0hnQWpEcURtYkRzZHRaRQ?oc=5",
+          "publishedAt": "2026-12-31T12:01:45+00:00"
         }
       ],
       "firstSeen": "2026-12-31T11:46:27+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-31T18:49:24.369323+00:00",
-      "sourceQuality": "tier-2",
-      "trustedSourceCount": 0,
-      "primarySourceCount": 0,
-      "verificationScope": "source-backed",
-      "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
-    },
-    {
-      "id": "6422c4e944fb29",
-      "cat": "Indian Markets",
-      "icon": "IN",
-      "categories": [
-        "Indian Markets"
-      ],
-      "title": "NTPC Green Energy to raise ~30 billion rupees via 10‑year bond in January",
-      "publishedAt": "2026-12-31T03:58:29+00:00",
-      "importanceScore": 12.8,
-      "sourceCount": 1,
-      "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/ntpc-green-energy-plans-second-debt-sale-for-fy27-in-january-bankers-say/articleshow/137187540.cms",
-      "summary": "NTPC Green Energy intends to raise about 30 billion rupees by issuing a 10‑year bond in January, marking its second debt issuance this financial year. The AAA‑rated notes have secured commitments from long‑only investors, and the Reserve Bank of India has accepted the full sale amount despite tight market liquidity.",
-      "why": "The proceeds will fund the subsidiary’s renewable‑energy projects and add a sizable AAA‑rated offering to India’s corporate bond market.",
-      "confidence": "medium",
-      "verified": false,
-      "editor": "Jarvis",
-      "sources": [
-        {
-          "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/markets/bonds/ntpc-green-energy-plans-second-debt-sale-for-fy27-in-january-bankers-say/articleshow/137187540.cms",
-          "publishedAt": "2026-12-31T03:58:29+00:00"
-        }
-      ],
-      "firstSeen": "2026-12-31T03:58:29+00:00",
-      "status": "New",
-      "lastChecked": "2026-12-31T18:49:24.369323+00:00",
-      "sourceQuality": "tier-2",
-      "trustedSourceCount": 0,
-      "primarySourceCount": 0,
-      "verificationScope": "single-source-reviewed",
-      "changed": true,
-      "change": "New high-signal event entered the brief.",
-      "lifecycle": "New"
-    },
-    {
-      "id": "2257c20c22156e",
-      "cat": "World",
-      "icon": "🌍",
-      "categories": [
-        "World"
-      ],
-      "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
-      "publishedAt": "2026-12-31T01:52:39+00:00",
-      "importanceScore": 12.6,
-      "sourceCount": 1,
-      "source": "feeds.bbci.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
-      "summary": "Australian retail giant Woolworths has revealed A$1bn ($647m, £509m) in losses this month after it suffered a cyber-attack that forced it to shut down its online operations. The country's largest supermarket chain announced in early December that a database containing the information of 14 million customers had been breached.",
-      "why": "This matters because it could affect economic conditions, trade, technology, public systems or international decisions.",
-      "confidence": "low",
-      "verified": false,
-      "editor": "Source-backed fallback",
-      "sources": [
-        {
-          "name": "feeds.bbci.co.uk",
-          "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-31T01:52:39+00:00"
-        }
-      ],
-      "firstSeen": "2026-12-31T01:52:39+00:00",
       "status": "Updated",
-      "lastChecked": "2026-12-31T18:49:24.369323+00:00",
-      "sourceQuality": "tier-1",
-      "trustedSourceCount": 1,
+      "lastChecked": "2027-01-01T00:41:33.650499+00:00",
+      "corroborated": true,
+      "corroboratingSourcesAdded": 1,
+      "sourceQuality": "tier-2",
+      "trustedSourceCount": 0,
       "primarySourceCount": 0,
       "verificationScope": "source-backed",
-      "previousTitle": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
-      "previousSummary": "Australian retail giant Woolworths has revealed A$1bn ($647m, £509m) in losses this month after it suffered a cyber-attack that forced it to shut down its online operations. The country's largest supermarket chain announced in early December that a database containing the information of 14 million customers had been breached.",
-      "previousPublishedAt": "2026-12-31T01:52:39+00:00",
-      "previousSourceCount": 2,
-      "previousImportanceScore": 14.4,
-      "changed": false,
-      "change": "No material change since the previous brief.",
-      "lifecycle": "Continuing"
+      "previousTitle": "From Jio Platforms to NSE: How the biggest IPOs of 2026 are faring now",
+      "previousSummary": "A record 135 IPOs raised Rs 1.93 lakh crore in 2026, an all-time high, with the Jio Platforms and NSE mega issues leading the way; 84 of them now trade above their issue price. It has since delivered a return of 44.1% over its issue price, the highest among the five biggest IPOs.",
+      "previousPublishedAt": "2026-12-31T11:46:27+00:00",
+      "previousSourceCount": 1,
+      "previousImportanceScore": 13.4,
+      "changed": true,
+      "change": "1 additional source now support this event.",
+      "lifecycle": "Updated"
     },
     {
-      "id": "41a08e780db91b",
+      "id": "16422ad616a043",
       "cat": "Canada",
       "icon": "🇨🇦",
       "categories": [
         "Canada"
       ],
-      "title": "U.S. tariff uncertainty looms over Canadian auto, steel sectors",
-      "publishedAt": "2026-12-31T16:41:58+00:00",
-      "importanceScore": 12.5,
-      "sourceCount": 1,
+      "title": "U.S. ban on Chinese vehicles won’t impact Canada, officials say",
+      "publishedAt": "2026-12-31T23:05:12+00:00",
+      "importanceScore": 12.9,
+      "sourceCount": 2,
       "source": "globalnews.ca",
-      "url": "https://globalnews.ca/news/12210975/us-tariffs-canada-jan-1/",
-      "summary": "Canadian automakers and steel producers are ringing in the new year with the threat of additional U.S. President Donald Trump threatened to increase tariffs on Canadian-made cars, truck, auto parts and steel to 50 per cent on Jan 1, 2027.",
-      "why": "Trade developments can affect currencies, business costs, market access and the external balance of the economies involved.",
+      "url": "https://globalnews.ca/news/12211552/us-china-vehicle-ban/",
+      "summary": "President Donald Trump has signed a bill that will ban Chinese vehicles from the country for at least 15 years. But Canadian officials say the move does not change Ottawa’s existing quota agreement with China and Canadians driving Chinese-made vehicles should still be allowed to cross the border.",
+      "why": "This matters because it could affect Canada’s economy, major industries, investment, jobs or household costs.",
       "confidence": "low",
       "verified": false,
       "editor": "Source-backed fallback",
       "sources": [
         {
           "name": "globalnews.ca",
-          "url": "https://globalnews.ca/news/12210975/us-tariffs-canada-jan-1/",
-          "publishedAt": "2026-12-31T16:41:58+00:00"
+          "url": "https://globalnews.ca/news/12211552/us-china-vehicle-ban/",
+          "publishedAt": "2026-12-31T23:05:12+00:00"
+        },
+        {
+          "name": "Global News",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBEb1RkOTY5TVA0ckJPVnhsQTdtSFA3aFlvWThjN3M4QldrODN5N2p6UlRGcTA5Qk5zYnFmVW9Eekl1eVRqdnRUWS0yNjk5SWtCSjQ5RFR1VEZMaWVpTHlDbl9jVjdpeFdX?oc=5",
+          "publishedAt": "2026-12-31T23:05:12+00:00"
         }
       ],
-      "firstSeen": "2026-12-31T16:41:58+00:00",
+      "firstSeen": "2026-12-31T23:05:12+00:00",
       "status": "New",
-      "lastChecked": "2026-12-31T18:49:24.369323+00:00",
+      "lastChecked": "2027-01-01T00:41:33.650499+00:00",
+      "corroborated": true,
+      "corroboratingSourcesAdded": 1,
       "sourceQuality": "tier-2",
       "trustedSourceCount": 0,
       "primarySourceCount": 0,
@@ -250,18 +360,18 @@
     }
   ],
   "jarvisEditedCount": 3,
-  "finalRejectedCount": 1,
-  "previousUpdated": "2026-12-31T11:02:15.793590+00:00",
+  "finalRejectedCount": 0,
+  "previousUpdated": "2026-12-31T18:49:24.369323+00:00",
   "changeSummary": {
     "new": 3,
-    "updated": 2,
-    "continuing": 1
+    "updated": 4,
+    "continuing": 0
   },
   "sourceQualityModel": "primary / tier-1 / tier-2 / general",
   "verificationPolicy": "Verified requires tier-1/primary evidence or at least two distinct sources.",
   "history": {
-    "availableFrom": "2026-12-28T19:06:41.010213+00:00",
-    "updated": "2026-12-31T18:49:24.369323+00:00",
+    "availableFrom": "2026-12-29T02:26:44.141950+00:00",
+    "updated": "2027-01-01T00:41:33.650499+00:00",
     "snapshotCount": 11,
     "eventCount": 61,
     "retentionHours": 72
