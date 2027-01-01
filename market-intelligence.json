@@ -1,19 +1,29 @@
 {
-  "updated": "2027-01-01T11:51:08.254067+00:00",
+  "updated": "2027-01-01T20:30:08.780873+00:00",
   "engine": "Briefly Markets Intelligence v1",
   "policy": "Index direction comes from market data; causal drivers are stated only when collected sources explicitly connect them to the same-direction final move. Otherwise items are labeled context.",
   "markets": {
     "Canada": {
       "label": "Canada",
-      "headline": "S&P/TSX Composite fell 0.41%",
+      "headline": "TSX slides 0.41% as weaker bank and technology shares outweigh copper miner gains",
       "direction": "down",
       "move": "S&P/TSX Composite -0.41%",
-      "why": "Same-day market coverage explicitly linked the final move to: Weak Commodity Prices and Cautious Sentiment Weigh on Markets.",
+      "why": "No single verified causal driver for the final move was established in the collected sources; the items below are context rather than proven causes.",
       "drivers": [
         {
-          "label": "Weak Commodity Prices and Cautious Sentiment Weigh on Markets",
-          "detail": "kalkine.ca explicitly links the same-direction market move to this factor in its market headline.",
-          "kind": "driver"
+          "label": "Bank shares",
+          "detail": "Weaker bank stocks contributed to the decline.",
+          "kind": "context"
+        },
+        {
+          "label": "Technology shares",
+          "detail": "Weak tech stocks weighed on the index.",
+          "kind": "context"
+        },
+        {
+          "label": "Copper miners",
+          "detail": "Gains among copper miners were present but were outweighed by losses in banks and tech.",
+          "kind": "context"
         }
       ],
       "sectors": [],
@@ -34,6 +44,18 @@
       "secondaryIndex": null,
       "sources": [
         {
+          "name": "BBN Times",
+          "title": "Toronto Stock Exchange Closed for New Year’s Day: S&P/TSX at 35,173.12 After a 10.9% Gain in 2026 Beats Wall Street - BBN Times",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZnZtUHJDV1ZwYU05YVZxNXpxZzJOMkIyc1NsU1NkRkFBTE9LVUxJdldKcmdHLTNmdHFDN2Y4NTNTUUwxNVFMWXhGdTRrRk5nMEIzTC15RmUzaXpKZEJMYjgxS2M5UVhhTHFTRDB4ZFNxMDlYZHhZdmZJWWd6UXBNbU9fMjVZYzNDZzhtYTlfQnBEWk41YlMyRFh4MWstcnotWjQ5WDBMb3R6ZDBGNGFDLVR5V3JFUGdwTGF6SlNwSklhXzYwZ2NfSTNnM2pvbnlrbjRiaUF4WFpERy1zZVlYOXJR?oc=5",
+          "publishedAt": "2027-01-01T19:11:45+00:00"
+        },
+        {
+          "name": "The Globe and Mail",
+          "title": "TSX Today: 2 Canadian Stocks I’m Watching Closely Ahead of Trump’s January 1 Tariff Deadline - The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQOFBkU1FOTkhpRTg1dzB3eTNxNldyWXJ1N1RvUU5HZ1B5d3htVUt3TUVsckNsUDhHMDktalBFSGJfdWxsbkktMm9sQU1Kei1ReTlwa29RWUlPWnBndGFzS0V6WHF3SGQ0U2YzT2RtakRXNl96d3JpYmdXbWgyWVJNd3VOVXQwSnpMNWlGbU11NjFBWW9TanAxa0ZwUDZXRjdiQThlLWd1STA4MnJESTFQdWZUdnQzLXZWQWJrdnRSTnhGSlRwenRqTE12a1d4OEpWR3p5eFM0cjhBdFl1TDJWQVMtc3QzeV9jRlRpZno1Njgwd3dHa21NWG93OUR2ZkwyN3FBTUlOOA?oc=5",
+          "publishedAt": "2027-01-01T04:36:37+00:00"
+        },
+        {
           "name": "Investing.com India",
           "title": "Canada shares lower at close of trade; S&P/TSX Composite down 0.41% - Investing.com India",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdXJSbXVVY2FYcm9WQ3lRaWh6SFg0ZC03TEozTU9ucjV0dTJBbmk1S1drb1A1R2pvUjNZa0FieTFwMjlGNU1vdG5QbmtONU9nLUxNR2lvZUpWV1kxeUY5MTZrWU5wNVowZ1hYMlNFWl9HaVVhTmdaOUk2SUhiR2VmNURQc185TlNDTlBTaHNpbDZhUXBNNDBZY19GeUVTOVFQZDM3QXBHTTVjdmxmUFpfb2x1YnZIazNJQ1E?oc=5",
@@ -46,43 +68,41 @@
           "publishedAt": "2027-01-01T03:25:13+00:00"
         },
         {
-          "name": "The Globe and Mail",
-          "title": "TSX Today: 2 Canadian Stocks I’m Watching Closely Ahead of Trump’s January 1 Tariff Deadline - The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOUEFLNVlmM0JMYUl5emhzc1dERjFNT1dBdk5VUFQwcExLWHNwQ1YwUkNKc09GM2JBa2Z6cFBjcC15LXNwMWw4Y29td1A5c0ltYURWcDR5bTZ0a05VVlpUTXNTVFdabFE0cXRsYm5xOGZXMlFxTHJCZC1pMFJOV1gzWHdoWHVCZVdzQ0IxMkJiS3ZTZzFVdVhyemlHdDNUYS1FYUMzV2NSUU0wdFpzYmRPbjRtOU83cGNjbEhXY3h2cUFRM0E2U1dybVgyRTZkWlJqZGxDUHBGcDB2ZUdmZVdiV3VhdTFGVkI4Q0x1N2owbk14WlRqMXltNDBrWXRsRC0tdFk2eHJrZw?oc=5",
-          "publishedAt": "2026-12-31T18:53:47+00:00"
+          "name": "Reuters",
+          "title": "TSX records fourth straight yearly advance, surpasses US indexes - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYmFBbWJHdWFhSVJDSm9saE0yUzlISnNIb3dsSGduUFU3Rzc0VHAyTXBHeDlTZlBXVExyMFZKVzVSVVVOUGJjWnlKVWpKXzZDdWhDRksyWDRKMTNxT0J1a0NjR2dPSTVJYkx6aEtsR3NqMEF4Nmx5WkhkcTlyeldUeU53b24xN2ZlOXhSTkpiOVNlb0lGWGZBYkFTNGprWklOUWFMUnF0S01PVHhUTkV2NTA0NG8?oc=5",
+          "publishedAt": "2026-12-31T21:55:09+00:00"
         },
         {
-          "name": "The Globe and Mail",
-          "title": "TSX Today: Trump’s Copper Tariff Sends These 4 Canadian Stocks Soaring - The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSDZfUjhyUGxHTFBBM2djTTdzVExPcUxkMnZhZGREbUVRTzRTZGl4dVVhcTVYZ1RmSTlpdGxFeGphd1NOeFotRU54a1RMZ3JNZkZTY1RvX3J4WGlCQjBCYzRhRmlyZEh3Z1VTYmtRSTMxcUl4SGhXcGRxNEoxcG1Ray1EUjdNRDlESzNsemZTaDY2Y0NEWjNwVjFKZjlySzVtYUhFWV9RRXBROGc3bk04Z1E4a29aMjlkN203ZGVWZF83VFdoVVUzZTcxQ0U1MUNHbFZtU1NXWkJGc2Zmclh3VA?oc=5",
-          "publishedAt": "2026-12-31T16:44:22+00:00"
-        },
-        {
-          "name": "Kalkine Media",
-          "title": "Auxly Cannabis (TSX:XLY) Product Competition Matters As Sector Rallies - Kalkine Media",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSXZrUS1XVjdSYzFTcEU1X3dXU1pybm5TRjI1Xzg0QTgwY2VRUmhMZTk2NjRzc1Q5aWdRdVoxT0hnYmE1M2N0UkZmRHBtd1FOTm9vUFpoNE00dHB0N2lhZUQtS0d6N0NxN3BaNzM0MGw5T0FPYi1WVERXbDAwS2dsekM4d1JIVnhDUm00MjdaMENJTGZIbHBhenZQaWJkMzVQZU81eXhHc1QxcE80enF4NQ?oc=5",
-          "publishedAt": "2026-12-31T16:50:00+00:00"
-        },
-        {
-          "name": "Simply Wall St",
-          "title": "Canadian Stock Market Today: TSX Futures Slip As Higher Yields Temper Risk Appetite - Simply Wall St",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMThrUG5MWmVrZHVlS3llVXR2YXl2ZFBVdjUxWm5hSFkwVXpEVjB3d0dkd2g5dzVxTThqRUlFMENmUlRmdEh1NDVrMG5WNjlpSW1TeWRPR1JfS2UxZ2VadGVTVVNEWE1yUmMyaC1WTnc5ck9xRjJLbktoVUF0QTJaSWZJUGZtRFItZUt0bnhWYmFKRmo4bV85LVFVdG9WUTFZWjRzTnFvb1hJOHRDeHlyQ25PQlhZWGpvaGxFMnpNT3Bhd1pDenBpMXNraFdBVVpYSkQzS2lWajJOdw?oc=5",
-          "publishedAt": "2026-12-31T13:10:04+00:00"
+          "name": "Yahoo! Finance Canada",
+          "title": "Capstone Copper (TSX:CS) Stock Looks Close To Fair Value Today - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWF9DVlVQLVZOajd1VXgwcnIxaTFrSGJnVGhrTVhnSVM5bnVIeV9wc3ZDbi16S1VTZ0VZRURnVGppOGVHU0QwaW5Jc3J0aVFhM1luaGJtOFJvVnNjYndTbENaWnQ3LXI3UG9CQkF2UXdYUkhqM3VwWTVQazU2NjdMRjJZSQ?oc=5",
+          "publishedAt": "2026-12-31T23:13:23+00:00"
         }
       ],
       "evidenceCount": 7
     },
     "India": {
       "label": "India",
-      "headline": "Nifty 50 fell 0.14%",
-      "direction": "down",
-      "move": "Nifty 50 -0.14%",
-      "why": "Same-day market coverage explicitly linked the final move to: BSE Sensex Drops a Little Over 94 Points; Nifty 50 Sheds More Than 34 Points.",
+      "headline": "Nifty 50 rose 0.92%",
+      "direction": "up",
+      "move": "Nifty 50 +0.92%",
+      "why": "No single verified causal driver for the final move was established in the collected sources; the items below are context rather than proven causes.",
       "drivers": [
         {
-          "label": "BSE Sensex Drops a Little Over 94 Points; Nifty 50 Sheds More Than 34 Points",
-          "detail": "Kotak Neo explicitly links the same-direction market move to this factor in its market headline.",
-          "kind": "driver"
+          "label": "Sensex, Nifty End First Session of 2027 Lower as Late Selling Wipes Out Gains",
+          "detail": "Relevant same-day market context from the collected source.",
+          "kind": "context"
+        },
+        {
+          "label": "Stock Market Today: Nifty Closes In Red On January 1, Sensex Falls 95 Points As Crude Oil ",
+          "detail": "Relevant same-day market context from the collected source.",
+          "kind": "context"
+        },
+        {
+          "label": "Share Market Today: Benchmarks Finish in the Red as BSE Sensex Drops a Little Over 94 Poin",
+          "detail": "Relevant same-day market context from the collected source.",
+          "kind": "context"
         }
       ],
       "sectors": [],
@@ -90,10 +110,10 @@
       "primaryIndex": {
         "symbol": "^NSEI",
         "name": "Nifty 50",
-        "price": 25275.5,
-        "previousClose": 25309.9,
-        "change": -34.4,
-        "changePct": -0.14,
+        "price": 25309.9,
+        "previousClose": 25078.65,
+        "change": 231.25,
+        "changePct": 0.92,
         "currency": "INR",
         "exchange": "NSI",
         "timezone": "Asia/Kolkata",
@@ -103,10 +123,10 @@
       "secondaryIndex": {
         "symbol": "^BSESN",
         "name": "Sensex",
-        "price": 82228.83,
-        "previousClose": 82249.19,
-        "change": -20.36,
-        "changePct": -0.02,
+        "price": 82249.19,
+        "previousClose": 81546.42,
+        "change": 702.77,
+        "changePct": 0.86,
         "currency": "INR",
         "exchange": "BSE",
         "timezone": "Asia/Kolkata",
@@ -114,6 +134,18 @@
         "source": "Yahoo Finance daily chart feed"
       },
       "sources": [
+        {
+          "name": "Hindusthan Samachar English",
+          "title": "Sensex, Nifty End First Session of 2027 Lower as Late Selling Wipes Out Gains - Hindusthan Samachar English",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQXk0eFpIb0U5ZV9VdFc3eFhSdWs2Yk9mMGo1bENTYV9mTmU4Yi1YRzB4bU0taHQzTHdudkVCeWhuZG5SZFF0RWdONnVrdDVnVFNkVVZHMTU1VzZneFY0eXQ5elMwSHl2V083d3NkQURmdWwwemdfMl9oQUtaZmhDY0pZNA?oc=5",
+          "publishedAt": "2027-01-01T13:08:01+00:00"
+        },
+        {
+          "name": "Outlook Money",
+          "title": "Stock Market Today: Nifty Closes In Red On January 1, Sensex Falls 95 Points As Crude Oil Rally Weighs On Sentiment - Outlook Money",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQd2kyQzNuLUt3Rko2V2lNNTJRcFlxY0ZlMzBFQWlycXNSUUNqLWpJRk9rQ1Y3djg5VVdPRTVjek9BUlh6Sm1EVG9ieTNhSHN0ZFM3N2N1LTVXLU44TjBJNmRILUNNcFBLV202Wm9OWkFtVGNGWGhQSnpELXdpekpCTTdlQVR1ZFI4M2w3RnVSVkJhT0g3U0ctZkV4aXF5WjJmeFJRQUdpd3dmaWtmWl9JMG5WalFINENhd1hYNkttRnB5T2tXRGtwVGdLa1ZMODRsb0JzNXdLTHpHcXk5VFNlb2psd9IB8AFBVV95cUxQQkdna0xmNU5rOThTdEx5NThHdlpVelNHWWw4Z2ZoeGl5OGZLbU9JTnFLZWdMZ3dZbHBFZWRiQVhzdTFzWE8wbEkzY0VRZnpqeWdCS0NVSDBIYVNSaW5PSjVSVG9FWHVyV2VFeXA1RGRFRlN5OW1LVTJxOWxvYzQwUUpXUk9vUkhGM3Vic3hjcnd6MC0zNHVUQ0VuUUtKdHpscnpLRjhhZ1FmT1ZZaW1jRTcxYnhzTkNaUFFCZ3J1Vjlqekljb0I3bXp2LWxTRHp5WFMtT1pTMkJUTE9NZTc4NTZzWEdpX0h1Q3BKZXYzYTI?oc=5",
+          "publishedAt": "2027-01-01T12:01:24+00:00"
+        },
         {
           "name": "Kotak Neo",
           "title": "Share Market Today: Benchmarks Finish in the Red as BSE Sensex Drops a Little Over 94 Points; Nifty 50 Sheds More Than 34 Points - Kotak Neo",
@@ -127,28 +159,16 @@
           "publishedAt": "2027-01-01T10:58:00+00:00"
         },
         {
-          "name": "Upstox",
-          "title": "NIFTY, SENSEX end lower on first trading day of 2027; Eicher Motors gains 4.2% after strong December sales - Upstox",
-          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOTTVjeEt3RmMyOUJBRlpMdWMyc0stMWRyNDhaRUhkWGdRY0NUbHlwSjVzRFp4Tk1UdllVcmpXeVo5QkMwLVhFdlRVLU5LeF9BN1pjX3M1MVhaN0ZsYTRKRXV5RUZQZGdMQ21lQmQ0c3pyV1BSYTBlakk0WDdOeDZ1TzVPME1ZMlN2MUZJNHhQNHd2d2sxT0wtei1QOWY2aUhvV3JReWJ3dE9rNEpVODZqanpDWFc4VDdMVzRrbHZ2SmkwSTI2LTFRTEZrS0RCMFFrU0EtS1U5S3h5YkpRMWh0UnJSdkRQNUhaUTlhd0ctN25sTW1U?oc=5",
-          "publishedAt": "2027-01-01T10:55:08+00:00"
-        },
-        {
           "name": "scanx.trade",
           "title": "Nifty Ends Marginally Lower; Auto Stocks Shine on Strong December Sales - scanx.trade",
           "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQRncySFN4aVdDbFVsSHUtRzVJaXgtUWQ1bTk3eE82U1pFWGNHQTY4NWR4TWNWUV8yNTRLM3JPZjFqVTFsX3ItZWFyc1ZidlFJV2VldC00ckszd0JzS0xtbzBhOUNzRlpiNFcxM3gxNGtQUGNPZk1LNVpHdURGblRNSlQ0dUUxNXBsa1R2dV9IMTN0UWhDSk5KUzlpTHlKNE9fVmRFdVdEZ2R4LW80bnNHanpYREhRME55MHZrTmc3QU05TzZQdnNEMGYzR3hzaUNmNlk1RTY1OE1PbDY5Rlc5enlIMjJQZWN4Nk5hWDRtRm9xOUMxQnFqV051bVdwdEdJ?oc=5",
           "publishedAt": "2027-01-01T10:31:45+00:00"
         },
         {
-          "name": "Dalal Street Investment Journal",
-          "title": "Nifty 50 Falls 52 Points, Yet Over 1,700 Stocks Trade Higher on New Year's Day - Dalal Street Investment Journal",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdHZQb29Wb3RCeXhUcEd4Y3Rsa1h4SFFWbHNOOGF5bW4wVXVJR1VTWHFJdEpTWnVYYWx6R3NyLWlJVHJWdV80SGFWS1YwdmtBWGZIZURPdnp6MnNSdS1TN2VCZWxZY3ZGVl8tb1ozSUNOLUhLMTl3TGkyaHdzYjRuOXg0cnRUaWk2Vl9kNVlwTFNsa3VHb0owZ1p6eHFjMS1RNWUwNnBTOEd0aEh3NDJVYXdOVk9RbjJpQjFMQklYeTEydw?oc=5",
-          "publishedAt": "2027-01-01T05:05:08+00:00"
-        },
-        {
-          "name": "The Economic Times",
-          "title": "Eicher Motors, Nestle India, SBI Life, Adani Ports SEZ top gainers and losers on Nifty and Sensex on Friday - The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOYVZzT1R0ejZmZmRFaGY5OUc1Q3RZM2xzZ3RET01GeVp2VUwwRUZ6eHV2c1V2VkJacFltZGduU1hybHk2MEtBcTFvYWdFaHc2ZXhnWWpsQWZ5SDNabVR4dVotWjZPQW1fcnlQbnlDVmZBSU96dTgzYzIyX1U5RF9hc0J3ekpvNWNZeHljTjgwb3ZoRHhYamJhU3FHS05kVDdmMFNDMjh1YVhzZ2w5VTJYNzRKVE5ieHoxVWZoOU0wSVNab3pLLWFsYWdjb2diT0FWeGFUOV9ZakY2Z09aNjZtTUc2OUZHWEtUX2lBRklxdzZBaGZ0YmxkbEhqTzhpV0FWcU5Xbi12X0lCZw?oc=5",
-          "publishedAt": "2027-01-01T11:12:41+00:00"
+          "name": "Multibagg AI",
+          "title": "NSE Nifty 50 Index ends 2026 down 3.14%, first loss since 2015 - Multibagg AI",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbEp1X0FIZVB2MWFWd1N5OER1TEtveDk4UE1wTVBZRzNQTkZGVW5iWkIyM0d6dFlOUFdxdllqT2QwMVlNRXBjRVlZMHpMQ3JBU0pmdHRMMThqVjBOYXJ3dnJmSUZMSjNkVS1PNWZQYThpZU9zRWF2VEtNZ3plSlJzU2ZR?oc=5",
+          "publishedAt": "2027-01-01T17:00:41+00:00"
         }
       ],
       "evidenceCount": 7
