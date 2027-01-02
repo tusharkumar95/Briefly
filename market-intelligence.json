@@ -1,23 +1,18 @@
 {
-  "updated": "2027-01-02T09:36:29.159478+00:00",
+  "updated": "2027-01-02T16:36:06.480088+00:00",
   "engine": "Briefly Markets Intelligence v1",
   "policy": "Index direction comes from market data; causal drivers are stated only when collected sources explicitly connect them to the same-direction final move. Otherwise items are labeled context.",
   "markets": {
     "Canada": {
       "label": "Canada",
-      "headline": "TSX dips 0.4% as year‑end close lower",
+      "headline": "TSX slips 0.4% to 35,173 points",
       "direction": "down",
       "move": "S&P/TSX Composite -0.41%",
       "why": "No single verified causal driver for the final move was established in the collected sources; the items below are context rather than proven causes.",
       "drivers": [
         {
-          "label": "Annual performance context",
-          "detail": "TSX posted a 10.9% gain in 2026 and recorded a fourth straight yearly advance, surpassing US indexes",
-          "kind": "context"
-        },
-        {
-          "label": "Year‑end context",
-          "detail": "The market closed on New Year’s Day after the strong yearly gains",
+          "label": "Yearly performance context",
+          "detail": "TSX recorded a fourth straight yearly advance and outperformed US indexes, as noted in Business Recorder.",
           "kind": "context"
         }
       ],
@@ -55,19 +50,29 @@
     },
     "India": {
       "label": "India",
-      "headline": "Nifty 50 fell 0.14%",
+      "headline": "Oil price surge and Nifty slipping below 25,300 pull Indian markets lower",
       "direction": "down",
       "move": "Nifty 50 -0.14%",
-      "why": "Same-day market coverage explicitly linked the final move to: BSE Sensex Drops a Little Over 94 Points; Nifty 50 Sheds More Than 34 Points.",
+      "why": "Higher crude oil prices were cited as a factor that pushed the Nifty 50 down at the start of the trading day, and the Sensex dropped after the Nifty closed below the 25,300 technical threshold.",
       "drivers": [
         {
-          "label": "BSE Sensex Drops a Little Over 94 Points; Nifty 50 Sheds More Than 34 Points",
-          "detail": "Kotak Neo explicitly links the same-direction market move to this factor in its market headline.",
+          "label": "Nifty Closes Below 25300",
+          "detail": "www.suaralandak.co.id explicitly links the same-direction market move to this factor in its market headline.",
+          "kind": "driver"
+        },
+        {
+          "label": "Oil price surge",
+          "detail": "Higher crude oil prices were cited as a factor that pushed the Nifty 50 down 0.14% at the start of the trading day.",
+          "kind": "context"
+        },
+        {
+          "label": "Nifty closing below 25,300",
+          "detail": "The Sensex dropped 95 points after the Nifty closed below the 25,300 level, a technical trigger for the sell‑off.",
           "kind": "driver"
         }
       ],
       "sectors": [],
-      "confidence": "low",
+      "confidence": "high",
       "primaryIndex": {
         "symbol": "^NSEI",
         "name": "Nifty 50",
@@ -96,40 +101,40 @@
       },
       "sources": [
         {
-          "name": "The Economic Times",
-          "title": "Nifty Bank Live | NSE Nifty Bank Index Today - S&P CNX Nifty Bank - The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1UWDgzbm9jRDVIMnYwdGNtY3NVVjdsSFhob2hXLVl1dDItVHp6SFBaaGY5M2NVeGszYm44bVVPTWc4bXF5dDU2eEJReGNuNUxiZ1ZLeTNBT1V1cEpiMEt3VjhJU0lsTE40Qm4yLUlEOWF2Rm8?oc=5",
-          "publishedAt": "2027-01-01T15:36:20+00:00"
+          "name": "Admirals",
+          "title": "Sensex and Nifty 50 End 2026 Down 3.5% and 3.1%, Their First Annual Loss Since 2015 - Admirals",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeFg5TmdxYll6N0VvM0JnUGZ3ejJTY1lUenFYdG9aU0Y5Sl9LR1N5T3NuU2tJaWcyMGpmMVhTUFF4QkxRT0xMdUpNSW1YS2ZvLWx5RUh1cjhTblNFc1I1YzEwUXo1SFZjNnZuWm1tZXVUQmxsNzViU25tdFF5WnU5Z2ZMdHdYdw?oc=5",
+          "publishedAt": "2027-01-02T13:01:10+00:00"
+        },
+        {
+          "name": "www.suaralandak.co.id",
+          "title": "Sensex Drops 95 Points as Nifty Closes Below 25300 - www.suaralandak.co.id",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1VT2RkeGdHVVZod1lyZVk5SVlTeDdQa1pfRUJRaS15X2lwb3p3cERRc0JvNDRLZktfVm5EOXhYcXN1b3poUXBUTlluSEhsejFFNVlQSlVhNE9UV3VtUzZrN3ZzZVlYekU2NF9PTENYQXJ5QQ?oc=5",
+          "publishedAt": "2027-01-01T23:39:00+00:00"
+        },
+        {
+          "name": "Multibagg AI",
+          "title": "Nifty 50 falls 0.14% as oil surge clouds 2027 market start - Multibagg AI",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaklZY09KR3lmSWRQbzJ6TzZyU3MzUEkyVW1lWUZHR3NqRG1HUjVrWDBhOFdBVkEwMm1PSklmeTVxUGVDTE9uT3FjYXVYX3YxY3h4U0dHT0ZLRGZSME5YWUpFMk9rblZCVlpEaTJiek9LbkZVZzhzRUtzR2JPWkQtV2xn?oc=5",
+          "publishedAt": "2027-01-01T19:38:54+00:00"
+        },
+        {
+          "name": "Livemint",
+          "title": "Nifty prediction for Monday: Experts see bearish trend continuing, flag downside risk to 24,300 - Livemint",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZlg3UmpjWGJyWVdUaG53WTlZU3FqTDBBRUdZT0t4VWdBcmhSOFlGck1odDdpbGRULXQ1RjBQREEzcG1qQ3AwVkNoQ1lJeHNMVUlWdnlWdWZkWVVGc0tLQmRFQkRCT1o5TE5reFFiZ2ROTDBmTVpTYTBKNGE5aVNFUnV5alFzVy16MWRqY3Buc1NZUXkzU0Uwc012dC1jWm45SmxnS3czOF9jUGdBM29JZFRnNUZpQU5VdDk3ZEdFemIta0cwMFozdnpUUWs1eDRTV0I4SXhpMXVnaXE5cTFLSVhKNXZtREN1NmtqQWNjV2FQVFpv0gH6AUFVX3lxTE1fRHVwdUpJUDZ6dFBfa05oZXpxd2h5b1NaNzhqelpObWN0NEZsUGlrRXB2LTBrcDhRWVB6T01KYmNCV1ZKUWNrdFN6Q0JtN08waWNNb2VLV04xNkptNkR6ZHhYUlFtYUFNSnpNV092QU8tR2V0c3ZOQW10OXJGVjFtMWE4U2VFS0ZlUjJyWVZvdVBfZHlNNHlqR0QtdGN3aTVGc1JjeEZFLVVQUm42Z0NSVEdkdlVUV09NMGFqcV9RUGFQaFRETTd1bWlZMTdRN2ZiWi1wWFhrLXNXdkJZalEyOGh2Mkotc0ZfZmRLcHZfSGppVUNYcDlHR1E?oc=5",
+          "publishedAt": "2027-01-02T12:06:00+00:00"
         },
         {
           "name": "Hindusthan Samachar English",
-          "title": "Sensex, Nifty End First Session of 2027 Lower as Late Selling Wipes Out Gains - Hindusthan Samachar English",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQXk0eFpIb0U5ZV9VdFc3eFhSdWs2Yk9mMGo1bENTYV9mTmU4Yi1YRzB4bU0taHQzTHdudkVCeWhuZG5SZFF0RWdONnVrdDVnVFNkVVZHMTU1VzZneFY0eXQ5elMwSHl2V083d3NkQURmdWwwemdfMl9oQUtaZmhDY0pZNA?oc=5",
-          "publishedAt": "2027-01-01T13:08:01+00:00"
+          "title": "Indian Stock Markets End Week on Flat Note After Volatile Trading; Market Capitalisation Remains Largely Unchanged - Hindusthan Samachar English",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaExWMUVTeWZydmtlMVBpNlFtQjVMVjNQYkhORTd6dWQ2MGhEeWg2NDQxdWc3aUlJTEV1cjF4OFlDV0JTM1lCUk1nbVhncDlqeDUzSEFzOTFPdEZmMmdQel9Iek9qV3lyUXFHWE9rcDlsNUxkVzJzVUxNTHpjQlotNDJSOWZRQXBwY2JXcEpB?oc=5",
+          "publishedAt": "2027-01-02T10:48:01+00:00"
         },
         {
-          "name": "Kotak Neo",
-          "title": "Share Market Today: Benchmarks Finish in the Red as BSE Sensex Drops a Little Over 94 Points; Nifty 50 Sheds More Than 34 Points - Kotak Neo",
-          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNR1Nva3JRNGN5RnNSeGpRN3FHWWk5c1pnR0xHMEVGUUE3LUJNNW8tS2w3UUk3NVFzMWZXWmpaVlZBX3ZNS002T0lkeGpPMVpmQVFPbE1leU1HQkk1SVFnQnlpR21TMEdZcDltMHZ0Q2QyN0t0VDdPb042YmxDWTJvc1ZzY3BCdExEVXBrM0FCbllwX1g0TDlUZERseFo3dVNCLURNVDhDcEo4YWtHTFo2ZnZlN1FwZ1lNTFRyVHNaZFl0YzlIdnd3aC1JSkNFU2pzTnN1QTRLdlVKYTAyalZzUUVhMXdHaHdfb05reUtPOUVlbXNjUTNhWlcyVE53QQ?oc=5",
-          "publishedAt": "2027-01-01T11:12:29+00:00"
-        },
-        {
-          "name": "Nasdaq",
-          "title": "Sensex, Nifty Close Weak After Volatile Session - Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSVFkc3V5STJpVUJKNWVaSXZPejROeEdKZnBkZktHMXRWdUUzQ2xKTm1XNV94cVdIZlhfSEhpY19HUERSSVAyS284Zm9RNXZrbFg5YmRydDBVWFk0RFltRC1LYVFkUlpEXzltYUhHUldnSWV6ZmstNFVIeWdLTTkyTFF2NnM?oc=5",
-          "publishedAt": "2027-01-01T10:58:00+00:00"
-        },
-        {
-          "name": "Upstox",
-          "title": "NIFTY, SENSEX end lower on first trading day of 2027; Eicher Motors gains 4.2% after strong December sales - Upstox",
-          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOTTVjeEt3RmMyOUJBRlpMdWMyc0stMWRyNDhaRUhkWGdRY0NUbHlwSjVzRFp4Tk1UdllVcmpXeVo5QkMwLVhFdlRVLU5LeF9BN1pjX3M1MVhaN0ZsYTRKRXV5RUZQZGdMQ21lQmQ0c3pyV1BSYTBlakk0WDdOeDZ1TzVPME1ZMlN2MUZJNHhQNHd2d2sxT0wtei1QOWY2aUhvV3JReWJ3dE9rNEpVODZqanpDWFc4VDdMVzRrbHZ2SmkwSTI2LTFRTEZrS0RCMFFrU0EtS1U5S3h5YkpRMWh0UnJSdkRQNUhaUTlhd0ctN25sTW1U?oc=5",
-          "publishedAt": "2027-01-01T10:55:08+00:00"
-        },
-        {
-          "name": "scanx.trade",
-          "title": "Nifty Ends Marginally Lower; Auto Stocks Shine on Strong December Sales - scanx.trade",
-          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQRncySFN4aVdDbFVsSHUtRzVJaXgtUWQ1bTk3eE82U1pFWGNHQTY4NWR4TWNWUV8yNTRLM3JPZjFqVTFsX3ItZWFyc1ZidlFJV2VldC00ckszd0JzS0xtbzBhOUNzRlpiNFcxM3gxNGtQUGNPZk1LNVpHdURGblRNSlQ0dUUxNXBsa1R2dV9IMTN0UWhDSk5KUzlpTHlKNE9fVmRFdVdEZ2R4LW80bnNHanpYREhRME55MHZrTmc3QU05TzZQdnNEMGYzR3hzaUNmNlk1RTY1OE1PbDY5Rlc5enlIMjJQZWN4Nk5hWDRtRm9xOUMxQnFqV051bVdwdEdJ?oc=5",
-          "publishedAt": "2027-01-01T10:31:45+00:00"
+          "name": "NDTV Profit",
+          "title": "Sensex Vs S&P 500, Kospi, Nikkei: How Far Could Markets Fall If The US-Iran War Escalates? - NDTV Profit",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRGdSZktmckg5UUFLRVo5R0wtaDJ4M1JaaUViNzl1RWJGenNpTGNGUHNMOVNoOHRNNnpoeU10bGRrSFVkMHF6bFo1aEdXZ0o5UGpidmlzeXpCN0ZsYkhVZU8yay1yS0lVck9IYmNGYklmSU1rNGs4dFZWODJlSjVzekJhc2ROZG44NjdNcNIBlAFBVV95cUxOaTJqQm9WQ196QzR4dUMySTRFS1loVXhxd2IzWDFyZUt5YmNCT29wZnlHVnNqTlhsZll0YXQzOTJod0pySURsaG54VmVDQUotUzVfVWs2WmxjYWpablRnN0JodWI2VVJOTDVXb051OExLTkpQWE9vSzRiR1BIclY5T1NaSFRtT2ZMQ2ZwUzlPdmJvajVo?oc=5",
+          "publishedAt": "2027-01-02T06:12:50+00:00"
         }
       ],
       "evidenceCount": 7
