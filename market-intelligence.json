@@ -1,28 +1,28 @@
 {
-  "updated": "2027-01-01T20:30:08.780873+00:00",
+  "updated": "2027-01-02T01:41:09.511027+00:00",
   "engine": "Briefly Markets Intelligence v1",
   "policy": "Index direction comes from market data; causal drivers are stated only when collected sources explicitly connect them to the same-direction final move. Otherwise items are labeled context.",
   "markets": {
     "Canada": {
       "label": "Canada",
-      "headline": "TSX slides 0.41% as weaker bank and technology shares outweigh copper miner gains",
+      "headline": "TSX slides 0.4% as banking and technology stocks sell off",
       "direction": "down",
       "move": "S&P/TSX Composite -0.41%",
       "why": "No single verified causal driver for the final move was established in the collected sources; the items below are context rather than proven causes.",
       "drivers": [
         {
-          "label": "Bank shares",
-          "detail": "Weaker bank stocks contributed to the decline.",
+          "label": "Banking sector selloff",
+          "detail": "Accelerated selling in Canadian bank stocks contributed to the decline.",
           "kind": "context"
         },
         {
-          "label": "Technology shares",
-          "detail": "Weak tech stocks weighed on the index.",
+          "label": "Technology sector selloff",
+          "detail": "Heightened selling in tech shares added to the downward pressure.",
           "kind": "context"
         },
         {
-          "label": "Copper miners",
-          "detail": "Gains among copper miners were present but were outweighed by losses in banks and tech.",
+          "label": "Copper rally",
+          "detail": "A strong rally in copper stocks was noted but was insufficient to offset the banking and tech losses.",
           "kind": "context"
         }
       ],
@@ -47,7 +47,7 @@
           "name": "BBN Times",
           "title": "Toronto Stock Exchange Closed for New Year’s Day: S&P/TSX at 35,173.12 After a 10.9% Gain in 2026 Beats Wall Street - BBN Times",
           "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZnZtUHJDV1ZwYU05YVZxNXpxZzJOMkIyc1NsU1NkRkFBTE9LVUxJdldKcmdHLTNmdHFDN2Y4NTNTUUwxNVFMWXhGdTRrRk5nMEIzTC15RmUzaXpKZEJMYjgxS2M5UVhhTHFTRDB4ZFNxMDlYZHhZdmZJWWd6UXBNbU9fMjVZYzNDZzhtYTlfQnBEWk41YlMyRFh4MWstcnotWjQ5WDBMb3R6ZDBGNGFDLVR5V3JFUGdwTGF6SlNwSklhXzYwZ2NfSTNnM2pvbnlrbjRiaUF4WFpERy1zZVlYOXJR?oc=5",
-          "publishedAt": "2027-01-01T19:11:45+00:00"
+          "publishedAt": "2027-01-01T19:11:49+00:00"
         },
         {
           "name": "The Globe and Mail",
@@ -68,41 +68,25 @@
           "publishedAt": "2027-01-01T03:25:13+00:00"
         },
         {
-          "name": "Reuters",
-          "title": "TSX records fourth straight yearly advance, surpasses US indexes - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYmFBbWJHdWFhSVJDSm9saE0yUzlISnNIb3dsSGduUFU3Rzc0VHAyTXBHeDlTZlBXVExyMFZKVzVSVVVOUGJjWnlKVWpKXzZDdWhDRksyWDRKMTNxT0J1a0NjR2dPSTVJYkx6aEtsR3NqMEF4Nmx5WkhkcTlyeldUeU53b24xN2ZlOXhSTkpiOVNlb0lGWGZBYkFTNGprWklOUWFMUnF0S01PVHhUTkV2NTA0NG8?oc=5",
-          "publishedAt": "2026-12-31T21:55:09+00:00"
-        },
-        {
-          "name": "Yahoo! Finance Canada",
-          "title": "Capstone Copper (TSX:CS) Stock Looks Close To Fair Value Today - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWF9DVlVQLVZOajd1VXgwcnIxaTFrSGJnVGhrTVhnSVM5bnVIeV9wc3ZDbi16S1VTZ0VZRURnVGppOGVHU0QwaW5Jc3J0aVFhM1luaGJtOFJvVnNjYndTbENaWnQ3LXI3UG9CQkF2UXdYUkhqM3VwWTVQazU2NjdMRjJZSQ?oc=5",
-          "publishedAt": "2026-12-31T23:13:23+00:00"
+          "name": "Business Recorder",
+          "title": "TSX records fourth straight yearly advance, surpasses US indexes - Business Recorder",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNd1BZU1RuWTZVZU1VYnh3Tnp4SmZ0cXlWYXJ5T3l2RXlMSjRjR1JDbDZFVnUwMUItWmNkbnlUcXl2NE5FZ19WTDJpX0xmQmxISDZrVFo2ZVEyX2lYU3dYUksyYV9WUFlVNGJlRVhNS0pUM1NDZFZ5VEJyWkRrbkpmLW9MMk5kRGU5TkdzeUZNQVVzYk4yYnNKZHVxR0pzSGduakl0OXRn0gFWQVVfeXFMTTg2ZlFuN19CZ29xaW9lenBnQmR3Zmc2Z2hnS2Z3bmI5NTR2N3BtVzVZX1A1eVN6MWlJRzJ6RDRmVXJiWGRYR1d2eVBlRDFoMEd3akVxUWc?oc=5",
+          "publishedAt": "2027-01-02T00:37:10+00:00"
         }
       ],
-      "evidenceCount": 7
+      "evidenceCount": 5
     },
     "India": {
       "label": "India",
-      "headline": "Nifty 50 rose 0.92%",
-      "direction": "up",
-      "move": "Nifty 50 +0.92%",
-      "why": "No single verified causal driver for the final move was established in the collected sources; the items below are context rather than proven causes.",
+      "headline": "Nifty 50 fell 0.14%",
+      "direction": "down",
+      "move": "Nifty 50 -0.14%",
+      "why": "Same-day market coverage explicitly linked the final move to: BSE Sensex Drops a Little Over 94 Points; Nifty 50 Sheds More Than 34 Points.",
       "drivers": [
         {
-          "label": "Sensex, Nifty End First Session of 2027 Lower as Late Selling Wipes Out Gains",
-          "detail": "Relevant same-day market context from the collected source.",
-          "kind": "context"
-        },
-        {
-          "label": "Stock Market Today: Nifty Closes In Red On January 1, Sensex Falls 95 Points As Crude Oil ",
-          "detail": "Relevant same-day market context from the collected source.",
-          "kind": "context"
-        },
-        {
-          "label": "Share Market Today: Benchmarks Finish in the Red as BSE Sensex Drops a Little Over 94 Poin",
-          "detail": "Relevant same-day market context from the collected source.",
-          "kind": "context"
+          "label": "BSE Sensex Drops a Little Over 94 Points; Nifty 50 Sheds More Than 34 Points",
+          "detail": "Kotak Neo explicitly links the same-direction market move to this factor in its market headline.",
+          "kind": "driver"
         }
       ],
       "sectors": [],
@@ -110,10 +94,10 @@
       "primaryIndex": {
         "symbol": "^NSEI",
         "name": "Nifty 50",
-        "price": 25309.9,
-        "previousClose": 25078.65,
-        "change": 231.25,
-        "changePct": 0.92,
+        "price": 25275.5,
+        "previousClose": 25309.9,
+        "change": -34.4,
+        "changePct": -0.14,
         "currency": "INR",
         "exchange": "NSI",
         "timezone": "Asia/Kolkata",
@@ -123,10 +107,10 @@
       "secondaryIndex": {
         "symbol": "^BSESN",
         "name": "Sensex",
-        "price": 82249.19,
-        "previousClose": 81546.42,
-        "change": 702.77,
-        "changePct": 0.86,
+        "price": 82154.55,
+        "previousClose": 82249.19,
+        "change": -94.64,
+        "changePct": -0.12,
         "currency": "INR",
         "exchange": "BSE",
         "timezone": "Asia/Kolkata",
@@ -135,16 +119,16 @@
       },
       "sources": [
         {
+          "name": "The Economic Times",
+          "title": "Sensex, Nifty end first day of 2027 in the red as oil prices jump 7%. What lies ahead? - The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNVEF2WkdseWVXVjlqeU1mQ0k3UkJONzV2c1Uzay1wT29XRWRnUnlBb3g5WjhyRE1DZUJ3M0xfTVdYYVdld1FjT2VKNlF1azVRREpVbU5YSFJzSFpDX0Q2Q0ZDQ1A1Y1pnVjNPeDFLR3JUaUxPQWJJSlRQdlltdE54QlFicm54T3poaVFzY1VUNS1UcFB3bmR4bVhkN3pzd0tuUDQtaEYxUUxienZRUXgtakdqSC01UGRna1hoaE1VVGZmN3UwSl8tamxtSFBoaTF2VmNHQWdod0hLWU5Fa0VPR05EQzdvcXIzRkVkMXhtdThXTG9RM05zSGZra2NaYjjSAYQCQVVfeXFMTnFtS2c5UHJ4bE9ib0wyQjZTcVNVNl9YenhkUXFlZkRUNHpIUzNoU3hNSkM5NEFFNUFTSmpRbXFPV1M1UFZHZHlIb21VU2FpcS1Ua2pJU0hZeFJGdGM4VVppMHU5VE5hdGNYcWJWNThzS3Iwc0hBTVkxak40ZHk0NWo1UWY3TjNSWDdHNThOeXlMZS1saGZBLWlhR3JCLVdqalhMUTZsa0laQW91NElKanlZQklMM2JiTDRZSkhvTXBsRGlrazNhNFNnT3pTOHc5YS03ZUk2SFFaVDU5UEV6UnNWVVV0NmtpRnRHaUFGTzU5MUdSRlczVlI1X05DWUtVVEQtMUk?oc=5",
+          "publishedAt": "2027-01-01T04:09:04+00:00"
+        },
+        {
           "name": "Hindusthan Samachar English",
           "title": "Sensex, Nifty End First Session of 2027 Lower as Late Selling Wipes Out Gains - Hindusthan Samachar English",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQXk0eFpIb0U5ZV9VdFc3eFhSdWs2Yk9mMGo1bENTYV9mTmU4Yi1YRzB4bU0taHQzTHdudkVCeWhuZG5SZFF0RWdONnVrdDVnVFNkVVZHMTU1VzZneFY0eXQ5elMwSHl2V083d3NkQURmdWwwemdfMl9oQUtaZmhDY0pZNA?oc=5",
           "publishedAt": "2027-01-01T13:08:01+00:00"
-        },
-        {
-          "name": "Outlook Money",
-          "title": "Stock Market Today: Nifty Closes In Red On January 1, Sensex Falls 95 Points As Crude Oil Rally Weighs On Sentiment - Outlook Money",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQd2kyQzNuLUt3Rko2V2lNNTJRcFlxY0ZlMzBFQWlycXNSUUNqLWpJRk9rQ1Y3djg5VVdPRTVjek9BUlh6Sm1EVG9ieTNhSHN0ZFM3N2N1LTVXLU44TjBJNmRILUNNcFBLV202Wm9OWkFtVGNGWGhQSnpELXdpekpCTTdlQVR1ZFI4M2w3RnVSVkJhT0g3U0ctZkV4aXF5WjJmeFJRQUdpd3dmaWtmWl9JMG5WalFINENhd1hYNkttRnB5T2tXRGtwVGdLa1ZMODRsb0JzNXdLTHpHcXk5VFNlb2psd9IB8AFBVV95cUxQQkdna0xmNU5rOThTdEx5NThHdlpVelNHWWw4Z2ZoeGl5OGZLbU9JTnFLZWdMZ3dZbHBFZWRiQVhzdTFzWE8wbEkzY0VRZnpqeWdCS0NVSDBIYVNSaW5PSjVSVG9FWHVyV2VFeXA1RGRFRlN5OW1LVTJxOWxvYzQwUUpXUk9vUkhGM3Vic3hjcnd6MC0zNHVUQ0VuUUtKdHpscnpLRjhhZ1FmT1ZZaW1jRTcxYnhzTkNaUFFCZ3J1Vjlqekljb0I3bXp2LWxTRHp5WFMtT1pTMkJUTE9NZTc4NTZzWEdpX0h1Q3BKZXYzYTI?oc=5",
-          "publishedAt": "2027-01-01T12:01:24+00:00"
         },
         {
           "name": "Kotak Neo",
@@ -159,16 +143,16 @@
           "publishedAt": "2027-01-01T10:58:00+00:00"
         },
         {
+          "name": "Upstox",
+          "title": "NIFTY, SENSEX end lower on first trading day of 2027; Eicher Motors gains 4.2% after strong December sales - Upstox",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOTTVjeEt3RmMyOUJBRlpMdWMyc0stMWRyNDhaRUhkWGdRY0NUbHlwSjVzRFp4Tk1UdllVcmpXeVo5QkMwLVhFdlRVLU5LeF9BN1pjX3M1MVhaN0ZsYTRKRXV5RUZQZGdMQ21lQmQ0c3pyV1BSYTBlakk0WDdOeDZ1TzVPME1ZMlN2MUZJNHhQNHd2d2sxT0wtei1QOWY2aUhvV3JReWJ3dE9rNEpVODZqanpDWFc4VDdMVzRrbHZ2SmkwSTI2LTFRTEZrS0RCMFFrU0EtS1U5S3h5YkpRMWh0UnJSdkRQNUhaUTlhd0ctN25sTW1U?oc=5",
+          "publishedAt": "2027-01-01T10:55:08+00:00"
+        },
+        {
           "name": "scanx.trade",
           "title": "Nifty Ends Marginally Lower; Auto Stocks Shine on Strong December Sales - scanx.trade",
           "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQRncySFN4aVdDbFVsSHUtRzVJaXgtUWQ1bTk3eE82U1pFWGNHQTY4NWR4TWNWUV8yNTRLM3JPZjFqVTFsX3ItZWFyc1ZidlFJV2VldC00ckszd0JzS0xtbzBhOUNzRlpiNFcxM3gxNGtQUGNPZk1LNVpHdURGblRNSlQ0dUUxNXBsa1R2dV9IMTN0UWhDSk5KUzlpTHlKNE9fVmRFdVdEZ2R4LW80bnNHanpYREhRME55MHZrTmc3QU05TzZQdnNEMGYzR3hzaUNmNlk1RTY1OE1PbDY5Rlc5enlIMjJQZWN4Nk5hWDRtRm9xOUMxQnFqV051bVdwdEdJ?oc=5",
           "publishedAt": "2027-01-01T10:31:45+00:00"
-        },
-        {
-          "name": "Multibagg AI",
-          "title": "NSE Nifty 50 Index ends 2026 down 3.14%, first loss since 2015 - Multibagg AI",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbEp1X0FIZVB2MWFWd1N5OER1TEtveDk4UE1wTVBZRzNQTkZGVW5iWkIyM0d6dFlOUFdxdllqT2QwMVlNRXBjRVlZMHpMQ3JBU0pmdHRMMThqVjBOYXJ3dnJmSUZMSjNkVS1PNWZQYThpZU9zRWF2VEtNZ3plSlJzU2ZR?oc=5",
-          "publishedAt": "2027-01-01T17:00:41+00:00"
         }
       ],
       "evidenceCount": 7
