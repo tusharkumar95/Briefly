@@ -1,50 +1,50 @@
 {
-  "updated": "2027-01-02T06:27:56.613815+00:00",
+  "updated": "2027-01-02T14:33:16.357844+00:00",
   "engine": "Briefly Intelligence v2",
   "editor": "Jarvis verified when evidence supports it; source-backed fallback otherwise",
   "windowHours": 24,
   "coverage": {
-    "rawCandidates": 24,
-    "nonNoiseCandidates": 24,
+    "rawCandidates": 28,
+    "nonNoiseCandidates": 28,
     "officialOrPrimaryCandidates": 0,
-    "enrichedCandidates": 23,
-    "readableCandidates": 23,
-    "eventClusters": 23,
-    "materialEvents": 10,
-    "selectedEvents": 3,
-    "seededStories": 3,
+    "enrichedCandidates": 25,
+    "readableCandidates": 25,
+    "eventClusters": 25,
+    "materialEvents": 12,
+    "selectedEvents": 4,
+    "seededStories": 4,
     "corroboratedStories": 0,
     "addedCorroboratingSources": 0
   },
   "stories": [
     {
-      "id": "52a4f3e2cba8a0",
-      "cat": "Indian Markets",
-      "icon": "IN",
+      "id": "b9b269cc66db6a",
+      "cat": "Canada",
+      "icon": "🇨🇦",
       "categories": [
-        "Indian Markets"
+        "Canada"
       ],
-      "title": "West Asia tensions push Brent crude to $126 in 2026, EIA sees $85 average in 2027",
-      "publishedAt": "2027-01-02T04:46:23+00:00",
-      "importanceScore": 12.0,
+      "title": "Toronto condo prices dip amid frozen market",
+      "publishedAt": "2027-01-02T11:00:11+00:00",
+      "importanceScore": 14.3,
       "sourceCount": 1,
-      "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/energy-markets-in-2026-geopolitical-shocks-supply-disruptions-and-the-outlook-for-2027/articleshow/137239384.cms",
-      "summary": "Geopolitical tensions in West Asia drove Brent crude prices up from $61 to $126 per barrel during 2026, while U.S. natural gas prices remained relatively subdued. The U.S. Energy Information Administration projects Brent’s average price to fall to about $85 per barrel in 2027 as supplies recover and demand eases. The article listed SBI among its top‑trending Indian stocks.",
-      "why": "The sharp oil‑price swing can affect energy‑related costs and sentiment for Indian investors.",
+      "source": "globalnews.ca",
+      "url": "https://globalnews.ca/news/12203326/canada-toronto-housing-real-estate-winter/",
+      "summary": "Toronto’s housing market has slowed, with sales and listings declining after a recent interest‑rate hike, leaving many buyers and sellers waiting on the sidelines. The median condo price in the Toronto region was about $530,000 in the third quarter of 2026, a 7 % year‑over‑year drop and far below the more than $700,000 level seen in Q1 2022. The Toronto Regional Real Estate Board reported the median condo price fell 4.2 % to $620,662 this year after a 7.5 % decline in Q2 2026.",
+      "why": "The slowdown reduces affordability and market activity, impacting prospective homeowners and the broader real‑estate sector.",
       "confidence": "medium",
       "verified": false,
       "editor": "Jarvis",
       "sources": [
         {
-          "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/energy-markets-in-2026-geopolitical-shocks-supply-disruptions-and-the-outlook-for-2027/articleshow/137239384.cms",
-          "publishedAt": "2027-01-02T04:46:23+00:00"
+          "name": "globalnews.ca",
+          "url": "https://globalnews.ca/news/12203326/canada-toronto-housing-real-estate-winter/",
+          "publishedAt": "2027-01-02T11:00:11+00:00"
         }
       ],
-      "firstSeen": "2027-01-02T04:46:23+00:00",
+      "firstSeen": "2027-01-02T11:00:11+00:00",
       "status": "New",
-      "lastChecked": "2027-01-02T06:27:56.613815+00:00",
+      "lastChecked": "2027-01-02T14:33:16.357844+00:00",
       "sourceQuality": "tier-2",
       "trustedSourceCount": 0,
       "primarySourceCount": 0,
@@ -52,23 +52,131 @@
       "changed": true,
       "change": "New high-signal event entered the brief.",
       "lifecycle": "New"
+    },
+    {
+      "id": "eb4e6e43ee79c5",
+      "cat": "Indian Markets",
+      "icon": "IN",
+      "categories": [
+        "Indian Markets"
+      ],
+      "title": "US and Israeli airstrikes push WTI up nearly 8%",
+      "publishedAt": "2027-01-02T06:30:06+00:00",
+      "importanceScore": 12.9,
+      "sourceCount": 1,
+      "source": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/markets/commodities/news/renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices/articleshow/137241204.cms",
+      "summary": "US and Israeli airstrikes on Iran lifted West Texas Intermediate futures by almost 8% over the weekend, according to IG data, and oil traders are bracing for market reopening on Monday. The conflict threatens a region critical to global energy flows, and Brent and US crude have risen in 2026 as fighting damages facilities and interrupts shipments through the Strait of Hormuz. Analysts say further strikes may increase supply pressures, maritime hazards and freight expenses.",
+      "why": "The price jump signals heightened supply risk in a key oil‑transport corridor.",
+      "confidence": "medium",
+      "verified": false,
+      "editor": "Jarvis",
+      "sources": [
+        {
+          "name": "economictimes.indiatimes.com",
+          "url": "https://economictimes.indiatimes.com/markets/commodities/news/renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices/articleshow/137241204.cms",
+          "publishedAt": "2027-01-02T06:30:06+00:00"
+        }
+      ],
+      "firstSeen": "2027-01-02T06:30:06+00:00",
+      "status": "New",
+      "lastChecked": "2027-01-02T14:33:16.357844+00:00",
+      "sourceQuality": "tier-2",
+      "trustedSourceCount": 0,
+      "primarySourceCount": 0,
+      "verificationScope": "single-source-reviewed",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
+    },
+    {
+      "id": "da1c1e4293dfaf",
+      "cat": "Indian Markets",
+      "icon": "IN",
+      "categories": [
+        "Indian Markets"
+      ],
+      "title": "NSE reports record market capitalisation, investor growth and IPO activity in 2026",
+      "publishedAt": "2027-01-02T07:17:52+00:00",
+      "importanceScore": 11.3,
+      "sourceCount": 1,
+      "source": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/beyond-the-nifty-10-numbers-that-tell-indias-stock-market-story/slideshow/137242451.cms",
+      "summary": "The National Stock Exchange said the Nifty 50 ended 2026 in the red, but overall market capitalisation rose 5.9% year‑on‑year to Rs 501 lakh crore, briefly peaking at Rs 514 lakh crore. India ranked fourth globally by market size, with capital equal to 133% of GDP. Registered investors reached 14.05 crore, demat accounts 28.1 crore, and 58% of new registrants were under 30. A total of 216 IPOs raised Rs 1,78,717 crore, led by Jio Platforms’ Rs 30,188 crore offering.",
+      "why": "The data shows deeper market breadth, expanding retail participation and strong capital‑raising, underscoring India’s rising significance as an equity market.",
+      "confidence": "medium",
+      "verified": false,
+      "editor": "Jarvis",
+      "sources": [
+        {
+          "name": "economictimes.indiatimes.com",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/beyond-the-nifty-10-numbers-that-tell-indias-stock-market-story/slideshow/137242451.cms",
+          "publishedAt": "2027-01-02T07:17:52+00:00"
+        }
+      ],
+      "firstSeen": "2027-01-02T07:17:52+00:00",
+      "status": "New",
+      "lastChecked": "2027-01-02T14:33:16.357844+00:00",
+      "sourceQuality": "tier-2",
+      "trustedSourceCount": 0,
+      "primarySourceCount": 0,
+      "verificationScope": "single-source-reviewed",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
+    },
+    {
+      "id": "2d4b7321968f1b",
+      "cat": "Indian Markets",
+      "icon": "IN",
+      "categories": [
+        "Indian Markets"
+      ],
+      "title": "Groww, MCX and Lenskart among 7 midcap stocks to gain over 60% in 2026. Check details",
+      "publishedAt": "2027-01-02T06:58:57+00:00",
+      "importanceScore": 11.3,
+      "sourceCount": 1,
+      "source": "economictimes.indiatimes.com",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/groww-mcx-and-lenskart-among-7-midcap-stocks-to-gain-over-60-in-2026-check-details/slideshow/137241873.cms",
+      "summary": "Among the 150 stocks in the midcap universe, around seven stocks gained over 60% in the calendar year 2026. Check the detailed breakdown (Source: ACE Equity) Laurus Labs gained the most in 2026 of around 142.51% to close at Rs 2,687 on December 31, 2026 compared to Rs 1,108 on December 31, 2025.",
+      "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
+      "confidence": "low",
+      "verified": false,
+      "editor": "Source-backed fallback",
+      "sources": [
+        {
+          "name": "economictimes.indiatimes.com",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/groww-mcx-and-lenskart-among-7-midcap-stocks-to-gain-over-60-in-2026-check-details/slideshow/137241873.cms",
+          "publishedAt": "2027-01-02T06:58:57+00:00"
+        }
+      ],
+      "firstSeen": "2027-01-02T06:58:57+00:00",
+      "status": "New",
+      "lastChecked": "2027-01-02T14:33:16.357844+00:00",
+      "sourceQuality": "tier-2",
+      "trustedSourceCount": 0,
+      "primarySourceCount": 0,
+      "verificationScope": "source-backed",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
     }
   ],
-  "jarvisEditedCount": 2,
-  "finalRejectedCount": 1,
-  "previousUpdated": "2027-01-01T23:42:54.130860+00:00",
+  "jarvisEditedCount": 3,
+  "finalRejectedCount": 0,
+  "previousUpdated": "2027-01-02T06:27:56.613815+00:00",
   "changeSummary": {
-    "new": 1,
+    "new": 4,
     "updated": 0,
     "continuing": 0
   },
   "sourceQualityModel": "primary / tier-1 / tier-2 / general",
   "verificationPolicy": "Verified requires tier-1/primary evidence or at least two distinct sources.",
   "history": {
-    "availableFrom": "2026-12-30T07:56:48.778281+00:00",
-    "updated": "2027-01-02T06:27:56.613815+00:00",
+    "availableFrom": "2026-12-30T16:10:19.716127+00:00",
+    "updated": "2027-01-02T14:33:16.357844+00:00",
     "snapshotCount": 11,
-    "eventCount": 57,
+    "eventCount": 58,
     "retentionHours": 72
   }
 }
