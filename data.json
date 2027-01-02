@@ -1,233 +1,74 @@
 {
-  "updated": "2027-01-01T23:42:54.130860+00:00",
+  "updated": "2027-01-02T06:27:56.613815+00:00",
   "engine": "Briefly Intelligence v2",
   "editor": "Jarvis verified when evidence supports it; source-backed fallback otherwise",
   "windowHours": 24,
   "coverage": {
-    "rawCandidates": 63,
-    "nonNoiseCandidates": 62,
-    "officialOrPrimaryCandidates": 10,
-    "enrichedCandidates": 60,
-    "readableCandidates": 40,
-    "eventClusters": 39,
-    "materialEvents": 24,
-    "selectedEvents": 4,
-    "seededStories": 4,
-    "corroboratedStories": 3,
-    "addedCorroboratingSources": 5
+    "rawCandidates": 24,
+    "nonNoiseCandidates": 24,
+    "officialOrPrimaryCandidates": 0,
+    "enrichedCandidates": 23,
+    "readableCandidates": 23,
+    "eventClusters": 23,
+    "materialEvents": 10,
+    "selectedEvents": 3,
+    "seededStories": 3,
+    "corroboratedStories": 0,
+    "addedCorroboratingSources": 0
   },
   "stories": [
     {
-      "id": "6d78a97174f033",
-      "cat": "World",
-      "icon": "🌍",
-      "categories": [
-        "World"
-      ],
-      "title": "Trump raises US tariffs on Canadian cars to 35%",
-      "publishedAt": "2027-01-01T04:10:27+00:00",
-      "importanceScore": 18.6,
-      "sourceCount": 3,
-      "source": "feeds.bbci.co.uk",
-      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-      "summary": "President Donald Trump signed a proclamation increasing the United States tariff on Canadian‑made vehicles from 25% to 35%, a 10‑percentage‑point rise that will take effect in a week. Canadian Prime Minister Mark Carney called the tariffs “entirely unjustified.” Trump said the increase was due to Canada “taking advantage” of the United States, while both sides noted that a broader trade deal remains possible but still faces unresolved issues.",
-      "why": "Trade developments can affect currencies, business costs, market access and the external balance of the economies involved.",
-      "confidence": "high",
-      "verified": true,
-      "editor": "Jarvis",
-      "sources": [
-        {
-          "name": "feeds.bbci.co.uk",
-          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2027-01-01T04:10:27+00:00"
-        },
-        {
-          "name": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1RmtzX1h2TnA3QTVSYkpBZDVHTk9wS0F0OHhBYWUtZ0k1Q3BfbGZ6STY4RHlyVXM5T051UEduZlVINDJBNHYxNTZhMG1BWENDWGpmbGZRVXpZNUU?oc=5",
-          "publishedAt": "2027-01-01T04:10:27+00:00"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdXNuT2lhTHBnVXZJb3M2LVFTT0w0a05OV2RrZEMzaDcweENoaHJtb0dYOWdQazI1dEVzT0E1enRLbFRDMllacjhEbmZNb0xrb3FxVHhaNUJ6TlYtNjZ5VlJLMUsydlpFMm1kUDQ3eEc1bHBnb1IxQ0lYZGZzOEJtSzZoUDhkdW1rQ1hFS1g4bHJxRTUzZUNRelpYUXRXODdET2FjWGN1XzdxOGlDdHdsdtIBtgFBVV95cUxOcnowRHY0NGxGcWpWMXh4Y1RiaEdUbkY4azZxaVpTVlI2blRqVTRmTzAtRDZlVGFPSTdsS09FbVBHNlYzV2pWekpCQjRWcTJtYmVKUWRhY3FBYUR1aktGSzZDVnlWdHkzejM4Nmo1SWJTTmxrTl9JVEFaRFFkYVdPZEdyZGF4NEpZM2lfVEhWNXNYemExNGNJakJfaVN0Z0JKOE5TR0xEaC1md0taS25lS0VsbllTZw?oc=5",
-          "publishedAt": "2027-01-01T14:18:30+00:00"
-        }
-      ],
-      "firstSeen": "2026-12-31T23:49:15+00:00",
-      "status": "Updated",
-      "lastChecked": "2027-01-01T23:42:54.130860+00:00",
-      "corroborated": true,
-      "corroboratingSourcesAdded": 2,
-      "sourceQuality": "tier-1",
-      "trustedSourceCount": 2,
-      "primarySourceCount": 0,
-      "verificationScope": "strong-source-or-corroborated",
-      "previousTitle": "Trump raises US auto tariffs on Canadian vehicles to 35%",
-      "previousSummary": "President Donald Trump signed a proclamation raising the United States tariff on Canadian‑made automobiles from 25% to 35%, with the increase set to take effect in a week. Canadian Prime Minister Mark Carney described the tariffs as “entirely unjustified.” Trump said the hike was because Canada had “taken advantage” of the United States, while noting that the two countries could still reach a deal.",
-      "previousPublishedAt": "2027-01-01T04:10:27+00:00",
-      "previousSourceCount": 3,
-      "previousImportanceScore": 18.6,
-      "changed": true,
-      "change": "Material facts or figures changed since the previous brief.",
-      "lifecycle": "Updated"
-    },
-    {
-      "id": "3be1abb9be9829",
+      "id": "52a4f3e2cba8a0",
       "cat": "Indian Markets",
       "icon": "IN",
       "categories": [
         "Indian Markets"
       ],
-      "title": "SEBI approves Rs 1,500 crore IPOs for Royal Chain and Shreejikrupa Project",
-      "publishedAt": "2027-01-01T15:14:25+00:00",
-      "importanceScore": 13.4,
-      "sourceCount": 3,
-      "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/sebi-clears-rs-1500-cr-ipos-of-royal-chain-shreejikrupa-project/articleshow/137228060.cms",
-      "summary": "SEBI approved the initial public offerings of jewellery maker Royal Chain Ltd and infrastructure firm Shreejikrupa Project, together seeking Rs 1,500 crore. Royal Chain will raise Rs 850 crore in fresh equity and Rs 150 crore via an offer‑for‑sale, with proceeds earmarked for debt repayment. Shreejikrupa will use its funds for equipment, working capital and infrastructure, and reported FY26 revenue of Rs 1,385.68 crore with profit of Rs 79.34 crore.",
-      "why": "The approvals allow both companies to raise public capital, which can fund growth initiatives and affect market activity.",
-      "confidence": "high",
-      "verified": true,
-      "editor": "Jarvis",
-      "sources": [
-        {
-          "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/sebi-clears-rs-1500-cr-ipos-of-royal-chain-shreejikrupa-project/articleshow/137228060.cms",
-          "publishedAt": "2027-01-01T15:14:25+00:00"
-        },
-        {
-          "name": "Free Press Journal",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcW5MblpaUHRRMWpRRjY2bEdYSVZDM3l4RVhzTEM1WEZLbGxkdlFYZ0Q4ZlhiRDZPRVB3TEl5WVBTSld2bGZOOEtNSVFuekNlU0xSN0IyV0ZHZjJEaDRlOFdOb0NnNTdKcUZMaFZRRU9mNGJVTHF5S2YzRWJzemZidXhZUUVRRnVJbXhfc3lKb2o3bGNWZm1UbTltOG9BeDVnS1RsdVVybEFHUnhtZm03NTFqQ3RaQ2czMWJYUGtmaktYN3k5WWc0djJQUnJYMVpRLUJYY2NnV28wUFHSAeABQVVfeXFMT2hOX1Q2WnBtb2FmNk96Z3VUdkJCemRpNkxObF9iUk0xbklmLUNBa1pHZC1JTmhPTm9vRV9EZF9pTVN1VlJsWE9aRE9yY1BuWWdsWmVIRUVNSlNkWlBUTmlzaVlfNzk1S01PR2ZQTXAyNzltZVVTRnFSR3I4ZzNxVGk1NGxTTzM2ZzhNSkZROE1MWVJFU3RHZUYwWHRrNnNTTW8tQTBKTHlPVVNMbExuZlQ5WklFb0QtM2RJdkM5WExPR2VRTlMzaTdmR0Nwa0FNLXBLNTA2R2p5a3JDTnlVQlA?oc=5",
-          "publishedAt": "2027-01-01T12:53:19+00:00"
-        },
-        {
-          "name": "NewsBytes",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVHNJMDdteWV6VHp1RkU3Z3c4NGV0V0VJTC1vZnVfOU9TV0puSGgzcjlqdUJMSmVqZkx3cEc4NFdDMUFqZlYtQTR4T1oyVW42RHpoWi02QVhQLXVjbjE4VlVhUGlIN181Z3lhRDJCWFB5eE5NakI2QkhnaXowS1lpNVBodUFnbEc1OUwxTkxQZEZDdHllUHMzU3VDUEUwUXlkYWpPd2ZUOHkxODBGOVBhTm5uMG4?oc=5",
-          "publishedAt": "2027-01-01T15:28:00+00:00"
-        }
-      ],
-      "firstSeen": "2027-01-01T15:14:25+00:00",
-      "status": "Updated",
-      "lastChecked": "2027-01-01T23:42:54.130860+00:00",
-      "corroborated": true,
-      "corroboratingSourcesAdded": 2,
-      "sourceQuality": "tier-2",
-      "trustedSourceCount": 0,
-      "primarySourceCount": 0,
-      "verificationScope": "strong-source-or-corroborated",
-      "previousTitle": "SEBI clears Rs 1,500 crore IPOs for Royal Chain and Shreejikrupa Project",
-      "previousSummary": "The Securities and Exchange Board of India approved IPO plans for Royal Chain and Shreejikrupa Project, together targeting Rs 1,500 crore. Royal Chain will raise Rs 850 crore in fresh capital and Rs 150 crore via an offer for sale, with proceeds intended to repay debt. Shreejikrupa will use its raise to fund equipment, working capital and infrastructure, and reported FY26 revenue of Rs 1,385.68 crore and profit of Rs 79.34 crore.",
-      "previousPublishedAt": "2027-01-01T15:14:25+00:00",
-      "previousSourceCount": 3,
-      "previousImportanceScore": 14.4,
-      "changed": false,
-      "change": "No material change since the previous brief.",
-      "lifecycle": "Continuing"
-    },
-    {
-      "id": "d1acefb2ba77ad",
-      "cat": "Indian Markets",
-      "icon": "IN",
-      "categories": [
-        "Indian Markets"
-      ],
-      "title": "Indian SME IPOs see up to 485% returns in 2026",
-      "publishedAt": "2027-01-01T04:00:32+00:00",
-      "importanceScore": 13.2,
-      "sourceCount": 2,
-      "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/up-to-480-returns-10-sme-ipos-that-delivered-bumper-wealth-to-investors-in-2026/slideshow/137215412.cms",
-      "summary": "In 2026, 215 Indian SME companies listed, raising about Rs 10,315 crore. Nearly 58% of the offerings closed the year below their issue prices, while 24 IPOs doubled investors’ money. Among the ten best‑performing IPOs, returns ranged from roughly 390% to 485%, with a jewellery manufacturer delivering a 484.7% gain, moving from an Rs 88 issue price to Rs 514.50 by year‑end.",
-      "why": "Highlights the high upside—and associated risk—of investing in Indian SME IPOs.",
-      "confidence": "high",
-      "verified": true,
-      "editor": "Jarvis",
-      "sources": [
-        {
-          "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/up-to-480-returns-10-sme-ipos-that-delivered-bumper-wealth-to-investors-in-2026/slideshow/137215412.cms",
-          "publishedAt": "2027-01-01T04:00:32+00:00"
-        },
-        {
-          "name": "The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPYW10clIwTU41LXBPb0hGdno3cnZfQmFzM2tNN2dkeFNld3gxNnNSZDIzUUYtRDFSTEl5bHk5ek1xN1c1TjF2ZzhhZk1RNjkxV2FCRXRuMWE4RG5yaVpVazM1UjZQWWJNcDhBQ1ZXX0lmMTZkLXd4ZWxBU2FEYV9RczIwWklDRTlwdlE2ZFpadVFOUE5CeTZjNkJLZ0MwQ0Z6ZW5YRllvbGN2d3BicGJJdHVVMlF2dXhSYkJvOUZhVTcwMWJpODZDdlVHSmpDdnpScTZDWTdROFhiMEw3dUR0Qk1xMlZyaUZDNUtWeFNmdHhuTlk?oc=5",
-          "publishedAt": "2027-01-01T04:34:34+00:00"
-        }
-      ],
-      "firstSeen": "2027-01-01T04:00:32+00:00",
-      "status": "Updated",
-      "lastChecked": "2027-01-01T23:42:54.130860+00:00",
-      "corroborated": true,
-      "corroboratingSourcesAdded": 1,
-      "sourceQuality": "tier-2",
-      "trustedSourceCount": 0,
-      "primarySourceCount": 0,
-      "verificationScope": "strong-source-or-corroborated",
-      "previousTitle": "Up to 480% returns: 10 SME IPOs that delivered bumper wealth to investors in 2026",
-      "previousSummary": "India's SME IPO market saw 215 companies go public in 2026, raising Rs 10,315 crore. Here are the 10 best-performing SME IPOs based on returns from their issue prices as of December 31.",
-      "previousPublishedAt": "2027-01-01T04:00:32+00:00",
-      "previousSourceCount": 1,
-      "previousImportanceScore": 12.4,
-      "changed": true,
-      "change": "Material facts or figures changed since the previous brief.",
-      "lifecycle": "Updated"
-    },
-    {
-      "id": "a2a105421d01fb",
-      "cat": "Indian Markets",
-      "icon": "IN",
-      "categories": [
-        "Indian Markets"
-      ],
-      "title": "Wall Street's 2026 report card: Fourth straight year of gains, but a rocky finish",
-      "publishedAt": "2027-01-01T13:44:33+00:00",
-      "importanceScore": 11.3,
+      "title": "West Asia tensions push Brent crude to $126 in 2026, EIA sees $85 average in 2027",
+      "publishedAt": "2027-01-02T04:46:23+00:00",
+      "importanceScore": 12.0,
       "sourceCount": 1,
       "source": "economictimes.indiatimes.com",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/wall-streets-2026-report-card-fourth-straight-year-of-gains-but-a-rocky-finish/slideshow/137226460.cms",
-      "summary": "The S&P 500 fell 0.90%, the Nasdaq 0.96% and the Dow 0.88% on the last trading day of the year. The S&P 500 had its biggest quarterly loss since the third quarter of 2022 and its worst fourth quarter since 2018.S&P 500 gains 6.14% in 2026, Nasdaq adds 5.38%, Dow rises 3.03% Each index posted its fourth straight annual gain.",
-      "why": "This can affect market expectations, company valuations, sector sentiment or capital flows.",
-      "confidence": "low",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/energy-markets-in-2026-geopolitical-shocks-supply-disruptions-and-the-outlook-for-2027/articleshow/137239384.cms",
+      "summary": "Geopolitical tensions in West Asia drove Brent crude prices up from $61 to $126 per barrel during 2026, while U.S. natural gas prices remained relatively subdued. The U.S. Energy Information Administration projects Brent’s average price to fall to about $85 per barrel in 2027 as supplies recover and demand eases. The article listed SBI among its top‑trending Indian stocks.",
+      "why": "The sharp oil‑price swing can affect energy‑related costs and sentiment for Indian investors.",
+      "confidence": "medium",
       "verified": false,
-      "editor": "Source-backed fallback",
+      "editor": "Jarvis",
       "sources": [
         {
           "name": "economictimes.indiatimes.com",
-          "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/wall-streets-2026-report-card-fourth-straight-year-of-gains-but-a-rocky-finish/slideshow/137226460.cms",
-          "publishedAt": "2027-01-01T13:44:33+00:00"
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/energy-markets-in-2026-geopolitical-shocks-supply-disruptions-and-the-outlook-for-2027/articleshow/137239384.cms",
+          "publishedAt": "2027-01-02T04:46:23+00:00"
         }
       ],
-      "firstSeen": "2027-01-01T13:44:33+00:00",
-      "status": "Updated",
-      "lastChecked": "2027-01-01T23:42:54.130860+00:00",
+      "firstSeen": "2027-01-02T04:46:23+00:00",
+      "status": "New",
+      "lastChecked": "2027-01-02T06:27:56.613815+00:00",
       "sourceQuality": "tier-2",
       "trustedSourceCount": 0,
       "primarySourceCount": 0,
-      "verificationScope": "source-backed",
-      "previousTitle": "Wall Street's 2026 report card: Fourth straight year of gains, but a rocky finish",
-      "previousSummary": "The S&P 500 fell 0.90%, the Nasdaq 0.96% and the Dow 0.88% on the last trading day of the year. The S&P 500 had its biggest quarterly loss since the third quarter of 2022 and its worst fourth quarter since 2018.S&P 500 gains 6.14% in 2026, Nasdaq adds 5.38%, Dow rises 3.03% Each index posted its fourth straight annual gain.",
-      "previousPublishedAt": "2027-01-01T13:44:33+00:00",
-      "previousSourceCount": 1,
-      "previousImportanceScore": 12.3,
-      "changed": false,
-      "change": "No material change since the previous brief.",
-      "lifecycle": "Continuing"
+      "verificationScope": "single-source-reviewed",
+      "changed": true,
+      "change": "New high-signal event entered the brief.",
+      "lifecycle": "New"
     }
   ],
-  "jarvisEditedCount": 3,
-  "finalRejectedCount": 0,
-  "previousUpdated": "2027-01-01T17:28:44.407907+00:00",
+  "jarvisEditedCount": 2,
+  "finalRejectedCount": 1,
+  "previousUpdated": "2027-01-01T23:42:54.130860+00:00",
   "changeSummary": {
-    "new": 0,
-    "updated": 2,
-    "continuing": 2
+    "new": 1,
+    "updated": 0,
+    "continuing": 0
   },
   "sourceQualityModel": "primary / tier-1 / tier-2 / general",
   "verificationPolicy": "Verified requires tier-1/primary evidence or at least two distinct sources.",
   "history": {
-    "availableFrom": "2026-12-30T00:42:31.578960+00:00",
-    "updated": "2027-01-01T23:42:54.130860+00:00",
+    "availableFrom": "2026-12-30T07:56:48.778281+00:00",
+    "updated": "2027-01-02T06:27:56.613815+00:00",
     "snapshotCount": 11,
-    "eventCount": 60,
+    "eventCount": 57,
     "retentionHours": 72
   }
 }
